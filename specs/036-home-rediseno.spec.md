@@ -1,6 +1,6 @@
-# Slice 36 — Rediseño del home: más corto, fotos primero, diferencial arriba
+# Slice 036 — Rediseño del home: más corto, fotos primero, diferencial arriba
 
-**Depende de:** nada de la tanda abierta. Toca `home.*`, que ningún slice
+**Depende de:** nada. Toca `home.*`, que ningún slice
 abierto usa.
 
 **Fuente de verdad:** el prototipo aprobado por Franco
@@ -44,7 +44,7 @@ sistema de tokens ya está en el código.
 4. **Badges de confianza**: componente/clases de badge compartibles
    (`badge-publicado`, `badge-estimado`, `badge-local`, `badge-tiempo-real`)
    con la estética del prototipo (etiqueta en small-caps Archivo, borde fino,
-   sin relleno pesado). Este slice define el set canónico que el 37 reusa.
+   sin relleno pesado). Este slice define el set canónico que el 037 reusa.
 5. **Pausa fotográfica** antes del footer: cita a ancho completo sobre foto
    (ya existe `puna.jpg`), copy del prototipo: "Un viaje no es una sucesión
    de visitas, es la historia que se cuenta después."
@@ -92,7 +92,7 @@ clases de badge nuevas), `foto.ts`, otros componentes.
 
 ## Fuera de alcance
 
-- El wizard/plan de `/travesia` (eso es el 37 y 38).
+- El wizard/plan de `/travesia` (eso es el 037 y 038).
 - Rediseño de `lugar-detalle` ni `como-llegar` (los prototipos no los
   cubren; Franco no los aprobó — no extender el rediseño por iniciativa
   propia).

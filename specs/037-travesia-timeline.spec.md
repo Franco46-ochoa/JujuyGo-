@@ -1,6 +1,6 @@
-# Slice 37 — Travesía por día: timeline con horas, confianza y mapa por día
+# Slice 037 — Travesía por día: timeline con horas, confianza y mapa por día
 
-**Depende de:** conviene lanzarlo después del 36 (el set canónico de badges
+**Depende de:** 036 (el set canónico de badges
 de confianza se define ahí). Si se lanza antes, duplicar las clases de badge
 provisionalmente y declararlo en el recibo.
 
@@ -52,11 +52,9 @@ gh-pages `84d46dc`) + `docs/design.md`. El modelo de datos ya existe:
 4. **Cierre de día**: línea editorial por día ("Dormís en Tilcara…", "El
    día cierra sin apuros…") si el plan trae dato de `cierre`; si no, no se
    fabrica.
-5. **Yapas**: este slice deja el hueco — los eventos yapa se insertan en el
-   timeline en su posición cronológica (ver 38). En este slice, la yapa-card
-   actual puede seguir mostrándose donde está; el 38 la integra.
-   Alternativamente, si resulta natural integrarlas ya, hacerlo y cerrar el
-   38 como redundante — decidir y declarar.
+5. **Yapas**: este slice deja el hueco — los eventos yapa se insertarán en
+   el timeline en su posición cronológica (eso es el 038). En este slice la
+   yapa-card actual sigue mostrándose donde está, sin cambios.
 6. **Header del plan**: meta del prototipo (rango de fechas, origen, bases,
    cantidad de tramos de colectivo) derivado de `PlanTravesia` — sin datos
    inventados.
@@ -97,7 +95,6 @@ gh-pages `84d46dc`) + `docs/design.md`. El modelo de datos ya existe:
 
 ## Fuera de alcance
 
-- Integración de yapas dentro del timeline (es el 38, salvo la alternativa
-  del punto 5).
+- Integración de yapas dentro del timeline (es el 038).
 - Compartir/guardar travesía, auth, mis-travesias.
 - Mapa general del viaje (solo por día, como el prototipo).

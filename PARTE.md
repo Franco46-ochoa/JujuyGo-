@@ -84,10 +84,10 @@ Nada — etapa 2 cerrada el 2026-11-13.
   - La caminata por banquina nunca como opción recomendada (plan B con remis).
   - Horarios desde la fuente autorizada + nota de vigencia.
 - **Specs escritos** (`specs/`, pendientes de lanzamiento):
-  - `36-home-rediseno.spec.md` — home corto: hero → zonas → banda operativa (endpoint real `/transporte/proximos` + badges de confianza) → imperdibles → pausa → footer.
-  - `37-travesia-timeline.spec.md` — plan por día: timeline con horas, badges por `confianza` real, foto por lugar, mapa Leaflet por día con fitBounds. Depende del 36 por las clases de badge.
-  - `38-yapas-inline.spec.md` — yapas insertadas dentro del timeline con línea "Cierra porque…" compuesta de datos reales (nunca genérica). Depende del 37.
-- **Siguiente paso**: lanzar la ola (36 y 37 son casi paralelizables — comparten solo clases de badge; 38 detrás del 37). `./slices lanzar <id>` por Orca/Copilot según `slices.conf`.
+  - `036-home-rediseno.spec.md` — home corto: hero → zonas → banda operativa (endpoint real `/transporte/proximos` + badges de confianza) → imperdibles → pausa → footer.
+  - `037-travesia-timeline.spec.md` — plan por día: timeline con horas, badges por `confianza` real, foto por lugar, mapa Leaflet por día con fitBounds. Depende del 036 por las clases de badge.
+  - `038-yapas-inline.spec.md` — yapas insertadas dentro del timeline con línea "Cierra porque…" compuesta de datos reales (nunca genérica). Depende del 037.
+- **Siguiente paso**: lanzar la ola (036 y 037 son casi paralelizables — comparten solo clases de badge; 038 detrás del 037). `./slices lanzar <id>` por Orca/Copilot según `slices.conf`.
 
 ## Lo que no se toca (transversal)
 

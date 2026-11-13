@@ -1,6 +1,6 @@
-# Slice 38 — Yapas integradas en el timeline: "cierra porque lo dice el reloj"
+# Slice 038 — Yapas integradas en el timeline: "cierra porque lo dice el reloj"
 
-**Depende de:** 37 (necesita el timeline por día para insertarse).
+**Depende de:** 037 (necesita el timeline por día para insertarse).
 
 **Fuente de verdad:** prototipo aprobado
 (`https://franco46-ochoa.github.io/JujuyGo-/travesia.html` — las yapas `✳`
