@@ -3,46 +3,41 @@ import assert from 'node:assert/strict';
 import request from 'supertest';
 import { createApp } from '../src/index.js';
 
-const horarios = [
-  {
-    servicio_id: 'ida-temprano',
-    direccion: 'ida',
-    hora: '05:30',
+// Spec 039: /travesia/contexto y /travesia/validar ya no leen la tabla
+// `horario`/`parada`; consultan la fuente (dataset + manuales + seed sin
+// conciliar) inyectable. El stub reproduce el contrato de fuente.js:
+// servicios({origen,destino,fecha}) → {servicios, pendientes} con
+// salida/llegada estructuradas; paradas(); horariosContexto(); estado().
+function servicioStub(id, salida, llegada) {
+  return {
+    id,
+    servicio_id: id,
+    procedencia: 'dataset',
+    salida: { hora: salida, estado: 'publicado' },
+    llegada: { hora: llegada, estado: 'estimada' },
+    cobertura: 'confirmada',
+    pendiente: null,
     confianza: 'publicado',
-    fuente: 'seed RN9',
-    parada_slug: 'terminal-jjs',
-    orden_en_linea: 1,
-  },
-  {
-    servicio_id: 'ida-temprano',
-    direccion: 'ida',
-    hora: '07:05',
-    confianza: 'publicado',
-    fuente: 'seed RN9',
-    parada_slug: 'tilcara',
-    orden_en_linea: 5,
-  },
-  {
-    servicio_id: 'vuelta-tarde',
-    direccion: 'vuelta',
-    hora: '19:45',
-    confianza: 'publicado',
-    fuente: 'seed RN9',
-    parada_slug: 'tilcara',
-    orden_en_linea: 5,
-  },
-  {
-    servicio_id: 'vuelta-tarde',
-    direccion: 'vuelta',
-    hora: '21:20',
-    confianza: 'publicado',
-    fuente: 'seed RN9',
-    parada_slug: 'terminal-jjs',
-    orden_en_linea: 1,
-  },
-];
+    fuente: 'Horarios Quebrada (horario-quebrada.netlify.app)',
+  };
+}
 
-function crearAppDePrueba() {
+const fuenteValidar = {
+  estado: () => ({ ok: true, registros: 896, generado_en: '2026-11-10T01:51:27.355Z' }),
+  paradas: () => [],
+  horariosContexto: () => [],
+  servicios: ({ origen, destino }) => {
+    if (origen === 'terminal-jjs' && destino === 'tilcara') {
+      return { servicios: [servicioStub('ida-temprano', '05:30', '07:05')], pendientes: [] };
+    }
+    if (origen === 'tilcara' && destino === 'terminal-jjs') {
+      return { servicios: [servicioStub('vuelta-tarde', '19:45', '21:20')], pendientes: [] };
+    }
+    return { servicios: [], pendientes: [] };
+  },
+};
+
+function crearAppDePrueba(fuente = fuenteValidar) {
   const pool = {
     async query(sql) {
       if (sql.includes('FROM lugar')) {
@@ -54,15 +49,14 @@ function crearAppDePrueba() {
           }],
         };
       }
-      if (sql.includes('FROM horario')) return { rows: horarios };
       throw new Error('Consulta inesperada en el test de travesía');
     },
   };
-  return createApp({ pool });
+  return createApp({ pool, fuente });
 }
 
 describe('POST /api/travesia/validar', () => {
-  test('devuelve los tramos RN9 reales que permiten completar el plan', async () => {
+  test('devuelve los tramos RN9 confirmados que permiten completar el plan', async () => {
     const response = await request(crearAppDePrueba())
       .post('/api/travesia/validar')
       .send({
@@ -95,6 +89,53 @@ describe('POST /api/travesia/validar', () => {
     assert.ok(response.body.conflictos[0].propuesta);
   });
 
+  test('un tramo solo con pendientes nunca cierra: cobertura-pendiente', async () => {
+    const fuentePendiente = {
+      ...fuenteValidar,
+      servicios: () => ({
+        servicios: [],
+        pendientes: [{
+          id: 'hq-0595',
+          salida: { hora: '08:40', estado: 'publicado' },
+          llegada: { hora: null, estado: null },
+          cobertura: 'pendiente',
+          pendiente: { motivo: 'parada-intermedia', pregunta: 'Q3' },
+          procedencia: 'dataset',
+          confianza: 'publicado',
+          fuente: 'Horarios Quebrada (horario-quebrada.netlify.app)',
+        }],
+      }),
+    };
+    const pool = {
+      async query(sql) {
+        if (sql.includes('FROM lugar')) {
+          return {
+            rows: [{
+              slug: 'cerro-siete-colores',
+              nombre: 'Cerro de los Siete Colores',
+              datos_json: { localidad: 'Purmamarca' },
+            }],
+          };
+        }
+        throw new Error('Consulta inesperada');
+      },
+    };
+    const response = await request(createApp({ pool, fuente: fuentePendiente }))
+      .post('/api/travesia/validar')
+      .send({
+        dias: [{
+          origen: 'tilcara',
+          cierre: 'tilcara',
+          eventos: [{ lugar: 'cerro-siete-colores', hora: '10:00', duracion_minutos: 120 }],
+        }],
+      });
+
+    assert.equal(response.status, 200);
+    assert.equal(response.body.validado, false);
+    assert.equal(response.body.conflictos[0].tipo, 'cobertura-pendiente');
+    assert.match(response.body.conflictos[0].mensaje, /pendientes de verificación/);
+  });
+
   test('rechaza planes incompletos', async () => {
     const response = await request(crearAppDePrueba())
       .post('/api/travesia/validar')
@@ -106,60 +147,50 @@ describe('POST /api/travesia/validar', () => {
 });
 
 describe('GET /api/travesia/contexto', () => {
-  test('devuelve paradas ordenadas y solo servicios con tramos cargados', async () => {
-    const app = createApp({
-      pool: {
-        async query(sql) {
-          if (sql.includes('FROM parada')) {
-            return { rows: [
-              { slug: 'volcan', nombre: 'Volcán', orden_en_linea: 2 },
-              { slug: 'purmamarca-cruce', nombre: 'Purmamarca Cruce', orden_en_linea: 3 },
-            ] };
-          }
-          if (sql.includes('FROM horario')) {
-            return { rows: [
-              {
-                servicio_id: 'rn9-ida',
-                direccion: 'ida',
-                hora: '06:15',
-                confianza: 'estimado',
-                fuente: 'seed RN9',
-                parada_slug: 'volcan',
-                orden_en_linea: 2,
-              },
-              {
-                servicio_id: 'rn9-ida',
-                direccion: 'ida',
-                hora: '06:35',
-                confianza: 'estimado',
-                fuente: 'seed RN9',
-                parada_slug: 'purmamarca-cruce',
-                orden_en_linea: 3,
-              },
-            ] };
-          }
-          throw new Error('Consulta inesperada en el contexto de travesía');
+  test('devuelve paradas de la fuente ordenadas y horarios proyectados', async () => {
+    const fuenteContexto = {
+      estado: () => ({ ok: true, generado_en: '2026-11-10T01:51:27.355Z', registros: 896 }),
+      paradas: () => [
+        { slug: 'volcan', nombre: 'Volcán', orden_en_linea: 2, tipo: 'parada', lat: -23.9167, lng: -65.4667 },
+        { slug: 'purmamarca-cruce', nombre: 'Purmamarca Cruce', orden_en_linea: 3, tipo: 'cruce', lat: -23.7431, lng: -65.4678 },
+        {
+          slug: 'purmamarca-pueblo', nombre: 'Purmamarca Pueblo', orden_en_linea: 3.5, tipo: 'parada',
+          lat: null, lng: null, coordenadas: 'pendiente-autorizacion',
         },
-      },
-    });
+      ],
+      horariosContexto: () => [{
+        servicio_id: 'hq-0001',
+        direccion: 'ida',
+        frecuencia: 1,
+        paradas: [
+          { slug: 'terminal-jjs', orden_en_linea: 1, hora: '06:15', confianza: 'publicado', fuente: 'Horarios Quebrada' },
+          { slug: 'tilcara', orden_en_linea: 5, hora: '08:00', confianza: 'estimado', fuente: 'Horarios Quebrada' },
+        ],
+      }],
+      servicios: () => ({ servicios: [], pendientes: [] }),
+    };
 
-    const response = await request(app).get('/api/travesia/contexto');
+    const response = await request(createApp({ pool: {}, fuente: fuenteContexto })).get('/api/travesia/contexto');
 
     assert.equal(response.status, 200);
-    assert.deepEqual(response.body.paradas.map(parada => parada.slug), ['volcan', 'purmamarca-cruce']);
-    assert.deepEqual(response.body.horarios[0].paradas.map(parada => parada.hora), ['06:15', '06:35']);
+    assert.deepEqual(response.body.paradas.map(parada => parada.slug),
+      ['volcan', 'purmamarca-cruce', 'purmamarca-pueblo']);
+    const pueblo = response.body.paradas.find(p => p.slug === 'purmamarca-pueblo');
+    assert.equal(pueblo.lat, null);
+    assert.equal(pueblo.coordenadas, 'pendiente-autorizacion');
+    assert.deepEqual(response.body.horarios[0].paradas.map(parada => parada.hora), ['06:15', '08:00']);
+    assert.equal(response.body.fuente.ok, true);
+    assert.equal(response.body.fuente.generado_en, '2026-11-10T01:51:27.355Z');
   });
 
   test('incluye los márgenes de traslado y los lugares con acceso local', async () => {
-    const app = createApp({
-      pool: {
-        async query(sql) {
-          if (sql.includes('FROM parada')) return { rows: [] };
-          if (sql.includes('FROM horario')) return { rows: [] };
-          throw new Error('Consulta inesperada en el contexto de travesía');
-        },
-      },
-    });
+    const fuenteMinima = {
+      estado: () => ({ ok: true, generado_en: null, registros: 0 }),
+      paradas: () => [],
+      horariosContexto: () => [],
+      servicios: () => ({ servicios: [], pendientes: [] }),
+    };
+    const app = createApp({ pool: {}, fuente: fuenteMinima });
 
     const response = await request(app).get('/api/travesia/contexto');
 

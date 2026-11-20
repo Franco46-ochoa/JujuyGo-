@@ -35,17 +35,6 @@ export function buscarCiudad(ref) {
   return POR_SLUG.get(s) || POR_NOMBRE.get(normalizar(s)) || null;
 }
 
-function minutos(hora) {
-  const [h, m] = String(hora).split(':').map(Number);
-  return h * 60 + (m || 0);
-}
-
-function formatoHora(mins) {
-  const h = Math.floor(mins / 60) % 24;
-  const m = mins % 60;
-  return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
-}
-
 // Réplica de getDictionaryKey del servicio de tiempos de la fuente.
 function dictionaryKey(servicio, empresa, origenId, destinoId) {
   const s = String(servicio).toLowerCase();
@@ -109,57 +98,5 @@ export function tarifaPar(origenId, destinoId, empresa, servicio) {
   return pick(data.tarifas.genericas);
 }
 
-// Próximas salidas entre dos ciudades. Acepta id, slug o nombre.
-// opciones: { desde: 'HH:MM', limite: n, incluir_todos_los_dias: bool }
-export function salidas(origenRef, destinoRef, { desde, limite = 20 } = {}) {
-  const origen = buscarCiudad(origenRef);
-  const destino = buscarCiudad(destinoRef);
-  if (!origen || !destino) {
-    return { error: !origen ? `origen no encontrado: ${origenRef}` : `destino no encontrado: ${destinoRef}` };
-  }
-  if (origen.id === destino.id) {
-    return { error: 'origen y destino no pueden ser la misma ciudad' };
-  }
-
-  const desdeMin = desde ? minutos(desde) : 0;
-  const todos = data.horarios.filter(h =>
-    (h.origen_id === origen.id && h.destino_id === destino.id) ||
-    (h.origen_id === destino.id && h.destino_id === origen.id)
-  );
-
-  const items = todos
-    .map(h => {
-      const esIda = h.origen_id === origen.id;
-      const dur = duracionEstimadaMinutos(h.servicio, h.empresa, h.origen_id, h.destino_id);
-      const tarifa = tarifaPar(h.origen_id, h.destino_id, h.empresa, h.servicio);
-      return {
-        id: h.id,
-        salida: h.hora,
-        salida_minutos: minutos(h.hora),
-        direccion: esIda ? 'ida' : 'vuelta',
-        servicio: h.servicio,
-        empresa: h.empresa,
-        frecuencia_dias: h.frecuencia,
-        ...(h.rapid_stops ? { rapid_stops: h.rapid_stops } : {}),
-        duracion_minutos: dur,
-        duracion_confianza: dur === null ? null : 'estimado',
-        llegada_estimada: dur === null ? null : formatoHora(minutos(h.hora) + dur),
-        tarifa_aros: tarifa === null ? null : tarifa,
-        tarifa_moneda: tarifa === null ? null : 'ARS',
-        fuente: HQ_FUENTE,
-        confianza: HQ_CONFIANZA,
-      };
-    })
-    .filter(s => s.salida_minutos >= desdeMin)
-    .sort((x, y) => x.salida_minutos - y.salida_minutos || String(x.empresa).localeCompare(String(y.empresa)));
-
-  // `direccion` en la respuesta marca si el servicio sale del origen pedido o del destino.
-  return {
-    origen: { ...origen },
-    destino: { ...destino },
-    total: items.length,
-    servicios: items.slice(0, limite),
-    fuente: HQ_FUENTE,
-    generado_en: data.meta.generado_en,
-  };
-}
+// Las salidas entre ciudades se consultan vía transporte/fuente.js (spec 039):
+// este módulo queda como catálogo de ciudades, empresas, tarifas y tiempos.

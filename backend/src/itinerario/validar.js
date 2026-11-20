@@ -6,7 +6,7 @@ const PARADAS_POR_LOCALIDAD = new Map([
   ['la quiaca', 'la-quiaca'],
   ['maimará', 'maimara'],
   ['maimara', 'maimara'],
-  ['purmamarca', 'purmamarca-cruce'],
+  ['purmamarca', 'purmamarca-pueblo'],
   ['san salvador de jujuy', 'terminal-jjs'],
   ['tilcara', 'tilcara'],
   ['uquía', 'uquia'],
@@ -40,56 +40,48 @@ function horaDesdeMinutos(total) {
   return `${String(horas).padStart(2, '0')}:${String(resto).padStart(2, '0')}`;
 }
 
-function buscarServicio(horarios, origenSlug, destinoSlug, desde, hasta) {
+// serviciosEntre(origenSlug, destinoSlug, fecha) → { servicios, pendientes }
+// de la fuente de horarios (spec 039). Solo los servicios con cobertura
+// confirmada resuelven un tramo; los pendientes nunca lo cierran.
+function buscarServicio(serviciosEntre, origenSlug, destinoSlug, fecha, desde, hasta) {
   const salidaMinima = horaAMinutos(desde);
   const llegadaMaxima = horaAMinutos(hasta);
   if (salidaMinima === null || llegadaMaxima === null) return { estado: 'sin-horario' };
 
-  const candidatos = horarios
-    .filter(h => h.paradas.some(p => p.slug === origenSlug)
-      && h.paradas.some(p => p.slug === destinoSlug))
-    .map(horario => {
-      const origen = horario.paradas.find(p => p.slug === origenSlug);
-      const destino = horario.paradas.find(p => p.slug === destinoSlug);
-      return {
-        horario,
-        origen,
-        destino,
-        direccionValida: horario.direccion === 'ida'
-          ? origen.orden_en_linea < destino.orden_en_linea
-          : origen.orden_en_linea > destino.orden_en_linea,
-      };
-    })
-    .filter(({ direccionValida }) => direccionValida);
+  const resultado = serviciosEntre(origenSlug, destinoSlug, fecha) || {};
+  const confirmados = resultado.servicios ?? [];
+  const pendientes = resultado.pendientes ?? [];
 
-  const disponibles = candidatos
-    .filter(({ origen, destino }) => {
-      const salida = horaAMinutos(origen.hora);
-      let llegada = horaAMinutos(destino.hora);
-      if (llegada < salida) llegada += 24 * 60;
-      return salida >= salidaMinima && llegada <= llegadaMaxima;
+  const disponibles = confirmados
+    .filter(servicio => {
+      const salida = horaAMinutos(servicio.salida.hora);
+      if (salida === null || salida < salidaMinima) return false;
+      const llegada = servicio.llegada.hora === null || servicio.llegada.hora === undefined
+        ? null
+        : horaAMinutos(servicio.llegada.hora);
+      if (llegada === null) return false;
+      return (llegada < salida ? llegada + 24 * 60 : llegada) <= llegadaMaxima;
     })
-    .sort((a, b) => horaAMinutos(b.origen.hora) - horaAMinutos(a.origen.hora));
+    .sort((a, b) => horaAMinutos(b.salida.hora) - horaAMinutos(a.salida.hora));
 
   if (disponibles.length) {
     const elegido = disponibles[0];
     return {
       estado: 'encontrado',
       servicio: {
-        servicio_id: elegido.horario.servicio_id,
-        hora_salida: elegido.origen.hora,
-        hora_llegada: elegido.destino.hora,
-        confianza: [elegido.origen.confianza, elegido.destino.confianza].includes('estimado')
-          ? 'estimado'
-          : 'publicado',
-        fuente: elegido.origen.fuente === elegido.destino.fuente
-          ? elegido.origen.fuente
-          : `${elegido.origen.fuente} / ${elegido.destino.fuente}`,
+        servicio_id: elegido.servicio_id ?? elegido.id,
+        hora_salida: elegido.salida.hora,
+        hora_llegada: elegido.llegada.hora,
+        confianza: elegido.confianza,
+        fuente: elegido.fuente,
+        procedencia: elegido.procedencia,
       },
     };
   }
 
-  return { estado: candidatos.length ? 'no-llega-a-tiempo' : 'sin-transporte' };
+  if (confirmados.length) return { estado: 'no-llega-a-tiempo' };
+  if (pendientes.length) return { estado: 'cobertura-pendiente', pendientes: pendientes.length };
+  return { estado: 'sin-transporte' };
 }
 
 function crearConflicto({ dia, tipo, mensaje, propuesta, tramo }) {
@@ -98,11 +90,12 @@ function crearConflicto({ dia, tipo, mensaje, propuesta, tramo }) {
 
 function validarTramo({
   dia,
+  fecha,
   origen,
   destino,
   desde,
   hasta,
-  horarios,
+  serviciosEntre,
   conflictos,
   tramos,
   etiqueta,
@@ -110,7 +103,7 @@ function validarTramo({
 }) {
   if (origen === destino) return;
 
-  const resultado = buscarServicio(horarios, origen, destino, desde, hasta);
+  const resultado = buscarServicio(serviciosEntre, origen, destino, fecha, desde, hasta);
   if (resultado.estado === 'encontrado') {
     tramos.push({
       dia,
@@ -124,17 +117,24 @@ function validarTramo({
   }
 
   const esRegreso = etiqueta === 'regreso';
-  const tipo = resultado.estado === 'sin-transporte'
-    ? 'tramo-sin-transporte'
-    : esRegreso ? 'regreso-no-llega-a-tiempo' : 'no-llega-a-tiempo';
-  const mensaje = resultado.estado === 'sin-transporte'
-    ? `No hay un servicio RN9 cargado entre ${origen} y ${destino}.`
-    : `No hay un servicio que llegue de ${origen} a ${destino} antes de las ${hasta}.`;
-  const propuesta = resultado.estado === 'sin-transporte'
-    ? 'Elegí un destino sobre la RN9 o coordiná un traslado local por fuera del colectivo.'
-    : esRegreso
+  let tipo;
+  let mensaje;
+  let propuesta;
+  if (resultado.estado === 'cobertura-pendiente') {
+    tipo = 'cobertura-pendiente';
+    mensaje = `No hay un servicio confirmado de ${origen} a ${destino}; hay ${resultado.pendientes} pendientes de verificación.`;
+    propuesta = 'Esos servicios están pendientes de verificación; consultá alternativas confirmadas o coordiná un traslado local.';
+  } else if (resultado.estado === 'sin-transporte') {
+    tipo = 'tramo-sin-transporte';
+    mensaje = `No hay un servicio RN9 cargado entre ${origen} y ${destino}.`;
+    propuesta = 'Elegí un destino sobre la RN9 o coordiná un traslado local por fuera del colectivo.';
+  } else {
+    tipo = esRegreso ? 'regreso-no-llega-a-tiempo' : 'no-llega-a-tiempo';
+    mensaje = `No hay un servicio que llegue de ${origen} a ${destino} antes de las ${hasta}.`;
+    propuesta = esRegreso
       ? 'Acortá la última visita o pasá la noche en el destino para tomar el primer servicio del día siguiente.'
       : 'Mové la visita más tarde o reordená el día para tomar un servicio anterior.';
+  }
 
   conflictos.push(crearConflicto({
     dia,
@@ -145,12 +145,13 @@ function validarTramo({
   }));
 }
 
-export function validarItinerario(plan, { lugares, horarios }) {
+export function validarItinerario(plan, { lugares, serviciosEntre }) {
   const lugaresPorSlug = new Map(lugares.map(lugar => [lugar.slug, lugar]));
   const conflictos = [];
   const tramos = [];
   const dias = plan.dias.map((dia, indice) => {
     const numeroDia = indice + 1;
+    const fecha = dia.fecha;
     let paradaActual = dia.origen ?? 'terminal-jjs';
     let horaDisponible = dia.hora_inicio ?? '05:30';
 
@@ -204,11 +205,12 @@ export function validarItinerario(plan, { lugares, horarios }) {
         } else {
           validarTramo({
             dia: numeroDia,
+            fecha,
             origen: paradaActual,
             destino: parada.slug,
             desde: horaDisponible,
             hasta: horaDesdeMinutos(Math.max(0, horaEvento - margen)),
-            horarios,
+            serviciosEntre,
             conflictos,
             tramos,
             etiqueta: 'visita',
@@ -253,11 +255,12 @@ export function validarItinerario(plan, { lugares, horarios }) {
     if (ultimaParada) {
       validarTramo({
         dia: numeroDia,
+        fecha,
         origen: ultimaParada,
         destino: fin,
         desde: horaRegreso,
         hasta: dia.hora_cierre ?? '22:00',
-        horarios,
+        serviciosEntre,
         conflictos,
         tramos,
         etiqueta: 'regreso',

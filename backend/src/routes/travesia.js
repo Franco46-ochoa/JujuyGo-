@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { horaAMinutos, resolverParadaLugar, validarItinerario } from '../itinerario/validar.js';
 import { ACCESOS_LOCALES, MARGEN_ACCESO_LOCAL_MINUTOS, MARGEN_BASE_MINUTOS } from '../itinerario/margenes.js';
+import { fuente as fuenteDefecto } from '../transporte/fuente.js';
 
 const asyncHandler = handler => (req, res, next) => {
   Promise.resolve(handler(req, res, next)).catch(next);
@@ -13,6 +14,7 @@ function esPlanValido(plan) {
       && (dia.hora_cierre === undefined || horaAMinutos(dia.hora_cierre) !== null)
       && (dia.origen === undefined || typeof dia.origen === 'string')
       && (dia.cierre === undefined || typeof dia.cierre === 'string')
+      && (dia.fecha === undefined || typeof dia.fecha === 'string')
       && dia.eventos.every(evento => evento
         && typeof evento.lugar === 'string'
         && horaAMinutos(evento.hora) !== null
@@ -21,57 +23,28 @@ function esPlanValido(plan) {
           && evento.duracion_minutos <= 1440)));
 }
 
-function agruparHorarios(rows) {
-  const servicios = new Map();
-  for (const row of rows) {
-    const key = `${row.servicio_id}:${row.direccion}`;
-    if (!servicios.has(key)) {
-      servicios.set(key, {
-        servicio_id: row.servicio_id,
-        direccion: row.direccion,
-        paradas: [],
-      });
-    }
-    servicios.get(key).paradas.push({
-      slug: row.parada_slug,
-      orden_en_linea: row.orden_en_linea,
-      hora: row.hora,
-      confianza: row.confianza,
-      fuente: row.fuente,
-    });
-  }
-  return [...servicios.values()];
-}
-
-export function createTravesiaRouter(pool) {
+export function createTravesiaRouter(pool, { fuente = fuenteDefecto } = {}) {
   const router = Router();
 
   router.get('/travesia/contexto', asyncHandler(async (_req, res) => {
-    const [paradasResult, horariosResult] = await Promise.all([
-      pool.query(
-        `SELECT slug, nombre, orden_en_linea
-         FROM parada
-         WHERE linea_id = 'rn9'
-         ORDER BY orden_en_linea`,
-      ),
-      pool.query(
-        `SELECT h.servicio_id, h.direccion, to_char(h.hora_saliente, 'HH24:MI') AS hora,
-                h.confianza, h.fuente, p.slug AS parada_slug, p.orden_en_linea
-         FROM horario h
-         JOIN parada p ON p.id = h.parada_id
-         WHERE h.linea_id = 'rn9'
-         ORDER BY h.servicio_id, p.orden_en_linea`,
-      ),
-    ]);
-
+    const estado = fuente.estado();
     res.json({
-      paradas: paradasResult.rows,
-      horarios: agruparHorarios(horariosResult.rows),
+      paradas: fuente.paradas().map(parada => ({
+        slug: parada.slug,
+        nombre: parada.nombre,
+        orden_en_linea: parada.orden_en_linea,
+        tipo: parada.tipo,
+        lat: parada.lat,
+        lng: parada.lng,
+        ...(parada.coordenadas ? { coordenadas: parada.coordenadas } : {}),
+      })),
+      horarios: fuente.horariosContexto(),
       margenes: {
         base_minutos: MARGEN_BASE_MINUTOS,
         acceso_local_minutos: MARGEN_ACCESO_LOCAL_MINUTOS,
         accesos_locales: [...ACCESOS_LOCALES.keys()],
       },
+      fuente: { ok: estado.ok, generado_en: estado.generado_en, ...(estado.error ? { error: estado.error } : {}) },
     });
   }));
 
@@ -84,22 +57,12 @@ export function createTravesiaRouter(pool) {
     }
 
     const slugs = [...new Set(plan.dias.flatMap(dia => dia.eventos.map(evento => evento.lugar)))];
-    const [lugaresResult, horariosResult] = await Promise.all([
-      pool.query(
-        `SELECT slug, nombre, datos_json
-         FROM lugar
-         WHERE slug = ANY($1::text[])`,
-        [slugs],
-      ),
-      pool.query(
-        `SELECT h.servicio_id, h.direccion, to_char(h.hora_saliente, 'HH24:MI') AS hora,
-                h.confianza, h.fuente, p.slug AS parada_slug, p.orden_en_linea
-         FROM horario h
-         JOIN parada p ON p.id = h.parada_id
-         WHERE h.linea_id = 'rn9'
-         ORDER BY h.servicio_id, p.orden_en_linea`,
-      ),
-    ]);
+    const lugaresResult = await pool.query(
+      `SELECT slug, nombre, datos_json
+       FROM lugar
+       WHERE slug = ANY($1::text[])`,
+      [slugs],
+    );
 
     const lugaresPorSlug = new Map(lugaresResult.rows.map(lugar => [lugar.slug, lugar]));
     const faltantes = slugs.filter(slug => !lugaresPorSlug.has(slug));
@@ -115,10 +78,10 @@ export function createTravesiaRouter(pool) {
       parada: resolverParadaLugar(lugar),
     }));
 
-    res.json(validarItinerario(plan, {
-      lugares,
-      horarios: agruparHorarios(horariosResult.rows),
-    }));
+    const serviciosEntre = (origen, destino, fecha) =>
+      fuente.servicios({ origen, destino, fecha, limite: null });
+
+    res.json(validarItinerario(plan, { lugares, serviciosEntre }));
   }));
 
   return router;

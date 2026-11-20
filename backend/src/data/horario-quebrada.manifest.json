@@ -1,0 +1,9 @@
+{
+  "archivo": "horario-quebrada.js",
+  "version": "2026-11-10",
+  "generado_en": "2026-11-10T01:51:27.355Z",
+  "registros": 896,
+  "sha256": "d4c832b499cdb55ccbdb7d4871197cbd8632ce3ac84d5c132c3566cb9a7c40c9",
+  "algoritmo": "sha256 del default export canonizado (claves de objeto ordenadas alfabéticamente en forma recursiva, arrays en su orden, JSON.stringify sin espacios, UTF-8)",
+  "reproducir": "node backend/scripts/hash-dataset.mjs backend/src/data/horario-quebrada.js"
+}

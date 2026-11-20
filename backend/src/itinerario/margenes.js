@@ -8,7 +8,7 @@ export const MARGEN_ACCESO_LOCAL_MINUTOS = 30;
 // adicional entre la parada y la visita (también alimenta el aviso
 // `acceso_local` que devuelve resolverParadaLugar).
 export const ACCESOS_LOCALES = new Map([
-  ['purmamarca-cruce', 'El colectivo deja en Purmamarca Cruce, a 3 km del pueblo; coordiná un traslado local.'],
+  ['purmamarca-cruce', 'El colectivo deja en Purmamarca Cruce, no en el pueblo; coordiná un traslado local.'],
   ['serrania-del-hornocal', 'El colectivo llega a Humahuaca; el Hornocal requiere un traslado local de altura.'],
 ]);
 

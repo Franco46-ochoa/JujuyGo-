@@ -24,6 +24,21 @@ export interface EntidadTransporte {
   localidad?: string | null;
 }
 
+export interface EstadoHorario {
+  hora: string | null;
+  estado: 'publicado' | 'manual-verificado' | 'pendiente-verificacion' | 'estimada' | null;
+}
+
+export interface PendienteInfo {
+  motivo: string;
+  pregunta: string | null;
+}
+
+export interface FrecuenciaServicio {
+  codigo: number;
+  texto: string;
+}
+
 export interface ServicioTransporte {
   servicio_id: string;
   linea_id: string;
@@ -37,6 +52,15 @@ export interface ServicioTransporte {
   confianza: 'publicado' | 'estimado' | 'tiempo-real' | string;
   fuente: string;
   frecuencia_dias?: string;
+  procedencia?: 'dataset' | 'manual-verificado' | 'seed-sin-conciliar';
+  salida?: EstadoHorario;
+  llegada?: EstadoHorario;
+  cobertura?: 'confirmada' | 'pendiente';
+  pendiente?: PendienteInfo | null;
+  frecuencia?: FrecuenciaServicio;
+  empresa?: string;
+  tipo_servicio?: string;
+  destino_final?: string;
 }
 
 export interface TrasladoLocal {
@@ -60,6 +84,9 @@ interface RespuestaTrayecto {
   traslado_inicial: TrasladoLocal | null;
   traslado_final: TrasladoLocal | null;
   servicios: ServicioTransporte[];
+  pendientes?: ServicioTransporte[];
+  excluidos?: { por_dia: number; por_urbano: number };
+  fecha?: string | null;
   paradas_tramo: PuntoTransporte[];
   polyline: [number, number][];
   puntos: PuntoTransporte[];

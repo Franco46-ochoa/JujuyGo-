@@ -54,6 +54,7 @@ export interface TramoTravesia {
   hora_llegada: string;
   confianza: string;
   fuente: string;
+  procedencia?: 'dataset' | 'manual-verificado' | 'seed-sin-conciliar';
 }
 
 export interface ResultadoValidacion {
@@ -61,6 +62,21 @@ export interface ResultadoValidacion {
   validado: boolean;
   tramos: TramoTravesia[];
   conflictos: ConflictoTravesia[];
+}
+
+export interface EstadoHorario {
+  hora: string | null;
+  estado: 'publicado' | 'manual-verificado' | 'pendiente-verificacion' | 'estimada' | null;
+}
+
+export interface PendienteInfo {
+  motivo: string;
+  pregunta: string | null;
+}
+
+export interface FrecuenciaServicio {
+  codigo: number;
+  texto: string;
 }
 
 export interface ServicioProximo {
@@ -71,6 +87,15 @@ export interface ServicioProximo {
   confianza: string;
   fuente: string;
   duracion_minutos: number;
+  procedencia?: 'dataset' | 'manual-verificado' | 'seed-sin-conciliar';
+  salida?: EstadoHorario;
+  llegada?: EstadoHorario;
+  cobertura?: 'confirmada' | 'pendiente';
+  pendiente?: PendienteInfo | null;
+  frecuencia?: FrecuenciaServicio;
+  empresa?: string;
+  tipo_servicio?: string;
+  destino_final?: string;
 }
 
 export interface RespuestaProximos {
@@ -78,6 +103,9 @@ export interface RespuestaProximos {
   destino: { slug: string; nombre: string };
   direccion: string;
   servicios: ServicioProximo[];
+  pendientes?: ServicioProximo[];
+  excluidos?: { por_dia: number; por_urbano: number };
+  fecha?: string;
 }
 
 export interface ParadaTravesia {

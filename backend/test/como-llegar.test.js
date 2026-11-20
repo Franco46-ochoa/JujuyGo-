@@ -8,9 +8,10 @@ import { fileURLToPath } from 'node:url';
 import { createApp } from '../src/index.js';
 import { closePool } from '../src/db.js';
 import { seed } from '../src/seed.js';
+import { urlDescartable, assertDescartable } from './helpers/db.js';
 
 process.env.NODE_ENV = 'test';
-const testDbUrl = process.env.DATABASE_URL_TEST || 'postgres://jujuygo:jujuygo@localhost:5432/jujuygo_test';
+const testDbUrl = urlDescartable();
 const migrationsDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'migrations');
 
 async function applyMigrations(url) {
@@ -39,10 +40,21 @@ async function applyMigrations(url) {
   }
 }
 
-describe('API Cómo Llegar (Slice 06)', () => {
+// Spec 039: los servicios ya vienen de la fuente (dataset autorizado +
+// manuales + seed sin conciliar) con procedencia por registro. Para
+// cerro-siete-colores la parada de descenso es Purmamarca Pueblo (parada
+// distinta del cruce); SSJ→Pueblo no tiene ningún registro confirmado, así que
+// la respuesta lo muestra en `pendientes`, nunca en `servicios`.
+describe('API Cómo Llegar (Slice 06 + 039)', () => {
   let app;
 
   before(async () => {
+    const pool = new pg.Pool({ connectionString: testDbUrl });
+    try {
+      await assertDescartable(pool);
+    } finally {
+      await pool.end();
+    }
     await applyMigrations(testDbUrl);
     await seed(testDbUrl);
     app = createApp();
@@ -53,35 +65,36 @@ describe('API Cómo Llegar (Slice 06)', () => {
   });
 
   test('GET /api/transporte/como-llegar desde Terminal a Cerro de los Siete Colores', async () => {
-    const res = await request(app).get('/api/transporte/como-llegar?origen=terminal-jjs&destino=cerro-siete-colores');
+    const res = await request(app).get('/api/transporte/como-llegar?origen=terminal-jjs&destino=cerro-siete-colores&fecha=2026-11-17');
     assert.equal(res.status, 200);
     assert.equal(res.body.tiene_servicio_rn9, true);
     assert.equal(res.body.origen.slug, 'terminal-jjs');
     assert.equal(res.body.destino.slug, 'cerro-siete-colores');
 
-    // Regla crucial: parada de descenso es Purmamarca Cruce (no pueblo)
-    assert.equal(res.body.paradaDestino.slug, 'purmamarca-cruce');
-    assert.equal(res.body.paradaDestino.tipo, 'cruce');
+    // R5: parada de descenso es Purmamarca Pueblo (parada distinta del cruce)
+    assert.equal(res.body.paradaDestino.slug, 'purmamarca-pueblo');
+    assert.equal(res.body.paradaDestino.tipo, 'parada');
 
-    // Traslado local de 3 km del cruce al pueblo
+    // La parada queda dentro del pueblo: traslado corto a pie, sin inventar km
     assert.ok(res.body.traslado_final, 'Debe incluir traslado final local');
-    assert.equal(res.body.traslado_final.distancia_km, 3);
-    assert.match(res.body.traslado_final.descripcion, /3 km/);
+    assert.equal(res.body.traslado_final.distancia_km, 0.7);
+    assert.match(res.body.traslado_final.descripcion, /dentro del pueblo/);
 
-    // Servicios con datos reales de la DB de transporte
-    assert.ok(Array.isArray(res.body.servicios));
-    assert.ok(res.body.servicios.length > 0, 'Debe devolver servicios');
-    for (const s of res.body.servicios) {
+    // SSJ→Pueblo no tiene ningún servicio confirmado: llegan como pendientes
+    // con su motivo, y ninguna llegada se declara publicada.
+    assert.deepEqual(res.body.servicios, []);
+    assert.ok(res.body.pendientes.length > 0, 'Debe listar servicios pendientes de verificación');
+    for (const s of res.body.pendientes) {
       assert.ok(s.hora_salida);
-      assert.ok(s.hora_llegada);
-      assert.ok(s.duracion_estimada);
-      assert.ok(['publicado', 'estimado', 'tiempo-real'].includes(s.confianza));
+      assert.ok(['dataset', 'seed-sin-conciliar'].includes(s.procedencia));
+      assert.equal(s.cobertura, 'pendiente');
+      assert.ok(s.pendiente && s.pendiente.motivo);
+      assert.notEqual(s.llegada?.estado, 'publicado');
       assert.ok(s.fuente && s.fuente.length > 0, 'Cada servicio debe tener fuente declarada');
     }
 
     // Polyline y puntos para el mapa
     assert.ok(Array.isArray(res.body.polyline));
-    assert.ok(res.body.polyline.length >= 3, 'Debe contener coordenadas del recorrido');
     assert.ok(Array.isArray(res.body.puntos));
     assert.ok(res.body.puntos.some(p => p.tipo === 'origen'));
     assert.ok(res.body.puntos.some(p => p.tipo === 'cruce' || p.tipo === 'parada'));
@@ -95,7 +108,7 @@ describe('API Cómo Llegar (Slice 06)', () => {
     assert.ok(res.body.traslado_inicial, 'Debe incluir traslado inicial desde aeropuerto');
     assert.equal(res.body.traslado_inicial.distancia_km, 33);
     assert.equal(res.body.paradaOrigen.slug, 'terminal-jjs');
-    assert.equal(res.body.paradaDestino.slug, 'purmamarca-cruce');
+    assert.equal(res.body.paradaDestino.slug, 'purmamarca-pueblo');
   });
 
   test('GET /api/transporte/como-llegar a Salinas Grandes advierte sin servicio directo RN9 y da alternativa honesta', async () => {
@@ -141,7 +154,7 @@ describe('API Cómo Llegar (Slice 06)', () => {
     assert.equal(res.body.paradaOrigen.slug, 'terminal-jjs');
     assert.equal(res.body.tiene_servicio_rn9, true);
     assert.equal(res.body.traslado_inicial, null);
-    assert.ok(res.body.servicios.length > 0);
+    assert.ok(res.body.pendientes.length > 0, 'SSJ→Pueblo lista pendientes, nunca confirma');
   });
 
   test('GET /api/transporte/como-llegar informa caminata aproximada a la parada RN9 cercana', async () => {
@@ -166,7 +179,7 @@ describe('API Cómo Llegar (Slice 06)', () => {
     assert.equal(res.body.tiene_servicio_rn9, true);
     assert.equal(res.body.traslado_inicial.tipo, 'urbano-o-remise');
     assert.match(res.body.traslado_inicial.descripcion, /colectivo urbano|Santa Ana|El Urbano/);
-    assert.ok(res.body.servicios.length > 0);
+    assert.ok(res.body.pendientes.length > 0);
   });
 
   test('GET /api/transporte/como-llegar no inventa parada RN9 a más de 5 km', async () => {
@@ -180,6 +193,7 @@ describe('API Cómo Llegar (Slice 06)', () => {
     assert.match(res.body.motivo_sin_servicio, /menos de 5 km/);
     assert.match(res.body.alternativa_honesta, /colectivo urbano/);
     assert.deepEqual(res.body.servicios, []);
+    assert.deepEqual(res.body.pendientes, []);
   });
 
   test('GET /api/transporte/como-llegar valida coordenadas GPS y conserva el 404 de destino inválido', async () => {

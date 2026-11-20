@@ -10,13 +10,13 @@ const lugares = [
 
 const semilla = { confianza: 'publicado', fuente: 'seed' };
 
-const horariosPurmamarca = (llegadaCruce, conRegreso = true) => {
+const horariosPurmamarca = (llegadaPueblo, conRegreso = true) => {
   const servicios = [{
     servicio_id: 'ida-purma',
     direccion: 'ida',
     paradas: [
       { slug: 'terminal-jjs', orden_en_linea: 1, hora: '07:00', ...semilla },
-      { slug: 'purmamarca-cruce', orden_en_linea: 3, hora: llegadaCruce, ...semilla },
+      { slug: 'purmamarca-pueblo', orden_en_linea: 3.5, hora: llegadaPueblo, ...semilla },
     ],
   }];
   if (conRegreso) {
@@ -24,7 +24,7 @@ const horariosPurmamarca = (llegadaCruce, conRegreso = true) => {
       servicio_id: 'vuelta-purma',
       direccion: 'vuelta',
       paradas: [
-        { slug: 'purmamarca-cruce', orden_en_linea: 3, hora: '13:30', ...semilla },
+        { slug: 'purmamarca-pueblo', orden_en_linea: 3.5, hora: '13:30', ...semilla },
         { slug: 'terminal-jjs', orden_en_linea: 1, hora: '14:10', ...semilla },
       ],
     });
@@ -81,6 +81,33 @@ const horarios = [
   },
 ];
 
+// Adaptador del contrato nuevo (spec 039): serviciosEntre(origen, destino,
+// fecha) → {servicios, pendientes} con salida/llegada estructuradas. Replica
+// el matching del motor anterior sobre los fixtures con forma {paradas:[…]}:
+// un servicio cubre A→B si aparecen ambas paradas en orden de ruta.
+function serviciosDesdeHorarios(horariosLista) {
+  return (origen, destino) => {
+    const servicios = [];
+    for (const servicio of horariosLista) {
+      const pOrigen = servicio.paradas.find(p => p.slug === origen);
+      const pDestino = servicio.paradas.find(p => p.slug === destino);
+      if (!pOrigen || !pDestino) continue;
+      const vaAlNorte = pOrigen.orden_en_linea < pDestino.orden_en_linea;
+      if (vaAlNorte !== (servicio.direccion === 'ida')) continue;
+      servicios.push({
+        id: servicio.servicio_id,
+        servicio_id: servicio.servicio_id,
+        salida: { hora: pOrigen.hora, estado: 'publicado' },
+        llegada: { hora: pDestino.hora, estado: 'estimada' },
+        confianza: 'publicado',
+        fuente: 'seed',
+        procedencia: 'dataset',
+      });
+    }
+    return { servicios, pendientes: [] };
+  };
+}
+
 describe('motor de validación de travesía', () => {
   test('valida un día que llega a Tilcara y toma el regreso dentro del horario', () => {
     const resultado = validarItinerario({
@@ -90,7 +117,7 @@ describe('motor de validación de travesía', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'tilcara', hora: '08:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
 
     assert.equal(resultado.validado, true);
     assert.deepEqual(resultado.conflictos, []);
@@ -107,18 +134,19 @@ describe('motor de validación de travesía', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'serrania-del-hornocal', hora: '18:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
 
     assert.equal(resultado.validado, false);
     assert.equal(resultado.conflictos[0].tipo, 'regreso-no-llega-a-tiempo');
     assert.match(resultado.conflictos[0].propuesta, /pasá la noche/i);
   });
 
-  test('mapea Purmamarca al cruce y nunca afirma que el colectivo llega al pueblo', () => {
+  test('mapea Purmamarca al pueblo (parada real), nunca afirma cruce≠pueblo', () => {
     const parada = resolverParadaLugar(lugares.find(lugar => lugar.slug === 'purmamarca'));
 
-    assert.equal(parada.slug, 'purmamarca-cruce');
-    assert.match(parada.accesoLocal, /3 km del pueblo/i);
+    assert.equal(parada.slug, 'purmamarca-pueblo');
+    // La parada Pueblo queda dentro del pueblo: sin margen de traslado local.
+    assert.equal(parada.accesoLocal, null);
   });
 
   test('advierte el traslado local desde Humahuaca hasta Hornocal', () => {
@@ -138,7 +166,7 @@ describe('motor de validación de travesía', () => {
           { lugar: 'tilcara', hora: '09:00', duracion_minutos: 30 },
         ],
       }],
-    }, { lugares, horarios });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
 
     assert.equal(resultado.validado, false);
     assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'eventos-superpuestos'));
@@ -151,7 +179,7 @@ describe('motor de validación de travesía', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'tilcara', hora: '23:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
 
     assert.equal(resultado.validado, false);
     assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'visita-excede-dia'));
@@ -164,23 +192,48 @@ describe('motor de validación de travesía', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'serrania-del-hornocal', hora: '08:00' }],
       }],
-    }, { lugares, horarios: [] });
+    }, { lugares, serviciosEntre: () => ({ servicios: [], pendientes: [] }) });
 
     assert.equal(resultado.validado, false);
     assert.equal(resultado.conflictos[0].tipo, 'tramo-sin-transporte');
     assert.ok(resultado.conflictos[0].propuesta);
   });
+
+  test('un tramo solo con pendientes produce cobertura-pendiente, nunca cierra', () => {
+    const resultado = validarItinerario({
+      dias: [{
+        origen: 'tilcara',
+        cierre: 'tilcara',
+        eventos: [{ lugar: 'purmamarca', hora: '10:00', duracion_minutos: 120 }],
+      }],
+    }, {
+      lugares,
+      serviciosEntre: () => ({
+        servicios: [],
+        pendientes: [{
+          id: 'hq-0595',
+          salida: { hora: '08:40', estado: 'publicado' },
+          llegada: { hora: null, estado: null },
+          cobertura: 'pendiente',
+          pendiente: { motivo: 'parada-intermedia', pregunta: 'Q3' },
+        }],
+      }),
+    });
+
+    assert.equal(resultado.validado, false);
+    assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'cobertura-pendiente'));
+  });
 });
 
 describe('margen de traslado entre colectivo y visita', () => {
-  test('exige 45 minutos antes de una visita con acceso local (Purmamarca Cruce)', () => {
+  test('exige 15 minutos base antes de una visita en Purmamarca Pueblo', () => {
     const tarde = validarItinerario({
       dias: [{
         origen: 'terminal-jjs',
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'purmamarca', hora: '09:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios: horariosPurmamarca('08:50', false) });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horariosPurmamarca('08:50', false)) });
 
     assert.ok(tarde.conflictos.some(conflicto => conflicto.tipo === 'no-llega-a-tiempo'));
 
@@ -190,11 +243,11 @@ describe('margen de traslado entre colectivo y visita', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'purmamarca', hora: '09:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios: horariosPurmamarca('08:15') });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horariosPurmamarca('08:45')) });
 
     assert.equal(justo.validado, true);
     assert.equal(justo.tramos[0].servicio_id, 'ida-purma');
-    assert.equal(justo.tramos[0].hora_llegada, '08:15');
+    assert.equal(justo.tramos[0].hora_llegada, '08:45');
   });
 
   test('exige 15 minutos base antes de una visita sin acceso local (Tilcara)', () => {
@@ -204,7 +257,7 @@ describe('margen de traslado entre colectivo y visita', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'tilcara', hora: '09:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios: horariosTilcara('08:50') });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horariosTilcara('08:50')) });
 
     assert.ok(tarde.conflictos.some(conflicto => conflicto.tipo === 'no-llega-a-tiempo'));
 
@@ -214,7 +267,7 @@ describe('margen de traslado entre colectivo y visita', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'tilcara', hora: '09:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios: horariosTilcara('08:45') });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horariosTilcara('08:45')) });
 
     assert.equal(justo.validado, true);
     assert.equal(justo.tramos[0].servicio_id, 'ida-tilc');
@@ -223,20 +276,20 @@ describe('margen de traslado entre colectivo y visita', () => {
 
   test('el regreso sale desde el fin de la visita más el margen de vuelta a la parada', () => {
     const horariosRegreso = [
-      ...horariosPurmamarca('08:50', false),
+      ...horariosPurmamarca('08:30', false),
       {
-        servicio_id: 'vuelta-1630',
+        servicio_id: 'vuelta-1610',
         direccion: 'vuelta',
         paradas: [
-          { slug: 'purmamarca-cruce', orden_en_linea: 3, hora: '16:30', ...semilla },
-          { slug: 'terminal-jjs', orden_en_linea: 1, hora: '17:10', ...semilla },
+          { slug: 'purmamarca-pueblo', orden_en_linea: 3.5, hora: '16:10', ...semilla },
+          { slug: 'terminal-jjs', orden_en_linea: 1, hora: '16:50', ...semilla },
         ],
       },
       {
         servicio_id: 'vuelta-1645',
         direccion: 'vuelta',
         paradas: [
-          { slug: 'purmamarca-cruce', orden_en_linea: 3, hora: '16:45', ...semilla },
+          { slug: 'purmamarca-pueblo', orden_en_linea: 3.5, hora: '16:45', ...semilla },
           { slug: 'terminal-jjs', orden_en_linea: 1, hora: '17:25', ...semilla },
         ],
       },
@@ -248,7 +301,7 @@ describe('margen de traslado entre colectivo y visita', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'purmamarca', hora: '14:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios: horariosRegreso });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horariosRegreso) });
 
     assert.equal(resultado.validado, true);
     assert.equal(resultado.tramos.at(-1).etiqueta, 'regreso');
@@ -260,8 +313,10 @@ describe('margen de traslado entre colectivo y visita', () => {
         cierre: 'terminal-jjs',
         eventos: [{ lugar: 'purmamarca', hora: '14:00', duracion_minutos: 120 }],
       }],
-    }, { lugares, horarios: horariosRegreso.filter(servicio => servicio.servicio_id !== 'vuelta-1645') });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horariosRegreso.filter(servicio => servicio.servicio_id !== 'vuelta-1645')) });
 
+    // Sin el 16:45 solo queda el 16:10, que sale antes del fin de visita
+    // (16:00) + 15 min de margen base → no sirve para volver a tiempo.
     assert.ok(sinAlternativa.conflictos.some(conflicto => conflicto.tipo === 'regreso-no-llega-a-tiempo'));
   });
 
@@ -275,7 +330,7 @@ describe('margen de traslado entre colectivo y visita', () => {
           { lugar: 'tilcara', hora: '11:00', duracion_minutos: 60 },
         ],
       }],
-    }, { lugares, horarios });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
 
     assert.equal(resultado.validado, false);
     assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'eventos-superpuestos'));
@@ -289,7 +344,7 @@ describe('margen de traslado entre colectivo y visita', () => {
           { lugar: 'tilcara', hora: '11:15', duracion_minutos: 60 },
         ],
       }],
-    }, { lugares, horarios });
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
 
     assert.equal(justo.validado, true);
   });

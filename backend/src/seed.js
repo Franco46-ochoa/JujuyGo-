@@ -113,6 +113,38 @@ export const PARADAS_RN9 = [
   }
 ];
 
+// Salidas en cabecera tal como las cargó el seed original (slice 04). Se
+// exportan para que transporte/conciliacion-seed.js las cruce contra el
+// dataset autorizado; los valores no se tocan acá.
+export const salidasIda = [
+  { id: 'rn9-ida-0530', empresa: 'Panamericano', hora: '05:30', hasta: 'la-quiaca' },
+  { id: 'rn9-ida-0615', empresa: 'Panamericano', hora: '06:15', hasta: 'la-quiaca' },
+  { id: 'rn9-ida-0700', empresa: 'Panamericano', hora: '07:00', hasta: 'humahuaca' },
+  { id: 'rn9-ida-0705', empresa: 'Evelia', hora: '07:05', hasta: 'humahuaca' },
+  { id: 'rn9-ida-0745', empresa: 'Panamericano', hora: '07:45', hasta: 'humahuaca' },
+  { id: 'rn9-ida-0915', empresa: 'Evelia', hora: '09:15', hasta: 'humahuaca' },
+  { id: 'rn9-ida-0930', empresa: 'Panamericano', hora: '09:30', hasta: 'la-quiaca' },
+  { id: 'rn9-ida-1100', empresa: 'Panamericano', hora: '11:00', hasta: 'humahuaca' },
+  { id: 'rn9-ida-1230', empresa: 'Evelia', hora: '12:30', hasta: 'humahuaca' },
+  { id: 'rn9-ida-1400', empresa: 'Panamericano', hora: '14:00', hasta: 'la-quiaca' },
+  { id: 'rn9-ida-1600', empresa: 'Evelia', hora: '16:00', hasta: 'humahuaca' },
+  { id: 'rn9-ida-1730', empresa: 'Panamericano', hora: '17:30', hasta: 'humahuaca' },
+  { id: 'rn9-ida-1900', empresa: 'Evelia', hora: '19:00', hasta: 'humahuaca' },
+  { id: 'rn9-ida-2030', empresa: 'Panamericano', hora: '20:30', hasta: 'la-quiaca' },
+];
+
+export const salidasVuelta = [
+  { id: 'rn9-vta-0600', empresa: 'Evelia', horaOrigen: '06:00', desde: 'humahuaca' },
+  { id: 'rn9-vta-0730', empresa: 'Panamericano', horaOrigen: '07:30', desde: 'humahuaca' },
+  { id: 'rn9-vta-0740', empresa: 'Panamericano', horaOrigen: '05:00', desde: 'la-quiaca' },
+  { id: 'rn9-vta-1130', empresa: 'Evelia', horaOrigen: '11:30', desde: 'humahuaca' },
+  { id: 'rn9-vta-1330', empresa: 'Panamericano', horaOrigen: '13:30', desde: 'humahuaca' },
+  { id: 'rn9-vta-1530', empresa: 'Evelia', horaOrigen: '15:30', desde: 'humahuaca' },
+  { id: 'rn9-vta-1700', empresa: 'Panamericano', horaOrigen: '17:00', desde: 'humahuaca' },
+  { id: 'rn9-vta-1900', empresa: 'Evelia', horaOrigen: '19:00', desde: 'humahuaca' },
+  { id: 'rn9-vta-1910', empresa: 'Panamericano', horaOrigen: '16:30', desde: 'la-quiaca' }
+];
+
 export async function seed(connectionString) {
   const url = connectionString || process.argv[2] || process.env.DATABASE_URL || process.env.DATABASE_URL_TEST;
   if (!url) throw new Error('falta DATABASE_URL para seed');
@@ -159,22 +191,6 @@ export async function seed(connectionString) {
     // Tiempos aproximados desde Terminal SS.Jujuy:
     // Volcán (+45m), Purmamarca Cruce (+65m), Maimará (+80m), Tilcara (+95m),
     // Huacalera (+115m), Uquía (+125m), Humahuaca (+140m), Abra Pampa (+225m), La Quiaca (+300m)
-    const salidasIda = [
-      { id: 'rn9-ida-0530', empresa: 'Panamericano', hora: '05:30', hasta: 'la-quiaca' },
-      { id: 'rn9-ida-0615', empresa: 'Panamericano', hora: '06:15', hasta: 'la-quiaca' },
-      { id: 'rn9-ida-0700', empresa: 'Panamericano', hora: '07:00', hasta: 'humahuaca' },
-      { id: 'rn9-ida-0705', empresa: 'Evelia', hora: '07:05', hasta: 'humahuaca' },
-      { id: 'rn9-ida-0745', empresa: 'Panamericano', hora: '07:45', hasta: 'humahuaca' },
-      { id: 'rn9-ida-0915', empresa: 'Evelia', hora: '09:15', hasta: 'humahuaca' },
-      { id: 'rn9-ida-0930', empresa: 'Panamericano', hora: '09:30', hasta: 'la-quiaca' },
-      { id: 'rn9-ida-1100', empresa: 'Panamericano', hora: '11:00', hasta: 'humahuaca' },
-      { id: 'rn9-ida-1230', empresa: 'Evelia', hora: '12:30', hasta: 'humahuaca' },
-      { id: 'rn9-ida-1400', empresa: 'Panamericano', hora: '14:00', hasta: 'la-quiaca' },
-      { id: 'rn9-ida-1600', empresa: 'Evelia', hora: '16:00', hasta: 'humahuaca' },
-      { id: 'rn9-ida-1730', empresa: 'Panamericano', hora: '17:30', hasta: 'humahuaca' },
-      { id: 'rn9-ida-1900', empresa: 'Evelia', hora: '19:00', hasta: 'humahuaca' },
-      { id: 'rn9-ida-2030', empresa: 'Panamericano', hora: '20:30', hasta: 'la-quiaca' },
-    ];
 
     const deltasIda = [
       { slug: 'terminal-jjs', delta: 0, publicado: true },
@@ -216,17 +232,6 @@ export async function seed(connectionString) {
     }
 
     // 4. Servicios VUELTA (Norte -> San Salvador de Jujuy)
-    const salidasVuelta = [
-      { id: 'rn9-vta-0600', empresa: 'Evelia', horaOrigen: '06:00', desde: 'humahuaca' },
-      { id: 'rn9-vta-0730', empresa: 'Panamericano', horaOrigen: '07:30', desde: 'humahuaca' },
-      { id: 'rn9-vta-0740', empresa: 'Panamericano', horaOrigen: '05:00', desde: 'la-quiaca' },
-      { id: 'rn9-vta-1130', empresa: 'Evelia', horaOrigen: '11:30', desde: 'humahuaca' },
-      { id: 'rn9-vta-1330', empresa: 'Panamericano', horaOrigen: '13:30', desde: 'humahuaca' },
-      { id: 'rn9-vta-1530', empresa: 'Evelia', horaOrigen: '15:30', desde: 'humahuaca' },
-      { id: 'rn9-vta-1700', empresa: 'Panamericano', horaOrigen: '17:00', desde: 'humahuaca' },
-      { id: 'rn9-vta-1900', empresa: 'Evelia', horaOrigen: '19:00', desde: 'humahuaca' },
-      { id: 'rn9-vta-1910', empresa: 'Panamericano', horaOrigen: '16:30', desde: 'la-quiaca' }
-    ];
 
     // Deltas en minutos desde Humahuaca hacia el Sur (o si viene de La Quiaca, La Quiaca es -160m)
     // La Quiaca (-160m), Abra Pampa (-85m), Humahuaca (0m), Uquía (+15m), Huacalera (+25m),
