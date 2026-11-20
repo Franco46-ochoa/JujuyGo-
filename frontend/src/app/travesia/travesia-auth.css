@@ -1,4 +1,3 @@
-.travesia-nav { gap: 24px; }
 .auth-controles { display: flex; align-items: center; gap: 12px; }
 .auth-sesion { display: flex; min-width: 0; align-items: center; flex-wrap: wrap; gap: 12px; color: var(--t60); font-size: 14px; }
 .auth-sesion > span { min-width: 0; overflow-wrap: anywhere; }
@@ -36,10 +35,6 @@
 }
 
 @media (max-width: 720px) {
-  .travesia-nav { flex-wrap: wrap; gap: 8px 16px; }
-  .travesia-nav .brand { margin-right: auto; }
-  .volver-inicio { order: 2; }
-  .auth-controles { order: 1; }
   .auth-sesion { gap: 8px; }
   .auth-sesion > span { max-width: min(220px, 100%); }
   .auth-entrar { padding-inline: 12px; }

@@ -1,24 +1,23 @@
-<main class="travesia-shell">
-  <header class="travesia-nav">
-    <a class="brand" routerLink="/" aria-label="Yapa, inicio">Yapa<span></span></a>
-    <a class="volver-inicio" routerLink="/">Volver a explorar <span aria-hidden="true">↗</span></a>
-    <div class="auth-controles">
-      @if (auth.inicializado()) {
-        @if (auth.sesion(); as usuario) {
-          <div class="auth-sesion">
-            @if (usuario.user_metadata?.['avatar_url']; as avatar) {
-              <img class="auth-avatar" [src]="avatar" alt="">
-            }
-            <span>{{ usuario.email }}</span>
-            <button class="auth-salir" type="button" (click)="auth.salir()">Salir</button>
-          </div>
-        } @else {
-          <button class="auth-entrar" type="button" (click)="entrarConGoogle()" [disabled]="!auth.configurado">Entrar con Google</button>
-          @if (!auth.configurado) { <span class="auth-nota">Guardar tu plan no está disponible en este momento</span> }
-        }
+<app-site-header variante="papel">
+  <div acciones class="auth-controles">
+    @if (auth.inicializado()) {
+      @if (auth.sesion(); as usuario) {
+        <div class="auth-sesion">
+          @if (usuario.user_metadata?.['avatar_url']; as avatar) {
+            <img class="auth-avatar" [src]="avatar" alt="">
+          }
+          <span>{{ usuario.email }}</span>
+          <button class="auth-salir" type="button" (click)="auth.salir()">Salir</button>
+        </div>
+      } @else {
+        <button class="auth-entrar" type="button" (click)="entrarConGoogle()" [disabled]="!auth.configurado">Entrar con Google</button>
+        @if (!auth.configurado) { <span class="auth-nota">Guardar tu plan no está disponible en este momento</span> }
       }
-    </div>
-  </header>
+    }
+  </div>
+</app-site-header>
+
+<main class="travesia-shell">
   @if (auth.error()) { <p class="form-error auth-error" role="alert">{{ auth.error() }}</p> }
 
   @if (auth.sesion()) {

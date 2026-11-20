@@ -1,17 +1,7 @@
 <header class="hero">
   <img class="hero-image" src="/img/purmamarca.jpg" srcset="/img/purmamarca-640.webp 640w, /img/purmamarca-1280.webp 1280w, /img/purmamarca-1920.webp 1920w" sizes="100vw" alt="Cerro de los Siete Colores en Purmamarca" fetchpriority="high">
   <div class="hero-veil" aria-hidden="true"></div>
-  <nav class="hero-nav" [class.fijada]="navFijada()" aria-label="Navegación principal">
-    <a class="brand" routerLink="/" aria-label="Yapa, inicio">Yapa<span></span></a>
-    <div class="pillnav">
-      <a class="active" routerLink="/">Explorar</a>
-      <a href="#zonas">Zonas</a>
-      <a href="#mapa">Mapa</a>
-      <a href="#imperdibles">Imperdibles</a>
-      <a href="#hospedajes">Dormir</a>
-    </div>
-    <a class="nav-cta" routerLink="/travesia">Armá tu travesía</a>
-  </nav>
+  <app-site-header variante="sobre-foto" />
   <div class="hero-content">
     <p class="eyebrow">Tu yapa para recorrer Jujuy</p>
     <h1>Descubrí Jujuy.<br><em>El norte que te queda</em></h1>
@@ -369,7 +359,7 @@
 
 <footer class="site-footer">
   <div class="footer-top">
-    <a class="footer-brand" routerLink="/">Yapa<span></span></a>
+    <a class="footer-brand" routerLink="/">JujuyGo<span></span></a>
     <p>El extra que te regala Jujuy: lugares que se sueñan, colectivos que sí pasan, días que cierran.</p>
   </div>
   <div class="footer-bottom">

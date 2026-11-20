@@ -1,14 +1,13 @@
-<main class="como-llegar-shell">
-  <nav class="como-llegar-nav" aria-label="Navegación">
-    <a class="como-llegar-brand" routerLink="/">Yapa<span aria-hidden="true"></span></a>
-    <div class="volver-links">
-      @if (destinoFijado()) {
-        <a class="volver-inicio" [routerLink]="['/lugares', destino()]">← Volver a {{ nombreDestino() }}</a>
-      }
-      <a class="volver-inicio" routerLink="/">Volver a explorar</a>
-    </div>
-  </nav>
+<app-site-header variante="papel">
+  <div acciones class="volver-links">
+    @if (destinoFijado()) {
+      <a class="volver-inicio" [routerLink]="['/lugares', destino()]">← Volver a {{ nombreDestino() }}</a>
+    }
+    <a class="volver-inicio" routerLink="/" fragment="zonas">Volver a explorar</a>
+  </div>
+</app-site-header>
 
+<main class="como-llegar-shell">
   <header class="como-llegar-intro">
     <p class="kicker">Jujuy · guía de viaje</p>
     <h1 class="serif">Cómo llegar a <em>{{ nombreDestino() }}</em></h1>

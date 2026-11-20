@@ -1,8 +1,7 @@
 <main class="detail-page">
-  <nav class="detail-nav" aria-label="Navegación">
-    <a class="detail-brand" routerLink="/">Yapa<span></span></a>
-    <a class="back-link" routerLink="/" fragment="zonas">← Volver a explorar</a>
-  </nav>
+  <app-site-header [variante]="lugar() ? 'sobre-foto' : 'papel'">
+    <a acciones class="back-link" routerLink="/" fragment="zonas">← Volver a explorar</a>
+  </app-site-header>
 
   @if (loading()) {
     <p class="detail-status" role="status">Cargando lugar…</p>
