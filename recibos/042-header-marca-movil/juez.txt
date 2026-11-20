@@ -1,0 +1,4 @@
+CIERRA
+El kero-audit formal cubrio cinco rutas en 1440x900, 390x844 y 360x800: 15/15 sin hard faults, sin overflow, sin contraste bajo sobre papel y sin focos invisibles. Evidencia: kero-audit/report.json y 15 capturas; teclado Enter/Escape/foco/navegacion probado a 390 y 360.
+El fondo fotografico no es medido automaticamente por kero-audit: el contraste sobre foto se midio aparte en las capturas del Home y del detalle cargado con el fixture existente del test (ver adenda del recibo). El detalle sin backend se audito en estado de error (papel); la variante con foto fue probada con respuesta simulada del mismo lugar del spec.
+Hallazgos del primer audit (contraste del header en carga/error, foco y menu sobre cerro claro) corregidos dentro del alcance explicito del spec. Sin cambios en backend, tokens ni logica de Travesia/Como llegar.

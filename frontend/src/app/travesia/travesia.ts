@@ -23,6 +23,7 @@ import {
 import { TravesiaService } from './travesia.service';
 import { generarYapas } from './travesia.yapas';
 import { TravesiaGuardada, TravesiasGuardadasService } from './travesias-guardadas.service';
+import { SiteHeaderComponent } from '../site-header/site-header';
 import { fotoSrc, fotoSrcset } from '../foto';
 
 const ETIQUETA_YAPA: Record<TipoYapa, string> = {
@@ -33,7 +34,7 @@ const ETIQUETA_YAPA: Record<TipoYapa, string> = {
 };
 
 @Component({
-  imports: [DecimalPipe, NgTemplateOutlet, RouterLink],
+  imports: [DecimalPipe, NgTemplateOutlet, RouterLink, SiteHeaderComponent],
   selector: 'app-travesia',
   templateUrl: './travesia.html',
   styleUrls: ['./travesia.css', './travesia-plan.css', './travesia-motion.css', './travesia-auth.css'],

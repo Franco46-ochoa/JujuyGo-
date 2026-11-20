@@ -13,9 +13,10 @@ interface ItemHeader {
 const ITEMS: readonly ItemHeader[] = [
   { etiqueta: 'Zonas', ruta: '/zonas' },
   { etiqueta: 'Mapa', ruta: '/mapas' },
-  { etiqueta: 'Imperdibles', ruta: '/imperdibles' },
-  { etiqueta: 'Dormir', ruta: '/dormir' },
+  { etiqueta: 'Imperdibles', ruta: '/', fragmento: 'imperdibles' },
+  { etiqueta: 'Dormir', ruta: '/', fragmento: 'hospedajes' },
   { etiqueta: 'Travesía', ruta: '/travesia' },
+  { etiqueta: 'Cómo llegar', ruta: '/como-llegar' },
 ];
 
 const ANCHO_MENU_MOVIL = 900;
@@ -97,9 +98,6 @@ export class SiteHeaderComponent {
     return activo ? 'page' : null;
   }
 
-  protected ariaRuta(ruta: string): 'page' | null {
-    return this.urlActual().split(/[?#]/)[0] === ruta ? 'page' : null;
-  }
 
   private liberarScroll(): void {
     this.documento.body.style.overflow = '';

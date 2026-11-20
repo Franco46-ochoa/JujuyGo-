@@ -1,0 +1,270 @@
+kero-audit  http://localhost:4200  min text 14px
+
+/ @ 1440x900   ok
+  contrast 0 low, 6 borderline of 71 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 10 walked
+  moving under reduced motion 1
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (4 named by their text and 0 native, not required)
+  state contrast 0 low of 30 states on 15 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 6 of 22 values (33 of 205 uses)
+  line length 0 over 80, 3 under 45 of 3 blocks
+  primary actions 1 or none
+    spacing      15px x12, 110px x8, 14px x6, 10px x4, 115.2px x2, 22px x1
+    short line   {"text":"Las cuatro regiones en capítulos","chars":26,"lines":3}
+    short line   {"text":"Elegí fechas; el plan se arma so","chars":25,"lines":3}
+    short line   {"text":"El extra que te regala Jujuy: lu","chars":32,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\home-1440.png
+
+/lugares/pucara-de-tilcara @ 1440x900   ok
+  contrast 0 low, 1 borderline of 12 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 10 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (1 named by their text and 0 native, not required)
+  state contrast 0 low of 20 states on 10 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 2 of 11 values (20 of 60 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    spacing      15px x12, 10px x8
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\lugares-pucara-de-tilcara-1440.png
+
+/como-llegar @ 1440x900   ok
+  contrast 0 low, 2 borderline of 17 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 12 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 2 controls (1 named by their text and 0 native, not required)
+  state contrast 0 low of 24 states on 12 controls
+  nested radii 0 off of 1 pairs
+  spacing off scale 3 of 16 values (22 of 91 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    spacing      15px x12, 10px x8, 14px x2
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\como-llegar-1440.png
+
+/travesia @ 1440x900   ok
+  contrast 0 low, 2 borderline of 28 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 10 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 2 controls (2 named by their text and 0 native, not required)
+  state contrast 0 low of 24 states on 12 controls
+  nested radii 0 off of 1 pairs
+  spacing off scale 2 of 16 values (18 of 99 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    spacing      15px x12, 10px x6
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\travesia-1440.png
+
+/pagina-inexistente @ 1440x900   ok
+  contrast 0 low, 2 borderline of 14 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 10 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (0 named by their text and 0 native, not required)
+  state contrast 0 low of 20 states on 10 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 2 of 13 values (18 of 59 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    spacing      15px x12, 10px x6
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\pagina-inexistente-1440.png
+
+/ @ 390x844   ok
+  contrast 0 low, 6 borderline of 65 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 4 walked
+  moving under reduced motion 1
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (5 named by their text and 0 native, not required)
+  state contrast 0 low of 18 states on 9 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 7 of 23 values (45 of 152 uses)
+  line length 0 over 80, 7 under 45 of 7 blocks
+  primary actions 1 or none
+    spacing      19.5px x16, 14px x8, 18px x8, 22px x5, 27.3px x4, 10px x2, 23.4px x2
+    short line   {"text":"Los lugares que se sueñan, los c","chars":37,"lines":3}
+    short line   {"text":"Las cuatro regiones en capítulos","chars":26,"lines":3}
+    short line   {"text":"Elegí fechas; el plan se arma so","chars":25,"lines":3}
+    short line   {"text":"Pueblos, salares, quebradas y se","chars":37,"lines":3}
+    short line   {"text":"Una base en la Quebrada para sal","chars":35,"lines":3}
+    short line   {"text":"No pudimos consultar los registr","chars":28,"lines":3}
+    short line   {"text":"El extra que te regala Jujuy: lu","chars":32,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\home-390.png
+
+/lugares/pucara-de-tilcara @ 390x844   ok
+  contrast 0 low, 0 borderline of 6 texts
+  text under 14px 0
+  small targets 1
+  focus missing 0 of 4 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (2 named by their text and 0 native, not required)
+  state contrast 0 low of 8 states on 4 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 3 of 8 values (10 of 28 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    target       {"text":"Reintentar","w":114,"h":41}
+    spacing      10px x6, 19.5px x2, 18px x2
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\lugares-pucara-de-tilcara-390.png
+
+/como-llegar @ 390x844   ok
+  contrast 0 low, 1 borderline of 11 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 6 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 2 controls (2 named by their text and 0 native, not required)
+  state contrast 0 low of 12 states on 6 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 4 of 12 values (12 of 57 uses)
+  line length 0 over 80, 1 under 45 of 1 blocks
+  primary actions 1 or none
+    spacing      10px x6, 19.5px x2, 18px x2, 14px x2
+    short line   {"text":"No pudimos cargar los lugares y ","chars":30,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\como-llegar-390.png
+
+/travesia @ 390x844   ok
+  contrast 0 low, 1 borderline of 22 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 4 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 2 controls (3 named by their text and 0 native, not required)
+  state contrast 0 low of 12 states on 6 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 4 of 12 values (16 of 67 uses)
+  line length 0 over 80, 1 under 45 of 1 blocks
+  primary actions 1 or none
+    spacing      5px x8, 10px x4, 19.5px x2, 18px x2
+    short line   {"text":"Elegí cuándo vas, cómo llegás y ","chars":36,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\travesia-390.png
+
+/pagina-inexistente @ 390x844   ok
+  contrast 0 low, 1 borderline of 8 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 4 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (1 named by their text and 0 native, not required)
+  state contrast 0 low of 8 states on 4 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 3 of 11 values (8 of 25 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    spacing      10px x4, 19.5px x2, 18px x2
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\pagina-inexistente-390.png
+
+/ @ 360x800   ok
+  contrast 0 low, 6 borderline of 65 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 4 walked
+  moving under reduced motion 1
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (5 named by their text and 0 native, not required)
+  state contrast 0 low of 18 states on 9 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 6 of 22 values (45 of 152 uses)
+  line length 0 over 80, 10 under 45 of 10 blocks
+  primary actions 1 or none
+    spacing      18px x24, 14px x8, 22px x5, 25.2px x4, 10px x2, 21.6px x2
+    short line   {"text":"Los lugares que se sueñan, los c","chars":37,"lines":3}
+    short line   {"text":"No pudimos cargar el catálogo. R","chars":23,"lines":3}
+    short line   {"text":"Las cuatro regiones en capítulos","chars":26,"lines":3}
+    short line   {"text":"Elegí fechas; el plan se arma so","chars":25,"lines":3}
+    short line   {"text":"Pueblos, salares, quebradas y se","chars":37,"lines":3}
+    short line   {"text":"Una base en la Quebrada para sal","chars":35,"lines":3}
+    short line   {"text":"No pudimos cargar los hospedajes","chars":24,"lines":3}
+    short line   {"text":"Guías registrados por zona y esp","chars":32,"lines":3}
+    short line   {"text":"No pudimos consultar los registr","chars":28,"lines":3}
+    short line   {"text":"El extra que te regala Jujuy: lu","chars":32,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\home-360.png
+
+/lugares/pucara-de-tilcara @ 360x800   ok
+  contrast 0 low, 0 borderline of 6 texts
+  text under 14px 0
+  small targets 1
+  focus missing 0 of 4 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (2 named by their text and 0 native, not required)
+  state contrast 0 low of 8 states on 4 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 2 of 7 values (10 of 28 uses)
+  line length 0 over 80, 0 under 45 of 0 blocks
+  primary actions 1 or none
+    target       {"text":"Reintentar","w":114,"h":41}
+    spacing      10px x6, 18px x4
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\lugares-pucara-de-tilcara-360.png
+
+/como-llegar @ 360x800   ok
+  contrast 0 low, 1 borderline of 11 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 6 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 2 controls (2 named by their text and 0 native, not required)
+  state contrast 0 low of 12 states on 6 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 3 of 11 values (12 of 57 uses)
+  line length 0 over 80, 1 under 45 of 1 blocks
+  primary actions 1 or none
+    spacing      10px x6, 18px x4, 14px x2
+    short line   {"text":"No pudimos cargar los lugares y ","chars":30,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\como-llegar-360.png
+
+/travesia @ 360x800   ok
+  contrast 0 low, 1 borderline of 22 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 4 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 2 controls (3 named by their text and 0 native, not required)
+  state contrast 0 low of 12 states on 6 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 3 of 11 values (16 of 67 uses)
+  line length 0 over 80, 1 under 45 of 1 blocks
+  primary actions 1 or none
+    spacing      5px x8, 10px x4, 18px x4
+    short line   {"text":"Elegí cuándo vas, cómo llegás y ","chars":36,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\travesia-360.png
+
+/pagina-inexistente @ 360x800   ok
+  contrast 0 low, 1 borderline of 8 texts
+  text under 14px 0
+  small targets 0
+  focus missing 0 of 4 walked
+  moving under reduced motion 0
+  headings unbalanced 0
+  control contrast 0 low of 0 controls (1 named by their text and 0 native, not required)
+  state contrast 0 low of 8 states on 4 controls
+  nested radii 0 off of 0 pairs
+  spacing off scale 2 of 10 values (8 of 25 uses)
+  line length 0 over 80, 1 under 45 of 1 blocks
+  primary actions 1 or none
+    spacing      10px x4, 18px x4
+    short line   {"text":"Puede que el enlace esté viejo o","chars":31,"lines":3}
+    screenshot   C:\Users\Elect\orca\projects\JujuyGo\.slices\042-header-marca-movil\recibos\042-header-marca-movil\kero-audit\pagina-inexistente-360.png
+
+console errors 0

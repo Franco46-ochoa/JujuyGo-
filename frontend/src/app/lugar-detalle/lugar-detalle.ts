@@ -7,10 +7,11 @@ import { catchError, map, Observable, of, switchMap } from 'rxjs';
 import { CatalogoService } from '../catalogo.service';
 import { Lugar } from '../catalogo.types';
 import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
+import { SiteHeaderComponent } from '../site-header/site-header';
 import { fotoSrc, fotoSrcset } from '../foto';
 
 @Component({
-  imports: [DecimalPipe, RouterLink, YapaMapaComponent],
+  imports: [DecimalPipe, RouterLink, SiteHeaderComponent, YapaMapaComponent],
   selector: 'app-lugar-detalle',
   styleUrl: './lugar-detalle.css',
   templateUrl: './lugar-detalle.html',

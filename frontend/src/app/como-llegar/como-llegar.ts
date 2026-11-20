@@ -13,6 +13,7 @@ import {
   UrbanoRed,
 } from '../urbano.types';
 import { UrbanoService } from '../urbano.service';
+import { SiteHeaderComponent } from '../site-header/site-header';
 import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
 import { RutaMapaPunto } from '../yapa-mapa/yapa-mapa.types';
 import {
@@ -62,7 +63,7 @@ function dentroDelAreaUrbana(punto: { lat: number | null; lng: number | null }):
 }
 
 @Component({
-  imports: [DatePipe, RouterLink, YapaMapaComponent],
+  imports: [DatePipe, RouterLink, SiteHeaderComponent, YapaMapaComponent],
   selector: 'app-como-llegar',
   styleUrl: './como-llegar.css',
   templateUrl: './como-llegar.html',

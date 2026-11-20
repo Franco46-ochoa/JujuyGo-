@@ -1,0 +1,1369 @@
+{
+  "base": "http://localhost:4200",
+  "minText": 14,
+  "report": [
+    {
+      "route": "/",
+      "viewport": "1440x900",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\home-1440.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Las cuatro regiones",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Cómo funciona",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Territorio vivo",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Imperdibles",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Dónde dormir",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Guías registrados",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 71,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 4,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 15,
+            "uses": 12
+          },
+          {
+            "value": 110,
+            "uses": 8
+          },
+          {
+            "value": 14,
+            "uses": 6
+          },
+          {
+            "value": 10,
+            "uses": 4
+          },
+          {
+            "value": 115.2,
+            "uses": 2
+          },
+          {
+            "value": 22,
+            "uses": 1
+          }
+        ],
+        "distinct": 22,
+        "total": 205,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "Las cuatro regiones en capítulos",
+            "chars": 26,
+            "lines": 3
+          },
+          {
+            "text": "Elegí fechas; el plan se arma so",
+            "chars": 25,
+            "lines": 3
+          },
+          {
+            "text": "El extra que te regala Jujuy: lu",
+            "chars": 32,
+            "lines": 3
+          }
+        ],
+        "blocks": 3,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 30,
+        "controls": 15
+      },
+      "focus": {
+        "walked": 10,
+        "missing": []
+      },
+      "moving": 1
+    },
+    {
+      "route": "/lugares/pucara-de-tilcara",
+      "viewport": "1440x900",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\lugares-pucara-de-tilcara-1440.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Planificá tu viaje →",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 12,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 1,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 15,
+            "uses": 12
+          },
+          {
+            "value": 10,
+            "uses": 8
+          }
+        ],
+        "distinct": 11,
+        "total": 60,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 20,
+        "controls": 10
+      },
+      "focus": {
+        "walked": 10,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/como-llegar",
+      "viewport": "1440x900",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\como-llegar-1440.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Planificá tu viaje →",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Jujuy · guía de viaje",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 17,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 2,
+        "textOnly": 1,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 1
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 15,
+            "uses": 12
+          },
+          {
+            "value": 10,
+            "uses": 8
+          },
+          {
+            "value": 14,
+            "uses": 2
+          }
+        ],
+        "distinct": 16,
+        "total": 91,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 24,
+        "controls": 12
+      },
+      "focus": {
+        "walked": 12,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/travesia",
+      "viewport": "1440x900",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\travesia-1440.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Planificá tu viaje →",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Armá tu travesía",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 28,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 2,
+        "textOnly": 2,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 1
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 15,
+            "uses": 12
+          },
+          {
+            "value": 10,
+            "uses": 6
+          }
+        ],
+        "distinct": 16,
+        "total": 99,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 24,
+        "controls": 12
+      },
+      "focus": {
+        "walked": 10,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/pagina-inexistente",
+      "viewport": "1440x900",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\pagina-inexistente-1440.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Planificá tu viaje →",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Error 404",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 14,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 0,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 15,
+            "uses": 12
+          },
+          {
+            "value": 10,
+            "uses": 6
+          }
+        ],
+        "distinct": 13,
+        "total": 59,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 20,
+        "controls": 10
+      },
+      "focus": {
+        "walked": 10,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/",
+      "viewport": "390x844",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\home-390.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Las cuatro regiones",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Cómo funciona",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Territorio vivo",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Imperdibles",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Dónde dormir",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Guías registrados",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 65,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 5,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 19.5,
+            "uses": 16
+          },
+          {
+            "value": 14,
+            "uses": 8
+          },
+          {
+            "value": 18,
+            "uses": 8
+          },
+          {
+            "value": 22,
+            "uses": 5
+          },
+          {
+            "value": 27.3,
+            "uses": 4
+          },
+          {
+            "value": 10,
+            "uses": 2
+          },
+          {
+            "value": 23.4,
+            "uses": 2
+          }
+        ],
+        "distinct": 23,
+        "total": 152,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "Los lugares que se sueñan, los c",
+            "chars": 37,
+            "lines": 3
+          },
+          {
+            "text": "Las cuatro regiones en capítulos",
+            "chars": 26,
+            "lines": 3
+          },
+          {
+            "text": "Elegí fechas; el plan se arma so",
+            "chars": 25,
+            "lines": 3
+          },
+          {
+            "text": "Pueblos, salares, quebradas y se",
+            "chars": 37,
+            "lines": 3
+          },
+          {
+            "text": "Una base en la Quebrada para sal",
+            "chars": 35,
+            "lines": 3
+          },
+          {
+            "text": "No pudimos consultar los registr",
+            "chars": 28,
+            "lines": 3
+          },
+          {
+            "text": "El extra que te regala Jujuy: lu",
+            "chars": 32,
+            "lines": 3
+          }
+        ],
+        "blocks": 7,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 18,
+        "controls": 9
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 1
+    },
+    {
+      "route": "/lugares/pucara-de-tilcara",
+      "viewport": "390x844",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\lugares-pucara-de-tilcara-390.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 6,
+      "smallTargets": [
+        {
+          "text": "Reintentar",
+          "w": 114,
+          "h": 41
+        }
+      ],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 2,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 10,
+            "uses": 6
+          },
+          {
+            "value": 19.5,
+            "uses": 2
+          },
+          {
+            "value": 18,
+            "uses": 2
+          }
+        ],
+        "distinct": 8,
+        "total": 28,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 8,
+        "controls": 4
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/como-llegar",
+      "viewport": "390x844",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\como-llegar-390.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Jujuy · guía de viaje",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 11,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 2,
+        "textOnly": 2,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 10,
+            "uses": 6
+          },
+          {
+            "value": 19.5,
+            "uses": 2
+          },
+          {
+            "value": 18,
+            "uses": 2
+          },
+          {
+            "value": 14,
+            "uses": 2
+          }
+        ],
+        "distinct": 12,
+        "total": 57,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "No pudimos cargar los lugares y ",
+            "chars": 30,
+            "lines": 3
+          }
+        ],
+        "blocks": 1,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 12,
+        "controls": 6
+      },
+      "focus": {
+        "walked": 6,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/travesia",
+      "viewport": "390x844",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\travesia-390.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Armá tu travesía",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 22,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 2,
+        "textOnly": 3,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 5,
+            "uses": 8
+          },
+          {
+            "value": 10,
+            "uses": 4
+          },
+          {
+            "value": 19.5,
+            "uses": 2
+          },
+          {
+            "value": 18,
+            "uses": 2
+          }
+        ],
+        "distinct": 12,
+        "total": 67,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "Elegí cuándo vas, cómo llegás y ",
+            "chars": 36,
+            "lines": 3
+          }
+        ],
+        "blocks": 1,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 12,
+        "controls": 6
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/pagina-inexistente",
+      "viewport": "390x844",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\pagina-inexistente-390.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Error 404",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 8,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 1,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 10,
+            "uses": 4
+          },
+          {
+            "value": 19.5,
+            "uses": 2
+          },
+          {
+            "value": 18,
+            "uses": 2
+          }
+        ],
+        "distinct": 11,
+        "total": 25,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 8,
+        "controls": 4
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/",
+      "viewport": "360x800",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\home-360.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Las cuatro regiones",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Cómo funciona",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Territorio vivo",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Imperdibles",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Dónde dormir",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        },
+        {
+          "text": "Guías registrados",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 65,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 5,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 18,
+            "uses": 24
+          },
+          {
+            "value": 14,
+            "uses": 8
+          },
+          {
+            "value": 22,
+            "uses": 5
+          },
+          {
+            "value": 25.2,
+            "uses": 4
+          },
+          {
+            "value": 10,
+            "uses": 2
+          },
+          {
+            "value": 21.6,
+            "uses": 2
+          }
+        ],
+        "distinct": 22,
+        "total": 152,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "Los lugares que se sueñan, los c",
+            "chars": 37,
+            "lines": 3
+          },
+          {
+            "text": "No pudimos cargar el catálogo. R",
+            "chars": 23,
+            "lines": 3
+          },
+          {
+            "text": "Las cuatro regiones en capítulos",
+            "chars": 26,
+            "lines": 3
+          },
+          {
+            "text": "Elegí fechas; el plan se arma so",
+            "chars": 25,
+            "lines": 3
+          },
+          {
+            "text": "Pueblos, salares, quebradas y se",
+            "chars": 37,
+            "lines": 3
+          },
+          {
+            "text": "Una base en la Quebrada para sal",
+            "chars": 35,
+            "lines": 3
+          },
+          {
+            "text": "No pudimos cargar los hospedajes",
+            "chars": 24,
+            "lines": 3
+          },
+          {
+            "text": "Guías registrados por zona y esp",
+            "chars": 32,
+            "lines": 3
+          },
+          {
+            "text": "No pudimos consultar los registr",
+            "chars": 28,
+            "lines": 3
+          },
+          {
+            "text": "El extra que te regala Jujuy: lu",
+            "chars": 32,
+            "lines": 3
+          }
+        ],
+        "blocks": 10,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 18,
+        "controls": 9
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 1
+    },
+    {
+      "route": "/lugares/pucara-de-tilcara",
+      "viewport": "360x800",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\lugares-pucara-de-tilcara-360.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 6,
+      "smallTargets": [
+        {
+          "text": "Reintentar",
+          "w": 114,
+          "h": 41
+        }
+      ],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 2,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 10,
+            "uses": 6
+          },
+          {
+            "value": 18,
+            "uses": 4
+          }
+        ],
+        "distinct": 7,
+        "total": 28,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [],
+        "blocks": 0,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 8,
+        "controls": 4
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/como-llegar",
+      "viewport": "360x800",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\como-llegar-360.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Jujuy · guía de viaje",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 11,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 2,
+        "textOnly": 2,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 10,
+            "uses": 6
+          },
+          {
+            "value": 18,
+            "uses": 4
+          },
+          {
+            "value": 14,
+            "uses": 2
+          }
+        ],
+        "distinct": 11,
+        "total": 57,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "No pudimos cargar los lugares y ",
+            "chars": 30,
+            "lines": 3
+          }
+        ],
+        "blocks": 1,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 12,
+        "controls": 6
+      },
+      "focus": {
+        "walked": 6,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/travesia",
+      "viewport": "360x800",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\travesia-360.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Armá tu travesía",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 22,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 2,
+        "textOnly": 3,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 5,
+            "uses": 8
+          },
+          {
+            "value": 10,
+            "uses": 4
+          },
+          {
+            "value": 18,
+            "uses": 4
+          }
+        ],
+        "distinct": 11,
+        "total": 67,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "Elegí cuándo vas, cómo llegás y ",
+            "chars": 36,
+            "lines": 3
+          }
+        ],
+        "blocks": 1,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 12,
+        "controls": 6
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 0
+    },
+    {
+      "route": "/pagina-inexistente",
+      "viewport": "360x800",
+      "screenshot": "C:\\Users\\Elect\\orca\\projects\\JujuyGo\\.slices\\042-header-marca-movil\\recibos\\042-header-marca-movil\\kero-audit\\pagina-inexistente-360.png",
+      "hard": [],
+      "lowContrast": [],
+      "borderline": [
+        {
+          "text": "Error 404",
+          "px": 14,
+          "ratio": 4.57,
+          "min": 4.5
+        }
+      ],
+      "smallText": [],
+      "overImage": 0,
+      "texts": 8,
+      "smallTargets": [],
+      "noTouchAction": [],
+      "offScale": [],
+      "unbalanced": [],
+      "overflowing": [],
+      "zoomLocked": false,
+      "scrollX": false,
+      "controlContrast": {
+        "low": [],
+        "measured": 0,
+        "textOnly": 1,
+        "native": 0,
+        "overImage": 0
+      },
+      "nestedRadii": {
+        "off": [],
+        "pairs": 0
+      },
+      "spacingScale": {
+        "off": [
+          {
+            "value": 10,
+            "uses": 4
+          },
+          {
+            "value": 18,
+            "uses": 4
+          }
+        ],
+        "distinct": 10,
+        "total": 25,
+        "scale": "multiples of 4"
+      },
+      "lineLength": {
+        "long": [],
+        "short": [
+          {
+            "text": "Puede que el enlace esté viejo o",
+            "chars": 31,
+            "lines": 3
+          }
+        ],
+        "blocks": 1,
+        "min": 45,
+        "max": 80
+      },
+      "primaryActions": [],
+      "stateContrast": {
+        "low": [],
+        "measured": 8,
+        "controls": 4
+      },
+      "focus": {
+        "walked": 4,
+        "missing": []
+      },
+      "moving": 0
+    }
+  ],
+  "errors": []
+}

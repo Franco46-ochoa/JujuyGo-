@@ -1,16 +1,12 @@
 :host { display: block; min-height: 100vh; }
 
 .detail-page { min-height: 100vh; }
-.detail-nav { position: absolute; z-index: 2; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 20px clamp(20px, 5vw, 72px); color: #fff; background: rgba(36,22,16,.72); }
-.detail-nav a:focus-visible { outline-color: #fff; }
-.detail-brand { display: inline-flex; align-items: baseline; gap: 8px; padding: 8px 0; color: inherit; font: 600 24px var(--serif); text-decoration: none; }
-.detail-brand span { width: 8px; height: 8px; border-radius: 50%; background: var(--ocre); }
-.back-link { padding: 12px 16px; border: 1px solid rgba(255,255,255,.7); border-radius: 999px; color: #fff; font-size: 14px; text-decoration: none; backdrop-filter: blur(10px); }
+.back-link { display: inline-flex; min-height: 44px; align-items: center; padding: 10px 16px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: rgba(36,22,16,.72); color: #fff; font-size: 14px; text-decoration: none; backdrop-filter: blur(10px); }
 
 .detail-hero { position: relative; display: flex; align-items: end; min-height: 560px; height: 68svh; overflow: hidden; color: #fff; background: #41362d; }
 .detail-hero img, .detail-veil { position: absolute; inset: 0; width: 100%; height: 100%; }
 .detail-hero img { object-fit: cover; }
-.detail-veil { background: linear-gradient(180deg, rgba(20,10,6,.35), transparent 30%, rgba(20,10,6,.72)); }
+.detail-veil { background: linear-gradient(180deg, rgba(20,10,6,.52), transparent 30%, rgba(20,10,6,.72)); }
 .detail-title { position: relative; z-index: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px) 64px; }
 .detail-kicker { color: rgba(255,255,255,.95); font-size: 14px; letter-spacing: .2em; text-transform: uppercase; }
 .detail-title h1 { max-width: 900px; margin-top: 16px; font-size: clamp(44px, 7vw, 88px); font-weight: 400; line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
@@ -111,8 +107,7 @@
 }
 
 @media (max-width: 620px) {
-  .detail-nav { gap: 12px; }
-  .back-link { padding: 12px; font-size: 14px; }
+  .back-link { padding: 10px 12px; font-size: 14px; }
   .detail-hero { min-height: 500px; height: 65svh; }
   .detail-title { padding-bottom: 40px; }
   .detail-content { padding-top: 48px; }

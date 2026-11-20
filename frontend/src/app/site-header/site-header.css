@@ -127,30 +127,6 @@
   color: var(--papel);
 }
 
-.nav-buscar {
-  display: inline-flex;
-  width: 44px;
-  height: 44px;
-  align-items: center;
-  justify-content: center;
-  margin-left: auto;
-  border-radius: 999px;
-  color: inherit;
-}
-.nav-buscar:hover, .nav-buscar[aria-current="page"] { background: rgba(36, 22, 16, .08); }
-.site-header .nav-buscar + .nav-cta { margin-left: -8px; }
-
-.menu-buscar {
-  display: flex;
-  min-height: 56px;
-  align-items: center;
-  padding: 12px 4px;
-  border-bottom: 1px solid var(--t14);
-  color: var(--tinta);
-  font: 400 24px var(--serif);
-  text-decoration: none;
-}
-
 .acciones { display: flex; align-items: center; gap: 12px; }
 .acciones:empty { display: none; }
 

@@ -24,10 +24,6 @@
     }
   </ul>
 
-  <a class="nav-buscar" routerLink="/explorar" [attr.aria-current]="ariaRuta('/explorar')" aria-label="Buscar lugares">
-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-  </a>
-
   <a class="nav-cta" routerLink="/travesia">Planificá tu viaje <span aria-hidden="true">→</span></a>
 
   <div class="acciones"><ng-content select="[acciones]"></ng-content></div>
@@ -51,7 +47,6 @@
         </li>
       }
     </ul>
-    <a class="menu-buscar" routerLink="/explorar" (click)="cerrarMenu()">Buscar lugares</a>
     <a class="menu-cta" routerLink="/travesia" (click)="cerrarMenu()">Planificá tu viaje <span aria-hidden="true">→</span></a>
   </div>
 }

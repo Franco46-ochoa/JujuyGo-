@@ -1,0 +1,22 @@
+ frontend/src/app/app.routes.ts                    |  12 +-
+ frontend/src/app/como-llegar/como-llegar.css      |   6 +-
+ frontend/src/app/como-llegar/como-llegar.html     |  19 +-
+ frontend/src/app/como-llegar/como-llegar.ts       |   3 +-
+ frontend/src/app/home/home.css                    |  57 +----
+ frontend/src/app/home/home.html                   |  14 +-
+ frontend/src/app/home/home.ts                     |  15 +-
+ frontend/src/app/lugar-detalle/lugar-detalle.css  |  11 +-
+ frontend/src/app/lugar-detalle/lugar-detalle.html |   7 +-
+ frontend/src/app/lugar-detalle/lugar-detalle.ts   |   3 +-
+ frontend/src/app/no-encontrado/no-encontrado.html |   2 +
+ frontend/src/app/no-encontrado/no-encontrado.ts   |   3 +-
+ frontend/src/app/site-header/site-header.css      | 205 +++++++++++++++++
+ frontend/src/app/site-header/site-header.html     |  52 +++++
+ frontend/src/app/site-header/site-header.spec.ts  | 267 ++++++++++++++++++++++
+ frontend/src/app/site-header/site-header.ts       | 103 +++++++++
+ frontend/src/app/travesia/travesia-auth.css       |   5 -
+ frontend/src/app/travesia/travesia.html           |  39 ++--
+ frontend/src/app/travesia/travesia.ts             |   3 +-
+ frontend/src/index.html                           |   3 +-
+ specs/042-header-marca-movil.spec.md              | 109 +++++++++
+ 21 files changed, 796 insertions(+), 142 deletions(-)

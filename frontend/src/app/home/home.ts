@@ -9,17 +9,17 @@ import { Guia, Hospedaje } from '../hospedaje.types';
 import { TravesiaService } from '../travesia/travesia.service';
 import { RespuestaProximos } from '../travesia/travesia.types';
 import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
+import { SiteHeaderComponent } from '../site-header/site-header';
 import { fotoSrc, fotoSrcset } from '../foto';
 import { FotosActividadesComponent } from '../fotos-actividades/fotos-actividades';
 import { FOTO_HERO } from '../fotos-actividades/fotos-actividades.data';
 
 @Component({
-  imports: [DecimalPipe, RouterLink, YapaMapaComponent, FotosActividadesComponent],
+  imports: [DecimalPipe, RouterLink, SiteHeaderComponent, YapaMapaComponent, FotosActividadesComponent],
   selector: 'app-home',
   templateUrl: './home.html',
   styleUrl: './home.css',
   host: {
-    '(window:scroll)': 'onScroll()',
     '(document:keydown.escape)': 'cerrarZona()',
   },
 })
@@ -39,7 +39,6 @@ export class HomePage {
   private readonly zonaPanelEl = viewChild<ElementRef<HTMLElement>>('zonaPanel');
   private zonaTrigger: HTMLElement | null = null;
   private seleccionVinoDeHover = false;
-  protected readonly navFijada = signal(false);
   protected readonly loading = signal(true);
   protected readonly errorMessage = signal('');
   protected readonly hospedajesLoading = signal(true);
@@ -193,16 +192,6 @@ export class HomePage {
     if (key !== 'Enter' && key !== ' ') return;
     event.preventDefault();
     this.onClickLugarItem(lugar);
-  }
-
-  /**
-   * La píldora de navegación acompaña el scroll: cambia de estilo hero
-   * (blanco sobre foto) a estilo papel (blur + tinta) al bajar.
-   */
-  protected onScroll(): void {
-    const y = typeof window === 'undefined' ? 0 : window.scrollY;
-    const fijada = y > 24;
-    if (fijada !== this.navFijada()) this.navFijada.set(fijada);
   }
 
   /**
