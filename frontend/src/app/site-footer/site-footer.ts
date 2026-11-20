@@ -18,8 +18,8 @@ import { RouterLink } from '@angular/router';
           <ul>
             <li><a routerLink="/zonas">Zonas</a></li>
             <li><a routerLink="/mapas">Mapa</a></li>
-            <li><a routerLink="/imperdibles">Imperdibles</a></li>
-            <li><a routerLink="/dormir">Dormir</a></li>
+            <li><a routerLink="/" fragment="imperdibles">Imperdibles</a></li>
+            <li><a routerLink="/" fragment="hospedajes">Dormir</a></li>
             <li><a routerLink="/travesia">Travesía</a></li>
             <li><a routerLink="/como-llegar">Cómo llegar</a></li>
           </ul>
