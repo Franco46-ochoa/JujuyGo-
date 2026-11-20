@@ -1,6 +1,6 @@
 # Parte — JujuyGo
 
-Fecha: 2026-11-20 · master: `7bc370b` (solo docs/specs sobre `75300bb`) · producción: `75300bb` (frontend y backend idénticos a master) · checkout principal con cambios **sin commitear** del rediseño de pestañas + limpieza de código muerto (ver «Rediseño de pestañas» y «Limpieza»)
+Fecha: 2026-11-20 · master: `f2c7a3e` (rediseño + limpieza + preview commiteados; **slices 039 y 042 mergeados**) · producción: `75300bb` (**sin push**: lo desplegado es anterior a estos merges) · slices 040, 041, 043–055 sin lanzar; 036 descartado
 
 Marca: **JujuyGo**. "Yapa(s)" = solo el sistema de recomendaciones; los identificadores `yapa*`, `TipoYapa`, `/api/yapa/*` no se renombran.
 
@@ -120,16 +120,17 @@ Cambio de orden decidido por Franco: **primero la fuente de verdad de horarios, 
 
 **Fase 2 — Revisión técnica: HECHA.** Stack compatible (Angular 22.2.4 sin Zone.js, TS 6.0.3, RxJS 7.8.2, Leaflet 1.9.4, Supabase JS 2.118.0). Seis ajustes marcados: borrador de Travesía que se pierde al navegar (servicio raíz), `ParadaMapa.slug` vs `PuntoTransporte.slug?` (TS2322), GPS entre pantallas, ciclo de vida de Leaflet, HTML sin escapar en pins/popups, guardado sin idempotencia (`insert` + UUID nuevo).
 
-**Fase 3 — Implementación: EN CURSO.** Por decisión de Franco se trabaja **directo en el checkout principal**, sin slice ni worktree, y sin commits. El header compartido se trajo como archivos de `integracion/ola1-042` (042 tiene CIERRA del juez, no mergeado) y se adaptó.
+**Fase 3 — Implementación: EN CURSO, ya commiteada y con slices mergeados.** Se trabajó directo en el checkout principal por decisión de Franco; el 2026-11-20 se commiteó en tres commits (`71a850f` limpieza, `f3ec028` rediseño+preview, `c7d450e` docs/specs) y se mergearon los slices cerrados **039** (`f1a7811`) y **042** (`f2c7a3e`). El header compartido vino de `integracion/ola1-042`, adaptado, y quedó en master con el merge del 042.
 
 Etapa 1 (Zonas y Mapa) — implementada y vista en el navegador con la base local:
 - `/zonas`: selector de cuatro regiones por query `zona`, descripción, localidades, tarjetas de lugares, guías de la región con fuente y verificación; vacío, error y reintento por fuente; respuesta vieja descartada.
 - `/mapas`: búsqueda sin tildes (`q`), región, capas (`capas`, alias `capa`), vista lista/mapa, ficha con foto y crédito, Cómo llegar bajo demanda hacia `/como-llegar/:slug?origen=`, lugares fuera de filtro, paradas sin ubicación listadas.
 - **Ruta entre paradas por el camino**: nuevo `GET /api/transporte/trazado` (`backend/src/transporte/trazado.js`), con OSRM y respaldo recto marcado `fuente: 'recto'`. RN9 completa Terminal → La Quiaca (3540 puntos). Se aclara que es la ruta, no el seguimiento del colectivo.
 - `yapa-mapa`: paradas validadas (`yapa-mapa.paradas.ts`), texto escapado en pins y popups, coordenadas inválidas sin pin, popups opcionales, reencuadre automático, estado de tiles, `invalidateSize` y corte si la página se destruye mientras carga Leaflet.
-- Comunes: `site-header` (cinco secciones + lupa a `/explorar`), `site-footer`, `ui/page-hero`, `ui/place-card`, `ui/credito-foto`, `editorial/fotos.ts` (foto solo si muestra ese lugar; las fotos de zona asignadas por la base no se presentan como del lugar) y `editorial/regiones.ts`.
+- Comunes: `site-header` (seis ítems: `/zonas`, `/mapas`, `/#imperdibles`, `/#hospedajes`, `/travesia`, `/como-llegar`; **sin lupa** — `/explorar` no existe y era enlace muerto), `site-footer` (mismos destinos), `ui/page-hero`, `ui/place-card`, `ui/credito-foto`, `editorial/fotos.ts` (foto solo si muestra ese lugar; las fotos de zona asignadas por la base no se presentan como del lugar) y `editorial/regiones.ts`. Todas las páginas (home, zonas, mapas, mapas-preview, como-llegar, lugar-detalle, travesía, 404) usan el header compartido; Travesía proyecta el login Google en el slot `acciones`.
 - `como-llegar.ts` lee `?origen=` (sin GPS por URL).
-- Tests corridos por área (no la suite completa): zonas, mapas, header, yapa-mapa y como-llegar 58/58; después del trazado, mapas + yapa-mapa 24/24; backend `trazado.test.js` 3/3. **Sin correr** la suite completa de frontend y backend ni `npm run build`.
+- Tests corridos por área durante la etapa (no la suite completa): zonas, mapas, header, yapa-mapa y como-llegar 58/58; después del trazado, mapas + yapa-mapa 24/24; backend `trazado.test.js` 3/3.
+- **2026-11-20, suite completa post-merge**: backend **107/107** (23 suites; incluye fuente 039: integridad+hash, R1–R9, piloto, `/api/hq/salidas` con procedencia, `/transporte/fuente` y `/proximos`), frontend **112/112** (18 archivos; incluye el spec nuevo de site-header con integración de páginas y auth), `npm run build` de producción **OK**. Para correr la suite con DB fue necesario apuntar `DATABASE_URL_TEST` del `.env` raíz al pool descartable `jujuygo_test_wt_04` (slot `04` asignado a master en `.slices/db-pool/`; locks 01–03 liberados al morir sus worktrees).
 
 Hallazgos de esta etapa:
 - La base tiene **una sola línea**: RN9 (10 paradas, SSJ → La Quiaca). No hay líneas a Yungas, Valles ni Salinas Grandes (RN52): el mapa no puede dibujarlas sin datos reales (operadora, paradas en orden, horarios y fuente).
@@ -139,7 +140,7 @@ Hallazgos de esta etapa:
 
 ### Falta
 
-0. **Rediseño de pestañas**: Etapa 2 (Explorar, Imperdibles, Dormir; el header ya enlaza a esas rutas y hoy abren 404) → Etapa 3 (Home R5 y Travesía, coordinados con los cambios locales de Home y con 040/044/046) → suite completa, build, auditoría a 320–1440 y móvil real. Decidir con Franco: aviso «Sin línea de colectivo cargada» en Yungas/Valles o conseguir primero esas líneas; commit/PR de lo hecho (hoy todo sin commitear en master); consolidar 036/040/042/043/044 con los SPECs 049–055.
+0. **Rediseño de pestañas**: Etapa 2 (Explorar, Imperdibles, Dormir como páginas propias; el header ya no enlaza a rutas 404 — Imperdibles y Dormir apuntan a secciones del Home) → Etapa 3 (Home R5 y Travesía, coordinados con los cambios de Home y con 040/044/046) → auditoría a 320–1440 y móvil real. **Link muerto conocido**: `/zonas` enlaza cada localidad a `/explorar` (inexistente); decidir destino al hacer Explorar o apuntar a `/mapas?q=`. Decidir con Franco: aviso «Sin línea de colectivo cargada» en Yungas/Valles o conseguir primero esas líneas; consolidar 040/041/043/044 con los SPECs 049–055. **Push pendiente**: master `f2c7a3e` no está en producción (`75300bb`).
 1. **Hotfix A0** (P0, alcance listo, **esperando autorización**): retirar horas del seed del Home, Cómo llegar y Travesía y mostrar "Horarios en revisión con la fuente oficial". Solo texto/presentación; sin cambiar lógica de transporte. Decidir si suma el hero ("Todo se arma sobre horarios reales"), "cuatro movimientos" y el texto genérico de la yapa (A5).
 2. **Corregir el spec 039** (borrador sin commitear en `specs/039-fuente-horarios.spec.md`) con C1–C12: `servicios`/`pendientes` con motivo y pregunta; sin alias Purmamarca (12 registros); Q5; números del piloto; cruce seed 7/14 y 0/7; hash normalizado (`d4c832b4…`, igual en LF y CRLF); vigencia global; diccionario ≠ cobertura; Pueblo→Humahuaca 3 pendientes; pendientes agregados en la UI; aislar el fallo de la fuente para que no tire el catálogo. Más lo de la auditoría de transporte: tabla de cobertura desde las paradas de la fuente (si Q1), contradicción `rapid_stops` vs paradas, 283 salidas urbanas, coordenadas de terminal y Tilcara.
 3. **Enviar Q1–Q5 al titular** (lo hace Franco). Q5: ¿en qué localidades intermedias suben/bajan los Local y Local por Purmamarca?
@@ -166,7 +167,16 @@ Auditoría read-only primero (`docs/auditoria-codigo-muerto.md`), después Franc
 - Borrados ~48 MB: `nul`, `saluda.js`/`saluda.test.js`, 4 `pitch/shots-*.png`, `pitch/audit{,2,3}/`, `pitch/shots/` (vacía), `frontend/README.md`, `frontend/audit-fase0/` (14 MB, línea base de slices 22–25 ya cerrados; recuperable del historial), `tarifaGenerica` de `backend/src/hq.js` (sin llamadores), dependencia `@angular/forms`.
 - Conservados a propósito: `docs/mockups/` (en uso), endpoints `/api/hq/*` y `/api/urbano/paradas-cercanas` (con tests; fuente de horarios del 039 sigue abierta), `pitch/img/home-1440.png` (lo usa el pitch).
 - Verificación post-limpieza: backend 71/71, frontend 106/106 (18 archivos), build de producción OK.
-- **Sin commit**: todo queda en master junto al rediseño.
+- **Commiteado** el 2026-11-20 como `71a850f` junto al rediseño (`f3ec028`) y la documentación (`c7d450e`).
+
+## Cierre de slices y limpieza de worktrees (2026-11-20)
+
+- **039-fuente-horarios mergeado** (`f1a7811`): capa `transporte/fuente.js` con procedencia, integridad del dataset por hash, `/api/hq/salidas` con un solo sentido, `/transporte/fuente` y `/proximos` con cobertura honesta (pendientes con motivo, nunca inventados). Conflictos resueltos conservando el trazado OSRM local (`/transporte/trazado`) y sin `salidas()`/`tarifaGenerica` en `hq.js`.
+- **042-header-marca-movil mergeado** (`f2c7a3e`): marca JujuyGo, menú móvil con Escape/foco, slot `acciones` para el login de Travesía, `index.html` con título y meta description. Resolución híbrida: ítems del header con rutas reales donde existen y fragmentos del Home donde no (`/#imperdibles`, `/#hospedajes`); **lupa eliminada** (apuntaba a `/explorar`, 404); `aria-current` soporta query strings; spec del slice completo + test de query de master.
+- **036-home-rediseno descartado**: worktree eliminado; el trabajo sin commitear quedó archivado en la rama `slice-036-home-rediseno` (2 commits wip). Reemplazado por los specs de maquetas.
+- **Worktrees de preparación eliminados**: `.slices/036` y los 5 externos (`036-revista`, `039/040/046-preparacion`, `integracion-ola1`). Todo el WIP quedó commiteado en las ramas `preparacion/*` e `integracion/ola1-042` (archivadas, borrables si se decide). Las carpetas de 4 de ellos quedaron en disco con lock de Windows (procesos Orca los tienen abiertos); git ya no los registra — se borran a mano al cerrar esos procesos.
+- **Pool de DB de tests**: master usa `jujuygo_test_wt_04` (`DATABASE_URL_TEST` en `backend/.env`); locks `01`–`03` liberados para futuros worktrees.
+- **Sin push**: producción sigue en `75300bb`.
 
 ## Herramientas — MCP de Devin (2026-11-20)
 
