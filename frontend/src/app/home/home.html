@@ -1,11 +1,16 @@
 <header class="hero">
-  <img class="hero-image" src="/img/purmamarca.jpg" srcset="/img/purmamarca-640.webp 640w, /img/purmamarca-1280.webp 1280w, /img/purmamarca-1920.webp 1920w" sizes="100vw" alt="Cerro de los Siete Colores en Purmamarca" fetchpriority="high">
+  <a class="hero-image-link" [href]="fotoHero.fuente" aria-label="Ver fuente original de la foto de la RN52 y Cuesta de Lipán">
+    <img class="hero-image" [src]="fotoHero.src" [srcset]="fotoHero.srcset"
+      sizes="100vw" [width]="fotoHero.ancho" [height]="fotoHero.alto"
+      [alt]="fotoHero.nombre" fetchpriority="high" decoding="async">
+  </a>
   <div class="hero-veil" aria-hidden="true"></div>
   <nav class="hero-nav" [class.fijada]="navFijada()" aria-label="Navegación principal">
     <a class="brand" routerLink="/" aria-label="Yapa, inicio">Yapa<span></span></a>
     <div class="pillnav">
       <a class="active" routerLink="/">Explorar</a>
       <a href="#zonas">Zonas</a>
+      <a href="#fotos">Fotos</a>
       <a href="#mapa">Mapa</a>
       <a href="#imperdibles">Imperdibles</a>
       <a href="#hospedajes">Dormir</a>
@@ -19,10 +24,15 @@
     <a class="hero-cta" routerLink="/travesia">Armá tu travesía <span aria-hidden="true">→</span></a>
   </div>
   <div class="hero-caption">
-    <span>Quebrada de Humahuaca</span><span class="caption-rule" aria-hidden="true"></span>
-    <span>Patrimonio de la Humanidad</span>
+    <span>RN52</span><span class="caption-rule" aria-hidden="true"></span>
+    <span>Cuesta de Lipán</span>
   </div>
 </header>
+<p class="hero-credit">
+  <span>Foto: {{ fotoHero.autor }}</span>
+  <a [href]="fotoHero.fuente">Fuente: Wikimedia Commons</a>
+  <a [href]="fotoHero.licenciaUrl">{{ fotoHero.licencia }}</a>
+</p>
 
 <main>
   <section class="section" id="zonas" aria-labelledby="zones-title">
@@ -78,6 +88,10 @@
         }
       </div>
     }
+  </section>
+
+  <section class="section" id="fotos" aria-labelledby="fotos-title">
+    <app-fotos-actividades />
   </section>
 
   <section class="section movements" aria-labelledby="movements-title">

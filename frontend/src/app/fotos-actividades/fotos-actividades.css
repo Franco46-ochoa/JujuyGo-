@@ -1,0 +1,34 @@
+:host { display: block; }
+
+.photos-heading { display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px; align-items: end; }
+h2 { font: 400 clamp(34px, 4.6vw, 68px)/1.05 var(--serif); letter-spacing: -.02em; }
+.photos-heading p { max-width: 45ch; color: var(--t60); line-height: 1.65; }
+.region-filters { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 40px; border-bottom: 1px solid var(--t14); }
+button { min-height: 48px; padding: 12px 4px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--tinta); font: 500 16px var(--sans); cursor: pointer; touch-action: manipulation; }
+button[aria-pressed="true"] { border-bottom-color: var(--oxido); color: var(--oxido); }
+button:active { background: var(--arena); }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--oxido); outline-offset: 4px; }
+.region-count { margin: 20px 0 36px; color: var(--t60); font-size: 14px; }
+.photo-list { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px 32px; align-items: start; }
+.activity-photo { min-width: 0; }
+.activity-photo:nth-child(even) { margin-top: 64px; }
+.photo-source { display: block; border-radius: 4px; }
+img { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--arena); }
+figcaption { padding-top: 20px; }
+h3 { font: 400 clamp(24px, 2.5vw, 32px)/1.2 var(--serif); }
+.photo-description { margin-top: 8px; line-height: 1.5; color: var(--t60); }
+.photo-credit, .photo-permission { margin-top: 12px; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.photo-permission { margin-top: 0; color: var(--tinta); }
+.credit-source, .photo-license { display: flex; align-items: center; width: fit-content; max-width: 100%; min-height: 44px; padding: 8px 0; color: var(--oxido); font-size: 14px; line-height: 1.5; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.photo-license { padding-top: 0; }
+@media (hover: hover) {
+  button:hover { background: var(--arena); }
+  a:hover { text-decoration-thickness: 2px; }
+}
+@media (max-width: 680px) {
+  .photos-heading, .photo-list { grid-template-columns: 1fr; }
+  .photos-heading { gap: 20px; }
+  .region-filters { gap: 4px 16px; margin-top: 24px; }
+  .photo-list { gap: 40px; }
+  .activity-photo:nth-child(even) { margin-top: 0; }
+}

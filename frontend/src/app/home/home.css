@@ -11,12 +11,17 @@ h1, h2, h3 { text-wrap: balance; }
   background: #2b211b;
 }
 
-.hero-image, .hero-veil {
+.hero-image, .hero-veil, .hero-image-link {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
 }
+
+.hero-veil, .hero-content { pointer-events: none; }
+.hero-content > * { pointer-events: auto; }
+.hero-credit { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; padding: 0 5%; font-size: 14px; line-height: 1.5; }
+.hero-credit a { padding: 12px 0; color: inherit; }
 
 .hero-image { object-fit: cover; transform-origin: 62% 42%; animation: kenburns 34s ease-in-out infinite alternate; }
 .hero-veil {
@@ -67,7 +72,7 @@ h1, h2, h3 { text-wrap: balance; }
   text-decoration: none;
 }
 
-.hero a:focus-visible { outline-color: #fff; }
+.hero a:focus-visible { outline-color: #fff; outline-offset: -4px; }
 
 .footer-brand span {
   width: 8px;

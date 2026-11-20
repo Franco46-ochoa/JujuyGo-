@@ -10,9 +10,11 @@ import { TravesiaService } from '../travesia/travesia.service';
 import { RespuestaProximos } from '../travesia/travesia.types';
 import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
 import { fotoSrc, fotoSrcset } from '../foto';
+import { FotosActividadesComponent } from '../fotos-actividades/fotos-actividades';
+import { FOTO_HERO } from '../fotos-actividades/fotos-actividades.data';
 
 @Component({
-  imports: [DecimalPipe, RouterLink, YapaMapaComponent],
+  imports: [DecimalPipe, RouterLink, YapaMapaComponent, FotosActividadesComponent],
   selector: 'app-home',
   templateUrl: './home.html',
   styleUrl: './home.css',
@@ -22,6 +24,7 @@ import { fotoSrc, fotoSrcset } from '../foto';
   },
 })
 export class HomePage {
+  protected readonly fotoHero = FOTO_HERO;
   private readonly catalogo = inject(CatalogoService);
   private readonly hospedajeService = inject(HospedajeService);
   private readonly travesiaService = inject(TravesiaService);

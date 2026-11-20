@@ -233,6 +233,30 @@
   background: #fff !important;
 }
 
+/* Paradas de colectivo: verde y forma cuadrada, distinta del pin de lugar */
+:host ::ng-deep .yapa-parada-pin {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  border: 1.5px solid var(--verde);
+  border-radius: 4px;
+  background: var(--papel);
+  color: var(--verde);
+  font: 600 13px/1.2 var(--sans, "Archivo", sans-serif);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+}
+
+:host ::ng-deep .yapa-parada-icono {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  border-radius: 3px;
+  background: var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F4EDE3' stroke-width='2' stroke-linecap='round'%3E%3Crect x='5' y='4' width='14' height='13' rx='2'/%3E%3Cpath d='M5 11h14M8 20v-3M16 20v-3'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+
 /* Popups */
 :host ::ng-deep .leaflet-popup-content-wrapper {
   background: var(--papel) !important;

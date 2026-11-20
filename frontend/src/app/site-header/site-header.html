@@ -1,0 +1,57 @@
+<nav
+  class="site-header"
+  [class.sobre-foto]="variante() === 'sobre-foto'"
+  [class.papel]="variante() === 'papel'"
+  [class.fijada]="fijada()"
+  [class.menu-abierto]="menuAbierto()"
+  aria-label="Navegación principal"
+>
+  <a class="marca" routerLink="/" aria-label="JujuyGo, inicio" (click)="cerrarMenu()">
+    <svg class="marca-cerros" viewBox="0 0 140 112" aria-hidden="true" focusable="false">
+      <polygon class="cerro cerro-lejos" points="8,96 44,22 80,96" />
+      <polygon class="cerro cerro-medio" points="40,96 76,34 112,96" />
+      <polygon class="cerro cerro-cerca" points="68,96 100,56 132,96" />
+      <circle class="cerro-sol" cx="110" cy="26" r="10" />
+    </svg>
+    <span class="marca-texto">JujuyGo</span>
+  </a>
+
+  <ul class="nav-items">
+    @for (item of items; track item.etiqueta) {
+      <li>
+        <a [routerLink]="item.ruta" [fragment]="item.fragmento" [attr.aria-current]="ariaActual(item)">{{ item.etiqueta }}</a>
+      </li>
+    }
+  </ul>
+
+  <a class="nav-buscar" routerLink="/explorar" [attr.aria-current]="ariaRuta('/explorar')" aria-label="Buscar lugares">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </a>
+
+  <a class="nav-cta" routerLink="/travesia">Planificá tu viaje <span aria-hidden="true">→</span></a>
+
+  <div class="acciones"><ng-content select="[acciones]"></ng-content></div>
+
+  <button
+    #botonMenu
+    class="menu-boton"
+    type="button"
+    aria-controls="menu-movil"
+    [attr.aria-expanded]="menuAbierto()"
+    (click)="alternarMenu()"
+  >{{ menuAbierto() ? 'Cerrar' : 'Menú' }}</button>
+</nav>
+
+@if (menuAbierto()) {
+  <div class="menu-panel" id="menu-movil">
+    <ul class="menu-items">
+      @for (item of items; track item.etiqueta) {
+        <li>
+          <a [routerLink]="item.ruta" [fragment]="item.fragmento" [attr.aria-current]="ariaActual(item)" (click)="cerrarMenu()">{{ item.etiqueta }}</a>
+        </li>
+      }
+    </ul>
+    <a class="menu-buscar" routerLink="/explorar" (click)="cerrarMenu()">Buscar lugares</a>
+    <a class="menu-cta" routerLink="/travesia" (click)="cerrarMenu()">Planificá tu viaje <span aria-hidden="true">→</span></a>
+  </div>
+}

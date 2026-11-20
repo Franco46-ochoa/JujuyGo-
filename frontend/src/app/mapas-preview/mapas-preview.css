@@ -1,0 +1,87 @@
+/* Maqueta «Explorá Jujuy en el mapa»: hero con foto, tarjeta de filtros y mapa en tarjeta. */
+.hero-mapa ::ng-deep .hero.con-foto { min-height: clamp(300px, 30vw, 360px); padding-top: 120px; }
+.hero-mapa ::ng-deep .migas ol { text-transform: uppercase; letter-spacing: .06em; font-size: 13px; font-weight: 600; }
+
+.mapas { padding-bottom: 48px; }
+.banda-preview { margin: 20px 0 0; padding: 10px 14px; border-left: 4px solid var(--ocre); border-radius: 6px; background: var(--arena); font-size: 14px; line-height: 1.45; }
+.area { margin-top: 20px; gap: 24px; }
+
+.filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 22px 22px 18px;
+  border: 1px solid var(--t14);
+  border-radius: 16px;
+  background: #FFF9F0;
+  box-shadow: 0 10px 30px -18px rgba(36, 22, 16, .35);
+}
+.filtros-titulo { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font: 500 26px/1.1 var(--serif); }
+.filtros fieldset { margin: 0 0 6px; padding: 0; border: 0; }
+.filtros legend { padding: 0; margin-bottom: 2px; font-weight: 600; }
+.capa { min-height: 40px; font-size: 15px; }
+.capa input { accent-color: var(--verde); }
+.campo { margin-top: 8px; font-size: 14px; font-weight: 600; }
+.filtros select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--t30);
+  border-radius: 8px;
+  background: #FFFDF8;
+  color: var(--tinta);
+  font: 15px var(--sans);
+}
+.boton-buscar {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--verde);
+  color: #fff;
+  font: 600 15px var(--sans);
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) { .boton-buscar:hover { background: var(--verde-hover); } }
+.limpiar { display: inline-flex; align-self: flex-start; min-height: 44px; align-items: center; gap: 6px; padding: 0; border: 0; background: none; color: var(--tinta); font: 14px var(--sans); cursor: pointer; }
+
+@media (min-width: 901px) { .lienzo { top: 96px; } }
+.mapa-lineas { height: 100%; border: 1px solid var(--t14); border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px -18px rgba(36, 22, 16, .35); }
+.mapa-lineas ::ng-deep .leaflet-tile-pane { filter: sepia(38%) saturate(85%) contrast(98%) brightness(97%) hue-rotate(-10deg); }
+.mapa-lineas ::ng-deep .pin-parada { background: none; border: 0; }
+.mapa-lineas ::ng-deep .etiqueta-pin {
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #FFF9F0;
+  box-shadow: 0 2px 8px rgba(36, 22, 16, .25);
+  color: var(--tinta);
+  font: 600 14px var(--sans);
+}
+.mapa-lineas ::ng-deep .etiqueta-pin::before { display: none; }
+
+.leyenda { left: 16px; bottom: 32px; padding: 12px 14px; border-radius: 12px; background: rgba(255, 249, 240, .96); box-shadow: 0 6px 18px -10px rgba(36, 22, 16, .4); }
+
+.punto { display: inline-block; flex: none; width: 10px; height: 10px; margin-right: 6px; border-radius: 50%; vertical-align: middle; }
+.etiqueta { padding: 2px 8px; border-radius: 999px; background: var(--arena); color: var(--t60); font-size: 12px; font-weight: 600; }
+.etiqueta-real { background: #DCE6DE; color: var(--verde); }
+
+.paradas { margin: 10px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.6; }
+.horarios { margin-top: 12px; font-size: 14px; }
+.horarios summary { min-height: 44px; display: flex; align-items: center; font-weight: 600; cursor: pointer; }
+.horarios p { max-height: 220px; overflow-y: auto; line-height: 1.5; white-space: pre-wrap; }
+.fila-nombre { display: inline-flex; align-items: center; }
+
+.muestra-parada-pin { width: 14px; height: 14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--verde); }
+.muestra-punto { width: 10px; height: 10px; border-radius: 50%; background: var(--oxido); box-shadow: 0 0 0 2px #FFF9F0; }
+.muestra-ruta { width: 22px; height: 0; border-top: 3px solid var(--oxido); }
+.muestra-recta { width: 22px; height: 0; border-top: 3px dashed var(--oxido); }
+
+@media (max-width: 900px) {
+  .hero-mapa ::ng-deep .hero.con-foto { padding-top: 104px; }
+  .cambiar-vista { margin-top: 16px; }
+}

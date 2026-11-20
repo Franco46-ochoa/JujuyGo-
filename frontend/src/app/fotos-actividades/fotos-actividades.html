@@ -1,0 +1,44 @@
+<div class="photos-heading">
+  <h2 id="fotos-title">Jujuy en imágenes</h2>
+  <p>De los caminos de la Quebrada a los bosques de las Yungas. Elegí una región para descubrir sus paisajes.</p>
+</div>
+
+<div class="region-filters" role="group" aria-label="Elegir región de las fotos">
+  @for (opcion of regiones; track opcion.slug) {
+    <button type="button"
+      [attr.aria-pressed]="region() === opcion.slug"
+      (click)="region.set(opcion.slug)">
+      {{ opcion.nombre }}
+    </button>
+  }
+</div>
+<p class="region-count" aria-live="polite" aria-atomic="true">
+  {{ nombreRegion() }} · {{ fotos().length }} fotografías
+</p>
+
+<div class="photo-list">
+  @for (foto of fotos(); track foto.id) {
+    <figure class="activity-photo" [attr.data-foto-id]="foto.id">
+      <a class="photo-source" [href]="foto.fuente"
+        [attr.aria-label]="'Ver fuente original de la foto: ' + foto.nombre">
+        <img [src]="foto.src" [srcset]="foto.srcset"
+          sizes="(max-width: 680px) 90vw, (max-width: 1440px) 50vw, 640px"
+          [width]="foto.ancho" [height]="foto.alto"
+          [alt]="foto.pie || foto.nombre" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <h3>{{ foto.nombre }}</h3>
+        @if (foto.pie) { <p class="photo-description">{{ foto.pie }}</p> }
+        <p class="photo-credit">Foto: {{ foto.autor }}</p>
+        <a class="credit-source" [href]="foto.fuente">Fuente: {{ foto.sitio }}</a>
+        @if (foto.permisoPendiente) {
+          <p class="photo-permission">Requiere permiso para publicarse</p>
+        } @else if (foto.licenciaUrl) {
+          <a class="photo-license" [href]="foto.licenciaUrl">{{ foto.licencia }}</a>
+        } @else {
+          <p class="photo-credit">{{ foto.licencia }}</p>
+        }
+      </figcaption>
+    </figure>
+  }
+</div>

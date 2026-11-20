@@ -1,0 +1,211 @@
+<app-site-header variante="papel" />
+
+<main id="contenido" class="mapas" [class.vista-lista]="vista() === 'lista'">
+  <header class="barra">
+    <div>
+      <nav class="migas" aria-label="Estás en">
+        <ol><li><a routerLink="/">Inicio</a></li><li><span aria-current="page">Mapa</span></li></ol>
+      </nav>
+      <h1 class="serif">Explorá Jujuy en el mapa</h1>
+    </div>
+    <form class="buscador" role="search" (submit)="enviarBusqueda($event)">
+      <label for="buscar-lugar">Buscar lugar o localidad</label>
+      <input id="buscar-lugar" type="search" autocomplete="off" placeholder="Ej.: Tilcara, salinas"
+        [value]="busqueda()" (input)="escribirBusqueda($event)">
+    </form>
+  </header>
+
+  <div class="cambiar-vista" role="group" aria-label="Cómo ver los resultados">
+    <button type="button" [attr.aria-pressed]="vista() === 'mapa'" (click)="elegirVista('mapa')">Ver mapa</button>
+    <button type="button" [attr.aria-pressed]="vista() === 'lista'" (click)="elegirVista('lista')">Ver lista</button>
+  </div>
+
+  <div class="area">
+    <aside class="panel" aria-label="Filtros y resultados">
+      <fieldset class="filtro">
+        <legend>Región</legend>
+        <div class="chips">
+          <button type="button" [attr.aria-pressed]="!zonaSlug()" (click)="elegirZona('')">Todas</button>
+          @for (r of regiones; track r.slug) {
+            <button type="button" [attr.aria-pressed]="zonaSlug() === r.slug" (click)="elegirZona(r.slug)">{{ r.nombre }}</button>
+          }
+        </div>
+        @if (zonaDesconocida()) {
+          <p class="aviso" role="alert">Esa región no existe.
+            <button type="button" class="enlace" (click)="elegirZona('')">Ver todas</button></p>
+        }
+      </fieldset>
+
+      <fieldset class="filtro">
+        <legend>Qué mostrar</legend>
+        <label class="capa">
+          <input type="checkbox" [checked]="capaActiva('lugares')" (change)="alternarCapa('lugares', $any($event.target).checked)">
+          <span class="muestra muestra-lugar" aria-hidden="true"></span> Lugares turísticos
+        </label>
+        <label class="capa">
+          <input type="checkbox" [checked]="capaActiva('paradas')" [disabled]="estadoParadas() === 'error'"
+            (change)="alternarCapa('paradas', $any($event.target).checked)">
+          <span class="muestra muestra-parada" aria-hidden="true"></span> Paradas de colectivo
+        </label>
+        <label class="capa" [class.deshabilitada]="!conexionDisponible()">
+          <input type="checkbox" aria-describedby="conexion-nota" [checked]="capaActiva('conexiones') && conexionDisponible()"
+            [disabled]="!conexionDisponible() || !capaActiva('paradas')"
+            (change)="alternarCapa('conexiones', $any($event.target).checked)">
+          <span class="muestra" [class.muestra-camino]="conexionPorCamino()" [class.muestra-conexion]="!conexionPorCamino()" aria-hidden="true"></span> Ruta entre paradas
+        </label>
+        <p id="conexion-nota" class="nota">
+          @if (conexionPorCamino()) {
+            Línea por el camino que une las paradas de la RN9. Es la ruta, no un seguimiento del colectivo.
+          } @else if (conexionDisponible()) {
+            Línea punteada esquemática: el trazado por el camino no está disponible ahora.
+          } @else {
+            No disponible: falta el orden confirmado de las paradas.
+          }
+        </p>
+        @if (estadoParadas() === 'error') {
+          <p class="aviso" role="alert">No pudimos cargar las paradas.
+            <button type="button" class="enlace" (click)="cargarParadas()">Reintentar</button></p>
+        } @else if (paradasSinUbicacion()) {
+          <p class="nota">Sin ubicación confirmada: {{ paradasSinUbicacion() }}.</p>
+        }
+      </fieldset>
+
+      @if (seleccionVisible(); as lugar) {
+        <section class="ficha" aria-labelledby="ficha-titulo">
+          @if (fotoElegida(); as foto) {
+            <img class="ficha-foto" [src]="foto.src" [attr.srcset]="foto.srcset || null" sizes="(max-width: 900px) 92vw, 320px"
+              [width]="foto.ancho" [height]="foto.alto" [alt]="foto.alt" decoding="async">
+          }
+          <p class="ficha-donde">{{ lugar.datos_json.localidad || lugar.zona }} · {{ lugar.zona }}</p>
+          <h2 id="ficha-titulo" class="serif" tabindex="-1" #fichaTitulo>{{ lugar.nombre }}</h2>
+          <p class="ficha-texto">{{ lugar.descripcion }}</p>
+          @if (elegidoSinPin()) {
+            <p class="nota">Ubicación no confirmada: este lugar no aparece en el mapa.</p>
+          }
+          <app-credito-foto [foto]="fotoElegida()" />
+
+          @if (formularioAbierto()) {
+            <form class="como-llegar" (submit)="consultarComoLlegar($event)" aria-labelledby="como-llegar-titulo">
+              <h3 id="como-llegar-titulo">Cómo llegar</h3>
+              <label for="origen">Salís desde</label>
+              <select id="origen" [value]="origenElegido()" (change)="cambiarOrigen($event)" [disabled]="!origenes().length"
+                [attr.aria-describedby]="errorFormulario() ? 'error-como-llegar' : null">
+                @for (o of origenes(); track o.slug) {
+                  <option [value]="o.slug" [selected]="o.slug === origenElegido()">{{ o.nombre }}</option>
+                }
+              </select>
+              @if (!origenes().length) {
+                <p class="nota">
+                  @if (estadoParadas() === 'error') { No pudimos cargar las paradas de origen. }
+                  @else { Cargando paradas de origen… }
+                </p>
+              }
+              <label for="destino">Querés llegar a</label>
+              <select id="destino" [value]="destinoElegido()" (change)="cambiarDestino($event)">
+                @for (l of lugares(); track l.slug) {
+                  <option [value]="l.slug" [selected]="l.slug === destinoElegido()">{{ l.nombre }}</option>
+                }
+              </select>
+              @if (errorFormulario()) {
+                <p id="error-como-llegar" class="aviso" role="alert">{{ errorFormulario() }}</p>
+              }
+              <div class="ficha-acciones">
+                <button type="submit" class="boton">Consultar horarios</button>
+                <button type="button" class="boton boton-secundario" (click)="formularioAbierto.set(false)">Volver a la ficha</button>
+              </div>
+              <p class="nota">Te mostramos los horarios publicados y su fuente; confirmalos antes de viajar.</p>
+            </form>
+          } @else {
+            <div class="ficha-acciones">
+              <a class="boton" [routerLink]="['/lugares', lugar.slug]">Ver detalle</a>
+              <button type="button" class="boton boton-secundario" (click)="abrirComoLlegar(lugar)">Cómo llegar</button>
+              <a class="enlace-accion" [routerLink]="['/travesia']" [queryParams]="{ agregar: lugar.slug }">Sumar a mi travesía</a>
+            </div>
+          }
+          <button type="button" class="cerrar" (click)="cerrarFicha()">Cerrar ficha<span class="solo-lector">: {{ lugar.nombre }}</span></button>
+        </section>
+      } @else if (paradaElegida(); as parada) {
+        <section class="ficha ficha-parada" aria-labelledby="parada-titulo">
+          <p class="ficha-donde">Parada de colectivo</p>
+          <h2 id="parada-titulo" class="serif">{{ parada.nombre }}</h2>
+          <p class="nota">Consultá desde acá los horarios publicados hacia un lugar del catálogo.</p>
+          <div class="ficha-acciones">
+            <a class="boton" [routerLink]="['/como-llegar']">Ir a Cómo llegar</a>
+          </div>
+          <button type="button" class="cerrar" (click)="paradaElegida.set(null)">Cerrar ficha<span class="solo-lector">: {{ parada.nombre }}</span></button>
+        </section>
+      }
+
+      @if (elegidoFueraDeFiltro()) {
+        <p class="aviso" role="status">El lugar elegido no pertenece al filtro actual.
+          <button type="button" class="enlace" (click)="quitarFiltros()">Quitar filtro</button></p>
+      }
+
+      <section class="resultados" aria-labelledby="resultados-titulo">
+        <h2 id="resultados-titulo" class="resultados-titulo" tabindex="-1" #resultadosTitulo aria-live="polite">
+          @switch (estadoLugares()) {
+            @case ('cargando') { Cargando lugares… }
+            @case ('error') { Lugares }
+            @default { {{ resultados().length }} {{ resultados().length === 1 ? 'lugar' : 'lugares' }} }
+          }
+        </h2>
+        @if (estadoLugares() === 'error') {
+          <div class="aviso" role="alert">
+            <p>No pudimos cargar los lugares. Revisá tu conexión.</p>
+            <button type="button" class="boton" (click)="cargarLugares()">Reintentar</button>
+          </div>
+        } @else if (estadoLugares() === 'listo' && !resultados().length) {
+          <div class="aviso">
+            <p>{{ lugares().length ? 'Ningún lugar coincide con la búsqueda.' : 'Todavía no hay lugares para mostrar.' }}</p>
+            @if (lugares().length) {
+              <button type="button" class="boton boton-secundario" (click)="quitarFiltros()">Limpiar filtros</button>
+            }
+          </div>
+        } @else {
+          <ul class="lista">
+            @for (lugar of resultados(); track lugar.slug) {
+              <li>
+                <button type="button" class="fila" [attr.aria-pressed]="lugar.slug === lugarSlug()" (click)="seleccionar(lugar)">
+                  <span class="fila-nombre">{{ lugar.nombre }}</span>
+                  <span class="fila-donde">{{ lugar.datos_json.localidad || lugar.zona }}</span>
+                </button>
+              </li>
+            }
+          </ul>
+          @if (sinPin()) {
+            <p class="nota">{{ sinPin() }} sin ubicación confirmada: están en la lista pero no en el mapa.</p>
+          }
+        }
+      </section>
+    </aside>
+
+    <section class="lienzo" aria-label="Mapa">
+      @if (tiles() === 'error') {
+        <p class="aviso aviso-tiles" role="status">No se pudo cargar parte del mapa. La lista y las fichas siguen disponibles.</p>
+      }
+      <yapa-mapa
+        [lugares]="lugaresEnMapa()"
+        [paradas]="paradasEnMapa()"
+        [conexion]="conexion()"
+        [trazadoConexion]="trazadoPuntos()"
+        [lugarSeleccionado]="seleccionVisible()"
+        [popups]="false"
+        [autoEncuadre]="true"
+        altura="100%"
+        (lugarSelected)="seleccionarDesdeMapa($event)"
+        (paradaSelected)="seleccionarParada($event)"
+        (tilesEstado)="cambioTiles($event)"
+      />
+      <ul class="leyenda" aria-label="Leyenda">
+        <li><span class="muestra muestra-lugar" aria-hidden="true"></span> Lugares</li>
+        <li><span class="muestra muestra-parada" aria-hidden="true"></span> Paradas</li>
+        @if (conexion() && conexionDisponible()) {
+          <li><span class="muestra" [class.muestra-camino]="conexionPorCamino()" [class.muestra-conexion]="!conexionPorCamino()" aria-hidden="true"></span>
+            {{ conexionPorCamino() ? 'Ruta entre paradas' : 'Conexión esquemática' }}</li>
+        }
+      </ul>
+    </section>
+  </div>
+</main>
+
+<app-site-footer />

@@ -7,6 +7,21 @@ export const routes: Routes = [
     title: 'Yapa — Jujuy como se vive',
   },
   {
+    path: 'zonas',
+    loadComponent: () => import('./zonas/zonas').then(m => m.ZonasPage),
+    title: 'Zonas de Jujuy — JujuyGo',
+  },
+  {
+    path: 'mapas',
+    loadComponent: () => import('./mapas/mapas').then(m => m.MapasPage),
+    title: 'Mapa de Jujuy — JujuyGo',
+  },
+  {
+    path: 'mapas-preview',
+    loadComponent: () => import('./mapas-preview/mapas-preview').then(m => m.MapasPreviewPage),
+    title: 'Líneas de colectivo (preview) — JujuyGo',
+  },
+  {
     path: 'lugares/:slug',
     loadComponent: () => import('./lugar-detalle/lugar-detalle').then(m => m.LugarDetallePage),
     title: 'Lugar — Yapa',

@@ -225,6 +225,11 @@ export class ComoLlegarPage {
   }
 
   constructor() {
+    // Origen elegido en otra pantalla (Mapa). `mi-ubicacion` no viaja por URL:
+    // el GPS se pide solo acá, con acción explícita.
+    const origenUrl = this.route.snapshot?.queryParamMap.get('origen')?.trim();
+    if (origenUrl && origenUrl !== 'mi-ubicacion') this.origen.set(origenUrl);
+
     this.route.paramMap.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(params => {
       const slug = params.get('slugLugar') ?? '';
       this.destinoFijado.set(Boolean(slug));

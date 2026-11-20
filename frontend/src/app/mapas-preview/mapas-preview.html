@@ -1,0 +1,150 @@
+<app-site-header variante="sobre-foto" />
+
+<main id="contenido">
+  <app-page-hero class="hero-mapa"
+    titulo="Explorá las líneas de colectivo"
+    bajada="Recorridos y paradas de las líneas que salen de la Terminal, en un solo mapa."
+    [foto]="foto"
+    [migas]="migas"
+  />
+
+  <div class="mapas" [class.vista-lista]="vista() === 'lista'">
+    <p class="banda-preview" role="note">
+      <strong>Vista previa interna.</strong> Trazas de investigación (anexos del Terminal + arbus.ar), sin verificar ni autorizar. No usar para viajar.
+    </p>
+
+    <div class="cambiar-vista" role="group" aria-label="Cómo ver los resultados">
+      <button type="button" [attr.aria-pressed]="vista() === 'mapa'" (click)="elegirVista('mapa')">Ver mapa</button>
+      <button type="button" [attr.aria-pressed]="vista() === 'lista'" (click)="elegirVista('lista')">Ver lista</button>
+    </div>
+
+    <div class="area">
+      <aside class="panel" aria-label="Filtros y líneas">
+        <form class="filtros" (submit)="buscar($event)" aria-labelledby="filtros-titulo">
+          <h2 id="filtros-titulo" class="filtros-titulo">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5L3 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Filtros
+          </h2>
+
+          <fieldset>
+            <legend>¿Qué buscás?</legend>
+            <label class="capa">
+              <input type="checkbox" [checked]="fuentes().has('anexos')" (change)="alternarFuente('anexos', $any($event.target).checked)">
+              Recorridos estimados <span class="etiqueta">Terminal</span>
+            </label>
+            <label class="capa">
+              <input type="checkbox" [checked]="fuentes().has('arbus')" (change)="alternarFuente('arbus', $any($event.target).checked)">
+              Recorridos del operador <span class="etiqueta etiqueta-real">arbus.ar</span>
+            </label>
+            <label class="capa">
+              <input type="checkbox" [checked]="verParadas()" (change)="verParadas.set($any($event.target).checked)">
+              Paradas de transporte
+            </label>
+          </fieldset>
+
+          <label class="campo" for="region">Región</label>
+          <select id="region" [value]="region()" (change)="region.set(valor($event))">
+            <option value="">Todas las regiones</option>
+            @for (r of regiones; track r.slug) { <option [value]="r.slug">{{ r.nombre }}</option> }
+          </select>
+
+          <label class="campo" for="desde">Desde</label>
+          <select id="desde" [value]="desde()" (change)="desde.set(valor($event))" [disabled]="estado() !== 'listo'">
+            <option value="">Cualquier parada</option>
+            @for (o of localidades(); track o.clave) { <option [value]="o.clave" [selected]="o.clave === desde()">{{ o.nombre }}</option> }
+          </select>
+
+          <label class="campo" for="hasta">Hasta</label>
+          <select id="hasta" [value]="hasta()" (change)="hasta.set(valor($event))" [disabled]="estado() !== 'listo'">
+            <option value="">Seleccioná destino</option>
+            @for (o of localidades(); track o.clave) { <option [value]="o.clave" [selected]="o.clave === hasta()">{{ o.nombre }}</option> }
+          </select>
+
+          <button type="submit" class="boton-buscar">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Buscar en el mapa
+          </button>
+          <button type="button" class="limpiar" (click)="limpiar()">
+            Limpiar filtros
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+
+        @if (elegida(); as l) {
+          <section class="ficha" aria-labelledby="linea-titulo">
+            <p class="ficha-donde">
+              <span class="punto" [style.background]="color(l)" aria-hidden="true"></span>
+              {{ legible(l.empresa) }}{{ l.linea ? ' · Línea ' + l.linea : '' }}
+            </p>
+            <h2 id="linea-titulo" class="serif">{{ legible(l.titulo) }}</h2>
+            <p class="nota">
+              @if (l.fuente === 'arbus') { Traza real de arbus.ar · {{ l.paradas.length }} paradas en orden, sin posición por parada }
+              @else { Traza estimada por la ruta · {{ l.paradas.length }}/{{ l.paradasTotal }} paradas ubicadas en el centro de la localidad }
+            </p>
+            <ol class="paradas">
+              @for (p of l.paradas; track $index) { <li>{{ legible(p.nombre) }}</li> }
+            </ol>
+            @if (l.sinCoordenada.length) {
+              <p class="nota">Sin ubicación: {{ legible(l.sinCoordenada.join(', ')) }}.</p>
+            }
+            @if (l.descartadas.length) {
+              <p class="nota">Descartadas (caían lejos del recorrido): {{ legible(l.descartadas.join(', ')) }}.</p>
+            }
+            @if (l.horarios) {
+              <details class="horarios">
+                <summary>Horarios publicados por arbus.ar</summary>
+                <p>{{ l.horarios }}</p>
+              </details>
+            }
+            <button type="button" class="cerrar" (click)="elegir(null)">Cerrar ficha<span class="solo-lector">: {{ l.titulo }}</span></button>
+          </section>
+        }
+
+        <section class="resultados" aria-labelledby="resultados-titulo">
+          <h2 id="resultados-titulo" class="resultados-titulo" aria-live="polite">
+            @switch (estado()) {
+              @case ('cargando') { Cargando líneas… }
+              @case ('error') { Líneas }
+              @default { {{ visibles().length }} {{ visibles().length === 1 ? 'línea' : 'líneas' }}{{ tramoActivo() ? ' en ese tramo' : '' }} }
+            }
+          </h2>
+          @if (estado() === 'error') {
+            <div class="aviso" role="alert">
+              <p>No pudimos cargar las líneas.</p>
+              <button type="button" class="boton" (click)="cargar()">Reintentar</button>
+            </div>
+          } @else if (estado() === 'listo' && !visibles().length) {
+            <div class="aviso">
+              <p>Ninguna línea cargada une esas paradas en ese orden.</p>
+              <button type="button" class="enlace" (click)="limpiar()">Limpiar filtros</button>
+            </div>
+          } @else {
+            <ul class="lista">
+              @for (l of visibles(); track l.id) {
+                <li>
+                  <button type="button" class="fila" [attr.aria-pressed]="l.id === elegidaId()" (click)="elegir(l)">
+                    <span class="fila-nombre"><span class="punto" [style.background]="color(l)" aria-hidden="true"></span>
+                      {{ l.linea ? l.linea + ' · ' : '' }}{{ legible(l.titulo) }}</span>
+                    <span class="fila-donde">{{ legible(l.empresa) }}{{ l.seccion ? ' · ' + l.seccion : '' }}</span>
+                  </button>
+                </li>
+              }
+            </ul>
+          }
+        </section>
+      </aside>
+
+      <section class="lienzo" aria-label="Mapa de líneas">
+        <div class="mapa-lineas" #lienzo></div>
+        <ul class="leyenda" aria-label="Leyenda">
+          <li><span class="muestra muestra-parada-pin" aria-hidden="true"></span> Terminal y paradas elegidas</li>
+          <li><span class="muestra muestra-punto" aria-hidden="true"></span> Paradas de la línea</li>
+          <li><span class="muestra muestra-ruta" aria-hidden="true"></span> Recorrido por la ruta</li>
+          <li><span class="muestra muestra-recta" aria-hidden="true"></span> Tramo sin camino (recta)</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</main>
+
+<app-site-footer />

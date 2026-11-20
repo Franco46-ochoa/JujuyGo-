@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { query } from '../db.js';
 import { obtenerGeometriaRuta } from '../osrm.js';
+import { trazadoLinea } from '../transporte/trazado.js';
 
 const router = Router();
 
@@ -66,6 +67,30 @@ router.get(['/transporte/paradas', '/paradas'], async (req, res) => {
     }));
 
     res.json(paradas);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// GET /api/transporte/trazado?linea=rn9
+// Trazado por el camino entre las paradas ubicadas de la línea (OSRM, con
+// unión recta de respaldo). No confirma el recorrido exacto del colectivo.
+router.get(['/transporte/trazado', '/trazado'], async (req, res) => {
+  try {
+    const lineaId = req.query.linea || 'rn9';
+    const { rows } = await query(
+      `SELECT orden_en_linea, lat, lng FROM parada WHERE linea_id = $1 ORDER BY orden_en_linea ASC`,
+      [lineaId]
+    );
+    if (rows.length === 0) {
+      return res.status(404).json({ error: `Línea no encontrada: ${lineaId}` });
+    }
+    const paradas = rows.map(r => ({
+      orden_en_linea: Number(r.orden_en_linea),
+      lat: r.lat !== null ? Number(r.lat) : null,
+      lng: r.lng !== null ? Number(r.lng) : null,
+    }));
+    res.json({ linea_id: lineaId, ...(await trazadoLinea(paradas)) });
   } catch (err) {
     res.status(500).json({ error: err.message });
   }

@@ -107,6 +107,20 @@ describe('HomePage', () => {
     expect(cards[0].getAttribute('aria-haspopup')).toBe('dialog');
   });
 
+  it('integra la ruta del hero y la sección de fotos con sus créditos', async () => {
+    const fixture = TestBed.createComponent(HomePage);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    const root: HTMLElement = fixture.nativeElement;
+    const hero = root.querySelector<HTMLImageElement>('img.hero-image')!;
+    expect(hero.getAttribute('src')).toContain('h01-rn52-cuesta-de-lipan');
+    expect(hero.getAttribute('fetchpriority')).toBe('high');
+    expect(root.querySelector('.hero-credit')?.textContent).toContain('Bernard Gagnon');
+    expect(root.querySelector<HTMLAnchorElement>('.hero-image-link')?.href)
+      .toBe(root.querySelector<HTMLAnchorElement>('.hero-credit a')?.href);
+    expect(root.querySelector('#fotos app-fotos-actividades')).toBeTruthy();
+  });
+
   it('opens the zone panel in place when a zone card is clicked', async () => {
     const fixture = TestBed.createComponent(HomePage);
     fixture.detectChanges();
