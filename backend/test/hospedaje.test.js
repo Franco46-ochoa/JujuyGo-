@@ -8,7 +8,9 @@ import request from 'supertest';
 import { createApp } from '../src/index.js';
 import { migrate } from '../src/migrate.js';
 
-const databaseUrl = process.env.DATABASE_URL_TEST || 'postgres://jujuygo:jujuygo@localhost:5432/jujuygo_test';
+import { urlDescartable, assertDescartable } from './helpers/db.js';
+
+const databaseUrl = urlDescartable();
 const migrationPath = join(dirname(fileURLToPath(import.meta.url)), '..', 'migrations', '003-hospedaje.sql');
 
 describe('API de hospedajes y guías', () => {
@@ -16,6 +18,7 @@ describe('API de hospedajes y guías', () => {
   const app = createApp({ pool });
 
   before(async () => {
+    await assertDescartable(pool);
     await migrate(databaseUrl);
   });
 

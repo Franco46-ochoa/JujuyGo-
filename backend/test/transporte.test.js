@@ -8,9 +8,10 @@ import { fileURLToPath } from 'node:url';
 import { createApp } from '../src/index.js';
 import { getPool, closePool, query } from '../src/db.js';
 import { seed } from '../src/seed.js';
+import { urlDescartable, assertDescartable } from './helpers/db.js';
 
 process.env.NODE_ENV = 'test';
-const testDbUrl = process.env.DATABASE_URL_TEST || 'postgres://jujuygo:jujuygo@localhost:5432/jujuygo_test';
+const testDbUrl = urlDescartable();
 
 const migrationsDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'migrations');
 
@@ -40,11 +41,20 @@ async function applyMigrations(url) {
   }
 }
 
-describe('Transporte y horarios RN9 (Slice 04)', () => {
+// Spec 039: /transporte/proximos y /como-llegar ya no leen la tabla `horario`
+// del seed; leen la fuente (dataset autorizado + manuales + seed sin
+// conciliar). La tabla y el seed siguen intactos (los tests de DB de abajo
+// los siguen comprobando), pero las respuestas de la API llevan procedencia.
+describe('Transporte y horarios RN9 (Slice 04 + 039)', () => {
   let app;
 
   before(async () => {
-    // Asegurar que la DB de test tenga esquema y datos
+    const pool = new pg.Pool({ connectionString: testDbUrl });
+    try {
+      await assertDescartable(pool);
+    } finally {
+      await pool.end();
+    }
     await applyMigrations(testDbUrl);
     await seed(testDbUrl);
     app = createApp();
@@ -55,24 +65,25 @@ describe('Transporte y horarios RN9 (Slice 04)', () => {
   });
 
   describe('Orden de paradas', () => {
-    test('GET /api/transporte/paradas devuelve lista completa en orden estricto de ruta', async () => {
+    test('GET /api/transporte/paradas devuelve lista en orden estricto de ruta con Pueblo y Cruce distintos', async () => {
       const res = await request(app).get('/api/transporte/paradas?linea=rn9');
       assert.equal(res.status, 200);
       assert.ok(Array.isArray(res.body));
-      assert.ok(res.body.length >= 8, 'Debe tener al menos las paradas principales de la RN9');
+      assert.ok(res.body.length >= 11, 'Debe tener las paradas RN9 más Purmamarca Pueblo');
 
-      // Verificar que los orden_en_linea sean estrictamente crecientes
-      for (let i = 0; i < res.body.length; i++) {
-        assert.equal(res.body[i].orden_en_linea, i + 1);
+      // orden_en_linea estrictamente creciente
+      for (let i = 1; i < res.body.length; i++) {
+        assert.ok(res.body[i].orden_en_linea > res.body[i - 1].orden_en_linea);
       }
 
-      // Parada inicial: Terminal de Ómnibus SS.Jujuy
       assert.equal(res.body[0].slug, 'terminal-jjs');
       assert.equal(res.body[0].tipo, 'terminal');
 
-      // Paradas intermedias esperadas en orden
       const slugs = res.body.map(p => p.slug);
-      const expectedInOrder = ['terminal-jjs', 'volcan', 'purmamarca-cruce', 'maimara', 'tilcara', 'humahuaca'];
+      const expectedInOrder = [
+        'terminal-jjs', 'volcan', 'purmamarca-cruce', 'purmamarca-pueblo',
+        'maimara', 'tilcara', 'humahuaca',
+      ];
       let lastIndex = -1;
       for (const expected of expectedInOrder) {
         const idx = slugs.indexOf(expected);
@@ -80,6 +91,13 @@ describe('Transporte y horarios RN9 (Slice 04)', () => {
         assert.ok(idx > lastIndex, `Parada ${expected} no está en orden`);
         lastIndex = idx;
       }
+
+      // R5: Pueblo es parada distinta del cruce, sin coordenadas hasta Q1
+      const pueblo = res.body.find(p => p.slug === 'purmamarca-pueblo');
+      assert.equal(pueblo.tipo, 'parada');
+      assert.equal(pueblo.lat, null);
+      assert.equal(pueblo.lng, null);
+      assert.equal(pueblo.coordenadas, 'pendiente-autorizacion');
     });
 
     test('GET /api/transporte/paradas con línea inexistente devuelve 404', async () => {
@@ -115,54 +133,86 @@ describe('Transporte y horarios RN9 (Slice 04)', () => {
     });
   });
 
-  describe('Cálculo de próximos servicios', () => {
-    test('GET /api/transporte/proximos?origen=terminal-jjs&destino=tilcara devuelve servicios con hora estimada', async () => {
-      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=tilcara');
+  describe('Estado de la fuente', () => {
+    test('GET /api/transporte/fuente reporta el dataset autorizado', async () => {
+      const res = await request(app).get('/api/transporte/fuente');
+      assert.equal(res.status, 200);
+      assert.equal(res.body.ok, true);
+      assert.equal(res.body.registros, 896);
+      assert.equal(res.body.generado_en, '2026-11-10T01:51:27.355Z');
+      assert.equal(res.body.manuales, 0);
+      assert.equal(res.body.seed_sin_conciliar, 18);
+    });
+  });
+
+  describe('Cálculo de próximos servicios (dataset autorizado)', () => {
+    test('GET /api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17 devuelve 6 confirmados con procedencia', async () => {
+      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17');
       assert.equal(res.status, 200);
 
       assert.equal(res.body.origen.slug, 'terminal-jjs');
       assert.equal(res.body.destino.slug, 'tilcara');
       assert.equal(res.body.direccion, 'ida');
+      assert.equal(res.body.fecha, '2026-11-17');
 
-      const { servicios } = res.body;
-      assert.ok(Array.isArray(servicios));
-      assert.ok(servicios.length > 0, 'Debe devolver al menos un servicio');
+      const { servicios, pendientes } = res.body;
+      assert.equal(servicios.length, 6);
+      assert.ok(servicios.some(s => s.id === 'hq-0023'));
 
       for (const serv of servicios) {
+        assert.equal(serv.procedencia, 'dataset');
+        assert.equal(serv.salida.estado, 'publicado');
+        assert.ok(serv.salida.hora);
+        assert.notEqual(serv.llegada.estado, 'publicado');
+        assert.equal(serv.cobertura, 'confirmada');
+        assert.equal(serv.pendiente, null);
+        assert.ok(serv.frecuencia.codigo >= 1 && serv.frecuencia.codigo <= 5);
+        assert.ok(serv.frecuencia.texto);
+        assert.ok(serv.empresa);
+        assert.ok(serv.tipo_servicio);
+        assert.ok(serv.destino_final);
+        assert.equal(serv.confianza, 'publicado');
+        assert.ok(serv.fuente);
+        // compatibilidad con la UI actual
         assert.ok(serv.servicio_id);
         assert.ok(serv.hora_salida);
-        assert.ok(serv.hora_llegada || serv.hora_estimada_llegada);
-        assert.ok(serv.duracion_minutos > 0);
-        assert.ok(serv.duracion_estimada);
-        assert.ok(serv.confianza);
-        assert.ok(serv.fuente);
-
-        // SS.Jujuy a Tilcara tarda ~1h 35m (95 min)
-        assert.equal(serv.duracion_minutos, 95);
       }
+
+      // hq-0016 (06:15 → La Quiaca) queda pendiente: Tilcara es parada
+      // intermedia de su referencia, no un destino final demostrado.
+      const h16 = pendientes.find(s => s.id === 'hq-0016');
+      assert.ok(h16);
+      assert.equal(h16.pendiente.motivo, 'parada-intermedia');
     });
 
     test('GET /api/transporte/proximos dirección vuelta (Humahuaca -> SS.Jujuy)', async () => {
-      const res = await request(app).get('/api/transporte/proximos?origen=humahuaca&destino=terminal-jjs');
+      const res = await request(app).get('/api/transporte/proximos?origen=humahuaca&destino=terminal-jjs&fecha=2026-11-17');
       assert.equal(res.status, 200);
       assert.equal(res.body.direccion, 'vuelta');
       assert.ok(res.body.servicios.length > 0);
 
       const primerServicio = res.body.servicios[0];
       assert.ok(primerServicio.duracion_minutos > 0);
-      assert.ok(primerServicio.hora_salida);
-      assert.ok(primerServicio.hora_llegada);
+      assert.ok(primerServicio.salida.hora);
+      assert.ok(primerServicio.llegada.hora);
+      assert.equal(primerServicio.llegada.estado, 'estimada');
     });
 
     test('GET /api/transporte/proximos con filtro ?hora=12:00 devuelve solo salidas posteriores', async () => {
-      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=tilcara&hora=12:00');
+      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=tilcara&hora=12:00&fecha=2026-11-17');
       assert.equal(res.status, 200);
       assert.ok(res.body.servicios.length > 0);
 
       for (const serv of res.body.servicios) {
-        const [h] = serv.hora_salida.split(':').map(Number);
-        assert.ok(h >= 12, `La hora de salida ${serv.hora_salida} debe ser >= 12:00`);
+        assert.ok(serv.hora_salida >= '12:00', `La hora de salida ${serv.hora_salida} debe ser >= 12:00`);
       }
+    });
+
+    test('GET /api/transporte/proximos sin fecha usa el día actual en America/Argentina/Jujuy', async () => {
+      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=tilcara');
+      assert.equal(res.status, 200);
+      assert.match(res.body.fecha, /^\d{4}-\d{2}-\d{2}$/);
+      assert.equal(res.body.dia.tipo >= 2, true);
     });
 
     test('Validación de errores en parámetros origen y destino', async () => {
@@ -180,7 +230,35 @@ describe('Transporte y horarios RN9 (Slice 04)', () => {
     });
   });
 
-  describe('Confianza y fuente presente en cada horario', () => {
+  describe('Cobertura pendiente y procedencia', () => {
+    test('Ninguna llegada se reporta como publicada y los pendientes llevan motivo', async () => {
+      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=purmamarca-cruce&fecha=2026-11-17');
+      assert.equal(res.status, 200);
+
+      for (const serv of [...res.body.servicios, ...res.body.pendientes]) {
+        assert.notEqual(serv.llegada?.estado, 'publicado');
+        if (serv.cobertura === 'pendiente') {
+          assert.ok(serv.pendiente && serv.pendiente.motivo);
+        }
+      }
+      // El seed sin conciliar aparece solo como pendiente
+      const s0530 = res.body.pendientes.find(s => s.id === 'rn9-ida-0530');
+      assert.ok(s0530);
+      assert.equal(s0530.procedencia, 'seed-sin-conciliar');
+      assert.equal(s0530.llegada.hora, null);
+    });
+
+    test('SSJ→Purmamarca Pueblo no tiene ningún servicio confirmado (los 10 son pendientes)', async () => {
+      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=purmamarca-pueblo&fecha=2026-11-17');
+      assert.equal(res.status, 200);
+      assert.equal(res.body.servicios.length, 0);
+      const conMotivo = res.body.pendientes.filter(s =>
+        s.procedencia === 'dataset' && ['destino-final-distinto', 'destino-final-ambiguo'].includes(s.pendiente?.motivo));
+      assert.equal(conMotivo.length, 10);
+    });
+  });
+
+  describe('Confianza y fuente en la tabla horario del seed (se conserva)', () => {
     test('Ningún horario en la DB carece de fuente o confianza', async () => {
       const { rows } = await query(
         `SELECT COUNT(*) AS sin_datos
@@ -202,16 +280,6 @@ describe('Transporte y horarios RN9 (Slice 04)', () => {
       for (const row of rows) {
         assert.ok(permitidos.has(row.confianza), `Confianza desconocida: ${row.confianza}`);
       }
-    });
-
-    test('Tramos que incluyen paradas intermedias sin boletería oficial marcan confianza="estimado"', async () => {
-      const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=purmamarca-cruce');
-      assert.equal(res.status, 200);
-      assert.ok(res.body.servicios.length > 0);
-
-      const servicio = res.body.servicios[0];
-      assert.equal(servicio.confianza, 'estimado', 'Llegada a cruce debe reportarse como estimada');
-      assert.match(servicio.fuente, /estimado/i, 'La fuente debe transparentar que se trata de estimación');
     });
   });
 

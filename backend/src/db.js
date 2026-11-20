@@ -13,7 +13,9 @@ if (existsSync(envPath)) {
 
 export function getConnectionString() {
   if (process.env.NODE_ENV === 'test') {
-    return process.env.DATABASE_URL_TEST || 'postgres://jujuygo:jujuygo@localhost:5432/jujuygo_test';
+    // Sin fallback: los tests con DB solo corren contra una base del pool
+    // descartable (test/helpers/db.js valida la marca descartable.marca).
+    return process.env.DATABASE_URL_TEST;
   }
   return process.env.DATABASE_URL || 'postgres://jujuygo:jujuygo@localhost:5432/jujuygo';
 }

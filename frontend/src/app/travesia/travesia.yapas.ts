@@ -18,7 +18,9 @@ function servicioEntre(
     const llegada = horario.paradas.find(parada => parada.slug === destino);
     if (!partida || !llegada) return [];
     const vaAlNorte = partida.orden_en_linea < llegada.orden_en_linea;
-    if (Math.abs(partida.orden_en_linea - llegada.orden_en_linea) !== 1) return [];
+    // Purmamarca Pueblo ocupa el orden 3.5 entre el cruce (3) y Maimará (4):
+    // la vecindad admite el medio paso que introduce la parada nueva.
+    if (Math.abs(partida.orden_en_linea - llegada.orden_en_linea) >= 2) return [];
     if (vaAlNorte !== (horario.direccion === 'ida')) return [];
     if (vaAlNorte !== (partida.orden_en_linea < llegada.orden_en_linea)) return [];
     const [hora, minuto] = partida.hora.split(':').map(Number);

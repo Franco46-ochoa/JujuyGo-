@@ -8,14 +8,17 @@ import request from 'supertest';
 import { createApp } from '../src/index.js';
 import { migrate } from '../src/migrate.js';
 
-const databaseUrl = process.env.DATABASE_URL_TEST;
+import { urlDescartable, assertDescartable } from './helpers/db.js';
+
+const databaseUrl = urlDescartable();
 const { Pool } = pg;
 
-describe('API de catálogo', { skip: !databaseUrl && 'requiere DATABASE_URL_TEST' }, () => {
+describe('API de catálogo', () => {
   const pool = new Pool({ connectionString: databaseUrl });
   const app = createApp({ pool });
 
   before(async () => {
+    await assertDescartable(pool);
     await migrate(databaseUrl);
   });
 

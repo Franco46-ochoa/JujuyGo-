@@ -19,7 +19,7 @@ const cerro: Lugar = {
 const contexto: ContextoTravesia = {
   paradas: [
     { slug: 'volcan', nombre: 'Volcán', orden_en_linea: 2 },
-    { slug: 'purmamarca-cruce', nombre: 'Purmamarca Cruce', orden_en_linea: 3 },
+    { slug: 'purmamarca-pueblo', nombre: 'Purmamarca Pueblo', orden_en_linea: 3.5 },
   ],
   margenes: { base_minutos: 15, acceso_local_minutos: 30, accesos_locales: ['purmamarca-cruce', 'serrania-del-hornocal'] },
   horarios: [{
@@ -27,7 +27,7 @@ const contexto: ContextoTravesia = {
     direccion: 'ida',
     paradas: [
       { slug: 'volcan', orden_en_linea: 2, hora: '11:15', confianza: 'estimado', fuente: 'horario RN9' },
-      { slug: 'purmamarca-cruce', orden_en_linea: 3, hora: '11:35', confianza: 'estimado', fuente: 'horario RN9' },
+      { slug: 'purmamarca-pueblo', orden_en_linea: 3.5, hora: '11:35', confianza: 'estimado', fuente: 'horario RN9' },
     ],
   }],
 };
@@ -40,10 +40,9 @@ describe('generarYapas', () => {
       tipo: 'rn9',
       lugar_sugerido_slug: 'cerro-siete-colores',
       accion: 'agregar-al-dia',
-      hora_sugerida: '12:20',
+      hora_sugerida: '11:50',
     });
-    expect(sugerencias[0].mensaje).toContain('Purmamarca Cruce');
-    expect(sugerencias[0].mensaje).toContain('3 km');
+    expect(sugerencias[0].mensaje).toContain('Purmamarca Pueblo');
     const sinServicio = generarYapas([volcan], [cerro], { ...contexto, horarios: [] }, 11 * 60);
     expect(sinServicio[0].tipo).toBe('zona');
     expect(sinServicio[0].mensaje).not.toContain('servicio RN9');

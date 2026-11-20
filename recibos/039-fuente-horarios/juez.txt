@@ -1,0 +1,2 @@
+CIERRA
+Los tres gaps anteriores estan cubiertos: test manual a traves de /api/travesia/validar, rechazo con DB real sin marca en solo lectura, y alcance explicito para travesia.yapas.ts junto con su test en el spec.

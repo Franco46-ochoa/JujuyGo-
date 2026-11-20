@@ -3,8 +3,9 @@ import pg from 'pg';
 import { createCatalogoRouter } from './routes/catalogo.js';
 import { createTravesiaRouter } from './routes/travesia.js';
 import { createHospedajeRouter } from './routes/hospedaje.js';
-import transporteRouter from './routes/transporte.js';
-import hqRouter from './routes/hq.js';
+import { createTransporteRouter } from './routes/transporte.js';
+import { createHqRouter } from './routes/hq.js';
+import { fuente as fuenteDefecto } from './transporte/fuente.js';
 import { colejuyClient } from './colejuy.js';
 import { createUrbanoRouter } from './routes/urbano.js';
 import yapaLlmRouter from './routes/yapa-llm.js';
@@ -20,7 +21,7 @@ function crearPool() {
   });
 }
 
-export function createApp({ pool = crearPool(), urbanoClient = colejuyClient } = {}) {
+export function createApp({ pool = crearPool(), urbanoClient = colejuyClient, fuente = fuenteDefecto } = {}) {
   const app = express();
   app.use(express.json());
 
@@ -42,14 +43,15 @@ export function createApp({ pool = crearPool(), urbanoClient = colejuyClient } =
     if (req.method === 'OPTIONS') return res.sendStatus(204);
     next();
   });
+  const transporte = createTransporteRouter({ fuente });
   app.use('/api', createCatalogoRouter(pool));
   app.use('/api', createHospedajeRouter(pool));
-  app.use('/api', createTravesiaRouter(pool));
-  app.use('/api/hq', hqRouter);
+  app.use('/api', createTravesiaRouter(pool, { fuente }));
+  app.use('/api/hq', createHqRouter(fuente));
   app.use('/api/urbano', createUrbanoRouter(urbanoClient));
-  app.use('/api', transporteRouter);
+  app.use('/api', transporte);
   app.use('/api', yapaLlmRouter);
-  app.use(transporteRouter);
+  app.use(transporte);
   app.use((error, _req, res, _next) => {
     console.error(error);
     res.status(500).json({ error: 'Error interno del servidor' });

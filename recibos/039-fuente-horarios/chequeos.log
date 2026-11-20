@@ -1,0 +1,192 @@
+### tests: test ! -f package.json || npm test
+### fin tests (ok=true)
+
+### tests-front: test ! -d frontend || (cd frontend && npm test -- --watch=false)
+
+> frontend@0.0.0 test
+> ng test --watch=false
+
+Automatically searching for and using Vitest configuration file.
+❯ Building...
+✔ Building...
+Application bundle generation complete. [12.310 seconds] - 2026-11-15T01:41:04.330Z
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.0 [39m[90mC:/Users/Elect/orca/projects/JujuyGo/.slices/039-fuente-horarios/frontend[39m
+
+
+[2m Test Files [22m [1m[32m13 passed[39m[22m[90m (13)[39m
+[2m      Tests [22m [1m[32m81 passed[39m[22m[90m (81)[39m
+[2m   Start at [22m 22:41:06
+[2m   Duration [22m 21.69s[2m (environment 69%, tests 14%, setup 9%, transform 5%, import 3%)[22m
+
+### fin tests-front (ok=true)
+
+### tests-back: test ! -d backend || (grep -Eq '^DATABASE_URL_TEST=postgres://jujuygo_wt:[^@[:space:]]+@(localhost|127\.0\.0\.1)(:5432)?/jujuygo_test_wt_[0-9]{2}$' backend/.env && ! grep -Eq '^DATABASE_URL(_PROD)?=' backend/.env && cd backend && npm test)
+
+> jujuygo-backend@0.1.0 test
+> node --test
+
+sin migraciones nuevas
+▶ API de catálogo
+  ✔ lista las cuatro zonas con un lugar destacado (108.7152ms)
+  ✔ el detalle de zona incluye sus lugares (31.4086ms)
+  ✔ lista todos los lugares sembrados (20.3344ms)
+  ✔ filtra lugares por zona (21.5792ms)
+  ✔ responde 404 para un lugar inexistente (19.8416ms)
+  ✔ detalle expone todos los campos de catálogo (16.5305ms)
+  ✔ el seed puede aplicarse varias veces sin duplicar registros (54.3613ms)
+✔ API de catálogo (934.9567ms)
+Seed de transporte RN9 completado con éxito.
+▶ API Cómo Llegar (Slice 06 + 039)
+  ✔ GET /api/transporte/como-llegar desde Terminal a Cerro de los Siete Colores (2218.3373ms)
+  ✔ GET /api/transporte/como-llegar desde Aeropuerto Jujuy incluye transfer inicial a Terminal (570.2292ms)
+  ✔ GET /api/transporte/como-llegar a Salinas Grandes advierte sin servicio directo RN9 y da alternativa honesta (368.0644ms)
+  ✔ GET /api/transporte/como-llegar a Yungas (Parque Calilegua) advierte corredor RN34 (311.0467ms)
+  ✔ GET /api/transporte/como-llegar con mismo origen y destino (19.5542ms)
+  ✔ GET /api/transporte/como-llegar con destino inexistente responde 404 (23.9113ms)
+  ✔ GET /api/transporte/como-llegar resuelve el origen GPS y no agrega caminata dentro de 300 m (342.29ms)
+  ✔ GET /api/transporte/como-llegar informa caminata aproximada a la parada RN9 cercana (322.1751ms)
+  ✔ GET /api/transporte/como-llegar conecta por la Terminal cuando el GPS está en el área metropolitana (326.2833ms)
+  ✔ GET /api/transporte/como-llegar no inventa parada RN9 a más de 5 km (323.113ms)
+  ✔ GET /api/transporte/como-llegar valida coordenadas GPS y conserva el 404 de destino inválido (76.6833ms)
+✔ API Cómo Llegar (Slice 06 + 039) (6150.8469ms)
+✔ test\fixtures\dataset-helpers.js (974.4099ms)
+✔ test\fixtures\manuales-con-entrada.js (568.0317ms)
+▶ integridad de la fuente (spec 039 §2)
+  ✔ dataset autorizado: estado ok, 896 registros, hash canónico d4c832b4… (4.1784ms)
+  ✔ fixtures rotos: ausente, estructura incompleta, hora inválida, id duplicado, hash distinto (169.861ms)
+  ✔ fuente rota no sirve registros hq-* ni los reemplaza por seed (3.3698ms)
+  ✔ fuente rota + entradas manuales: los manuales siguen apareciendo (1.8842ms)
+  ✔ fuente rota: los endpoints responden 200 con fuente.ok=false y sin hq-*; /api/lugares sigue 200 (234.2114ms)
+✔ integridad de la fuente (spec 039 §2) (440.0961ms)
+▶ reglas R1–R9
+  ✔ R1/R3 sentido: Humahuaca→SSJ no incluye salidas desde SSJ ni Tilcara (77.9078ms)
+  ✔ R3 SSJ→Tilcara martes: 6 confirmados, hq-0023 incluido; hq-0016 pendiente parada-intermedia (9.5834ms)
+  ✔ R3 destino final: humahuaca→SSJ desde 15:00 trae hq-0758; hq-0761 pendiente Q4 (40.1622ms)
+  ✔ R3 Pueblo→Humahuaca martes: 14 confirmados, exactamente hq-0527/hq-0551 con referencia 24, por_dia=3 (36.0746ms)
+  ✔ R4 día: sábado excluye f2; feriado se comporta como día 5; martes excluye f3/f4/f5 (21.5453ms)
+  ✔ R6 frecuencia: el código se preserva y el texto se proyecta (3.6374ms)
+  ✔ R5/R3 Tilcara→Pueblo martes: 0 confirmados; hq-0595 pendiente parada-intermedia Q3 (3.1366ms)
+  ✔ R5 SSJ→Pueblo: 0 confirmados; los 10 registros 10→19 pendientes con su motivo (3.3869ms)
+  ✔ R7 urbanos fuera: ningún registro Urbano entra en consultas interurbanas (4.9707ms)
+  ✔ R8 manual: fixture con entrada produce manual-verificado y cobertura confirmada (97.5035ms)
+  ✔ R8 manual: manuales.js vacío no produce servicios manuales (3.9256ms)
+  ✔ R9 seed: rn9-ida-0530 pendiente en terminal-jjs sin llegada ni parada Tilcara (6.1935ms)
+  ✔ R9 conciliados: rn9-ida-0615 no aparece; rn9-ida-0700 y hq-0023 son dos entradas (60.0465ms)
+  ✔ R9 las 23 entradas del seed siguen exportadas y sin cambios (snapshot) (10.5862ms)
+  ✔ R4 llegada: nunca publicada; Pueblo→Humahuaca usa el diccionario (18.9958ms)
+✔ reglas R1–R9 (421.189ms)
+▶ piloto 17–19/11/2026 (spec §4)
+  ✔ el día Tilcara→Pueblo nunca queda validado: el plan no cierra (217.3834ms)
+✔ piloto 17–19/11/2026 (spec §4) (219.0609ms)
+▶ manual → validador (spec §tests 10)
+  ✔ una entrada manual-verificado resuelve un tramo Tilcara→Pueblo en /travesia/validar (77.1685ms)
+✔ manual → validador (spec §tests 10) (78.8585ms)
+▶ hash canónico (spec §2)
+  ✔ hash-dataset.mjs imprime el hash del manifiesto (1167.3231ms)
+  ✔ hashCanonico es insensible al orden de claves de objetos (0.8334ms)
+✔ hash canónico (spec §2) (1168.6356ms)
+▶ guard de base descartable (B-01)
+  ✔ rechaza bases no descartables (3.5441ms)
+  ✔ acepta una base del pool (0.4968ms)
+  ✔ con DB: una base sin descartable.marca → error (404.7995ms)
+✔ guard de base descartable (B-01) (409.5364ms)
+✔ GET /health responde ok (266.6334ms)
+✔ test\helpers\db.js (1107.1465ms)
+sin migraciones nuevas
+▶ API de hospedajes y guías
+  ✔ lista hospedajes con fuente y estado de verificación (97.946ms)
+  ✔ filtra hospedajes por zona (35.3458ms)
+  ✔ responde una lista vacía si no hay hospedajes en la zona (23.1709ms)
+  ✔ la lista de guías vacía responde correctamente (20.6897ms)
+  ✔ la migración puede aplicarse varias veces sin duplicar hospedajes (32.8125ms)
+✔ API de hospedajes y guías (987.8938ms)
+✔ lista ciudades y empresas del dataset (4.8624ms)
+✔ buscarCiudad acepta id, slug y nombre con/sin acentos (1.0479ms)
+✔ tarifaPar urbano usa SUBE y tarifa generica usa faresGeneric (0.9678ms)
+✔ duracionEstimadaMinutos urbano y generico (1.0465ms)
+▶ /api/hq/salidas (spec 039: un solo sentido, con procedencia)
+  ✔ SSJ→Tilcara martes devuelve solo servicios confirmados ordenados (296.1501ms)
+  ✔ filtra por hora de salida y por día (57.7486ms)
+  ✔ un solo sentido: Humahuaca→SSJ no mezcla ida con vuelta (112.2251ms)
+  ✔ pendientes incluye seed sin conciliar y registros sin cobertura confirmada (113.6748ms)
+  ✔ valida params y responde error en ciudades inexistentes (140.9813ms)
+  ✔ maimara→tilcara martes: 0 confirmados, todos pendientes con motivo (15.1818ms)
+  ✔ /api/hq/ciudades y /api/hq/empresas responden el catálogo (62.5122ms)
+✔ /api/hq/salidas (spec 039: un solo sentido, con procedencia) (803.9303ms)
+▶ motor de validación de travesía
+  ✔ valida un día que llega a Tilcara y toma el regreso dentro del horario (10.9699ms)
+  ✔ detecta que el regreso de Humahuaca no llega antes del cierre y sugiere una alternativa (2.2978ms)
+  ✔ mapea Purmamarca al pueblo (parada real), nunca afirma cruce≠pueblo (0.6857ms)
+  ✔ advierte el traslado local desde Humahuaca hasta Hornocal (0.746ms)
+  ✔ detecta eventos superpuestos aun cuando ocurren en la misma parada (2.6424ms)
+  ✔ no permite que una visita se prolongue al día siguiente (1.521ms)
+  ✔ marca como conflicto un tramo para el que no hay servicio cargado (1.067ms)
+  ✔ un tramo solo con pendientes produce cobertura-pendiente, nunca cierra (1.3421ms)
+✔ motor de validación de travesía (30.2544ms)
+▶ margen de traslado entre colectivo y visita
+  ✔ exige 15 minutos base antes de una visita en Purmamarca Pueblo (2.1269ms)
+  ✔ exige 15 minutos base antes de una visita sin acceso local (Tilcara) (1.7174ms)
+  ✔ el regreso sale desde el fin de la visita más el margen de vuelta a la parada (4.2965ms)
+  ✔ dos visitas seguidas en la misma parada dejan 15 minutos de margen (0.9717ms)
+✔ margen de traslado entre colectivo y visita (10.3654ms)
+Seed de transporte RN9 completado con éxito.
+▶ Transporte y horarios RN9 (Slice 04 + 039)
+  ▶ Orden de paradas
+    ✔ GET /api/transporte/paradas devuelve lista en orden estricto de ruta con Pueblo y Cruce distintos (149.4173ms)
+    ✔ GET /api/transporte/paradas con línea inexistente devuelve 404 (309.3281ms)
+  ✔ Orden de paradas (461.9927ms)
+  ▶ Regla crítica: Cruce ≠ Pueblo
+    ✔ Purmamarca Cruce tiene tipo="cruce" y notas explicativas diferenciadas del pueblo (18.283ms)
+    ✔ La base de datos rechaza tipos de parada no válidos (18.9924ms)
+  ✔ Regla crítica: Cruce ≠ Pueblo (38.5684ms)
+  ▶ Estado de la fuente
+    ✔ GET /api/transporte/fuente reporta el dataset autorizado (20.391ms)
+  ✔ Estado de la fuente (21.2775ms)
+  ▶ Cálculo de próximos servicios (dataset autorizado)
+    ✔ GET /api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17 devuelve 6 confirmados con procedencia (104.8506ms)
+    ✔ GET /api/transporte/proximos dirección vuelta (Humahuaca -> SS.Jujuy) (37.3198ms)
+    ✔ GET /api/transporte/proximos con filtro ?hora=12:00 devuelve solo salidas posteriores (24.4848ms)
+    ✔ GET /api/transporte/proximos sin fecha usa el día actual en America/Argentina/Jujuy (84.2082ms)
+    ✔ Validación de errores en parámetros origen y destino (63.0652ms)
+  ✔ Cálculo de próximos servicios (dataset autorizado) (316.7886ms)
+  ▶ Cobertura pendiente y procedencia
+    ✔ Ninguna llegada se reporta como publicada y los pendientes llevan motivo (30.1749ms)
+    ✔ SSJ→Purmamarca Pueblo no tiene ningún servicio confirmado (los 10 son pendientes) (28.7453ms)
+  ✔ Cobertura pendiente y procedencia (59.9476ms)
+  ▶ Confianza y fuente en la tabla horario del seed (se conserva)
+    ✔ Ningún horario en la DB carece de fuente o confianza (302.2213ms)
+    ✔ Todos los valores de confianza son válidos ("publicado", "estimado" o "tiempo-real") (4.2571ms)
+  ✔ Confianza y fuente en la tabla horario del seed (se conserva) (307.2986ms)
+Seed de transporte RN9 completado con éxito.
+  ▶ Idempotencia del seed
+    ✔ Ejecutar el seed nuevamente no duplica registros (461.7494ms)
+  ✔ Idempotencia del seed (462.3807ms)
+✔ Transporte y horarios RN9 (Slice 04 + 039) (3012.1368ms)
+▶ POST /api/travesia/validar
+  ✔ devuelve los tramos RN9 confirmados que permiten completar el plan (312.295ms)
+  ✔ propone una corrección cuando el regreso no llega antes de la hora de cierre (63.6634ms)
+  ✔ un tramo solo con pendientes nunca cierra: cobertura-pendiente (43.9722ms)
+  ✔ rechaza planes incompletos (31.3859ms)
+✔ POST /api/travesia/validar (463.5842ms)
+▶ GET /api/travesia/contexto
+  ✔ devuelve paradas de la fuente ordenadas y horarios proyectados (64.5386ms)
+  ✔ incluye los márgenes de traslado y los lugares con acceso local (32.7739ms)
+✔ GET /api/travesia/contexto (100.0711ms)
+✔ proxy de líneas, red, línea y flota preserva el shape y agrega metadatos (279.499ms)
+✔ el cliente reutiliza en caché la respuesta del endpoint dentro del TTL (1.5843ms)
+✔ errores HTTP y timeout upstream responden 502 con fuente (53.9398ms)
+✔ línea inexistente responde 404 (22.6028ms)
+✔ paradas cercanas filtra por distancia y ordena por proximidad (29.5327ms)
+✔ paradas cercanas valida coordenadas y radio (94.3784ms)
+ℹ tests 104
+ℹ suites 22
+ℹ pass 104
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10329.6265
+### fin tests-back (ok=true)
+

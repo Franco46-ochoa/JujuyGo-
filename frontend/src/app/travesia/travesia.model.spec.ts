@@ -1,5 +1,5 @@
 import { Lugar } from '../catalogo.types';
-import { crearPlan, margenDeLugar } from './travesia.model';
+import { crearPlan, margenDeLugar, paradaSlugDeLugar } from './travesia.model';
 import { ContextoTravesia } from './travesia.types';
 
 const lugares: Lugar[] = [
@@ -30,6 +30,7 @@ const contexto: ContextoTravesia = {
     { slug: 'terminal-jjs', nombre: 'Terminal de San Salvador', orden_en_linea: 1 },
     { slug: 'volcan', nombre: 'Volcán', orden_en_linea: 2 },
     { slug: 'purmamarca-cruce', nombre: 'Purmamarca Cruce', orden_en_linea: 3 },
+    { slug: 'purmamarca-pueblo', nombre: 'Purmamarca Pueblo', orden_en_linea: 3.5 },
     { slug: 'tilcara', nombre: 'Tilcara', orden_en_linea: 5 },
     { slug: 'humahuaca', nombre: 'Humahuaca', orden_en_linea: 8 },
     { slug: 'abra-pampa', nombre: 'Abra Pampa', orden_en_linea: 9 },
@@ -118,8 +119,12 @@ describe('margenDeLugar', () => {
     expect(margenDeLugar(lugares[1], margenes)).toBe(15);
   });
 
-  it('adds the local-access margin when the stop requires a transfer', () => {
-    expect(margenDeLugar(cerro, margenes)).toBe(45);
+  it('returns the base margin for a Purmamarca place now that Pueblo is a real stop', () => {
+    expect(margenDeLugar(cerro, margenes)).toBe(15);
+  });
+
+  it('maps a Purmamarca place to the Pueblo stop, not the Cruce (R5)', () => {
+    expect(paradaSlugDeLugar(cerro)).toBe('purmamarca-pueblo');
   });
 
   it('adds the local-access margin when the place slug itself is listed', () => {
@@ -155,10 +160,10 @@ describe('crearPlan con horarios', () => {
       ['paisaje'],
       [cerro],
       ['cerro-siete-colores'],
-      contextoConHorarios('purmamarca-cruce', 3, '08:50'),
+      contextoConHorarios('purmamarca-pueblo', 3.5, '08:50'),
     );
 
-    expect(plan?.dias[0].eventos[0].hora).toBe('09:35');
+    expect(plan?.dias[0].eventos[0].hora).toBe('09:05');
   });
 
   it('leaves only the base margin for a stop without local access', () => {

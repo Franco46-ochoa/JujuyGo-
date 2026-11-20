@@ -1,26 +1,13 @@
 import { Router } from 'express';
 import { query } from '../db.js';
 import { obtenerGeometriaRuta } from '../osrm.js';
-
-const router = Router();
+import { fuente as fuenteDefecto } from '../transporte/fuente.js';
+import { resolverParadaLugar } from '../itinerario/validar.js';
 
 function timeToMinutes(timeStr) {
   if (!timeStr) return 0;
   const [h, m] = timeStr.split(':').map(Number);
   return h * 60 + (m || 0);
-}
-
-function formatMinutes(mins) {
-  const horas = Math.floor(mins / 60);
-  const restantes = mins % 60;
-  if (horas === 0) return `${restantes}m`;
-  if (restantes === 0) return `${horas}h`;
-  return `${horas}h ${restantes}m`;
-}
-
-function formatTime(t) {
-  if (!t) return t;
-  return t.slice(0, 5);
 }
 
 function distanciaMetros(lat1, lng1, lat2, lng2) {
@@ -40,11 +27,24 @@ function parseCoordenada(value, min, max) {
     : null;
 }
 
+export function createTransporteRouter({ fuente = fuenteDefecto } = {}) {
+const router = Router();
+
+// GET /api/transporte/fuente
+// Estado de la fuente de horarios (dataset autorizado + manuales + seed).
+router.get('/transporte/fuente', (_req, res) => {
+  res.json(fuente.estado());
+});
+
 // GET /api/transporte/paradas?linea=rn9
 // Lista de paradas en orden según orden_en_linea
 router.get(['/transporte/paradas', '/paradas'], async (req, res) => {
   try {
     const lineaId = req.query.linea || 'rn9';
+
+    if (lineaId === 'rn9') {
+      return res.json(fuente.paradas());
+    }
 
     const lineaCheck = await query('SELECT id, nombre, descripcion FROM linea WHERE id = $1', [lineaId]);
     if (lineaCheck.rows.length === 0) {
@@ -71,12 +71,12 @@ router.get(['/transporte/paradas', '/paradas'], async (req, res) => {
   }
 });
 
-// GET /api/transporte/proximos?origen=<slug>&destino=<slug>[&hora=HH:MM]
-// Próximos servicios entre origen y destino con hora estimada de llegada,
-// duración aproximada entre paradas y confianza del dato.
+// GET /api/transporte/proximos?origen=<slug>&destino=<slug>[&hora=HH:MM][&fecha=YYYY-MM-DD]
+// Servicios confirmados entre origen y destino más los pendientes de
+// verificación, cada uno con su procedencia. La fuente es transporte/fuente.js.
 router.get(['/transporte/proximos', '/proximos'], async (req, res) => {
   try {
-    const { origen, destino, hora } = req.query;
+    const { origen, destino, hora, fecha } = req.query;
 
     if (!origen || !destino) {
       return res.status(400).json({ error: 'Se requieren los parámetros origen y destino (slugs de parada)' });
@@ -86,15 +86,8 @@ router.get(['/transporte/proximos', '/proximos'], async (req, res) => {
       return res.status(400).json({ error: 'El origen y el destino no pueden ser la misma parada' });
     }
 
-    const { rows: paradas } = await query(
-      `SELECT id, linea_id, nombre, slug, orden_en_linea, lat, lng, tipo, notas
-       FROM parada
-       WHERE slug IN ($1, $2)`,
-      [origen, destino]
-    );
-
-    const pOrigen = paradas.find(p => p.slug === origen);
-    const pDestino = paradas.find(p => p.slug === destino);
+    const pOrigen = fuente.paradas().find(p => p.slug === origen);
+    const pDestino = fuente.paradas().find(p => p.slug === destino);
 
     if (!pOrigen) {
       return res.status(404).json({ error: `Parada de origen no encontrada: ${origen}` });
@@ -103,105 +96,39 @@ router.get(['/transporte/proximos', '/proximos'], async (req, res) => {
       return res.status(404).json({ error: `Parada de destino no encontrada: ${destino}` });
     }
 
-    if (pOrigen.linea_id !== pDestino.linea_id) {
-      return res.status(400).json({ error: 'Las paradas pertenecen a distintas líneas' });
-    }
-
     const direccion = pOrigen.orden_en_linea < pDestino.orden_en_linea ? 'ida' : 'vuelta';
-
-    const { rows: horariosRaw } = await query(
-      `SELECT h1.id AS horario_origen_id,
-         h2.id AS horario_destino_id,
-         h1.servicio_id,
-         h1.linea_id,
-         l.nombre AS linea_nombre,
-         h1.hora_saliente AS hora_salida,
-         h2.hora_saliente AS hora_llegada,
-         h1.frecuencia_dias,
-         h1.fuente AS fuente_origen,
-         h2.fuente AS fuente_destino,
-         h1.confianza AS confianza_origen,
-         h2.confianza AS confianza_destino
-       FROM horario h1
-       JOIN horario h2 ON h1.servicio_id = h2.servicio_id AND h1.direccion = h2.direccion
-       JOIN linea l ON l.id = h1.linea_id
-       WHERE h1.parada_id = $1
-         AND h2.parada_id = $2
-         AND h1.direccion = $3
-       ORDER BY h1.hora_saliente ASC`,
-      [pOrigen.id, pDestino.id, direccion]
-    );
-
-    const servicios = horariosRaw.map(row => {
-      const minSalida = timeToMinutes(row.hora_salida);
-      const minLlegada = timeToMinutes(row.hora_llegada);
-      let duracionMinutos = minLlegada - minSalida;
-      if (duracionMinutos < 0) {
-        duracionMinutos += 24 * 60;
-      }
-
-      // La confianza global del tramo es 'estimado' si alguno de los extremos es estimado
-      let confianza = 'publicado';
-      if (row.confianza_origen === 'estimado' || row.confianza_destino === 'estimado') {
-        confianza = 'estimado';
-      }
-      if (row.confianza_origen === 'tiempo-real' || row.confianza_destino === 'tiempo-real') {
-        confianza = 'tiempo-real';
-      }
-
-      const fuente = row.fuente_origen === row.fuente_destino
-        ? row.fuente_origen
-        : `${row.fuente_origen} / ${row.fuente_destino}`;
-
-      const duracionTexto = formatMinutes(duracionMinutos);
-      const horaSalidaFmt = formatTime(row.hora_salida);
-      const horaLlegadaFmt = formatTime(row.hora_llegada);
-
-      return {
-        servicio_id: row.servicio_id,
-        linea_id: row.linea_id,
-        linea_nombre: row.linea_nombre,
-        hora_salida: horaSalidaFmt,
-        hora_llegada: horaLlegadaFmt,
-        hora_estimada_llegada: horaLlegadaFmt,
-        duracion_minutos: duracionMinutos,
-        duracion_estimada: duracionTexto,
-        duracion_aproximada: duracionTexto,
-        confianza,
-        fuente,
-        frecuencia_dias: row.frecuencia_dias
-      };
-    });
-
-    let filtrados = servicios;
-    if (hora) {
-      const minFiltro = timeToMinutes(hora);
-      filtrados = servicios.filter(s => timeToMinutes(s.hora_salida) >= minFiltro);
-    }
+    const resultado = fuente.servicios({ origen, destino, fecha, desde: hora, limite: null });
 
     res.json({
       origen: {
-        id: pOrigen.id,
         nombre: pOrigen.nombre,
         slug: pOrigen.slug,
         tipo: pOrigen.tipo,
         orden_en_linea: pOrigen.orden_en_linea,
         notas: pOrigen.notas,
-        lat: pOrigen.lat !== null ? Number(pOrigen.lat) : null,
-        lng: pOrigen.lng !== null ? Number(pOrigen.lng) : null
+        ciudad_id: pOrigen.ciudad_id,
+        lat: pOrigen.lat,
+        lng: pOrigen.lng,
+        ...(pOrigen.coordenadas ? { coordenadas: pOrigen.coordenadas } : {})
       },
       destino: {
-        id: pDestino.id,
         nombre: pDestino.nombre,
         slug: pDestino.slug,
         tipo: pDestino.tipo,
         orden_en_linea: pDestino.orden_en_linea,
         notas: pDestino.notas,
-        lat: pDestino.lat !== null ? Number(pDestino.lat) : null,
-        lng: pDestino.lng !== null ? Number(pDestino.lng) : null
+        ciudad_id: pDestino.ciudad_id,
+        lat: pDestino.lat,
+        lng: pDestino.lng,
+        ...(pDestino.coordenadas ? { coordenadas: pDestino.coordenadas } : {})
       },
       direccion,
-      servicios: filtrados
+      fecha: resultado.fecha,
+      dia: resultado.dia,
+      fuente: resultado.fuente,
+      servicios: resultado.servicios,
+      pendientes: resultado.pendientes,
+      excluidos: resultado.excluidos
     });
   } catch (err) {
     res.status(500).json({ error: err.message });
@@ -236,12 +163,12 @@ const BASE_ORIGINS = {
 
 const LUGAR_PARADA_MAPPING = {
   'cerro-siete-colores': {
-    parada_slug: 'purmamarca-cruce',
+    parada_slug: 'purmamarca-pueblo',
     traslado_final: {
-      tipo: 'cruce-a-pueblo',
-      distancia_km: 3,
-      duracion_estimada: '5-10 min en vehículo / 35-40 min a pie',
-      descripcion: 'Purmamarca Cruce queda sobre la RN9, a 3 km del pueblo. Los colectivos troncales de la RN9 no entran al pueblo; tomá un remise local en el cruce o caminá los 3 km por RN52 hacia la plaza y el Cerro de los Siete Colores.'
+      tipo: 'caminata-urbana',
+      distancia_km: 0.7,
+      duracion_estimada: '10-15 min a pie',
+      descripcion: 'La parada queda dentro del pueblo de Purmamarca. El Cerro de los Siete Colores se alcanza a pie desde la plaza. Si el servicio no entra al pueblo y baja en el cruce sobre la RN9, hace falta un traslado local.'
     }
   },
   'garganta-del-diablo-tilcara': {
@@ -437,16 +364,16 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
       paradaOrigenSlug = entidadOrigen.parada_slug;
       trasladoInicial = entidadOrigen.traslado_inicial || null;
     } else {
-      // Buscar en tabla parada
-      const { rows: paradasOrig } = await query('SELECT * FROM parada WHERE slug = $1', [origenParam]);
-      if (paradasOrig.length > 0) {
-        const p = paradasOrig[0];
+      // Buscar entre las paradas RN9 de la fuente
+      const paradaOrigenRN9 = fuente.paradas().find(p => p.slug === origenParam);
+      if (paradaOrigenRN9) {
+        const p = paradaOrigenRN9;
         entidadOrigen = {
           slug: p.slug,
           nombre: p.nombre,
           tipo: p.tipo,
-          lat: p.lat !== null ? Number(p.lat) : null,
-          lng: p.lng !== null ? Number(p.lng) : null,
+          lat: p.lat,
+          lng: p.lng,
           parada_slug: p.slug
         };
         paradaOrigenSlug = p.slug;
@@ -526,11 +453,11 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
             : null;
         }
       } else {
-        // Fallback por localidad
-        const loc = l.datos_json?.localidad?.toLowerCase() || '';
-        const { rows: paradasLoc } = await query('SELECT slug FROM parada WHERE LOWER(nombre) LIKE $1 LIMIT 1', [`%${loc}%`]);
-        if (paradasLoc.length > 0) {
-          paradaDestinoSlug = paradasLoc[0].slug;
+        // Fallback por localidad: misma tabla localidad→parada que el
+        // validador (Purmamarca → Pueblo; sin alias por nombre de parada).
+        const paradaLoc = resolverParadaLugar(l);
+        if (paradaLoc) {
+          paradaDestinoSlug = paradaLoc.slug;
         } else {
           tieneServicioRN9 = false;
           motivoSinServicio = 'Destino fuera del corredor troncal de la RN9.';
@@ -538,18 +465,17 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
         }
       }
     } else {
-      // Buscar en tabla parada
-      const { rows: paradasDest } = await query('SELECT * FROM parada WHERE slug = $1', [destinoParam]);
-      if (paradasDest.length > 0) {
-        const p = paradasDest[0];
+      // Buscar entre las paradas RN9 de la fuente
+      const paradaDest = fuente.paradas().find(p => p.slug === destinoParam);
+      if (paradaDest) {
         entidadDestino = {
-          slug: p.slug,
-          nombre: p.nombre,
-          tipo: p.tipo,
-          lat: p.lat !== null ? Number(p.lat) : null,
-          lng: p.lng !== null ? Number(p.lng) : null
+          slug: paradaDest.slug,
+          nombre: paradaDest.nombre,
+          tipo: paradaDest.tipo,
+          lat: paradaDest.lat,
+          lng: paradaDest.lng
         };
-        paradaDestinoSlug = p.slug;
+        paradaDestinoSlug = paradaDest.slug;
       }
     }
 
@@ -562,107 +488,37 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
     let paradaDestino = null;
     let paradasTramo = [];
     let servicios = [];
+    let pendientes = [];
     let direccion = null;
+    let resultadoFuente = null;
+    const fecha = req.query.fecha;
 
     if (paradaOrigenSlug && paradaDestinoSlug && paradaOrigenSlug !== paradaDestinoSlug) {
-      const { rows: pRows } = await query(
-        'SELECT id, linea_id, nombre, slug, orden_en_linea, lat, lng, tipo, notas FROM parada WHERE slug IN ($1, $2)',
-        [paradaOrigenSlug, paradaDestinoSlug]
-      );
-      paradaOrigen = pRows.find(p => p.slug === paradaOrigenSlug);
-      paradaDestino = pRows.find(p => p.slug === paradaDestinoSlug);
+      const listaParadas = fuente.paradas();
+      paradaOrigen = listaParadas.find(p => p.slug === paradaOrigenSlug) ?? null;
+      paradaDestino = listaParadas.find(p => p.slug === paradaDestinoSlug) ?? null;
 
       if (paradaOrigen && paradaDestino) {
-        paradaOrigen = { ...paradaOrigen, lat: Number(paradaOrigen.lat), lng: Number(paradaOrigen.lng) };
-        paradaDestino = { ...paradaDestino, lat: Number(paradaDestino.lat), lng: Number(paradaDestino.lng) };
-
         direccion = paradaOrigen.orden_en_linea < paradaDestino.orden_en_linea ? 'ida' : 'vuelta';
 
-        // Obtener todas las paradas intermedias del tramo RN9 en orden
+        // Paradas intermedias del tramo RN9 en orden de recorrido
         const minOrden = Math.min(paradaOrigen.orden_en_linea, paradaDestino.orden_en_linea);
         const maxOrden = Math.max(paradaOrigen.orden_en_linea, paradaDestino.orden_en_linea);
-        const orderDir = direccion === 'ida' ? 'ASC' : 'DESC';
+        paradasTramo = listaParadas
+          .filter(p => p.orden_en_linea >= minOrden && p.orden_en_linea <= maxOrden)
+          .sort((a, b) => direccion === 'ida'
+            ? a.orden_en_linea - b.orden_en_linea
+            : b.orden_en_linea - a.orden_en_linea);
 
-        const { rows: tramoRows } = await query(
-          `SELECT id, nombre, slug, orden_en_linea, lat, lng, tipo, notas
-           FROM parada
-           WHERE linea_id = 'rn9' AND orden_en_linea >= $1 AND orden_en_linea <= $2
-           ORDER BY orden_en_linea ${orderDir}`,
-          [minOrden, maxOrden]
-        );
-
-        paradasTramo = tramoRows.map(r => ({
-          ...r,
-          lat: r.lat !== null ? Number(r.lat) : null,
-          lng: r.lng !== null ? Number(r.lng) : null
-        }));
-
-        // Obtener servicios reales de transporte
-        const { rows: horariosRaw } = await query(
-          `SELECT h1.id AS horario_origen_id,
-             h2.id AS horario_destino_id,
-             h1.servicio_id,
-             h1.linea_id,
-             l.nombre AS linea_nombre,
-             h1.hora_saliente AS hora_salida,
-             h2.hora_saliente AS hora_llegada,
-             h1.frecuencia_dias,
-             h1.fuente AS fuente_origen,
-             h2.fuente AS fuente_destino,
-             h1.confianza AS confianza_origen,
-             h2.confianza AS confianza_destino
-           FROM horario h1
-           JOIN horario h2 ON h1.servicio_id = h2.servicio_id AND h1.direccion = h2.direccion
-           JOIN linea l ON l.id = h1.linea_id
-           WHERE h1.parada_id = $1
-             AND h2.parada_id = $2
-             AND h1.direccion = $3
-           ORDER BY h1.hora_saliente ASC`,
-          [paradaOrigen.id, paradaDestino.id, direccion]
-        );
-
-        servicios = horariosRaw.map(row => {
-          const minSalida = timeToMinutes(row.hora_salida);
-          const minLlegada = timeToMinutes(row.hora_llegada);
-          let duracionMinutos = minLlegada - minSalida;
-          if (duracionMinutos < 0) duracionMinutos += 24 * 60;
-
-          let confianza = 'publicado';
-          if (row.confianza_origen === 'estimado' || row.confianza_destino === 'estimado') {
-            confianza = 'estimado';
-          }
-          if (row.confianza_origen === 'tiempo-real' || row.confianza_destino === 'tiempo-real') {
-            confianza = 'tiempo-real';
-          }
-
-          const fuente = row.fuente_origen === row.fuente_destino
-            ? row.fuente_origen
-            : `${row.fuente_origen} / ${row.fuente_destino}`;
-
-          const duracionTexto = formatMinutes(duracionMinutos);
-          const horaSalidaFmt = formatTime(row.hora_salida);
-          const horaLlegadaFmt = formatTime(row.hora_llegada);
-
-          return {
-            servicio_id: row.servicio_id,
-            linea_id: row.linea_id,
-            linea_nombre: row.linea_nombre,
-            hora_salida: horaSalidaFmt,
-            hora_llegada: horaLlegadaFmt,
-            hora_estimada_llegada: horaLlegadaFmt,
-            duracion_minutos: duracionMinutos,
-            duracion_estimada: duracionTexto,
-            duracion_aproximada: duracionTexto,
-            confianza,
-            fuente,
-            frecuencia_dias: row.frecuencia_dias
-          };
+        resultadoFuente = fuente.servicios({
+          origen: paradaOrigenSlug,
+          destino: paradaDestinoSlug,
+          fecha,
+          desde: hora,
+          limite: null,
         });
-
-        if (hora) {
-          const minFiltro = timeToMinutes(hora);
-          servicios = servicios.filter(s => timeToMinutes(s.hora_salida) >= minFiltro);
-        }
+        servicios = resultadoFuente.servicios;
+        pendientes = resultadoFuente.pendientes;
       }
     }
 
@@ -734,6 +590,10 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
       traslado_inicial: trasladoInicial,
       traslado_final: trasladoFinal,
       servicios,
+      pendientes,
+      excluidos: resultadoFuente?.excluidos ?? { por_dia: 0, por_urbano: 0 },
+      fecha: resultadoFuente?.fecha ?? null,
+      fuente: resultadoFuente?.fuente ?? { ok: fuente.ok },
       paradas_tramo: paradasTramo,
       polyline: polylineRuta ?? polyline,
       puntos
@@ -743,4 +603,7 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
   }
 });
 
-export default router;
+return router;
+}
+
+export default createTransporteRouter();
