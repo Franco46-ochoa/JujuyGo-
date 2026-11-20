@@ -9,3 +9,5 @@ node_modules/
 dist/
 # Playwright CLI output (may contain credentials)
 .playwright-cli/
+.playwright-mcp/
+__pycache__/

@@ -109,10 +109,6 @@ export function tarifaPar(origenId, destinoId, empresa, servicio) {
   return pick(data.tarifas.genericas);
 }
 
-export function tarifaGenerica(origenId, destinoId) {
-  return tarifaPar(origenId, destinoId, null, null);
-}
-
 // Próximas salidas entre dos ciudades. Acepta id, slug o nombre.
 // opciones: { desde: 'HH:MM', limite: n, incluir_todos_los_dias: bool }
 export function salidas(origenRef, destinoRef, { desde, limite = 20 } = {}) {
