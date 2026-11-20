@@ -1,16 +1,17 @@
-# Yapa — design system v0 (kero-system)
+# JujuyGo — design system v0 (kero-system)
 
-Dirección aprobada por el dueño sobre `docs/mockups/mock-04.html` (fuente de verdad visual).
-Gobierna toda pantalla de Yapa. Referencias madre: travel-sensations.com (calidez editorial, GPS-como-ornamento), Citymapper/Moovit (precisión operativa), Explora (datos como ornamento).
+Dirección aprobada por el dueño sobre `docs/mockups/mock-04.html` (fuente de verdad visual de tokens y patrones).
+**Composición del Home: manda la maqueta aprobada «Descubrí Jujuy»** (`docs/mockups/maqueta-descubri-jujuy.png`; decisión de Franco 2026-11-15). Donde este documento y la maqueta choquen en el Home, gana la maqueta; el resto de este sistema sigue vigente.
+Gobierna toda pantalla de JujuyGo. Referencias madre: travel-sensations.com (calidez editorial, GPS-como-ornamento), Citymapper/Moovit (precisión operativa), Explora (datos como ornamento).
 
 ## Identidad
 
-**Yapa** = el extra que te regala Jujuy. El producto regala algo de más: el plan que cierra, la sugerencia que no pediste. Los itinerarios se llaman **travesías**. Las sugerencias de la IA se llaman **yapas** — la marca ES el feature.
+**JujuyGo** es la marca pública. «Jujuy se descubre. También se puede recorrer sin auto.» Los itinerarios se llaman **travesías**. Las recomendaciones inteligentes se llaman **yapas** (el extra que te regala Jujuy): son un feature dentro del plan, no la identidad principal. Los identificadores técnicos `yapa*`, `TipoYapa`, `/api/yapa/*` no se renombran.
 
 ## Personalidad
 
 Editorial cálida + precisión quirúrgica. Revista para soñar, instrumento para moverse.
-Jamás: look de template, emoji como ícono, círculos de colores con iniciales, cards iguales en grilla, píldoras de colores, pasteles dulzones, tipografía system-font a 14px para títulos.
+Jamás: look de template, emoji como ícono, círculos de colores con iniciales, cards iguales en grilla (excepción única: las cuatro regiones del Home, según la maqueta), píldoras de colores, pasteles dulzones, tipografía system-font a 14px para títulos.
 
 ## Tokens
 
@@ -28,15 +29,17 @@ Jamás: look de template, emoji como ícono, círculos de colores con iniciales,
 - **Grano:** overlay SVG feTurbulence 5% global — mata el plástico
 - **Sombras:** ninguna decorativa; profundidad solo por capa foto↔texto
 
-## Patrones de página (del mock aprobado)
+## Patrones de página (del mock aprobado; el Home sigue la maqueta)
 
-- **Hero a sangre:** foto cubre 100svh, velo gradiente, nav píldora flotante, titular serif centrado, coordenadas al pie
-- **Secuencia narrativa:** Imaginá → Armalo → Vivílo → Acordate como columnas con regla fina (no tarjetas)
-- **Zonas:** collage asimétrico (1 grande + 3 laterales), foto con datos (`KM · MSN`)
+- **Hero a sangre:** foto a sangre, velo gradiente. En el Home (maqueta): header compartido sobre la foto, titular serif alineado a la izquierda, buscador Desde/Hasta funcional y nota de verificación de horarios; sin coordenadas al pie
+- **Secuencia narrativa:** Imaginá → Armalo → Vivílo → Acordate como columnas con regla fina (no tarjetas). No forma parte del Home de la maqueta
+- **Zonas / regiones:** en el Home, cuatro tarjetas iguales (Quebrada, Valles, Yungas, Puna) con foto, nombre y flecha, según la maqueta. Fuera del Home, el collage asimétrico (1 grande + 3 laterales, foto con datos `KM · MSN`) sigue disponible
+- **Mapa del Home:** OpenStreetMap con lugares (óxido), paradas (verde) y leyenda; sin simular terreno ni satélite; Purmamarca Pueblo y Cruce separados
+- **Bordes de papel rasgado y línea de cerros:** ornamentos SVG en código, `aria-hidden`
 - **Imperdibles:** filas editoriales `num itálica | nombre serif | texto | meta | →`, reglas finas
 - **Pausa fotográfica:** foto a sangre + cita entre secciones
 - **Banda operativa (verde):** la herramienta — timeline de tramos con nodos-punto ocre
-- **Footer:** wordmark gigante + frase + coordenadas
+- **Footer:** wordmark + frase («Turismo de Jujuy, con identidad.») + solo enlaces a destinos que existen + créditos de fotos; sin redes ni páginas inexistentes
 
 ## Modelo de interacción (4 momentos)
 

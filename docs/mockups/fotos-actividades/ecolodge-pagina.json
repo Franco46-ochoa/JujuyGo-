@@ -1,0 +1,529 @@
+{
+  "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+  "images": [
+    {
+      "style": "position: absolute;top: 0;left: 0; max-height: 80vh;max-width: 80vw;pointer-events: none;",
+      "width": "1000",
+      "height": "1000",
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDciIHZpZXdCb3g9IjAgMCA0OCA0NyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTI1LjQ0MDEgMC45NTk5NjFDMjEuOTY3NiAwLjk1OTk2MSAxOS4wMTY0IDMuMTM4NzEgMTcuODIwMSA2LjE3OTk2QzE3LjYyODkgNi42Nzg3MSAxNy44NzY0IDcuMjMzNzEgMTguMzc1MSA3LjQyNDk2QzE4Ljg3MzkgNy42MTYyMSAxOS40Mjg5IDcuMzY4NzEgMTkuNjIwMSA2Ljg2OTk2QzIwLjUzODkgNC41MzM3MSAyMi43NjY0IDIuODc5OTYgMjUuNDQwMSAyLjg3OTk2QzI4Ljg0NTEgMi44Nzk5NiAzMS42ODAxIDUuNzE0OTYgMzEuNjgwMSA5LjExOTk2QzMxLjY4MDEgMTIuNTI1IDI4Ljg0NTEgMTUuMzYgMjUuNDQwMSAxNS4zNkgwLjk2MDEyMUMwLjkzMDEyMSAxNS4zNiAwLjkwMDEyMSAxNS4zNiAwLjg3MDEyMSAxNS4zNkMwLjM0MTM3MSAxNS4zODYyIC0wLjA3MTEyODggMTUuODM2MiAtMC4wNDQ4Nzg3IDE2LjM2NUMtMC4wMTg2Mjg4IDE2Ljg5MzcgMC40MzEzNzIgMTcuMzA2MiAwLjk2MDEyMSAxNy4yOEgyNS40NDAxQzI5LjkwNjQgMTcuMjggMzMuNjAwMSAxMy41ODYyIDMzLjYwMDEgOS4xMTk5NkMzMy42MDAxIDQuNjUzNzEgMjkuOTA2NCAwLjk1OTk2MSAyNS40NDAxIDAuOTU5OTYxWk0wLjc4MDEyMSAyMy4wNEMwLjI1MTM3MiAyMy4wODg3IC0wLjEzODYyOCAyMy41NjEyIC0wLjA4OTg3ODcgMjQuMDlDLTAuMDQxMTI4OCAyNC42MTg3IDAuNDMxMzcyIDI1LjAwODcgMC45NjAxMjEgMjQuOTZIMzcuODMwMUMzNy44NjAxIDI0Ljk2IDM3Ljg5MDEgMjQuOTYgMzcuOTIwMSAyNC45NkM0Mi40NDY0IDI1LjAwODcgNDYuMDgwMSAyOC42NzI1IDQ2LjA4MDEgMzMuMjFDNDYuMDgwMSAzNy43Nzc1IDQyLjQxMjYgNDEuMjg3NSAzNy44MDAxIDQxLjQ2QzM0LjI2NzYgNDEuNTQ2MiAzMS40MDI2IDM5LjQ2MTIgMzAuMTgwMSAzNi4wNkMzMC4wNzUxIDM1LjcxODcgMjkuNzkzOSAzNS40NjM3IDI5LjQ0NTEgMzUuMzk2MkMyOS4wOTI2IDM1LjMyODcgMjguNzM2NCAzNS40NiAyOC41MTUxIDM1LjczNzVDMjguMjkwMSAzNi4wMTUgMjguMjM3NiAzNi4zOTM3IDI4LjM4MDEgMzYuNzJDMjkuODQ2NCA0MC44MDc1IDMzLjUyMTQgNDMuNDg1IDM3Ljg2MDEgNDMuMzhDNDMuNDIxNCA0My4xNyA0OC4wMDAxIDM4LjgxNjIgNDguMDAwMSAzMy4yMUM0OC4wMDAxIDI3LjY5MzcgNDMuNTgyNiAyMy4yMTI1IDM4LjEwMDEgMjMuMDdDMzguMDcwMSAyMy4wNTg3IDM4LjA0MDEgMjMuMDQ3NSAzOC4wMTAxIDIzLjA0QzM3Ljk2ODkgMjMuMDQgMzcuOTMxNCAyMy4wNCAzNy44OTAxIDIzLjA0QzM3Ljg3MTQgMjMuMDQgMzcuODQ4OSAyMy4wNCAzNy44MzAxIDIzLjA0SDAuOTYwMTIxQzAuOTMwMTIxIDIzLjA0IDAuOTAwMTIxIDIzLjA0IDAuODcwMTIxIDIzLjA0QzAuODQwMTIxIDIzLjA0IDAuODEwMTIxIDIzLjA0IDAuNzgwMTIxIDIzLjA0Wk0wLjc4MDEyMSAyOS43NkMwLjI1MTM3MiAyOS44MDg3IC0wLjEzODYyOCAzMC4yODEyIC0wLjA4OTg3ODcgMzAuODFDLTAuMDQxMTI4OCAzMS4zMzg3IDAuNDMxMzcyIDMxLjcyODcgMC45NjAxMjEgMzEuNjhIMTMuOTIwMUMxMy45NTAxIDMxLjY4IDEzLjk4MDEgMzEuNjggMTQuMDEwMSAzMS42OEMxNy4zNzM5IDMxLjcyODcgMjAuMTYwMSAzNC41NDUgMjAuMTYwMSAzNy45MkMyMC4xNjAxIDQxLjMyNSAxNy4zMjUxIDQ0LjE2IDEzLjkyMDEgNDQuMTZDMTEuNDkwMSA0NC4xNiA5LjQyMDEyIDQyLjg0IDguNDMwMTIgNDAuODZDOC4zMTAxMiA0MC41MDc1IDcuOTk1MTIgNDAuMjYgNy42Mjc2MiA0MC4yMTg3QzcuMjU2MzcgNDAuMTc3NSA2Ljg5NjM3IDQwLjM1MzcgNi43MDEzNyA0MC42NzI1QzYuNTEwMTIgNDAuOTg3NSA2LjUxNzYyIDQxLjM4ODcgNi43MjAxMiA0MS43QzguMDMyNjIgNDQuMzI4NyAxMC43ODE0IDQ2LjA4IDEzLjkyMDEgNDYuMDhDMTguMzg2NCA0Ni4wOCAyMi4wODAxIDQyLjM4NjIgMjIuMDgwMSAzNy45MkMyMi4wODAxIDMzLjUxMzcgMTguNDg3NiAyOS44NTc1IDE0LjEwMDEgMjkuNzZDMTQuMDU4OSAyOS43NiAxNC4wMjE0IDI5Ljc2IDEzLjk4MDEgMjkuNzZDMTMuOTYxNCAyOS43NiAxMy45Mzg5IDI5Ljc2IDEzLjkyMDEgMjkuNzZIMC45NjAxMjFDMC45MzAxMjEgMjkuNzYgMC45MDAxMjEgMjkuNzYgMC44NzAxMjEgMjkuNzZDMC44NDAxMjEgMjkuNzYgMC44MTAxMjEgMjkuNzYgMC43ODAxMjEgMjkuNzZaIiBmaWxsPSJ0cmFuc3BhcmVudCIgLz4KPC9zdmc+Cg==",
+      "alt": "",
+      "text_index": 5,
+      "context_before": "1:00\",\n\t\t\t\t\t\t\t\"hasMap\": \"https://www.google.com/maps/place/-24.143295,-65.294321/@-24.143295,-65.294321,17z\",\n\t\t\t\t\t\t\t\t\t\t\"starRating\": {\n\t\t\t\"@type\": \"Rating\",\n\t\t\t\"ratingValue\": \"0\"\n\t\t},\n\t\t\t\t\t\t\"aggregateRating\": {\n\t\t\t\t\t\"@type\": \"AggregateRating\",\n\t\t\t\t\t\"reviewCount\" : \"2\",\n\t\t\t\t\t\"ratingValue\" : \"10\",\n\t\t\t\t\t\"bestRating\": \"10\"\n\t\t\t\t},\n\t\t\t\t\t\t\"url\": \"https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/\"\n\t\t}",
+      "context_after": "Hotel esenjujuy.com Encontre outras opções Hotéis 4 estrelas (12)"
+    },
+    {
+      "srcset": null,
+      "alt": "Eco De La Selva San Salvador de Jujuy",
+      "text_index": 109,
+      "context_before": "Alojamentos de Turismo Selvagem > San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy",
+      "context_after": "+\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa Reserva Avançada Data de check-in:"
+    },
+    {
+      "src": "/data/Images/150x150w/14673/1467349/1467349616/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-4.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 109,
+      "context_before": "Alojamentos de Turismo Selvagem > San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy",
+      "context_after": "+\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa Reserva Avançada Data de check-in:"
+    },
+    {
+      "src": "/data/Images/150x150w/14673/1467349/1467349634/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-5.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 109,
+      "context_before": "Alojamentos de Turismo Selvagem > San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy",
+      "context_after": "+\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa Reserva Avançada Data de check-in:"
+    },
+    {
+      "src": "/data/Images/150x150w/14673/1467355/1467355037/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-6.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 109,
+      "context_before": "Alojamentos de Turismo Selvagem > San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy",
+      "context_after": "+\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa Reserva Avançada Data de check-in:"
+    },
+    {
+      "src": "/templates/hotel7/images/pin-131e9e597b.svg",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 110,
+      "context_before": "> San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos",
+      "context_after": "Mostrar no mapa Mostrar no mapa Reserva Avançada Data de check-in: 2026-11-15"
+    },
+    {
+      "src": "/data/Images/150x150w/14673/1467349/1467349649/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-2.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 111,
+      "context_before": "San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa",
+      "context_after": "Mostrar no mapa Reserva Avançada Data de check-in: 2026-11-15 Data de check-out:"
+    },
+    {
+      "src": "/data/Images/150x150w/14673/1467355/1467355028/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-3.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 111,
+      "context_before": "San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa",
+      "context_after": "Mostrar no mapa Reserva Avançada Data de check-in: 2026-11-15 Data de check-out:"
+    },
+    {
+      "src": "/data/Images/150x150w/14673/1467349/1467349616/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-4.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 111,
+      "context_before": "San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa",
+      "context_after": "Mostrar no mapa Reserva Avançada Data de check-in: 2026-11-15 Data de check-out:"
+    },
+    {
+      "src": "/templates/hotel7/images/pin-131e9e597b.svg",
+      "alt": "map",
+      "text_index": 111,
+      "context_before": "San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa",
+      "context_after": "Mostrar no mapa Reserva Avançada Data de check-in: 2026-11-15 Data de check-out:"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467354/1467354989/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-1.JPEG",
+      "alt": "",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467349/1467349649/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-2.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467355/1467355028/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-3.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467349/1467349616/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-4.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467349/1467349634/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-5.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467355/1467355037/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-6.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467355/1467355046/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-7.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467351/1467351542/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-8.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467355/1467355055/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-9.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467339/1467339383/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-10.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467340/1467340391/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-11.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467354/1467354770/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-12.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467354/1467354764/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-13.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467355/1467355115/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-14.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467339/1467339329/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-15.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467355/1467355103/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-16.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467345/1467345227/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-17.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "style": "width: 100%; flex-shrink: 0;",
+      "src": "/data/Images/450x450w/14673/1467345/1467345242/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-18.JPEG",
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 112,
+      "context_before": "> Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa",
+      "context_after": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16"
+    },
+    {
+      "srcset": null,
+      "alt": "",
+      "loading": "lazy",
+      "text_index": 171,
+      "context_before": "Idades das crianças: Escolha a idade de uma criança Escolha a idade das crianças Cancelar OK Verificar quartos e taxas",
+      "context_after": "18 Visão geral Visão geral Quartos Fotos"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467354/1467354989/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-1.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467349/1467349649/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-2.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467355/1467355028/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-3.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467349/1467349616/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-4.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467349/1467349634/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-5.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467355/1467355037/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-6.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467355/1467355046/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-7.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467351/1467351542/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-8.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467355/1467355055/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-9.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467339/1467339383/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-10.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467340/1467340391/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-11.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467354/1467354770/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-12.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467354/1467354764/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-13.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467355/1467355115/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-14.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467339/1467339329/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-15.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467355/1467355103/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-16.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467345/1467345227/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-17.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "lazy",
+      "src": "/_.gif",
+      "data-original": "/data/Images/700x500w/14673/1467345/1467345242/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-18.JPEG",
+      "width": "740",
+      "height": "400",
+      "alt": "",
+      "text_index": 218,
+      "context_before": "Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos",
+      "context_after": "Comentários Detalhes da estadia Hora de estadia Mês Janeiro"
+    },
+    {
+      "class": "icon-plus",
+      "src": "/templates/hotel7/images/plus-5ab7614b84.svg",
+      "loading": "lazy",
+      "alt": "plus",
+      "text_index": 252,
+      "context_before": "6 7 8 9 10 Descreva sua experiência",
+      "context_after": "Enviar Contate-nos Escolher assunto… É proprietário de um imóvel e precisa de ajuda? Alterar reserva"
+    },
+    {
+      "class": "icon-plus",
+      "src": "/templates/hotel7/images/minus-2032cd6a50.svg",
+      "loading": "lazy",
+      "alt": "minus",
+      "text_index": 252,
+      "context_before": "6 7 8 9 10 Descreva sua experiência",
+      "context_after": "Enviar Contate-nos Escolher assunto… É proprietário de um imóvel e precisa de ajuda? Alterar reserva"
+    },
+    {
+      "src": "/templates/hotel7/images/mail-success-701.svg",
+      "loading": "lazy",
+      "alt": "",
+      "text_index": 328,
+      "context_before": "Idades das crianças: Escolha a idade de uma criança Escolha a idade das crianças Cancelar OK Verificar quartos e taxas",
+      "context_after": "Obrigado por se inscrever Fechar العربية 简体中文 Čeština"
+    },
+    {
+      "src": "/templates/hotel7/images/instagram-f4dce6a212.svg",
+      "loading": "lazy",
+      "alt": "",
+      "width": "20",
+      "height": "20",
+      "text_index": 386,
+      "context_before": "Política de Privacidade Empresa Sobre nós Contate-nos Eco Lodge De La Selva, Argentina Barrio Chijra Jujuy Rp 35 Camino A Tilquiza, San Salvador de Jujuy, Argentina",
+      "context_after": "Mantenha-se atualizado Ao subscrever a nossa newsletter, será o primeiro a receber as nossas últimas novidades e promoções. Enviar hotelesenjujuy.com sistema de reserva do hotel"
+    },
+    {
+      "src": "/templates/hotel7/images/fb-93db81be22.svg",
+      "loading": "lazy",
+      "alt": "",
+      "width": "20",
+      "height": "20",
+      "text_index": 386,
+      "context_before": "Política de Privacidade Empresa Sobre nós Contate-nos Eco Lodge De La Selva, Argentina Barrio Chijra Jujuy Rp 35 Camino A Tilquiza, San Salvador de Jujuy, Argentina",
+      "context_after": "Mantenha-se atualizado Ao subscrever a nossa newsletter, será o primeiro a receber as nossas últimas novidades e promoções. Enviar hotelesenjujuy.com sistema de reserva do hotel"
+    },
+    {
+      "src": "/templates/hotel7/images/linkedin-c834f8b726.svg",
+      "loading": "lazy",
+      "alt": "",
+      "width": "20",
+      "height": "20",
+      "text_index": 386,
+      "context_before": "Política de Privacidade Empresa Sobre nós Contate-nos Eco Lodge De La Selva, Argentina Barrio Chijra Jujuy Rp 35 Camino A Tilquiza, San Salvador de Jujuy, Argentina",
+      "context_after": "Mantenha-se atualizado Ao subscrever a nossa newsletter, será o primeiro a receber as nossas últimas novidades e promoções. Enviar hotelesenjujuy.com sistema de reserva do hotel"
+    }
+  ],
+  "links": [
+    "https://www.hotelesenjujuy.com/pt/all-hotels/",
+    "https://www.hotelesenjujuy.com/pt/4-stars/",
+    "https://www.hotelesenjujuy.com/pt/3-stars/",
+    "https://www.hotelesenjujuy.com/pt/2-stars/",
+    "https://www.hotelesenjujuy.com/pt/san-salvador-de-jujuy-hotels-9780/type/apartments-3/",
+    "https://www.hotelesenjujuy.com/pt/san-salvador-de-jujuy-hotels-9780/type/hostels-11/",
+    "https://www.hotelesenjujuy.com/pt/san-salvador-de-jujuy-hotels-9780/type/bed-and-breakfasts-4/",
+    "https://www.hotelesenjujuy.com/pt/san-salvador-de-jujuy-hotels-9780/type/holiday-homes-33/",
+    "/en/",
+    "https://www.hotelesenjujuy.com/pt/",
+    "https://www.hotelesenjujuy.com/pt/type/lodges-17/",
+    "https://www.hotelesenjujuy.com/pt/san-salvador-de-jujuy-hotels-9780/",
+    "#main",
+    "#rooms",
+    "#photo",
+    "#write-review",
+    "#contact",
+    "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/#contact"
+  ],
+  "text": "ᐉ ECO LODGE DE LA SELVA ( SAN SALVADOR DE JUJUY, ARGENTINA ) FOTOS REAIS E ÓTIMAS OFERTAS {\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"FAQPage\",\n\t\t\t\t\t\"mainEntity\": [\n\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"Question\",\n\t\t\t\t\t\t\t\"name\": \"&#10067; Quanto vai custar para reservar Eco Lodge De La Selva?\",\n\t\t\t\t\t\t\t\"acceptedAnswer\": {\n\t\t\t\t\t\t\t\t\"@type\": \"Answer\",\n\t\t\t\t\t\t\t\t\"text\":\"O preço médio de uma noite em Eco Lodge De La Selva é 108$. Para informações mais específicas, entre em contato com a propriedade.\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\t\t\t\t\t\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"Question\",\n\t\t\t\t\t\t\t\"name\": \"&#10067; Que serviços é que Eco Lodge De La Selva oferece aos seus hóspedes?\",\n\t\t\t\t\t\t\t\"acceptedAnswer\": {\n\t\t\t\t\t\t\t\t\"@type\": \"Answer\",\n\t\t\t\t\t\t\t\t\"text\":\"Eco Lodge De La Selva providencia serviços como receção 24 horas.\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\t\t\t\t\t\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"Question\",\n\t\t\t\t\t\t\t\"name\": \"&#10067; Que atracções notáveis devemos ver durante a nossa estadia nesta vila?\",\n\t\t\t\t\t\t\t\"acceptedAnswer\": {\n\t\t\t\t\t\t\t\t\"@type\": \"Answer\",\n\t\t\t\t\t\t\t\t\"text\":\"Enquanto desfruta da sua estadia nesta vila, não deixe de explorar os principais pontos de interesse de San Salvador de Jujuy, incluindo San Martín Park 4.9), Jujuy Energía Viva 4.8 km) e Parque Botánico Municipal \\\"Barón Carlos María Schüel\\\", que pode ser alcançada em 10 minutos de carro.\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t},\t\t\t\t\t\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\"@type\": \"Question\",\n\t\t\t\t\t\t\t\"name\": \"&#10067; A propriedade de San Salvador de Jujuy dispõe de comodidades de spa?\",\n\t\t\t\t\t\t\t\"acceptedAnswer\": {\n\t\t\t\t\t\t\t\t\"@type\": \"Answer\",\n\t\t\t\t\t\t\t\t\"text\":\"Os hóspedes da propriedade de San Salvador de Jujuy podem relaxar com as comodidades de spa no local, tais como jacuzzi.\"\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\t\t\t\n\t\t\n\t\t\t\t\t]\n\t\t\t\t} [\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467355/1467355028/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-3.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467355/1467355037/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-6.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467351/1467351542/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-8.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467339/1467339383/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-10.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467339/1467339329/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-15.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467349/1467349649/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-2.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467340/1467340391/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-11.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467354/1467354770/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-12.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467349/1467349616/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-4.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467355/1467355103/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-16.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467349/1467349634/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-5.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467345/1467345242/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-18.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467355/1467355115/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-14.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467354/1467354764/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-13.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467355/1467355046/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-7.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467354/1467354989/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-1.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467345/1467345227/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-17.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t},\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\t\t\"@type\": \"ImageObject\",\n\t\t\t\t\t\"contentUrl\": \"/data/Images/OriginalPhoto/14673/1467355/1467355055/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-9.JPEG\",\n\t\t\t\t\t\"creditText\": \"Eco Lodge De La Selva\"\n\t\t\t\t\t}\n\t\t\t\t\n\t\t\t] {\n\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\"@type\": \"BreadcrumbList\",\n\t\t\t\"itemListElement\": [\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\"position\":\"1\",\n\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\"name\": \"Jujuy\"\n\t\t\t\t\t\t\t,\n\t\t\t\t\t\t\t\"@id\":\"https://www.hotelesenjujuy.com/pt/\"\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\"position\":\"2\",\n\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\"name\": \"Alojamentos de Turismo Selvagem\"\n\t\t\t\t\t\t\t,\n\t\t\t\t\t\t\t\"@id\":\"https://www.hotelesenjujuy.com/pt/type/lodges-17/\"\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\"position\":\"3\",\n\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\"name\": \"San Salvador de Jujuy\"\n\t\t\t\t\t\t\t,\n\t\t\t\t\t\t\t\"@id\":\"https://www.hotelesenjujuy.com/pt/san-salvador-de-jujuy-hotels-9780/\"\t\t\t\t\t\t}\n\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\"@type\": \"ListItem\",\n\t\t\t\t\t\t\"position\":\"4\",\n\t\t\t\t\t\t\"item\": {\n\t\t\t\t\t\t\t\"name\": \"Eco Lodge De La Selva San Salvador de Jujuy\"\n\t\t\t\t\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t\t]\n\t\t\t} {\n\t\t\"@type\": \"Hotel\",\n\t\t\t\t\t\"image\": \"/data/Images/OriginalPhoto/14673/1467354/1467354989/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-1.JPEG\",\n\t\t\t\t\t\t\t\"priceRange\" : \"De 160000 ARS \",\n\t\t\t\t\t\t\t\"description\": \"A Eco Lodge De La Selva San Salvador de Jujuy, localizada a 4.9 km de San Martín Park, convida os hóspedes a relaxar com jacuzzi. Com vistas para a montanha, esta este alojamento de turismo selvagem de San Salvador de Jujuy convida os hóspedes a visitar o Jujuy Energía Viva, localizado a aproximadamente 10 minutos de distância do carro.\",\n\t\t\t\t\"@context\": \"https://schema.org\",\n\t\t\"address\": {\n\t\t\t\t\t\t\t\"addressCountry\": \"Argentina\",\n\t\t\t\t\t\t\t\t\t\t\"addressRegion\": \"San Salvador de Jujuy\",\n\t\t\t\t\t\t\t\t\t\t\"addressLocality\": \"Barrio Chijra Jujuy Rp 35 Camino A Tilquiza\",\n\t\t\t\t\t\t\t\t\t\t\"streetAddress\": \"Barrio Chijra Jujuy Rp 35 Camino A Tilquiza\",\n\t\t\t\t\t\t\t\t\t\t\"postalCode\": \"4600\",\n\t\t\t\t\t\t\"@type\": \"PostalAddress\"\n\t\t},\n\t\t\"name\": \"Eco Lodge De La Selva San Salvador de Jujuy\",\n\t\t\t\t\t\"checkinTime\": \"10:00-17:00\",\n\t\t\t\t\t\t\t\"checkoutTime\": \"09:00-11:00\",\n\t\t\t\t\t\t\t\"hasMap\": \"https://www.google.com/maps/place/-24.143295,-65.294321/@-24.143295,-65.294321,17z\",\n\t\t\t\t\t\t\t\t\t\t\"starRating\": {\n\t\t\t\"@type\": \"Rating\",\n\t\t\t\"ratingValue\": \"0\"\n\t\t},\n\t\t\t\t\t\t\"aggregateRating\": {\n\t\t\t\t\t\"@type\": \"AggregateRating\",\n\t\t\t\t\t\"reviewCount\" : \"2\",\n\t\t\t\t\t\"ratingValue\" : \"10\",\n\t\t\t\t\t\"bestRating\": \"10\"\n\t\t\t\t},\n\t\t\t\t\t\t\"url\": \"https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/\"\n\t\t} Hotel esenjujuy.com Encontre outras opções Hotéis 4 estrelas (12) Hotéis 3 estrelas (25) Hotéis 2 estrelas (5) Apartamentos em San Salvador de Jujuy (352) Hostels em San Salvador de Jujuy (14) Alojamento com pequeno-almoço em San Salvador de Jujuy (5) Casas para férias em San Salvador de Jujuy (43) ARS USD Dólar dos EUA EUR Euro GBP Libra esterlina AUD Dólar australiano CAD Dólar canadense BRL Real do Brasil CNY Yuan chinês CZK Coroa checa DKK Coroa dinamarquesa HKD Dólar de Hong Kong ILS Novo shekel israelense JPY Yen japonês MYR Ringgit da Malásia NZD Dólar neozelandês NOK Coroa norueguesa PLN Zloty polonês RON Novo leu romeno RUB Rublo russo SAR Rial saudita SGD Dólar de Singapura ZAR Rand sul africano KRW Won sul-coreano SEK Coroa sueca CHF Franco suíço TRY Lira turca UAH Hryvnia da Ucrânia ARS Peso argentino THB Baht tailandês العربية 简体中文 Čeština Dansk Deutsch Eco Lodge De La Selva San Salvador de Jujuy Español Français Ελληνικά עברית Italiano 日本語 한국어 Magyar Nederlands Polski Português Português Русский Svenska Türkçe Contate-nos Jujuy > Alojamentos de Turismo Selvagem > San Salvador de Jujuy > Eco Lodge De La Selva San Salvador de Jujuy Eco Lodge De La Selva San Salvador de Jujuy +\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t18 fotos Mostrar no mapa Mostrar no mapa Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16 ( noite) ( noites) ( noites) O período máximo de reserva é de 30 dias. Por favor, insira datas alternativas. Criança Crianças Adulto Adultos Pessoas: Adultos: + Crianças: Adultos: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Crianças: 0 1 2 3 4 5 6 7 8 9 10 Idades das crianças: Escolha a idade de uma criança Escolha a idade das crianças Cancelar OK Verificar quartos e taxas 18 Visão geral Visão geral Quartos Fotos Comentários Contate-nos Eco Lodge De La Selva A Eco Lodge De La Selva San Salvador de Jujuy, localizada a 4.9 km de San Martín Park, convida os hóspedes a relaxar com jacuzzi. Com vistas para a montanha, esta este alojamento de turismo selvagem de San Salvador de Jujuy convida os hóspedes a visitar o Jujuy Energía Viva, localizado a aproximadamente 10 minutos de distância do carro. Esta pousada km das atrações culturais como o Museo Arqueológico Provincial. As comodidades de uma Eco Lodge De La Selva incluem controle de temperatura, juntamente com TV de ecrã plana. A acomodação de San Salvador de Jujuy dispõe de casa de banho com bidé, casa de banho separada e chuveiro. Além disso, há lençóis de banho e toalhas para o conforto dos hóspedes. Experimente o máximo conforto na cozinha da Eco Lodge De La Selva, equipada com chaleira elétrica e artigos de vidro. Aeroportos Aeroporto Internacional Gobernador Horacio Guzman 38 km No hotel Refeições e bebidas Chaleira No quarto Produtos de Higiene Pessoal gratuitos TV LCD Piso de parquete Notícia importante Check-in: de 10:00 até 17:00 Check-out: de 09:00 até 11:00 Perguntas frequentes ❓ Quanto vai custar para reservar Eco Lodge De La Selva? O preço médio de uma noite em Eco Lodge De La Selva é 108$. Para informações mais específicas, entre em contato com a propriedade. ❓ Que serviços é que Eco Lodge De La Selva oferece aos seus hóspedes? Eco Lodge De La Selva providencia serviços como receção 24 horas. ❓ Que atracções notáveis devemos ver durante a nossa estadia nesta vila? Enquanto desfruta da sua estadia nesta vila, não deixe de explorar os principais pontos de interesse de San Salvador de Jujuy, incluindo San Martín Park 4.9), Jujuy Energía Viva 4.8 km) e Parque Botánico Municipal \"Barón Carlos María Schüel\", que pode ser alcançada em 10 minutos de carro. ❓ A propriedade de San Salvador de Jujuy dispõe de comodidades de spa? Os hóspedes da propriedade de San Salvador de Jujuy podem relaxar com as comodidades de spa no local, tais como jacuzzi. Detalhes & Preços Por favor, insira as datas da sua estadia para verificar disponibilidade. Verificando a disponibilidade dos quartos resultados correspondentes encontrados… Verificar a disponibilidade dos hotéis resultados correspondentes encontrados… Galeria de fotos Comentários Detalhes da estadia Hora de estadia Mês Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro Ano 2026 2025 2024 Sua avaliação Terrivel Ótimo 1 2 3 4 5 6 7 8 9 10 Descreva sua experiência Enviar Contate-nos Escolher assunto… É proprietário de um imóvel e precisa de ajuda? Alterar reserva Cancelar reserva Não fiquei no hotel Informação do hotel Parceria Outro Verificar preços e disponibilidade Reserva de grupo (para clientes empresariais) Reserva de grupo (para agências de viagens) Solicitar os meus dados pessoais Excluir meus dados pessoais Questões legais ╳ Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16 ( noite) ( noites) ( noites) O período máximo de reserva é de 30 dias. Por favor, insira datas alternativas. Criança Crianças Adulto Adultos Pessoas: Adultos: + Crianças: Adultos: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Crianças: 0 1 2 3 4 5 6 7 8 9 10 Idades das crianças: Escolha a idade de uma criança Escolha a idade das crianças Cancelar OK Verificar quartos e taxas Obrigado por se inscrever Fechar العربية 简体中文 Čeština Dansk Deutsch English Español Français Ελληνικά עברית Italiano 日本語 한국어 Magyar Nederlands Polski Português\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t(PT) Português\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t(BR) Русский Svenska Türkçe Dólar dos EUA (USD) Euro (EUR) Libra esterlina (GBP) Dólar australiano (AUD) Dólar canadense (CAD) Real do Brasil (BRL) Yuan chinês (CNY) Coroa checa (CZK) Coroa dinamarquesa (DKK) Dólar de Hong Kong (HKD) Novo shekel israelense (ILS) Yen japonês (JPY) Ringgit da Malásia (MYR) Dólar neozelandês (NZD) Coroa norueguesa (NOK) Zloty polonês (PLN) Novo leu romeno (RON) Rublo russo (RUB) Rial saudita (SAR) Dólar de Singapura (SGD) Rand sul africano (ZAR) Won sul-coreano (KRW) Coroa sueca (SEK) Franco suíço (CHF) Lira turca (TRY) Hryvnia da Ucrânia (UAH) Peso argentino (ARS) Baht tailandês (THB) Legal Política de Privacidade Empresa Sobre nós Contate-nos Eco Lodge De La Selva, Argentina Barrio Chijra Jujuy Rp 35 Camino A Tilquiza, San Salvador de Jujuy, Argentina Mantenha-se atualizado Ao subscrever a nossa newsletter, será o primeiro a receber as nossas últimas novidades e promoções. Enviar hotelesenjujuy.com sistema de reserva do hotel Reservas de hotéis online Contate-nos 2026 © hotelesenjujuy.com All rights reserved ✈ Reserva Avançada window.travel = window.travel || {};\n\n\t\ttravel.opts = {\n\t\t\tsiteDomain: 'hotelesenjujuy.com',\n\t\t\tpage:    'main',\n\t\t\tfrontPage: 'main',\n\t\t\ttype:    'hotel',\n\t\t\tlang_id: '8',\n\t\t\tlang:    'pt',\n\t\t\tday:     '14',\n\t\t\tmonth:   '11',\n\t\t\tyear:    '2026',\n\t\t\tuuid: 'fbf70ec9-e9fd-4fb7-9f5d-cc932a9e1c76',\n\t\t\tgdid:     '639061',\n\t\t\ttrack: '0d88df95-698b-44d7-ba70-e513f83ee6ec',\n\t\t\tbtest:  false ,\n\t\t\tdevice:  3 ,\n\t\t\t\t\t\t\ttob: 1,\n\t\t\t\t\t\tisBot:  true ,\n\t\t\tsdom:    'https://www.hotelesenjujuy.com',\n\t\t\tsid:     '120325',\n\t\t\tbcomAID: '2443114',\n\t\t\tposthogKey:  'phc_kGX1psZ5IT6kDHoStzAyooyD7Uv5b5lZkuCTxiatBKQ' ,\n\t\t\tguestsInfo: {\n\t\t\t\tminAdultsCount: 1,\n\t\t\t\tmaxAdultsCount: 20,\n\t\t\t\tminChildrenCount: 0,\n\t\t\t\tmaxChildrenCount: 10,\n\t\t\t\tminChildAge: 0,\n\t\t\t\tmaxChildAge: 16\n\t\t\t},\n\t\t\t\t\t\t\thotelName: 'Eco Lodge De La Selva',\n\t\t\t\tendpointHotelAttractions: {\"data\":{\"4341486\":{\"id\":4341486,\"distance\":\"4.7 km\",\"minutes\":\"58-min a p\\u00e9 da propriedade\"},\"126979\":{\"id\":126979,\"distance\":\"4.8 km\",\"minutes\":\"58-min a p\\u00e9 da propriedade\"},\"126976\":{\"id\":126976,\"distance\":\"4.8 km\",\"minutes\":\"59-min a p\\u00e9 da propriedade\"},\"306439\":{\"id\":306439,\"distance\":\"4.7 km\",\"minutes\":\"57-min a p\\u00e9 da propriedade\"},\"914167\":{\"id\":914167,\"distance\":\"3.1 km\",\"minutes\":\"38-min a p\\u00e9 da propriedade\"},\"343107\":{\"id\":343107,\"distance\":\"4.6 km\",\"minutes\":\"56-min a p\\u00e9 da propriedade\"},\"126987\":{\"id\":126987,\"distance\":\"4.8 km\",\"minutes\":\"58-min a p\\u00e9 da propriedade\"},\"126978\":{\"id\":126978,\"distance\":\"4.7 km\",\"minutes\":\"57-min a p\\u00e9 da propriedade\"},\"309913\":{\"id\":309913,\"distance\":\"4.8 km\",\"minutes\":\"58-min a p\\u00e9 da propriedade\"},\"914185\":{\"id\":914185,\"distance\":\"4.7 km\",\"minutes\":\"57-min a p\\u00e9 da propriedade\"}},\"ids\":[4341486,126979,126976,306439,914167,343107,126987,126978,309913,914185]},\n\t\t\t\tnid:     '39',\n\t\t\t\tdest_id: '9780',\n\t\t\t\tobj_id:  '19500308',\n\t\t\t\text_id:  '25546999',\n\t\t\t\ttheme:   '701',\n\t\t\t\tcity:    \"San Salvador de Jujuy\",\n\t\t\t\tcountry: \"Argentina\",\n\t\t\t\tstars:        '0',\n\t\t\t\tis_apartment: '1',\n\t\t\t\thtype_id:     '17',\n\t\t\t\tpopprice:     '1',\n\t\t\t\tendpointHotelRestaurants: [],\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"clicktrip\": {\n\t\t\t\t\t\"cutype\": \"tab\",\n\t\t\t\t\t\"dom\": \"hotelesenjujuy.com\",\n\t\t\t\t\t\"city_id\": \"-1014053\",\n\t\t\t\t\t\"dest_type\": \"city\",\n\t\t\t\t\t\t\t\t\t\t\t\"hotel_id\": 10608906,\n\t\t\t\t\t\t\t\t\t\t\"htype_id\": 221,\n\t\t\t\t\t\"subacc\": \"clicktrip-bn-n39-151126-i19500308-s120325-w0d88df95-698b-44d7-ba70-e513f83ee6ec-cu_tab-d701-dc3\"\n\t\t\t\t},\n\t\t\t\t\t\t\t\t\tmap_params: {\n\t\t\t\tprovider:   '2',\n\t\t\t\tkey:        ''\n\t\t\t\t\t\t\t\t\t,\n\t\t\t\t\tlat:        '-24.143295',\n\t\t\t\t\tlong:       '-65.294321'\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\tav_params: {\n\t\t\t\tuse:      '0',\t\t\t\tfrom:     '2026-11-15',\n\t\t\t\tto:       '2026-11-16',\n\t\t\t\tadults:   '2',\n\t\t\t\tchildren: '0',\n\t\t\t\tchildrenTitle:  'Idades das crianças:'\n\t\t\t\t\n\t\t\t},\n\t\t\tmessages: {\n\t\t\t\tf_name:    'Por favor, insira o seu nome',\n\t\t\t\tf_email:   'Por favor, insira um endereço de email válido',\n\t\t\t\tf_subject: 'Por favor, escolha o assunto',\n\t\t\t\tf_message: 'Por favor, insira sua mensagem',\n\t\t\t\tf_review:  'Por favor, insira o texto',\n\t\t\t\tf_review_cons:  'Por favor, insira o texto',\n\t\t\t\tf_month:   'Por favor, escolha o mês',\n\t\t\t\tf_year:    'Por favor, escolha o ano',\n\t\t\t\tf_rating:  'Por favor, avalie a propriedade',\n\t\t\t\tf_country_ui:  'Escolha o país',\n\t\t\t\t\t\t\t\t\t\t\t\tf_calendar:'Selecione as suas datas para obter tarifas imbatíveis',\n\t\t\t\t\t\t\t}\n\t\t\t,\n\t\t\tk: 'u5qh8j2dgq2',\n\t\t\tv: 'fd4737137695ccd72b0562672b81daeb'\n\t\t\t\t\t};"
+}

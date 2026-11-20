@@ -1,0 +1,134 @@
+{
+  "source": "https://www.turismomaimara.com.ar/guias-y-excursiones",
+  "images": [
+    {
+      "src": "https://www.turismomaimara.com.ar/assets/img/og/hero-puente-natural-2f9c4278-og.jpg",
+      "alt": "og:image"
+    },
+    {
+      "src": "/assets/img/maimara-color-2b6a6820-400.webp",
+      "srcset": "/assets/img/maimara-color-2b6a6820-400.webp 400w, /assets/img/maimara-color-2b6a6820-800.webp 800w, /assets/img/maimara-color-2b6a6820-1600.webp 1600w",
+      "sizes": "192px",
+      "width": "400",
+      "height": "182",
+      "alt": "Maimará — Conectate con tu destino",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/hero-puente-natural-df49b4bf-800.webp",
+      "srcset": "/assets/img/hero-puente-natural-df49b4bf-800.webp 800w, /assets/img/hero-puente-natural-df49b4bf-1200.webp 1200w, /assets/img/hero-puente-natural-df49b4bf-1600.webp 1600w, /assets/img/hero-puente-natural-df49b4bf-2400.webp 2400w",
+      "sizes": "100vw",
+      "width": "800",
+      "height": "450",
+      "alt": "Una persona con los brazos en alto sobre el arco de roca del Puente Natural, bajo un cielo azul",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/circuito-puente-natural-c271188c-800.webp",
+      "srcset": "/assets/img/circuito-puente-natural-c271188c-800.webp 800w, /assets/img/circuito-puente-natural-c271188c-1600.webp 1584w",
+      "sizes": "(min-width: 48em) 40rem, 92vw",
+      "width": "800",
+      "height": "706",
+      "alt": "Dos excursionistas observan desde adentro el arco de roca del Puente Natural, en la Quebrada del Cementerio",
+      "loading": "lazy",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/circuito-miradores-y-fiestas-andinas-d70b0b56-800.webp",
+      "srcset": "/assets/img/circuito-miradores-y-fiestas-andinas-d70b0b56-800.webp 800w, /assets/img/circuito-miradores-y-fiestas-andinas-d70b0b56-1600.webp 1600w",
+      "sizes": "(min-width: 48em) 40rem, 92vw",
+      "width": "800",
+      "height": "640",
+      "alt": "Una mujer fotografía el valle del río Grande desde un mirador, sobre laderas de roca roja y amarilla",
+      "loading": "lazy",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/circuito-pueblo-agricultor-97f5d7a7-800.webp",
+      "srcset": "/assets/img/circuito-pueblo-agricultor-97f5d7a7-800.webp 800w, /assets/img/circuito-pueblo-agricultor-97f5d7a7-1600.webp 1600w",
+      "sizes": "(min-width: 48em) 40rem, 92vw",
+      "width": "800",
+      "height": "640",
+      "alt": "Un agricultor con gorra blanca cosecha hojas verdes en una quinta, con cerros de colores al fondo",
+      "loading": "lazy",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/circuito-castillos-de-huichaira-3050add3-800.webp",
+      "srcset": "/assets/img/circuito-castillos-de-huichaira-3050add3-800.webp 800w, /assets/img/circuito-castillos-de-huichaira-3050add3-1600.webp 1298w",
+      "sizes": "(min-width: 48em) 40rem, 92vw",
+      "width": "800",
+      "height": "600",
+      "alt": "Dos excursionistas en cuclillas en el lecho seco de un río, con formaciones de arcilla y arena de color ocre detrás, bajo un cielo azul",
+      "loading": "lazy",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/maimara-blanco-f3f01dec-400.webp",
+      "srcset": "/assets/img/maimara-blanco-f3f01dec-400.webp 400w, /assets/img/maimara-blanco-f3f01dec-800.webp 800w, /assets/img/maimara-blanco-f3f01dec-1600.webp 1600w",
+      "sizes": "220px",
+      "width": "400",
+      "height": "182",
+      "alt": "Maimará — Conectate con tu destino",
+      "loading": "lazy",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/logo_un_tourism.svg-aqeeabzqn6i12gk5-22149789-400.webp",
+      "srcset": "/assets/img/logo_un_tourism.svg-aqeeabzqn6i12gk5-22149789-400.webp 400w, /assets/img/logo_un_tourism.svg-aqeeabzqn6i12gk5-22149789-800.webp 800w",
+      "sizes": "120px",
+      "width": "400",
+      "height": "310",
+      "alt": "Logo de ONU Turismo (UN Tourism)",
+      "loading": "lazy",
+      "decoding": "async"
+    },
+    {
+      "src": "/assets/img/bestourism-logo-yrd457jg7gsvwdnl-f6681b7c-400.webp",
+      "srcset": "/assets/img/bestourism-logo-yrd457jg7gsvwdnl-f6681b7c-400.webp 400w, /assets/img/bestourism-logo-yrd457jg7gsvwdnl-f6681b7c-800.webp 500w",
+      "sizes": "120px",
+      "width": "400",
+      "height": "147",
+      "alt": "Logo de Best Tourism Villages",
+      "loading": "lazy",
+      "decoding": "async"
+    }
+  ],
+  "links": [
+    "#contenido",
+    "/",
+    "/donde-estamos",
+    "/hospedajes",
+    "/gastronomia",
+    "/guias-y-excursiones",
+    "/turismo-rural",
+    "/tren-solar",
+    "/vivir-en-maimara",
+    "/museos",
+    "/artesanos",
+    "/puntos-de-interes",
+    "https://wa.me/5493884391207",
+    "tel:+5493884391207",
+    "https://wa.me/5493884699337",
+    "tel:+5493884699337",
+    "https://www.instagram.com/guiasyanfitriones.maimara/",
+    "https://maps.app.goo.gl/w6zvJ9SJgKcBFQ1Q8",
+    "https://wa.me/5493884780523",
+    "tel:+5493884780523",
+    "https://www.instagram.com/kaypachaaventura/",
+    "https://wa.me/5493884031134",
+    "tel:+5493884031134",
+    "https://www.instagram.com/ezequielmamani882/",
+    "https://wa.me/5493884041212",
+    "tel:+5493884041212",
+    "https://www.instagram.com/al_norte_rental_bike/",
+    "mailto:dirturismomaimara@gmail.com",
+    "https://wa.me/5493886822138",
+    "https://web.facebook.com/turismo.maimara/",
+    "https://www.instagram.com/turismo.maimara/",
+    "https://untourism.int/news/un-tourism-announces-best-tourism-villages-2025-52-communities-leading-tourism-for-rural-development",
+    "https://tourism-villages.unwto.org/es/"
+  ],
+  "text": "Guías y excursiones | Turismo Maimará Saltar al contenido Inicio Planificá tu visita Dónde estamos Alojamientos turísticos Gastronomía Qué hacer Guías y recorridos Turismo Rural Tren Solar Cultura Vivir en Maimará Museos Artesanos Puntos de interés Menú Inicio Planificá tu visita Dónde estamos Alojamientos turísticos Gastronomía Qué hacer Guías y recorridos Turismo Rural Tren Solar Cultura Vivir en Maimará Museos Artesanos Puntos de interés Excursiones en Maimará Maimará es un paisaje agrícola: las quintas de flores y hortalizas, los viñedos emplazados al pie del colorido cerro conocido como Paleta del Pintor, el río Grande y sus quebradas tributarias, dan origen a variopintos paisajes que pueden recorrer por su cuenta, o acompañados de guías locales, quienes además de identificar las bellezas naturales, le compartirán invaluables relatos sobre la historia y cultura del destino. En esta sección le compartimos información de circuitos diagramados por el grupo de guías locales: Guías y anfitriones de Maimará Puente natural El Puente Natural es una formación geológica de origen fluvial emplazada en una quebrada adyacente al Río Grande, la Quebrada del Cementerio. Si bien las vistas durante el trayecto, como el paisaje que la geoforma despliega son tan atractivas como para motivar la caminata, esta propuesta también le brinda interacción con relatos y mitos de la cultura e historia local. A partir de la visita a dos sitios de carácter sagrado: los despachos y el antigal Iruyito, podrá conectarse y conocer más sobre la cosmovisión de los lugareños. Circuito Partiendo desde la Oficina de Informes Turísticos de Maimará, nos dirigimos por las calles del pueblo hacia el acceso Norte. Desde allí transitamos un sendero labrado en el lecho del río, por la quebrada del Cementerio. En este camino tenemos un leve ascenso conforme avanzamos al Puente Natural. En el trayecto de ida, nos aproximamos al cementerio de los despachos, lugar configurado por ritos funerarios; y un poco más adelante al antigal Iruyito, importante sitio arqueológico datado antes de la llegada de los Incas a la región. Al llegar al Puente Natural, descansamos y renovamos energías. Retornamos por el mismo sendero. Finalizamos la experiencia, visitando el Museo de la Vida Campesina de la cooperativa de agricultores CAUQueVA. Duración 4 hs Distancia 6 Kms Dificultad Baja Paleta del Pintor Cruzando el Río Grande, se alza el Cerro General San Martín, con su majestuosa Paleta del Pintor. Le proponemos ascenderlo para contemplar desde lo alto los hermosos paisajes que configuran, el río y las quintas frutihortícolas emplazadas a sus márgenes; como así también descubrir el maravilloso tesoro geológico que esta formación alberga. Si bien el paseo requiere cierta preparación física, vale la pena transitar este sendero, por el que todos los años marchan hacia el santuario de la Virgen de Punta Corral, innumerables peregrinos y bandas de sikuris de Maimará. Circuito Partiendo desde la Oficina de Informes Turísticos de Maimará nos dirigimos hacia el este, atravesamos el puente del Río Grande e iniciamos el ascenso del cerro “General San Martín” por un sendero de herradura o trekking. Desde los primeros metros de ascenso, hasta el final del trayecto, nos acompaña una singular vista panorámica. Para realizar este recorrido con los Guías de Maimará, disponemos de dos opciones: Opción 1. Caminata de XX Km. ida y vuelta y merienda regional Duración 3hs Distancia 4km Dificultad Media Exigencia Alta Opción 2. Caminata de XX Km. ida y vuelta y almuerzo tipo picnic. Duración 6hs Distancia 8kms Dificultad Alta Exigencia Alta Miradores y Fiestas Andinas Este circuito propone recorrer los miradores: Monolito, cuatro palos, Cruz Mayor y cementerio. Ritos, tradiciones e historias de nuestra cultura se funden con los paisajes maimareños. Circuito Nuestro punto de partida será la Plaza principal de Maimará, desde allí caminaremos hacia el Monolito. En este mirador haremos una parada para charlar sobre una festividad muy importante que inaugura el ciclo agrario: la Pachamama. Descenderemos del lado de la ruta y visitaremos una singular placita aterrazada y parquizada con especies autóctonas. Continuaremos nuestra caminata por un sendero calado en el cerro hasta el Mirador Cuatro palos, aquí compartiremos historias sobre el Carnaval. Retornaremos al mirador de La Cruz, desde donde podrán ver el camino por el que todos los años, en Pascua peregrinan las bandas de sikuris de Maimará al santuario de Punta Corral. El último mirador a visitar será el del cementerio, lugar que nos motiva a hablar sobre Todosantos y el filósofo americanista Rodolfo Kush. Para finalizar recorreremos una callecita de tierra hasta llegar frente a un hermoso campo sembrado de flores. Duración 2hs Distancia 2.5kms Dificultad Baja Maimará: Pueblo agricultor La actividad principal en Maimará es la agricultura. Hermosos y singulares paisajes se configuran en torno a las quintas de hortalizas y flores, por la mano de agricultores y agricultoras que día a día, arduamente trabajan la tierra. Circuito Les proponemos un recorrido que inicia en la Oficina de Información Turística y atraviesa lugares icónicos de nuestro pueblo: la plaza San Martín y la plazoleta del agricultor, para adentrarse en misteriosos callejones que desembocan en la zona de quintas, donde se pueden avistar los cultivos de verduras, hortalizas y flores. Duración 2hs Distancia 1.65kms Dificultad Baja Exigencia Baja Postales de mi pueblo A Maimará se le conoce como villa veraniega, debe este sobrenombre a que, desde sus inicios, familias veraneantes, oriundas de las capitales del noroeste argentino construyeron notables casas de estilo colonial con la finalidad de pasar sus períodos vacacionales dentro de la calma que ofrece el pueblo. Una calma que permite percibir el canto de los pájaros, matizado por la brisa del viento que mece los árboles. Circuito Partiendo de la Oficina de Información Turística, nos trasladaremos hacia Plaza San Martín para conocer más sobre el origen del pueblo. Luego nos dirigiremos a un singular espacio público, construido por iniciativa privada en homenaje a las mujeres que se desempeñaron en las luchas por la Independencia. Retornaremos por una callecita que nos permite vislumbrar hermosas panorámicas desde lo alto para descender frente al mojón de la Agrupación Kasatchok. Duración 2hs Distancia 1.15kms Dificultad Baja Exigencia Baja Circuito Castillos de Huichaira Los Castillos de Huichaira se ubican en el barrio Sumay Pacha, a 4 kilómetros del pueblo de Maimará. Sobre la ruta nacional 9, desde la calle más oeste de Sumay Pacha, se comienza un recorrido a pie de un poco menos de 3 kilómetros hasta las geoformas con atuendo de castillo que le dan nombre a este lugar. Son una imponente y poco conocida formación geológica de arcilla y arena esculpida por la erosión del viento y la lluvia. Se asemejan a grandes estructuras medievales, y se divisan formaciones amarillas, ocres y más oscuras que conforman el sitio. Están ubicados en la quebrada de Huichaira, muy cerca de Tilcara: una quebrada transversal al río Grande, enfrentada al famoso Pucará. Circuito Se camina por el lecho de un río seco hasta llegar al lugar. Allí tendremos hermosas vistas panorámicas. Duración: de 3 a 4 hs aprox., ida y vuelta. Dificultad: Baja. Exigencia: Media. Punto de encuentro: Barrio Sumay Pacha, Maimará. Guías y prestadores Guías locales Guías y anfitriones de Maimará Un grupo de guías locales brinda circuitos guiados que permiten conocer Maimará a pie, recorriendo los mejores paisajes de la localidad donde ritos, tradiciones e historias de nuestra cultura se funden con los paisajes maimareños. Reserve su visita con anticipación. Horarios: Los horarios de salida sugeridos son: 9hs por la mañana y 16hs por la tarde. Selene WhatsApp Llamar Rosaura WhatsApp Llamar Instagram Cómo llegar Kaypacha Conocé Maimará de una forma única, vehículo especial adaptado tipo Safari que recorre los paisajes más impresionantes de Maimará con guías locales, complementando la llegada del tren. Reserve su visita con anticipación. Hernán Tinte WhatsApp Llamar Instagram Cabalgatas La Huella Visitas guiadas a caballos por los circuitos más atractivos de la localidad. Reserve su visita con anticipación. Ezequiel Mamani WhatsApp Llamar Instagram Al Norte Rental Bike Alquiler de bici por tiempo o visitas guiadas acompañado de guía especializado. Recorre los mejores circuitos al pie de la Paleta del Pintor. Reserve su visita con anticipación. Gerardo Gaglio WhatsApp Llamar Instagram Contacto dirturismomaimara@gmail.com WhatsApp +54 9 388 682-2138 Facebook Instagram Reconocimientos Inicio Puntos de interés Planificá tu visita Dónde estamos Alojamientos turísticos Gastronomía Qué hacer Guías y recorridos Turismo Rural Tren Solar Cultura Vivir en Maimará Museos Artesanos"
+}

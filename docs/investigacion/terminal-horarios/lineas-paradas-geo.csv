@@ -1,0 +1,571 @@
+empresa,linea,seccion,orden,localidad,lat,lon,osm_type,calidad
+travil_sas,23,salidas,0,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+travil_sas,23,salidas,1,PURMAMARCA - PUEBLO,-23.74655,-65.4992167,administrative,ok
+travil_sas,23,salidas,2,LIPAN,-23.8945134,-65.9917163,hamlet,ok
+travil_sas,23,salidas,3,POTRERRILLO,-23.5069838,-65.4235263,isolated_dwelling,ok
+travil_sas,23,salidas,4,AGUAS BLANCAS,-22.7358802,-64.3566781,village,ok
+travil_sas,23,salidas,5,CRUCE COLORADOS,,,,no_geocodificable
+travil_sas,23,salidas,6,EMPALME RUTA 72 (EX 40),,,,no_geocodificable
+travil_sas,23,salidas,7,SANTUARIO TRES POZOS,-23.5327393,-65.9638003,police,ok
+travil_sas,23,salidas,8,CRUCE ABDON CASTRO TOLAY,,,,no_geocodificable
+travil_sas,23,salidas,9,SUSQUES,-23.3991768,-66.3675681,administrative,ok
+travil_sas,23,regresos,0,SUSQUES,-23.3991768,-66.3675681,administrative,ok
+travil_sas,23,regresos,1,CRUCE ABDON CASTRO TOLAY,,,,no_geocodificable
+travil_sas,23,regresos,2,SANTUARIO TRES POZOS,-23.5327393,-65.9638003,police,ok
+travil_sas,23,regresos,3,EMPALME RUTA 72 (EX 40),,,,no_geocodificable
+travil_sas,23,regresos,4,CRUCE COLORADOS,,,,no_geocodificable
+travil_sas,23,regresos,5,AGUAS BLANCAS,-22.7358802,-64.3566781,village,ok
+travil_sas,23,regresos,6,POTRERRILLOS,-23.5069838,-65.4235263,isolated_dwelling,ok
+travil_sas,23,regresos,7,LIPAN,-23.8945134,-65.9917163,hamlet,ok
+travil_sas,23,regresos,8,PURMAMARCA - PUEBLO,-23.74655,-65.4992167,administrative,ok
+travil_sas,23,regresos,9,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+24-de-septiembre,36,bloque1,0,LIB. GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+24-de-septiembre,36,bloque1,1,JORDAN,-23.664716,-64.9533639,river,ok
+24-de-septiembre,36,bloque1,2,SAN FRANCISCO,-23.6224496,-64.9493572,administrative,ok
+24-de-septiembre,36,bloque1,3,HUACANQUI,-23.5611039,-64.9683912,isolated_dwelling,ok
+24-de-septiembre,36,bloque1,4,YERBA BUENA,-24.066925,-65.2317899,isolated_dwelling,ok
+24-de-septiembre,36,bloque1,5,VALLE GRANDE,-23.4767516,-64.9460176,administrative,ok
+24-de-septiembre,36,bloque1,6,VALLE GRANDE,-23.4767516,-64.9460176,administrative,ok
+24-de-septiembre,36,bloque1,7,YERBA BUENA,-24.066925,-65.2317899,isolated_dwelling,ok
+24-de-septiembre,36,bloque1,8,HUACANQUI,-23.5611039,-64.9683912,isolated_dwelling,ok
+24-de-septiembre,36,bloque1,9,SAN FRANCISCO,-23.6224496,-64.9493572,administrative,ok
+24-de-septiembre,36,bloque1,10,JORDAN,-23.664716,-64.9533639,river,ok
+24-de-septiembre,36,bloque1,11,LIB GRAL SAN MARTIN.,-23.8093358,-64.7921741,administrative,ok
+23-de-agosto,36,salidas,0,LIB GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+23-de-agosto,36,salidas,1,JORDAN,-23.664716,-64.9533639,river,ok
+23-de-agosto,36,salidas,2,SAN FRANCISCO,-23.6224496,-64.9493572,administrative,ok
+23-de-agosto,36,salidas,3,PEÑA ALTA,-23.9843834,-65.8148687,isolated_dwelling,ok
+23-de-agosto,36,salidas,4,HUACANQUI,-23.5611039,-64.9683912,isolated_dwelling,ok
+23-de-agosto,36,salidas,5,PAMPICHELA,-23.5550167,-65.0087184,administrative,ok
+23-de-agosto,36,salidas,6,YERBA BUENA,-24.066925,-65.2317899,isolated_dwelling,ok
+23-de-agosto,36,salidas,7,VALLE GRANDE,-23.4767516,-64.9460176,administrative,ok
+23-de-agosto,36,salidas,8,VALLE COLORADO,-23.4136646,-64.9334276,village,ok
+23-de-agosto,36,regresos,0,VALLE COLORADO,-23.4136646,-64.9334276,village,ok
+23-de-agosto,36,regresos,1,VALLE GRANDE,-23.4767516,-64.9460176,administrative,ok
+23-de-agosto,36,regresos,2,YERBA BUENA,-24.066925,-65.2317899,isolated_dwelling,ok
+23-de-agosto,36,regresos,3,PAMPICHELA,-23.5550167,-65.0087184,administrative,ok
+23-de-agosto,36,regresos,4,HUACANQUI,-23.5611039,-64.9683912,isolated_dwelling,ok
+23-de-agosto,36,regresos,5,PEÑA ALTA,-23.9843834,-65.8148687,isolated_dwelling,ok
+23-de-agosto,36,regresos,6,SAN FRANCISCO,-23.6224496,-64.9493572,administrative,ok
+23-de-agosto,36,regresos,7,JORDAN,-23.664716,-64.9533639,river,ok
+23-de-agosto,36,regresos,8,LIB. GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+andes-bus,23,salidas,0,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+andes-bus,23,salidas,1,Purmamarca (Pueblo),-23.74655,-65.4992167,administrative,ok
+andes-bus,23,salidas,2,Purmamarca (Pueblo),-23.74655,-65.4992167,administrative,ok
+andes-bus,23,salidas,3,LIPAN,-23.8945134,-65.9917163,hamlet,ok
+andes-bus,23,salidas,4,POTRERRILLOS,-23.5069838,-65.4235263,isolated_dwelling,ok
+andes-bus,23,salidas,5,AGUAS BLANCAS,-22.7358802,-64.3566781,village,ok
+andes-bus,23,salidas,6,CRUCE COLORADOS,,,,no_geocodificable
+andes-bus,23,salidas,7,CRUCE RUTA NAC. 40,,,,no_geocodificable
+andes-bus,23,salidas,8,SANTUARIO TRES POZOS,-23.5327393,-65.9638003,police,ok
+andes-bus,23,salidas,9,CRUCE ABDON CASTRO TOLAY,,,,no_geocodificable
+andes-bus,23,salidas,10,SUSQUES,-23.3991768,-66.3675681,administrative,ok
+andes-bus,23,regresos,0,SUSQUES,-23.3991768,-66.3675681,administrative,ok
+andes-bus,23,regresos,1,CRUCE ABDON CASTRO TOLAY,,,,no_geocodificable
+andes-bus,23,regresos,2,SANTUARIO TRES POZOS,-23.5327393,-65.9638003,police,ok
+andes-bus,23,regresos,3,CRUCE RUTA NAC. 40,,,,no_geocodificable
+andes-bus,23,regresos,4,CRUCE COLORADOS,,,,no_geocodificable
+andes-bus,23,regresos,5,AGUAS BLANCAS,-22.7358802,-64.3566781,village,ok
+andes-bus,23,regresos,6,POTRERRILLOS,-23.5069838,-65.4235263,isolated_dwelling,ok
+andes-bus,23,regresos,7,LIPAN,-23.8945134,-65.9917163,hamlet,ok
+andes-bus,23,regresos,8,Purmamarca (Pueblo),-23.74655,-65.4992167,administrative,ok
+andes-bus,23,regresos,9,Purmamarca (Pueblo),-23.74655,-65.4992167,administrative,ok
+andes-bus,23,regresos,10,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+andes-norte,67,salidas,0,LA QUIACA,-22.1044609,-65.5966941,administrative,ok
+andes-norte,67,salidas,1,CIENEGUILLAS,-22.1005373,-65.8669361,administrative,ok
+andes-norte,67,salidas,2,EMP. YOSCABA,-22.1662061,-66.0250173,village,ok
+andes-norte,67,salidas,3,CUESTA DE URON,,,,sin_resultado
+andes-norte,67,salidas,4,ORATORIO,,,,no_geocodificable
+andes-norte,67,salidas,5,FILDOS DE ORO,,,,sin_resultado
+andes-norte,67,salidas,6,CABRERIA,-22.079165,-66.2573068,hamlet,ok
+andes-norte,67,regresos,0,CABRERIA,-22.079165,-66.2573068,hamlet,ok
+andes-norte,67,regresos,1,FILDOS DE ORO,,,,sin_resultado
+andes-norte,67,regresos,2,ORATORIO,,,,no_geocodificable
+andes-norte,67,regresos,3,CUESTA DE URON,,,,sin_resultado
+andes-norte,67,regresos,4,EMP. YOSCABA,-22.1662061,-66.0250173,village,ok
+andes-norte,67,regresos,5,CIENEGUILLAS,-22.1005373,-65.8669361,administrative,ok
+andes-norte,67,regresos,6,LA QUIACA,-22.1044609,-65.5966941,administrative,ok
+armagedon,59,bloque1,0,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+armagedon,59,bloque1,1,ACCESO VALIAZO,,,,no_geocodificable
+armagedon,59,bloque1,2,PUCARA,-22.1097859,-66.1363999,isolated_dwelling,ok
+armagedon,59,bloque1,3,ABRA DE CIANZO,,,,sin_resultado
+armagedon,59,bloque1,4,APARZO,-23.0996375,-65.1864222,hamlet,ok
+armagedon,59,bloque1,5,PALCA DE APARZO,-24.2641438,-65.2266761,residential,ok
+armagedon,59,bloque1,6,VARAS,-23.0988879,-65.1090647,hamlet,ok
+armagedon,59,bloque1,7,PUERTA DE ZENTA,,,,no_geocodificable
+armagedon,59,bloque1,8,CIANZO,-23.1733166,-65.1582974,hamlet,ok
+armagedon,59,regresos,0,CIANZO,-23.1733166,-65.1582974,hamlet,ok
+armagedon,59,regresos,1,PUERTA DE ZENTA,,,,no_geocodificable
+armagedon,59,regresos,2,VARAS,-23.0988879,-65.1090647,hamlet,ok
+armagedon,59,regresos,3,PALCA DE APARZO,-24.2641438,-65.2266761,residential,ok
+armagedon,59,regresos,4,APARZO,-23.0996375,-65.1864222,hamlet,ok
+armagedon,59,regresos,5,ABRA DE CIANZO,,,,sin_resultado
+armagedon,59,regresos,6,PUCARA,-22.1097859,-66.1363999,isolated_dwelling,ok
+armagedon,59,regresos,7,ACCESO VALIAZO,,,,no_geocodificable
+armagedon,59,regresos,8,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+balut,1,bloque1,0,L.G. SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+balut,1,bloque1,1,F. PINTADO,-23.9425671,-64.8023369,administrative,ok
+balut,1,bloque1,2,CHALICAN,-24.0704601,-64.807087,village,ok
+balut,1,bloque1,3,EL QUEMADO,-24.105548,-64.8251158,administrative,ok
+balut,1,bloque1,4,ARRAYANAL,-24.1778729,-64.8415548,village,ok
+balut,1,bloque1,5,SAN PEDRO,-24.2689397,-65.2208582,residential,ok
+balut,1,bloque1,6,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+barranca,84,salidas,0,BARRANCAS,-23.3420099,-66.0914002,administrative,ok
+barranca,84,salidas,1,CASABINDO,-22.9846344,-66.0334001,village,ok
+barranca,84,salidas,2,SANTA ANA,-23.3559711,-64.9891473,administrative,ok
+barranca,84,salidas,3,TUSAQUILLAS,-23.1900615,-65.9894411,village,ok
+barranca,84,salidas,4,SAUZALITO,-23.6473948,-64.5808185,river,ok
+barranca,84,salidas,5,ALFARCITO,-23.3198943,-65.973485,village,ok
+barranca,84,salidas,6,RINCONADILLAS,-23.3850752,-65.9567215,village,ok
+barranca,84,salidas,7,TRES POZOS,-23.5325683,-65.9633193,village,ok
+barranca,84,salidas,8,PURMAMARCA,-23.74655,-65.4992167,administrative,ok
+barranca,84,salidas,9,PURMAMARCA,-23.74655,-65.4992167,administrative,ok
+barranca,84,salidas,10,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+burgos-bus,39,salidas,0,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+burgos-bus,39,salidas,1,CARA CARA,-22.5637218,-65.8615123,hamlet,ok
+burgos-bus,39,salidas,2,CIENAGA,-21.9575852,-66.2675335,peak,ok
+burgos-bus,39,salidas,3,SANTO DOMINGO,-24.3887183,-65.1443651,suburb,ok
+burgos-bus,39,salidas,4,LIVIARA,-22.5202471,-66.3379297,village,ok
+burgos-bus,39,salidas,5,LIVIARA,-22.5202471,-66.3379297,village,ok
+burgos-bus,39,salidas,6,LOMA BLANCA,-22.472178,-66.4842206,hamlet,ok
+burgos-bus,39,salidas,7,CUSI CUSI,-22.3403128,-66.4935689,administrative,ok
+burgos-bus,39,regresos,0,CUSI CUSI,-22.3403128,-66.4935689,administrative,ok
+burgos-bus,39,regresos,1,LOMA BLANCA,-22.472178,-66.4842206,hamlet,ok
+burgos-bus,39,regresos,2,LIVIARA,-22.5202471,-66.3379297,village,ok
+burgos-bus,39,regresos,3,SANTO DOMINGO,-24.3887183,-65.1443651,suburb,ok
+burgos-bus,39,regresos,4,CIENAGA,-21.9575852,-66.2675335,peak,ok
+burgos-bus,39,regresos,5,CARA CARA,-22.5637218,-65.8615123,hamlet,ok
+burgos-bus,39,regresos,6,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+el-humahuaqueno,87,salidas,0,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+el-humahuaqueno,87,salidas,1,CHORRILLOS,-23.1292685,-65.367137,hamlet,ok
+el-humahuaqueno,87,salidas,2,HORNADITAS,-23.086688,-65.3846514,hamlet,ok
+el-humahuaqueno,87,salidas,3,CRUCE ITURBE,,,,no_geocodificable
+el-humahuaqueno,87,salidas,4,H. IRIGOYEN,-24.2228636,-64.8378759,neighbourhood,ok
+el-humahuaqueno,87,salidas,5,LA CUEVA,-22.9261692,-65.3659143,hamlet,ok
+el-humahuaqueno,87,salidas,6,PUEBLO VIEJO,-22.8372669,-65.2142794,village,ok
+el-humahuaqueno,87,salidas,7,CASILLAS,,,,no_geocodificable
+el-humahuaqueno,87,regresos,0,CASILLAS,,,,no_geocodificable
+el-humahuaqueno,87,regresos,1,PUEBLO VIEJO,-22.8372669,-65.2142794,village,ok
+el-humahuaqueno,87,regresos,2,LA CUEVA,-22.9261692,-65.3659143,hamlet,ok
+el-humahuaqueno,87,regresos,3,H. IRIGOYEN,-24.2228636,-64.8378759,neighbourhood,ok
+el-humahuaqueno,87,regresos,4,CRUCE ITURBE,,,,no_geocodificable
+el-humahuaqueno,87,regresos,5,HORNADITAS,-23.086688,-65.3846514,hamlet,ok
+el-humahuaqueno,87,regresos,6,CHORRILLOS,-23.1292685,-65.367137,hamlet,ok
+el-humahuaqueno,87,regresos,7,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+el-quiaqueno-srl,?,salidas,0,EL TALAR,-23.5575972,-64.3615471,administrative,ok
+el-quiaqueno-srl,?,salidas,1,VINALITO,-23.6679072,-64.4138166,village,ok
+el-quiaqueno-srl,?,salidas,2,CAIMANCITO,-23.7399337,-64.5928185,administrative,ok
+el-quiaqueno-srl,?,salidas,3,CALILEGUA,-23.774232,-64.7701918,administrative,ok
+el-quiaqueno-srl,?,salidas,4,LIB. GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+el-quiaqueno-srl,?,salidas,5,LIB. GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+el-quiaqueno-srl,?,salidas,6,SAN PEDRO,-24.2689397,-65.2208582,residential,ok
+el-quiaqueno-srl,?,salidas,7,SAN PEDRO,-24.2689397,-65.2208582,residential,ok
+el-quiaqueno-srl,?,salidas,8,S.S.DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+el-quiaqueno-srl,?,regresos,0,S.S.DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+el-quiaqueno-srl,?,regresos,1,SAN PEDRO,-24.2689397,-65.2208582,residential,ok
+el-quiaqueno-srl,?,regresos,2,SAN PEDRO,-24.2689397,-65.2208582,residential,ok
+el-quiaqueno-srl,?,regresos,3,LIB. GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+el-quiaqueno-srl,?,regresos,4,LIB. GRAL SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+el-quiaqueno-srl,?,regresos,5,CALILEGUA,-23.774232,-64.7701918,administrative,ok
+el-quiaqueno-srl,?,regresos,6,CAIMANCITO,-23.7399337,-64.5928185,administrative,ok
+el-quiaqueno-srl,?,regresos,7,VINALITO,-23.6679072,-64.4138166,village,ok
+el-quiaqueno-srl,?,regresos,8,EL TALAR,-23.5575972,-64.3615471,administrative,ok
+el-yaveno,71,bloque1,0,LA QUIACA,-22.1044609,-65.5966941,administrative,ok
+el-yaveno,71,bloque1,1,YAVI,-22.1307255,-65.4625162,administrative,ok
+el-yaveno,71,bloque1,2,YAVI CHICO,-22.0983161,-65.4549058,village,ok
+el-yaveno,71,bloque1,3,YAVI CHICO,-22.0983161,-65.4549058,village,ok
+el-yaveno,71,bloque1,4,YAVI.,-22.1307255,-65.4625162,administrative,ok
+el-yaveno,71,bloque1,5,LA QUIACA,-22.1044609,-65.5966941,administrative,ok
+etel-viajes,74,salidas,0,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+etel-viajes,74,salidas,1,LEON,-24.2038036,-65.2628782,residential,ok
+etel-viajes,74,salidas,2,BARCENA,-24.199002,-65.2832301,residential,ok
+etel-viajes,74,salidas,3,VOLCAN,-24.3857795,-65.1186512,residential,ok
+etel-viajes,74,salidas,4,VOLCAN,-24.3857795,-65.1186512,residential,ok
+etel-viajes,74,salidas,5,TUMBAYA,-23.8575495,-65.4670199,administrative,ok
+etel-viajes,74,salidas,6,PURMAMARCA,-23.74655,-65.4992167,administrative,ok
+etel-viajes,74,salidas,7,PURMAMARCA,-23.74655,-65.4992167,administrative,ok
+etel-viajes,74,salidas,8,CRECE COLORADO,,,,sin_resultado
+etel-viajes,74,salidas,9,EL MORENO,-23.8528347,-65.8319821,village,ok
+evelia,3,bloque1,0,S. S. de JUJUY,-24.1852569,-65.2994789,administrative,ok
+evelia,3,bloque1,1,Leon,-24.2038036,-65.2628782,residential,ok
+evelia,3,bloque1,2,Barcena,-24.199002,-65.2832301,residential,ok
+evelia,3,bloque1,3,Volcan,-24.3857795,-65.1186512,residential,ok
+evelia,3,bloque1,4,Volcan,-24.3857795,-65.1186512,residential,ok
+evelia,3,bloque1,5,Tumbaya,-23.8575495,-65.4670199,administrative,ok
+evelia,3,bloque1,6,Purmamarca P.,-23.7480622,-65.5058526,unclassified,ok
+evelia,3,bloque1,7,Purmamarca P.,-23.7480622,-65.5058526,unclassified,ok
+evelia,3,bloque1,8,Maimara,-23.624503,-65.4086015,administrative,ok
+evelia,3,bloque1,9,Tilcara,-23.5769014,-65.393396,administrative,ok
+evelia,3,bloque1,10,Tilcara,-23.5769014,-65.393396,administrative,ok
+evelia,3,bloque1,11,Huacalera,-23.4335279,-65.3509695,administrative,ok
+evelia,3,bloque1,12,Senador Perez,-24.1786053,-65.308979,secondary,ok
+evelia,3,bloque1,13,UQUIA,-24.2628966,-65.2200715,residential,ok
+evelia,3,bloque1,14,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+evelia,3,bloque1,15,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+evelia,3,bloque1,16,Uquia,-24.2628966,-65.2200715,residential,ok
+evelia,3,bloque1,17,Senador Perez,-24.1786053,-65.308979,secondary,ok
+evelia,3,bloque1,18,Huacalera,-23.4335279,-65.3509695,administrative,ok
+evelia,3,bloque1,19,Tilcara,-23.5769014,-65.393396,administrative,ok
+evelia,3,bloque1,20,Tilcara,-23.5769014,-65.393396,administrative,ok
+evelia,3,bloque1,21,Maimara,-23.624503,-65.4086015,administrative,ok
+evelia,3,bloque1,22,Purmamarca P.,-23.7480622,-65.5058526,unclassified,ok
+evelia,3,bloque1,23,Purmamarca P.,-23.7480622,-65.5058526,unclassified,ok
+evelia,3,bloque1,24,Tumbaya,-23.8575495,-65.4670199,administrative,ok
+evelia,3,bloque1,25,Volcan,-24.3857795,-65.1186512,residential,ok
+evelia,3,bloque1,26,Volcan,-24.3857795,-65.1186512,residential,ok
+evelia,3,bloque1,27,Barcena,-24.199002,-65.2832301,residential,ok
+evelia,3,bloque1,28,Leon,-24.2038036,-65.2628782,residential,ok
+evelia,3,bloque1,29,S. S. de JUJUY,-24.1852569,-65.2994789,administrative,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,0,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,1,MIRAFLORES,-22.866667,-65.8,locality,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,2,TAMBILLOS,-22.8968768,-65.9628641,hamlet,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,3,CASABINDO,-22.9846344,-66.0334001,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,4,CASABINDO,-22.9846344,-66.0334001,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,5,SANTA ANA,-23.3559711,-64.9891473,administrative,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,6,SANTA ANA,-23.3559711,-64.9891473,administrative,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,7,TUSAQUILLAS,-23.1900615,-65.9894411,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,8,SAUSALITO,-23.2862254,-65.9671015,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,9,ALFARCITO,-23.3198943,-65.973485,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,10,RINCONADILLAS,-23.3850752,-65.9567215,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,11,RINCONADILLAS,-23.3850752,-65.9567215,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,12,ALFARCITO,-23.3198943,-65.973485,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,13,SAUSALITO,-23.2862254,-65.9671015,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,14,TUSAQUILLAS,-23.1900615,-65.9894411,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,15,SANTA ANA,-23.3559711,-64.9891473,administrative,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,16,SANTA ANA,-23.3559711,-64.9891473,administrative,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,17,CASABINDO,-22.9846344,-66.0334001,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,18,CASABINDO,-22.9846344,-66.0334001,village,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,19,TAMBILLOS,-22.8968768,-65.9628641,hamlet,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,20,MIRAFLORES,-22.866667,-65.8,locality,ok
+fdo-gutierrez-e-hijos-srl,56,bloque1,21,ABRA PAMPA.,-22.7227697,-65.6969972,administrative,ok
+figueroa,50,salidas,0,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+figueroa,50,regresos,0,PTE. DIQUE LOS ALISOS,,,,sin_resultado
+figueroa,50,regresos,1,LOS ALISOS,-24.2720245,-65.293911,village,ok
+figueroa,50,regresos,2,S. S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+figueroa,50,salidas,0,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+figueroa,50,regresos,0,PTE. DIQUE LOS ALISOS,,,,sin_resultado
+figueroa,50,regresos,1,LOS ALISOS,-24.2720245,-65.293911,village,ok
+figueroa,50,regresos,2,S. S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+futuro-srl,9,salidas,0,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+futuro-srl,9,salidas,1,LOS ALISOS,-24.2720245,-65.293911,village,ok
+futuro-srl,9,salidas,2,EL CARMEN,-24.3888414,-65.2615664,administrative,ok
+futuro-srl,9,salidas,3,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+futuro-srl,9,salidas,4,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+futuro-srl,9,salidas,5,M. VERON,,,,sin_resultado
+futuro-srl,9,salidas,6,PERICO,-24.3761853,-65.1181555,administrative,ok
+futuro-srl,9,llegadas,0,PERICO,-24.3761853,-65.1181555,administrative,ok
+futuro-srl,9,llegadas,1,M. VERON,,,,sin_resultado
+futuro-srl,9,llegadas,2,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+futuro-srl,9,llegadas,3,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+futuro-srl,9,llegadas,4,EL CARMEN,-24.3888414,-65.2615664,administrative,ok
+futuro-srl,9,llegadas,5,LOS ALISOS,-24.2720245,-65.293911,village,ok
+futuro-srl,9,llegadas,6,M. VERON,,,,sin_resultado
+futuro-srl,9,llegadas,7,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+gch-gaspar,40,bloque1,0,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+gch-gaspar,40,bloque1,1,COCHINOCA,-22.7449258,-65.8960162,village,ok
+gch-gaspar,40,bloque1,2,COCHINOCA,-22.7449258,-65.8960162,village,ok
+gch-gaspar,40,bloque1,3,QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+gch-gaspar,40,bloque1,4,ABRA DE QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+gch-gaspar,40,bloque1,5,MUÑAYOC,-22.6986225,-66.1298915,hamlet,ok
+gch-gaspar,40,bloque1,6,MUÑAYOC,-22.6986225,-66.1298915,hamlet,ok
+gch-gaspar,40,bloque1,7,ABRA DE QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+gch-gaspar,40,bloque1,8,QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+gch-gaspar,40,bloque1,9,COCHINOCA,-22.7449258,-65.8960162,village,ok
+gch-gaspar,40,bloque1,10,COCHINOCA,-22.7449258,-65.8960162,village,ok
+gch-gaspar,40,bloque1,11,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+gral-savio,25,bloque1,0,PERICO,-24.3761853,-65.1181555,administrative,ok
+gral-savio,25,bloque1,1,SANTO DOMINGO,-24.3887183,-65.1443651,suburb,ok
+gral-savio,25,bloque1,2,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+gral-savio,25,bloque1,3,OVEJERIA,-23.5487261,-65.3375217,isolated_dwelling,ok
+gral-savio,25,bloque1,4,M. VERON,,,,sin_resultado
+gral-savio,25,bloque1,5,P. BLANCA.,-24.535051,-65.072471,administrative,ok
+gral-savio,25,bloque1,6,P. BLANCA.,-24.535051,-65.072471,administrative,ok
+gral-savio,25,bloque1,7,M. VERON,,,,sin_resultado
+gral-savio,25,bloque1,8,OVEJERIA,-23.5487261,-65.3375217,isolated_dwelling,ok
+gral-savio,25,bloque1,9,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+gral-savio,25,bloque1,10,SANTO DOMINGO,-24.3887183,-65.1443651,suburb,ok
+gral-savio,25,bloque1,11,PERICO,-24.3761853,-65.1181555,administrative,ok
+gral-savio,25-A,bloque1,0,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-A,bloque1,1,PICHANAS,-24.5755728,-64.9625952,hamlet,ok
+gral-savio,25-A,bloque1,2,MANANTIALES,-24.5339026,-64.9772447,village,ok
+gral-savio,25-A,bloque1,3,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-B,bloque1,0,PUESTO VIEJO,-24.4824596,-64.9665538,administrative,ok
+gral-savio,25-B,bloque1,1,SAN ANTONIO,-24.3703757,-65.3315958,administrative,ok
+gral-savio,25-B,bloque1,2,MANANTIALES,-24.5339026,-64.9772447,village,ok
+gral-savio,25-B,bloque1,3,PAMPA VIEJA,-24.5172039,-65.0308976,isolated_dwelling,ok
+gral-savio,25-B,bloque1,4,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-B,bloque1,5,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-B,bloque1,6,PAMPA VIEJA,-24.5172039,-65.0308976,isolated_dwelling,ok
+gral-savio,25-B,bloque1,7,MANANTIALES,-24.5339026,-64.9772447,village,ok
+gral-savio,25-B,bloque1,8,SAN ANTONIO,-24.3703757,-65.3315958,administrative,ok
+gral-savio,25-B,bloque1,9,PUESTO VIEJO,-24.4824596,-64.9665538,administrative,ok
+gral-savio,25-C,bloque1,0,PUESTO VIEJO,-24.4824596,-64.9665538,administrative,ok
+gral-savio,25-C,bloque1,1,SAN ANTONIO,-24.3703757,-65.3315958,administrative,ok
+gral-savio,25-C,bloque1,2,MANATIALES,-24.5339026,-64.9772447,village,ok
+gral-savio,25-C,bloque1,3,PAMPA VIEJA,-24.5172039,-65.0308976,isolated_dwelling,ok
+gral-savio,25-C,bloque1,4,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-C,bloque1,5,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-C,bloque1,6,MAQ . VERON,,,,no_geocodificable
+gral-savio,25-C,bloque1,7,LA OVEJERIA X Alto Verde,,,,sin_resultado
+gral-savio,25-C,bloque1,8,CIUDAD PERICO,-24.3692855,-65.1072822,suburb,ok
+gral-savio,25-C,bloque1,9,CIUDAD PERICO,-24.3692855,-65.1072822,suburb,ok
+gral-savio,25-C,bloque1,10,LA OVEJERIA X Alto Verde,,,,sin_resultado
+gral-savio,25-C,bloque1,11,MAQ . VERON,,,,no_geocodificable
+gral-savio,25-C,bloque1,12,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-C,bloque1,13,PAMPA BLANCA,-24.535051,-65.072471,administrative,ok
+gral-savio,25-C,bloque1,14,PAMPA VIEJA,-24.5172039,-65.0308976,isolated_dwelling,ok
+gral-savio,25-C,bloque1,15,MANANTIALES,-24.5339026,-64.9772447,village,ok
+gral-savio,25-C,bloque1,16,SAN ANTONIO,-24.3703757,-65.3315958,administrative,ok
+gral-savio,25-C,bloque1,17,PUESTO VIEJO,-24.4824596,-64.9665538,administrative,ok
+jama-bus,3,bloque1,0,S. S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+jama-bus,3,bloque1,1,LEON,-24.2038036,-65.2628782,residential,ok
+jama-bus,3,bloque1,2,BARCENA,-24.199002,-65.2832301,residential,ok
+jama-bus,3,bloque1,3,VOLCAN,-24.3857795,-65.1186512,residential,ok
+jama-bus,3,bloque1,4,TUMBAYA,-23.8575495,-65.4670199,administrative,ok
+jama-bus,3,bloque1,5,PURMAMARCA CRUCE,-23.74655,-65.4992167,administrative,ok
+jama-bus,3,bloque1,6,MAIMARA,-23.624503,-65.4086015,administrative,ok
+jama-bus,3,bloque1,7,TILCARA,-23.5769014,-65.393396,administrative,ok
+jama-bus,3,bloque1,8,TILCARA,-23.5769014,-65.393396,administrative,ok
+jama-bus,3,bloque1,9,MAIMARA,-23.624503,-65.4086015,administrative,ok
+jama-bus,3,bloque1,10,PURMAMARCA CRUCE,-23.74655,-65.4992167,administrative,ok
+jama-bus,3,bloque1,11,TUMBAYA,-23.8575495,-65.4670199,administrative,ok
+jama-bus,3,bloque1,12,VOLCÁN,-24.3857795,-65.1186512,residential,ok
+jama-bus,3,bloque1,13,BARCENA,-24.199002,-65.2832301,residential,ok
+jama-bus,3,bloque1,14,LEÓN,-24.2038036,-65.2628782,residential,ok
+jama-bus,3,bloque1,15,S S de JUJUY,-24.1852569,-65.2994789,administrative,ok
+linea-60-jujuy-la-mendieta,60,salidas,0,Sale,,,,sin_resultado
+linea-60-jujuy-la-mendieta,60,regresos,0,Sale,,,,sin_resultado
+pana-bus,39,salidas,0,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+pana-bus,39,salidas,1,CARA CARA,-22.5637218,-65.8615123,hamlet,ok
+pana-bus,39,salidas,2,CIENAGA,-21.9575852,-66.2675335,peak,ok
+pana-bus,39,salidas,3,RINCONADA,-22.440454,-66.1664137,administrative,ok
+pana-bus,39,salidas,4,RINCONADA,-22.440454,-66.1664137,administrative,ok
+pana-bus,39,salidas,5,SANTO DOMINGO,-24.3887183,-65.1443651,suburb,ok
+pana-bus,39,salidas,6,LIVIARA,-22.5202471,-66.3379297,village,ok
+pana-bus,39,salidas,7,LOMA BLANCA,-22.472178,-66.4842206,hamlet,ok
+pana-bus,39,salidas,8,CUSI CUSI,-22.3403128,-66.4935689,administrative,ok
+pana-bus,39,regresos,0,CUSI CUSI,-22.3403128,-66.4935689,administrative,ok
+pana-bus,39,regresos,1,LOMA BLANCA,-22.472178,-66.4842206,hamlet,ok
+pana-bus,39,regresos,2,LIVIARA,-22.5202471,-66.3379297,village,ok
+pana-bus,39,regresos,3,SANTO DOMINGO,-24.3887183,-65.1443651,suburb,ok
+pana-bus,39,regresos,4,RINCONADA,-22.440454,-66.1664137,administrative,ok
+pana-bus,39,regresos,5,RINCONADA,-22.440454,-66.1664137,administrative,ok
+pana-bus,39,regresos,6,CIENAGA,-21.9575852,-66.2675335,peak,ok
+pana-bus,39,regresos,7,CARA CARA,-22.5637218,-65.8615123,hamlet,ok
+pana-bus,39,regresos,8,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,0,Abra Pampa,-22.7227697,-65.6969972,administrative,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,1,Cara Cara,-22.5637218,-65.8615123,hamlet,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,2,Rio Cincel,,,,no_geocodificable
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,3,Escuela Cienego Grande,,,,no_geocodificable
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,4,Rinconada,-22.440454,-66.1664137,administrative,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,5,Rinconada,-22.440454,-66.1664137,administrative,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,6,Empalme Morros,,,,no_geocodificable
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,7,Esc. Santo Domingo,-24.3860287,-65.1472356,school,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,salidas,8,Liviara,-22.5202471,-66.3379297,village,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,0,Liviara,-22.5202471,-66.3379297,village,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,1,Esc. Santo Domingo,-24.3860287,-65.1472356,school,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,2,Empalme Morros,,,,no_geocodificable
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,3,Rinconada,-22.440454,-66.1664137,administrative,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,4,Rinconada,-22.440454,-66.1664137,administrative,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,5,Escuela Cienego Grande,,,,no_geocodificable
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,6,Rio Cincel,,,,no_geocodificable
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,7,Cara Cara,-22.5637218,-65.8615123,hamlet,ok
+panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54,65,regresos,8,Abra Pampa,-22.7227697,-65.6969972,administrative,ok
+purmamarca-jv-sas,68,salidas,0,LIB. GRAL. SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+purmamarca-jv-sas,68,salidas,1,CALILEGUA,-23.774232,-64.7701918,administrative,ok
+purmamarca-jv-sas,68,salidas,2,LOTE LIBERTAD,,,,no_geocodificable
+purmamarca-jv-sas,68,salidas,3,CAIMANCITO,-23.7399337,-64.5928185,administrative,ok
+purmamarca-jv-sas,68,salidas,4,CAIMANCITO,-23.7399337,-64.5928185,administrative,ok
+purmamarca-jv-sas,68,salidas,5,YUTO,-23.6428337,-64.4716037,administrative,ok
+purmamarca-jv-sas,68,regresos,0,YUTO,-23.6428337,-64.4716037,administrative,ok
+purmamarca-jv-sas,68,regresos,1,CAIMANCITO,-23.7399337,-64.5928185,administrative,ok
+purmamarca-jv-sas,68,regresos,2,CAIMANCITO,-23.7399337,-64.5928185,administrative,ok
+purmamarca-jv-sas,68,regresos,3,LOTE LIBERTAD,,,,no_geocodificable
+purmamarca-jv-sas,68,regresos,4,CALILEGUA,-23.774232,-64.7701918,administrative,ok
+purmamarca-jv-sas,68,regresos,5,LIB. GRAL. SAN MARTIN,-23.8093358,-64.7921741,administrative,ok
+san-cayetano-srl,9,bloque1,0,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+san-cayetano-srl,9,bloque1,1,LOS ALISOS,-24.2720245,-65.293911,village,ok
+san-cayetano-srl,9,bloque1,2,EL CARMEN,-24.3888414,-65.2615664,administrative,ok
+san-cayetano-srl,9,bloque1,3,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+san-cayetano-srl,9,bloque1,4,OVEJERIA,-23.5487261,-65.3375217,isolated_dwelling,ok
+san-cayetano-srl,9,bloque1,5,MAQ. VERON,,,,no_geocodificable
+san-cayetano-srl,9,bloque1,6,MAQ VERON,,,,no_geocodificable
+san-cayetano-srl,9,bloque1,7,OVEJERIA,-23.5487261,-65.3375217,isolated_dwelling,ok
+san-cayetano-srl,9,bloque1,8,MONTERRICO,-24.4415518,-65.1646447,administrative,ok
+san-cayetano-srl,9,bloque1,9,EL CARMEN,-24.3888414,-65.2615664,administrative,ok
+san-cayetano-srl,9,bloque1,10,LOS ALISOS,-24.2720245,-65.293911,village,ok
+san-cayetano-srl,9,bloque1,11,S.S DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+san-jose-s-a-linea-15-60,60,salidas,0,Sale,,,,sin_resultado
+san-jose-s-a-linea-15-60,60,regresos,0,Sale,,,,sin_resultado
+san-jose-s-a-3a,3-A,salidas,0,TILCARA,-23.5769014,-65.393396,administrative,ok
+san-jose-s-a-3a,3-A,salidas,1,MAIMARA,-23.624503,-65.4086015,administrative,ok
+san-jose-s-a-3a,3-A,salidas,2,PURMAMARCA PUEBLO,-23.74655,-65.4992167,administrative,ok
+san-jose-s-a-3a,3-A,llegadas,0,PURMAMARCA PUEBLO,-23.74655,-65.4992167,administrative,ok
+san-jose-s-a-3a,3-A,llegadas,1,MAIMARA,-23.624503,-65.4086015,administrative,ok
+san-jose-s-a-3a,3-A,llegadas,2,TILCARA,-23.5769014,-65.393396,administrative,ok
+santa-ana-srl,3,salidas,0,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+santa-ana-srl,3,salidas,1,UQUIA,-24.2628966,-65.2200715,residential,ok
+santa-ana-srl,3,salidas,2,SENADOR PEREZ,-24.1786053,-65.308979,secondary,ok
+santa-ana-srl,3,salidas,3,HUACALERA,-23.4335279,-65.3509695,administrative,ok
+santa-ana-srl,3,salidas,4,TILCARA,-23.5769014,-65.393396,administrative,ok
+santa-ana-srl,3,salidas,5,TILCARA,-23.5769014,-65.393396,administrative,ok
+santa-ana-srl,3,salidas,6,MAIMARA,-23.624503,-65.4086015,administrative,ok
+santa-ana-srl,3,salidas,7,PURMAMARCA Pueblo,-23.74655,-65.4992167,administrative,ok
+santa-ana-srl,3,salidas,8,TUMBAYA,-23.8575495,-65.4670199,administrative,ok
+santa-ana-srl,3,salidas,9,VOLCAN,-24.3857795,-65.1186512,residential,ok
+santa-ana-srl,3,salidas,10,VOLCAN,-24.3857795,-65.1186512,residential,ok
+santa-ana-srl,3,salidas,11,BARCENA,-24.199002,-65.2832301,residential,ok
+santa-ana-srl,3,salidas,12,LEON,-24.2038036,-65.2628782,residential,ok
+santa-ana-srl,3,salidas,13,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+santa-ana-srl,3,salidas,14,S.S. DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+santa-ana-srl,3,salidas,15,LEON,-24.2038036,-65.2628782,residential,ok
+santa-ana-srl,3,salidas,16,BARCENA,-24.199002,-65.2832301,residential,ok
+santa-ana-srl,3,salidas,17,VOLCAN,-24.3857795,-65.1186512,residential,ok
+santa-ana-srl,3,salidas,18,VOLCAN,-24.3857795,-65.1186512,residential,ok
+santa-ana-srl,3,salidas,19,TUMBAYA,-23.8575495,-65.4670199,administrative,ok
+santa-ana-srl,3,salidas,20,PURMAMARCA PUEBLO,-23.74655,-65.4992167,administrative,ok
+santa-ana-srl,3,salidas,21,MAIMARA,-23.624503,-65.4086015,administrative,ok
+santa-ana-srl,3,salidas,22,TILCARA,-23.5769014,-65.393396,administrative,ok
+santa-ana-srl,3,salidas,23,TILCARA,-23.5769014,-65.393396,administrative,ok
+santa-ana-srl,3,salidas,24,HUACALERA,-23.4335279,-65.3509695,administrative,ok
+santa-ana-srl,3,salidas,25,SENADOR PEREZ,-24.1786053,-65.308979,secondary,ok
+santa-ana-srl,3,salidas,26,UQUIA,-24.2628966,-65.2200715,residential,ok
+santa-ana-srl,3,salidas,27,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+t-cruz,73,salidas,0,San Salvador de Jujuy,-24.1852569,-65.2994789,administrative,ok
+t-cruz,73,salidas,1,Rio Lozano,,,,no_geocodificable
+t-cruz,73,salidas,2,Casa Condori,,,,sin_resultado
+t-cruz,73,salidas,3,El Durazno,-23.1971586,-65.3446637,neighbourhood,ok
+t-cruz,73,salidas,4,Cementerio,,,,no_geocodificable
+t-cruz,73,salidas,5,Rio Tesorero,,,,no_geocodificable
+t-cruz,73,salidas,6,Laguna de Tesorero,-23.9524693,-65.2980518,water,ok
+t-cruz,73,llegadas,0,Laguna de Tesorero,-23.9524693,-65.2980518,water,ok
+t-cruz,73,llegadas,1,Rio Tesorero,,,,no_geocodificable
+t-cruz,73,llegadas,2,Cementerio,,,,no_geocodificable
+t-cruz,73,llegadas,3,El Durazno,-23.1971586,-65.3446637,neighbourhood,ok
+t-cruz,73,llegadas,4,Casa Condori,,,,sin_resultado
+t-cruz,73,llegadas,5,Rio Lozano,,,,no_geocodificable
+t-cruz,73,llegadas,6,San Salvador de Jujuy.,-24.1852569,-65.2994789,administrative,ok
+tasil,33,bloque1,0,FRAILE PINTADO,-23.9425671,-64.8023369,administrative,ok
+tasil,33,bloque1,1,L.Gral.S.M,-23.8093358,-64.7921741,administrative,ok
+tasil,33,bloque1,2,L.Gral.S.M,-23.8093358,-64.7921741,administrative,ok
+tasil,33,bloque1,3,FRAILE PINTADO,-23.9425671,-64.8023369,administrative,ok
+tasil,33,bloque1,4,FRAILE PINTADO,-23.9425671,-64.8023369,administrative,ok
+tasil,33,bloque1,5,L.Gral.S.M,-23.8093358,-64.7921741,administrative,ok
+tasil,33,bloque1,6,L.Gral.S.M,-23.8093358,-64.7921741,administrative,ok
+tasil,33,bloque1,7,FRAILE PINTADO,-23.9425671,-64.8023369,administrative,ok
+tasil,33,bloque1,0,FRAILE PINTADO,-23.9425671,-64.8023369,administrative,ok
+tasil,33,bloque1,1,L.Gral.S.M,-23.8093358,-64.7921741,administrative,ok
+tasil,33,bloque1,2,L.Gral.S.M,-23.8093358,-64.7921741,administrative,ok
+tasil,33,bloque1,3,FRAILE PINTADO,-23.9425671,-64.8023369,administrative,ok
+transporte-fenix,59,bloque1,0,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+transporte-fenix,59,bloque1,1,ACCESO VALIAZO,,,,no_geocodificable
+transporte-fenix,59,bloque1,2,PUCARA,-22.1097859,-66.1363999,isolated_dwelling,ok
+transporte-fenix,59,bloque1,3,APARZO,-23.0996375,-65.1864222,hamlet,ok
+transporte-fenix,59,bloque1,4,PALCA DE APARZO,-24.2641438,-65.2266761,residential,ok
+transporte-fenix,59,bloque1,5,VARAS,-23.0988879,-65.1090647,hamlet,ok
+transporte-fenix,59,bloque1,6,PUERTA DE ZENTA,,,,no_geocodificable
+transporte-fenix,59,bloque1,7,CIANZO,-23.1733166,-65.1582974,hamlet,ok
+transporte-fenix,59,regresos,0,CIANZO,-23.1733166,-65.1582974,hamlet,ok
+transporte-fenix,59,regresos,1,PUERTA DE ZENTA,,,,no_geocodificable
+transporte-fenix,59,regresos,2,VARAS,-23.0988879,-65.1090647,hamlet,ok
+transporte-fenix,59,regresos,3,PALCA DE APARZO,-24.2641438,-65.2266761,residential,ok
+transporte-fenix,59,regresos,4,APARZO,-23.0996375,-65.1864222,hamlet,ok
+transporte-fenix,59,regresos,5,PUCARA,-22.1097859,-66.1363999,isolated_dwelling,ok
+transporte-fenix,59,regresos,6,ACCESO VALIAZO,,,,no_geocodificable
+transporte-fenix,59,regresos,7,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+transporte-iruya,70,salidas,0,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+transporte-iruya,70,salidas,1,CHORRILLOS,-23.1292685,-65.367137,hamlet,ok
+transporte-iruya,70,salidas,2,HORNADITAS,-23.086688,-65.3846514,hamlet,ok
+transporte-iruya,70,salidas,3,CRUCE RUTA 9/13,,,,no_geocodificable
+transporte-iruya,70,salidas,4,ITURBE,-22.9786388,-65.3534762,administrative,ok
+transporte-iruya,70,salidas,5,CHAUPI RODEO,-22.9310342,-65.3116762,hamlet,ok
+transporte-iruya,70,salidas,6,CONDOR,,,,no_geocodificable
+transporte-iruya,70,salidas,7,ABRA DEL CONDOR,-22.8875727,-65.2499296,saddle,ok
+transporte-iruya,70,regresos,0,ABRA DEL CONDOR,-22.8875727,-65.2499296,saddle,ok
+transporte-iruya,70,regresos,1,CONDOR,,,,no_geocodificable
+transporte-iruya,70,regresos,2,CHAUPI RODEO,-22.9310342,-65.3116762,hamlet,ok
+transporte-iruya,70,regresos,3,ITURBE,-22.9786388,-65.3534762,administrative,ok
+transporte-iruya,70,regresos,4,CRUCE RUTA 9/13,,,,no_geocodificable
+transporte-iruya,70,regresos,5,HORNADITAS,-23.086688,-65.3846514,hamlet,ok
+transporte-iruya,70,regresos,6,CHORRILLOS,-23.1292685,-65.367137,hamlet,ok
+transporte-iruya,70,regresos,7,HUMAHUACA,-23.2040265,-65.3487763,administrative,ok
+transporte-lopez,80,salidas,0,LA QUIACA,-22.1044609,-65.5966941,administrative,ok
+transporte-lopez,80,salidas,1,CASTI,-22.1624178,-65.4448487,hamlet,ok
+transporte-lopez,80,salidas,2,EL CONDOR,-22.3884522,-65.337405,administrative,ok
+transporte-lopez,80,regresos,0,EL CONDOR,-22.3884522,-65.337405,administrative,ok
+transporte-lopez,80,regresos,1,CASTI,-22.1624178,-65.4448487,hamlet,ok
+transporte-lopez,80,regresos,2,LA QUIACA,-22.1044609,-65.5966941,administrative,ok
+transporte-nahuel,86,salidas,0,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+transporte-nahuel,86,salidas,1,CRUCE PERICO,,,,no_geocodificable
+transporte-nahuel,86,salidas,2,SAN PEDRO DE JUJUY,-24.2316261,-64.8678819,town,ok
+transporte-nahuel,86,salidas,3,RODEITO,-24.2707807,-64.7684899,administrative,ok
+transporte-nahuel,86,salidas,4,SANTA CLARA,-24.3100735,-64.6619555,residential,ok
+transporte-nahuel,86,salidas,5,EL FUERTE,-24.2613091,-64.4157327,village,ok
+transporte-nahuel,86,regresos,0,EL FUERTE,-24.2613091,-64.4157327,village,ok
+transporte-nahuel,86,regresos,1,SANTA CLARA,-24.3100735,-64.6619555,residential,ok
+transporte-nahuel,86,regresos,2,RODEITO,-24.2707807,-64.7684899,administrative,ok
+transporte-nahuel,86,regresos,3,SAN PEDRO DE JUJUY,-24.2316261,-64.8678819,town,ok
+transporte-nahuel,86,regresos,4,CRUCE PERICO,,,,no_geocodificable
+transporte-nahuel,86,regresos,5,SAN SALVADOR DE JUJUY,-24.1852569,-65.2994789,administrative,ok
+transporte-zoe,40,bloque1,0,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+transporte-zoe,40,bloque1,1,COCHINOCA,-22.7449258,-65.8960162,village,ok
+transporte-zoe,40,bloque1,2,COCHINOCA,-22.7449258,-65.8960162,village,ok
+transporte-zoe,40,bloque1,3,QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+transporte-zoe,40,bloque1,4,ABRA DE QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+transporte-zoe,40,bloque1,5,MUÑAYOC,-22.6986225,-66.1298915,hamlet,ok
+transporte-zoe,40,bloque1,6,MUÑAYOC,-22.6986225,-66.1298915,hamlet,ok
+transporte-zoe,40,bloque1,7,ABRA DE QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+transporte-zoe,40,bloque1,8,QUETA,-22.679953,-65.9722727,isolated_dwelling,ok
+transporte-zoe,40,bloque1,9,COCHINOCA,-22.7449258,-65.8960162,village,ok
+transporte-zoe,40,bloque1,10,COCHINOCA,-22.7449258,-65.8960162,village,ok
+transporte-zoe,40,bloque1,11,ABRA PAMPA,-22.7227697,-65.6969972,administrative,ok
+tu-argentina,29,bloque1,0,SAN PEDRO DE JUJUY,-24.2316261,-64.8678819,town,ok
+tu-argentina,29,bloque1,1,EL MOLLAR,-24.2386346,-65.3580363,residential,ok
+tu-argentina,29,bloque1,2,EL ACHERAL,-24.4036589,-64.7998121,village,ok
+tu-argentina,29,bloque1,3,SAN JUAN DE DIOS,-24.5048006,-64.7107666,hamlet,ok
+tu-argentina,29,bloque1,4,SAN JUAN DE DIOS,-24.5048006,-64.7107666,hamlet,ok
+tu-argentina,29,bloque1,5,EL ACHERAL,-24.4036589,-64.7998121,village,ok
+tu-argentina,29,bloque1,6,EL MOLLAR,-24.2386346,-65.3580363,residential,ok
+tu-argentina,29,bloque1,7,SAN PEDRO DE JUJUY,-24.2316261,-64.8678819,town,ok
+tu-argentina,29-B,bloque1,0,SAN PEDRO DE JUJUY,-24.2316261,-64.8678819,town,ok
+tu-argentina,29-B,bloque1,1,RODEITO,-24.2707807,-64.7684899,administrative,ok
+tu-argentina,29-B,bloque1,2,SANTA CLARA,-24.3100735,-64.6619555,residential,ok
+tu-argentina,29-B,bloque1,3,ARROYO COLORADO,-24.3367966,-64.6635438,village,ok
+tu-argentina,29-B,bloque1,4,SAN JUAN DE DIOS,-24.5048006,-64.7107666,hamlet,ok
+tu-argentina,29-B,bloque1,5,SAN JUAN DE DIOS,-24.5048006,-64.7107666,hamlet,ok
+tu-argentina,29-B,bloque1,6,ARROYO COLORADO,-24.3367966,-64.6635438,village,ok
+tu-argentina,29-B,bloque1,7,SANTA CLARA,-24.3100735,-64.6619555,residential,ok
+tu-argentina,29-B,bloque1,8,RODEITO,-24.2707807,-64.7684899,administrative,ok
+tu-argentina,29-B,bloque1,9,SAN PEDRO DE JUJUY,-24.2316261,-64.8678819,town,ok
+viento-del-norte,A,salidas,0,Jujuy,-24.1852569,-65.2994789,administrative,ok
+viento-del-norte,A,salidas,1,Leon,-24.2038036,-65.2628782,residential,ok
+viento-del-norte,A,salidas,2,Barcena,-24.199002,-65.2832301,residential,ok
+viento-del-norte,A,salidas,3,Volcan,-24.3857795,-65.1186512,residential,ok
+viento-del-norte,A,salidas,4,Tumbaya,-23.8575495,-65.4670199,administrative,ok
+viento-del-norte,A,salidas,5,Purmamarca-Pueblo,-23.74655,-65.4992167,administrative,ok
+viento-del-norte,A,salidas,6,Purmamarca-Pueblo,-23.74655,-65.4992167,administrative,ok
+viento-del-norte,A,salidas,7,La Cienaga,-22.127487,-65.7064003,isolated_dwelling,ok
+viento-del-norte,A,salidas,8,La Cienaga,-22.127487,-65.7064003,isolated_dwelling,ok
+viento-del-norte,A,salidas,9,Puerta de potrero,,,,no_geocodificable
+viento-del-norte,A,regresos,0,Puerta de potrero,,,,no_geocodificable
+viento-del-norte,A,regresos,1,La Cienaga,-22.127487,-65.7064003,isolated_dwelling,ok
+viento-del-norte,A,regresos,2,Purmamarca-pueblo,-23.74655,-65.4992167,administrative,ok
+viento-del-norte,A,regresos,3,Purmamarca-pueblo,-23.74655,-65.4992167,administrative,ok
+viento-del-norte,A,regresos,4,Tumbaya,-23.8575495,-65.4670199,administrative,ok
+viento-del-norte,A,regresos,5,Volcan,-24.3857795,-65.1186512,residential,ok
+viento-del-norte,A,regresos,6,Barcena,-24.199002,-65.2832301,residential,ok
+viento-del-norte,A,regresos,7,Leon,-24.2038036,-65.2628782,residential,ok
+viento-del-norte,A,regresos,8,Jujuy,-24.1852569,-65.2994789,administrative,ok
+yasuvi-srl,88,bloque1,0,La Quiaca,-22.1044609,-65.5966941,administrative,ok
+yasuvi-srl,88,bloque1,1,Cruce Suripujio,,,,no_geocodificable
+yasuvi-srl,88,bloque1,2,Inticancha,-22.1103708,-65.3334501,river,ok
+yasuvi-srl,88,bloque1,3,Angosto,-23.9972878,-66.621325,peak,ok
+yasuvi-srl,88,bloque1,4,Saladillos,,,,sin_resultado
+yasuvi-srl,88,bloque1,5,Larcas,-22.1036825,-65.2490797,hamlet,ok
+yasuvi-srl,88,bloque1,6,Larcas,-22.1036825,-65.2490797,hamlet,ok
+yasuvi-srl,88,bloque1,7,Saladillos,,,,sin_resultado
+yasuvi-srl,88,bloque1,8,Angosto,-23.9972878,-66.621325,peak,ok
+yasuvi-srl,88,bloque1,9,Inticancha,-22.1103708,-65.3334501,river,ok
+yasuvi-srl,88,bloque1,10,Suripujio,-22.1898183,-65.3220582,hamlet,ok
+yasuvi-srl,88,bloque1,11,Cruce Suripujio,,,,no_geocodificable
+yasuvi-srl,88,bloque1,12,La Quiaca,-22.1044609,-65.5966941,administrative,ok

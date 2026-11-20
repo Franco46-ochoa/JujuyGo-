@@ -1,0 +1,466 @@
+{
+  "places": [
+    {
+      "zone": "quebrada",
+      "name": "Cerro de los Siete Colores",
+      "slug": "cerro-siete-colores",
+      "lat": -23.7448,
+      "lng": -65.4995,
+      "altitude": 2324,
+      "description": "Formaciones de distintos tonos rodean Purmamarca; se aprecian desde el pueblo y el Paseo de los Colorados.",
+      "access": "Hay servicios regulares desde San Salvador de Jujuy hasta Purmamarca. El cerro y el paseo se recorren a pie desde el pueblo; confirmá horarios y disponibilidad antes de salir.",
+      "season": "Todo el año; la estación seca suele ofrecer cielos más despejados.",
+      "photo": "purmamarca.jpg",
+      "localidad": "Purmamarca",
+      "nota": "Altitud aproximada del pueblo; transporte sujeto a horarios vigentes.",
+      "image": "purmamarca"
+    },
+    {
+      "zone": "quebrada",
+      "name": "Garganta del Diablo",
+      "slug": "garganta-del-diablo-tilcara",
+      "lat": -23.5797,
+      "lng": -65.3782,
+      "altitude": 2900,
+      "description": "Cañón y cascada en las afueras de Tilcara, con acceso por un camino de montaña.",
+      "access": "Viajá hasta Tilcara en servicio interurbano y consultá en el pueblo el estado del camino y las opciones de caminata o traslado local. La excursión requiere tiempo y agua.",
+      "season": "Abril a noviembre suele tener menos lluvias; verificá condiciones del sendero.",
+      "photo": "garganta.jpg",
+      "localidad": "Tilcara",
+      "nota": "Altitud estimada; la ruta puede cambiar con lluvias.",
+      "image": "q04"
+    },
+    {
+      "zone": "quebrada",
+      "name": "Pucará de Tilcara",
+      "slug": "pucara-de-tilcara",
+      "lat": -23.5895,
+      "lng": -65.4024,
+      "altitude": 2500,
+      "description": "Sitio arqueológico prehispánico sobre una loma junto al río Grande, con senderos y museo.",
+      "access": "Desde San Salvador de Jujuy se llega a Tilcara por servicios interurbanos. El Pucará está a poca distancia del centro; consultá horarios de apertura antes de visitarlo.",
+      "season": "Todo el año; primavera y otoño suelen ser templados.",
+      "photo": "tilcara.jpg",
+      "localidad": "Tilcara",
+      "nota": "Acceso y horarios del sitio pueden variar.",
+      "image": "tilcara"
+    },
+    {
+      "zone": "quebrada",
+      "name": "Serranía del Hornocal",
+      "slug": "serrania-del-hornocal",
+      "lat": -23.205,
+      "lng": -65.181,
+      "altitude": 4350,
+      "description": "Mirador de la serranía multicolor al este de Humahuaca. La altura puede afectar a algunas personas.",
+      "access": "Llegá primero a Humahuaca en servicio interurbano. El acceso al mirador es por camino de altura; normalmente se organiza un traslado local desde el pueblo. Confirmá clima, camino y regreso.",
+      "season": "Abril a noviembre suele ofrecer mejores condiciones de camino; evitá salir sin confirmar el tiempo.",
+      "photo": "hornocal.jpg",
+      "localidad": "Humahuaca",
+      "nota": "Altitud aproximada del mirador; traslado local y estado del camino no garantizados.",
+      "image": "q09"
+    },
+    {
+      "zone": "quebrada",
+      "name": "Tren Solar de la Quebrada — estación Volcán",
+      "slug": "tren-solar-estacion-volcan",
+      "lat": -23.9174,
+      "lng": -65.4651,
+      "altitude": 2080,
+      "description": "Estación del Tren Solar en Volcán, puerta sur de la Quebrada. La operación depende del servicio publicado.",
+      "access": "Se puede llegar a Volcán por la RN 9; verificá si hay servicio interurbano y consultá el cronograma oficial del tren antes de planificar el viaje.",
+      "season": "Cuando el servicio ferroviario esté operativo; consultar calendario oficial.",
+      "photo": "tren.jpg",
+      "localidad": "Volcán",
+      "nota": "No se garantiza frecuencia ni conexión entre colectivos y tren.",
+      "image": "tren"
+    },
+    {
+      "zone": "quebrada",
+      "name": "Paleta del Pintor",
+      "slug": "paleta-del-pintor",
+      "lat": -23.624,
+      "lng": -65.41,
+      "altitude": 2390,
+      "description": "Ladera de colores frente a Maimará, visible desde el pueblo y el valle del río Grande.",
+      "access": "Viajá a Maimará en servicio interurbano por la RN 9. Hay vistas desde el pueblo; preguntá localmente por accesos a miradores y senderos.",
+      "season": "Todo el año; la luz de la mañana suele destacar los colores.",
+      "photo": null,
+      "localidad": "Maimará",
+      "nota": "Altitud aproximada de la localidad.",
+      "image": null
+    },
+    {
+      "zone": "quebrada",
+      "name": "Monumento a los Héroes de la Independencia",
+      "slug": "monumento-independencia-humahuaca",
+      "lat": -23.2054,
+      "lng": -65.3508,
+      "altitude": 2939,
+      "description": "Monumento y mirador sobre Humahuaca, con vistas del casco urbano y el valle.",
+      "access": "Llegá a Humahuaca en servicio interurbano; desde el centro se accede caminando por calles con pendiente.",
+      "season": "Todo el año; considerá el sol intenso y la altura.",
+      "photo": null,
+      "localidad": "Humahuaca",
+      "nota": "Altitud aproximada de la localidad.",
+      "image": null
+    },
+    {
+      "zone": "puna",
+      "name": "Salinas Grandes",
+      "slug": "salinas-grandes",
+      "lat": -23.637,
+      "lng": -66.095,
+      "altitude": 3450,
+      "description": "Gran salar de altura entre Jujuy y Salta. La visita se realiza desde accesos habilitados y puede requerir guía local.",
+      "access": "Desde Purmamarca el acceso habitual es por la RN 52 y la Cuesta de Lipán. Confirmá transporte, clima y condiciones del camino; no hay que asumir un colectivo frecuente hasta el salar.",
+      "season": "Estación seca para caminos más estables; temporada de lluvias puede cambiar el paisaje y el acceso.",
+      "photo": "salinas.jpg",
+      "localidad": "Salinas Grandes",
+      "nota": "No hay que caminar sobre el salar sin autorización ni guía.",
+      "image": "p01a"
+    },
+    {
+      "zone": "puna",
+      "name": "Laguna de los Pozuelos",
+      "slug": "laguna-de-los-pozuelos",
+      "lat": -22.335,
+      "lng": -65.98,
+      "altitude": 3600,
+      "description": "Humedal altoandino y área protegida, importante para aves como flamencos y parinas.",
+      "access": "El acceso a la reserva requiere organizar el traslado desde localidades de la Puna. Consultá con la administración del área sobre caminos, permisos y condiciones antes de viajar.",
+      "season": "Verano para observar aves migratorias, sujeto a lluvias y estado de caminos.",
+      "photo": "puna.jpg",
+      "localidad": "Rinconada",
+      "nota": "Área protegida; respetar indicaciones y no acercarse a la fauna.",
+      "image": "p04"
+    },
+    {
+      "zone": "puna",
+      "name": "Abra Pampa",
+      "slug": "abra-pampa",
+      "lat": -22.7205,
+      "lng": -65.696,
+      "altitude": 3484,
+      "description": "Localidad puneña y punto de servicios en la ruta hacia la frontera y lagunas altoandinas.",
+      "access": "Hay servicios interurbanos por la RN 9 desde Humahuaca y San Salvador de Jujuy; verificá frecuencias, especialmente para conexiones hacia parajes.",
+      "season": "Todo el año; en invierno las noches son muy frías.",
+      "photo": "puna.jpg",
+      "localidad": "Abra Pampa",
+      "nota": "Altitud aproximada de la localidad.",
+      "image": null
+    },
+    {
+      "zone": "puna",
+      "name": "La Quiaca",
+      "slug": "la-quiaca",
+      "lat": -22.1045,
+      "lng": -65.5967,
+      "altitude": 3442,
+      "description": "Ciudad fronteriza de altura en el extremo norte de Jujuy, con mercado y vida urbana andina.",
+      "access": "Se llega en ómnibus de larga distancia desde San Salvador de Jujuy. Confirmá horarios y requisitos fronterizos si continuás hacia Bolivia.",
+      "season": "Todo el año; invierno con noches bajo cero.",
+      "photo": "puna.jpg",
+      "localidad": "La Quiaca",
+      "nota": "Altitud aproximada de la ciudad.",
+      "image": null
+    },
+    {
+      "zone": "yungas",
+      "name": "Parque Nacional Calilegua",
+      "slug": "parque-nacional-calilegua",
+      "lat": -23.771,
+      "lng": -64.851,
+      "altitude": 600,
+      "description": "Área protegida de selva de montaña con senderos y una gran diversidad de especies.",
+      "access": "Viajá hasta Libertador General San Martín y coordiná el tramo final al parque. No des por sentado un transporte público hasta el acceso; consultá estado de senderos y servicios con Parques Nacionales.",
+      "season": "Abril a noviembre suele ser menos lluvioso; algunos senderos pueden cerrar por clima.",
+      "photo": "calilegua.jpg",
+      "localidad": "Libertador General San Martín",
+      "nota": "Altitud aproximada del acceso; el parque abarca distintos pisos de altura.",
+      "image": "y01"
+    },
+    {
+      "zone": "yungas",
+      "name": "Termas de Caimancito",
+      "slug": "termas-de-caimancito",
+      "lat": -23.74,
+      "lng": -64.623,
+      "altitude": 450,
+      "description": "Aguas termales en el departamento Ledesma, rodeadas por el ambiente de las Yungas.",
+      "access": "El acceso está fuera de los principales corredores interurbanos; confirmá apertura y traslado local antes de viajar.",
+      "season": "Todo el año, sujeto a apertura y condiciones del establecimiento.",
+      "photo": null,
+      "localidad": "Caimancito",
+      "nota": "Consultar disponibilidad directamente antes de organizar el viaje.",
+      "image": null
+    },
+    {
+      "zone": "yungas",
+      "name": "San Francisco",
+      "slug": "san-francisco-yungas",
+      "lat": -23.616,
+      "lng": -64.936,
+      "altitude": 1500,
+      "description": "Pueblo de montaña en el entorno de las Yungas, punto de partida para caminatas y visitas comunitarias.",
+      "access": "El camino desde Libertador General San Martín es de montaña. Coordiná transporte y alojamiento con anticipación; no hay frecuencia pública que se deba dar por garantizada.",
+      "season": "Abril a noviembre suele tener menos lluvias; confirmar estado del camino.",
+      "photo": null,
+      "localidad": "San Francisco",
+      "nota": "Altitud aproximada; las condiciones de camino cambian con el clima.",
+      "image": null
+    },
+    {
+      "zone": "valles",
+      "name": "Termas de Reyes",
+      "slug": "termas-de-reyes",
+      "lat": -24.083,
+      "lng": -65.464,
+      "altitude": 1850,
+      "description": "Valle de montaña con aguas termales al noroeste de San Salvador de Jujuy.",
+      "access": "Consultá servicios y horarios de transporte desde San Salvador de Jujuy, además de la apertura del complejo termal.",
+      "season": "Todo el año, sujeto a operación del complejo y condiciones del camino.",
+      "photo": null,
+      "localidad": "Villa Jardín de Reyes",
+      "nota": "Altitud aproximada; consultar tarifas y apertura del complejo.",
+      "image": null
+    },
+    {
+      "zone": "valles",
+      "name": "Lagunas de Yala",
+      "slug": "lagunas-de-yala",
+      "lat": -24.117,
+      "lng": -65.471,
+      "altitude": 2100,
+      "description": "Conjunto de lagunas de altura dentro del Parque Provincial Potrero de Yala, rodeado de bosque montano.",
+      "access": "Desde San Salvador de Jujuy se accede por la RN 9 y RP 4. Confirmá transporte hasta los accesos, estado del camino y normas del área protegida.",
+      "season": "Primavera y otoño; en verano puede llover y cambiar el estado del camino.",
+      "photo": null,
+      "localidad": "Yala",
+      "nota": "Área protegida; respetar senderos y no dejar residuos.",
+      "image": "v02"
+    },
+    {
+      "zone": "valles",
+      "name": "Casa de Gobierno y Plaza Belgrano",
+      "slug": "plaza-belgrano-jujuy",
+      "lat": -24.1858,
+      "lng": -65.2995,
+      "altitude": 1259,
+      "description": "Plaza central de San Salvador de Jujuy, junto a edificios históricos y la Casa de Gobierno.",
+      "access": "En el centro de San Salvador de Jujuy; se llega caminando desde las paradas urbanas y la terminal.",
+      "season": "Todo el año; confirmar horarios de visita a edificios.",
+      "photo": "salsaju.jpg",
+      "localidad": "San Salvador de Jujuy",
+      "nota": "Altitud aproximada del centro de la ciudad.",
+      "image": null
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Huacalera",
+      "slug": "hotel-huacalera",
+      "type": "hotel",
+      "town": "Huacalera",
+      "zone": "quebrada",
+      "verified": false
+    },
+    {
+      "name": "Las Terrazas",
+      "slug": "las-terrazas-purmamarca",
+      "type": "hotel",
+      "town": "Purmamarca",
+      "zone": "quebrada",
+      "verified": false
+    },
+    {
+      "name": "La Comarca",
+      "slug": "la-comarca-purmamarca",
+      "type": "hotel",
+      "town": "Purmamarca",
+      "zone": "quebrada",
+      "verified": false
+    },
+    {
+      "name": "El Reposo del Diablo",
+      "slug": "el-reposo-del-diablo",
+      "type": "hotel",
+      "town": "Tilcara",
+      "zone": "quebrada",
+      "verified": false
+    },
+    {
+      "name": "Posada Con Los Ángeles",
+      "slug": "posada-con-los-angeles",
+      "type": "posada",
+      "town": "Tilcara",
+      "zone": "quebrada",
+      "verified": false
+    },
+    {
+      "name": "Vientonorte",
+      "slug": "vientonorte-tilcara",
+      "type": "hotel",
+      "town": "Tilcara",
+      "zone": "quebrada",
+      "verified": false
+    }
+  ],
+  "photos": {
+    "p01a": {
+      "src": "assets/p01a.webp",
+      "title": "Salinas Grandes",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Salinas_Grandes_(Jujuy_and_Salta)_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "p02": {
+      "src": "assets/p02.webp",
+      "title": "Quebrada de las Señoritas Uquía",
+      "author": "Pablo Piñero",
+      "source": "https://commons.wikimedia.org/wiki/File:Formaciones_de_Uqu%C3%ADa.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "p03": {
+      "src": "assets/p03.webp",
+      "title": "Barrancas / Abdón Castro Tolay",
+      "author": "Yasvt77",
+      "source": "https://commons.wikimedia.org/wiki/File:Atardecer_en_el_pueblo_de_Barrancas,_Jujuy,_Argentina_(2026).jpg",
+      "license": "CC BY 4.0"
+    },
+    "p04": {
+      "src": "assets/p04.webp",
+      "title": "Laguna de los Pozuelos",
+      "author": "rodoluca",
+      "source": "https://commons.wikimedia.org/wiki/File:Monumento_Natural_Laguna_de_los_Pozuelos,_Jujuy,_Argentina_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    "p05": {
+      "src": "assets/p05.webp",
+      "title": "Volcán Tuzgle",
+      "author": "DiverDave",
+      "source": "https://commons.wikimedia.org/wiki/File:Cerro_Tuzgle-01.JPG",
+      "license": "CC BY-SA 3.0"
+    },
+    "q03": {
+      "src": "assets/q03.webp",
+      "title": "Paseo de los Colorados",
+      "author": "Verokwa",
+      "source": "https://commons.wikimedia.org/wiki/File:Paseo_de_Los_Colorados_(Purmamarca).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "q04": {
+      "src": "assets/q04.webp",
+      "title": "Garganta del Diablo Tilcara",
+      "author": "Marcelo Toconás",
+      "source": "https://commons.wikimedia.org/wiki/File:GARGANTA_DEL_DIABLO_TILCARA,_JUJUY.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "q09": {
+      "src": "assets/q09.webp",
+      "title": "Serranías del Hornocal",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Serran%C3%ADa_de_Hornocal_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "v02": {
+      "src": "assets/v02.webp",
+      "title": "Lagunas de Yala",
+      "author": "Luis Fernando Flores LAB",
+      "source": "https://commons.wikimedia.org/wiki/File:Lagunas_de_Yala,_7.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "v06a": {
+      "src": "assets/v06a.webp",
+      "title": "Dique La Ciénaga",
+      "author": "Lizcarit05",
+      "source": "https://commons.wikimedia.org/wiki/File:Dique_La_Ci%C3%A9naga.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "y01": {
+      "src": "assets/y01.webp",
+      "title": "Parque Nacional Calilegua",
+      "author": "Andrés Octavio Arias",
+      "source": "https://commons.wikimedia.org/wiki/File:Camino_interno_Parque_Nacional_Calilegua_(Jujuy).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "calilegua": {
+      "src": "assets/calilegua.webp",
+      "title": "calilegua",
+      "author": "Andrés Octavio Arias",
+      "source": "https://commons.wikimedia.org/wiki/File:Camino_interno_Parque_Nacional_Calilegua_(Jujuy).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "garganta": {
+      "src": "assets/garganta.webp",
+      "title": "garganta",
+      "author": "Marcelo Toconás",
+      "source": "https://commons.wikimedia.org/wiki/File:GARGANTA_DEL_DIABLO_TILCARA,_JUJUY.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "hornocal": {
+      "src": "assets/hornocal.webp",
+      "title": "hornocal",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Serran%C3%ADa_de_Hornocal_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "humahuaca": {
+      "src": "assets/humahuaca.webp",
+      "title": "humahuaca",
+      "author": "César Pérez",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabildo_de_Humahuaca_2021_02.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "puna": {
+      "src": "assets/puna.webp",
+      "title": "puna",
+      "author": "Jäkel.Andrés",
+      "source": "https://commons.wikimedia.org/wiki/File:Vicu%C3%B1as_en_la_puna.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "purmamarca": {
+      "src": "assets/purmamarca.webp",
+      "title": "purmamarca",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Cerro_de_los_Siete_Colores_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "salinas": {
+      "src": "assets/salinas.webp",
+      "title": "salinas",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Salinas_Grandes_(Jujuy_and_Salta)_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "salsaju": {
+      "src": "assets/salsaju.webp",
+      "title": "salsaju",
+      "author": "Dpalma01",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabildo_de_San_Salvador_de_Jujuy_-_Argentina.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "tilcara": {
+      "src": "assets/tilcara.webp",
+      "title": "tilcara",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Pucar%C3%A1_de_Tilcara,_Argentina_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "tren": {
+      "src": "assets/tren.webp",
+      "title": "tren",
+      "author": "Argentina.gob.ar",
+      "source": "https://commons.wikimedia.org/wiki/File:Tren_solar_en_estacion_volcan.jpg",
+      "license": "CC BY 4.0"
+    },
+    "ruta": {
+      "src": "assets/ruta.webp",
+      "title": "RN52 / Cuesta de Lipán",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Route_52,_Argentina_02.jpg",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "source": "Migraciones 001 y 003 del repositorio; muestra local, no inventario en vivo."
+}

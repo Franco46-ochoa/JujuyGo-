@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "p01a",
+    "lugar": "Salinas Grandes",
+    "region_lista": "Puna",
+    "revision_visual": "revisada",
+    "source": "https://commons.wikimedia.org/wiki/File:Salinas_Grandes_(Jujuy_and_Salta)_01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "local": "fotos/p01a-salinas-grandes.webp",
+    "dimensions": [
+      1920,
+      1280
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Puna",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 435800
+  },
+  {
+    "id": "p01b",
+    "lugar": "Ojo del Salar Salinas Grandes",
+    "region_lista": "Puna",
+    "source": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/caminar-por-un-desierto-de-sal",
+    "image_url": "https://www.argentina.gob.ar/sites/default/files/1_jujuy_salinas_grandes_jujuy_hernan_paganini_web-viajaxarg.jpg",
+    "author": "Hernán Paganini, según nombre de archivo de Argentina.gob.ar",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/p01b-ojo-del-salar-salinas-grandes.webp",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "download_dimensions": [
+      1920,
+      1080
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "ojos del salar",
+    "source_context": "ojos del salar Salinas Grandes vendedor de la salina atardecer en la salina Activar:",
+    "region": "Puna",
+    "notas": [
+      "La página oficial etiqueta la imagen como ojos del salar. Hernán Paganini aparece en el nombre del archivo; confirmar crédito individual y permiso antes de publicar."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 170460
+  },
+  {
+    "id": "p02",
+    "lugar": "Quebrada de las Señoritas Uquía",
+    "region_lista": "Puna (lista original)",
+    "revision_visual": "revisada",
+    "title": "File:Formaciones de Uquía.jpg",
+    "width": 2048,
+    "height": 1536,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Formaciones_de_Uqu%C3%ADa.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Formaciones_de_Uqu%C3%ADa.jpg/960px-Formaciones_de_Uqu%C3%ADa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Formaciones_de_Uqu%C3%ADa.jpg",
+    "author": "Pablo Piñero",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Fotografía tomada en la Quebrada de las Señoritas, en Uquía, provincia de Jujuy",
+    "categories": "Self-published work|Imágenes de expresiones paisajísticas de Wiki Tour Argentina 2014|Wiki Tour Argentina 2014|Uploaded via Campaign:Wiki Tour Argentina 2014",
+    "local": "fotos/p02-quebrada-de-las-senoritas-uquia.webp",
+    "dimensions": [
+      960,
+      720
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Quebrada",
+    "notas": [
+      "La lista lo agrupaba en Puna; Uquía y la Quebrada de las Señoritas pertenecen al circuito de la Quebrada de Humahuaca.",
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 188870
+  },
+  {
+    "id": "p03",
+    "lugar": "Barrancas / Abdón Castro Tolay",
+    "region_lista": "Puna",
+    "revision_visual": "revisada",
+    "title": "File:Atardecer en el pueblo de Barrancas, Jujuy, Argentina (2026).jpg",
+    "width": 4096,
+    "height": 3072,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Atardecer_en_el_pueblo_de_Barrancas%2C_Jujuy%2C_Argentina_%282026%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Atardecer_en_el_pueblo_de_Barrancas%2C_Jujuy%2C_Argentina_%282026%29.jpg/960px-Atardecer_en_el_pueblo_de_Barrancas%2C_Jujuy%2C_Argentina_%282026%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Atardecer_en_el_pueblo_de_Barrancas,_Jujuy,_Argentina_(2026).jpg",
+    "author": "Yasvt77",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Un pequeño pueblo descansa en medio de un paisaje árido y montañoso, rodeado por imponentes formaciones rocosas y bañado por la cálida luz del atardecer, que resalta la belleza y tranquilidad del lugar.",
+    "categories": "Self-published work|Creative Commons Attribution 4.0 missing SDC copyright license|Creative Commons Attribution missing SDC copyright status|Self-published work missing SDC copyright license|Taken with Motorola Moto G86 5G|Archivo Digital Comunitario de Memorias Territoriales y Diversidades en la Quebrada de Humahuaca y la Puna de Jujuy",
+    "local": "fotos/p03-barrancas-abdon-castro-tolay.webp",
+    "dimensions": [
+      960,
+      720
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Puna",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 171704
+  },
+  {
+    "id": "p04",
+    "lugar": "Laguna de los Pozuelos",
+    "region_lista": "Puna",
+    "revision_visual": "revisada",
+    "group": "pozuelos",
+    "title": "File:Monumento Natural Laguna de los Pozuelos, Jujuy, Argentina - panoramio.jpg",
+    "width": 2172,
+    "height": 1367,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Monumento_Natural_Laguna_de_los_Pozuelos%2C_Jujuy%2C_Argentina_-_panoramio.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Monumento_Natural_Laguna_de_los_Pozuelos%2C_Jujuy%2C_Argentina_-_panoramio.jpg/960px-Monumento_Natural_Laguna_de_los_Pozuelos%2C_Jujuy%2C_Argentina_-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monumento_Natural_Laguna_de_los_Pozuelos,_Jujuy,_Argentina_-_panoramio.jpg",
+    "author": "rodoluca",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Monumento Natural Laguna de los Pozuelos, Jujuy, Argentina",
+    "credit": "https://web.archive.org/web/20161017134732/http://www.panoramio.com/photo/49146915",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Monumento_Natural_Laguna_de_los_Pozuelos%2C_Jujuy%2C_Argentina_-_panoramio.jpg/1920px-Monumento_Natural_Laguna_de_los_Pozuelos%2C_Jujuy%2C_Argentina_-_panoramio.jpg",
+    "categories": [
+      "Category:CC-BY-SA-3.0",
+      "Category:Files with coordinates missing SDC location of creation",
+      "Category:Jujuy Province",
+      "Category:Laguna de los Pozuelos Natural Monument",
+      "Category:Panoramio files uploaded by Panoramio upload bot",
+      "Category:Panoramio images reviewed by trusted users",
+      "Category:Photos from Panoramio",
+      "Category:Photos from Panoramio ID 5148983"
+    ],
+    "metadata": {
+      "DateTime": {
+        "value": "2016-11-15 12:08:51",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Monumento Natural Laguna de los Pozuelos, Jujuy, Argentina - panoramio",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Jujuy Province|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Laguna de los Pozuelos Natural Monument|Photos from Panoramio ID 5148983",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "-22.370476",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "-65.945950",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Monumento Natural Laguna de los Pozuelos, Jujuy, Argentina",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "7 March 2011 (original upload date)",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20161017134732/http://www.panoramio.com/photo/49146915\">https://web.archive.org/web/20161017134732/http://www.panoramio.com/photo/49146915</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161017134700/http://www.panoramio.com/user/5148983?with_photo_id=49146915\">rodoluca</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/3.0/deed.en\">Attribution-Share Alike 3.0 Unported</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">rodoluca</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<style data-mw-deduplicate=\"TemplateStyles:r901585720\">.mw-parser-output .panoramioreview{width:100%;margin:0.5em 0;background-color:var(--background-color-warning-subtle,#fffff0);padding:5px;border:1px solid var(--border-color-warning,#aa8);color:inherit}.mw-parser-output .panoramioreview-failed{background-color:var(--background-color-error-subtle,#fcc);color:inherit}.mw-parser-output .panoramioreview-passed{background-color:var(--background-color-success-subtle,#efe);color:inherit}</style>\n<table class=\"panoramioreview panoramioreview-passed\" lang=\"en\" dir=\"ltr\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img alt=\"\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Panoramio\" class=\"extiw\" title=\"en:Panoramio\">Panoramio</a></span></b>, was automatically reviewed on 15 November 2016 by <b><a href=\"//commons.wikimedia.org/wiki/User:Panoramio_upload_bot\" title=\"User:Panoramio upload bot\">Panoramio upload bot</a></b>, who confirmed that it was available on Panoramio under the above license on that date.\n</td>\n<td><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Star_and_ring.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/60px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/120px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"75\" data-file-height=\"75\"></a></span>\n</td></tr></tbody></table>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "rodoluca",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "local": "fotos/p04-laguna-de-los-pozuelos.webp",
+    "local_size": [
+      1920,
+      1208
+    ],
+    "local_bytes": 418562,
+    "changes": "Reduccion de tamano y conversion WebP; sin alterar la escena ni recortar.",
+    "role": "Laguna de los Pozuelos",
+    "dimensions": [
+      1920,
+      1208
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Puna",
+    "notas": [
+      "El original de 2172×1367 no llega al objetivo de 2400 px del inventario; no ampliar artificialmente."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 390782
+  },
+  {
+    "id": "p05",
+    "lugar": "Volcán Tuzgle",
+    "region_lista": "Puna",
+    "revision_visual": "revisada",
+    "title": "File:Cerro Tuzgle-01.JPG",
+    "width": 1632,
+    "height": 682,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cerro_Tuzgle-01.JPG",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cerro_Tuzgle-01.JPG/960px-Cerro_Tuzgle-01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerro_Tuzgle-01.JPG",
+    "author": "DiverDave",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Cerro Tuzgle, an extinct stratovolcano in Susques Department, Jujuy Province, Argentina",
+    "categories": "Cerro Tuzgle|Taken with Sony DSC-T30|Self-published work|Lava fields in Argentina|Lava flows in Argentina",
+    "local": "fotos/p05-volcan-tuzgle.webp",
+    "dimensions": [
+      960,
+      401
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Puna",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 72196
+  },
+  {
+    "id": "q01",
+    "lugar": "Cascada Santuyoc",
+    "region_lista": "Quebrada",
+    "source": "https://leerdelviaje.com/2022/01/09/cascada-de-barcena/",
+    "image_url": "https://leerdelviaje.com/wp-content/uploads/2022/01/20220105_1415071-scaled.jpg",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q01-cascada-santuyoc.webp",
+    "dimensions": [
+      1920,
+      864
+    ],
+    "download_dimensions": [
+      2560,
+      1152
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "og:image",
+    "source_context": "",
+    "region": "Quebrada",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 614834
+  },
+  {
+    "id": "q02",
+    "lugar": "Cascada Arcoíris Tumbaya",
+    "region_lista": "Quebrada",
+    "source": "https://leerdelviaje.com/2023/09/29/cascada-arcoiris/",
+    "image_url": "https://i0.wp.com/leerdelviaje.com/wp-content/uploads/2023/09/20230929_123633-scaled.jpg?resize=882%2C1552&ssl=1",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q02-cascada-arcoiris-tumbaya.webp",
+    "dimensions": [
+      882,
+      1552
+    ],
+    "download_dimensions": [
+      882,
+      1552
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": " que caminar un poco más de 4 kilómetros a una altura de 2.200 metros sobre el nivel del mar y ascender 290 metros en total. El paseo es precioso, los colores de las piedras son impresionantes, la dificultad del trekking es baja (considerando los números que conté en el párrafo anterior), y - desde que se empieza a caminar - se demora una hora aproximadamente en llegar yendo sin prisa. Podés ver más fotos del recorrido en mi Cuenta de Instagram .",
+    "region": "Quebrada",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 450858
+  },
+  {
+    "id": "q03",
+    "lugar": "Paseo de los Colorados",
+    "region_lista": "Quebrada",
+    "revision_visual": "revisada",
+    "title": "File:Paseo de Los Colorados (Purmamarca).jpg",
+    "width": 3648,
+    "height": 2736,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Paseo_de_Los_Colorados_%28Purmamarca%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Paseo_de_Los_Colorados_%28Purmamarca%29.jpg/960px-Paseo_de_Los_Colorados_%28Purmamarca%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paseo_de_Los_Colorados_(Purmamarca).jpg",
+    "author": "Verokwa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Fotografía del Paseo de Los Colorados (Purmamarca). \nRocas de tonalidades rojizas correspondientes a Grupo Salta (Subgrupo Pirgua) y depósitos cenozoicos.",
+    "categories": "Self-published work|Argentina photographs taken on 2016-01-08",
+    "local": "fotos/q03-paseo-de-los-colorados.webp",
+    "dimensions": [
+      960,
+      720
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Quebrada",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 249270
+  },
+  {
+    "id": "q04",
+    "lugar": "Garganta del Diablo Tilcara",
+    "region_lista": "Quebrada",
+    "revision_visual": "revisada",
+    "source": "https://commons.wikimedia.org/wiki/File:GARGANTA_DEL_DIABLO_TILCARA,_JUJUY.jpg",
+    "author": "Marcelo Toconás",
+    "license": "CC BY-SA 4.0",
+    "local": "fotos/q04-garganta-del-diablo-tilcara.webp",
+    "dimensions": [
+      1280,
+      1920
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Quebrada",
+    "notas": [
+      "Vista del cañón y su acceso; no muestra el salto de agua. La fuente de Commons la identifica como Garganta del Diablo, Tilcara."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 992734
+  },
+  {
+    "id": "q05a",
+    "lugar": "Cuevas del Wayra",
+    "region_lista": "Quebrada",
+    "source": "https://naturalezayculturaargentina.blogspot.com/2011/01/las-cuevas-del-wayra.html",
+    "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM2wi7A5TXLZO9-ERcBRwQAAVzt-rmy_AxyXUjAeISYBSd-O41Rf37G4dthlOjzT0K0AhMBZRgaVqE7bv4Oq-a68PpeZWek-bYV8BO7F1adhZwfSvgx6Terz9xwILiOgeaCBHbkErhuqfo/s1600/DSCF2648.JPG",
+    "author": "Naturaleza y Cultura Argentina; autor pendiente",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q05a-cuevas-del-wayra.webp",
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "download_dimensions": [
+      1600,
+      1200
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "Entrada a la Cueva del Wayra. La misma es bastante estrecha y hay que agacharse en un primer momento para luego transitar por una grieta de unos cinco metros que obliga a apoyar las nalgas en la roca y desplazarse con las piernas por la roca de enfrente. Salvado este accidente se accede a una cámara principal de mayores proporciones y se puede recorrer de pie los casi cincuenta metros que tiene la cueva. No apta para claustrofóbicos... los guías iluminan la cueva con velas a medida que se va ent",
+    "region": "Quebrada",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 321466
+  },
+  {
+    "id": "q05b",
+    "lugar": "Cueva de Aguirre",
+    "region_lista": "Quebrada",
+    "source": "https://naturalezayculturaargentina.blogspot.com/2011/01/las-cuevas-del-wayra.html",
+    "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1rKpTWMsiyRCwgY5KbQLvZks3T_uv088KUDXnnXaO3jD1eUZUvHkIbP_yarChQYH8t8Pe1Xx6I0Z9erYhn5WsgiFNY-o4p-tk15Iojlv-IjxdfTOZAa2Rw4-Ub2xamy1DiNQ70ph-QT-w/s1600/DSCF2649.JPG",
+    "author": "Naturaleza y Cultura Argentina; autor pendiente",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q05b-cueva-de-aguirre.webp",
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "download_dimensions": [
+      1600,
+      1200
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "Vista de la Cueva de Aguirre, esta tiene una profundidad de unos 40 metros y sale del otro lado de la montaña el acceso a la misma desde la cueva del Wayra es bastante dificultoso, a través de una cornisa. Por suerte ibamos con Tupac Flores guía de Tilcara, el mismo que nos acompañó a los Petroglifos de Zapagua . Vista desde el interior de la Cueva de Aguirre. Aqui guardamos las cámaras pues se debe gatear como un bebé unos 7 u 8 metros, luego sortear una roca bastante alta a partir de la cual s",
+    "region": "Quebrada",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 648352
+  },
+  {
+    "id": "q06",
+    "lugar": "Cerro de la Cruz Tilcara",
+    "region_lista": "Quebrada",
+    "source": "https://getlostandbefound.com/2015/05/18/tilcara-jujuy-argentina/",
+    "image_url": "https://i0.wp.com/getlostandbefound.com/wp-content/uploads/2015/05/19sm1.jpg?resize=660%2C440&ssl=1",
+    "author": "Rach Rob / Get Lost & Be Found",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q06-cerro-de-la-cruz-tilcara.webp",
+    "dimensions": [
+      660,
+      440
+    ],
+    "download_dimensions": [
+      660,
+      440
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "19sm",
+    "source_context": " short and you will reach the top, even at a slow pace in under 30 minutes.  I did this trek twice with Diego.  Once during the day, which you can see from my images below.  The second time was at night.  If anyone plans to do this trek at night, wear good shoes, take a decent flashlight, and move slowly and cautiously.  It is a fantastic place to view the stars and the lights of Tilcara at night.",
+    "region": "Quebrada",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 53672
+  },
+  {
+    "id": "q07a",
+    "lugar": "Castillos de Huichaira",
+    "region_lista": "Quebrada",
+    "source": "https://www.turismomaimara.com.ar/guias-y-excursiones",
+    "image_url": "https://www.turismomaimara.com.ar/assets/img/circuito-castillos-de-huichaira-3050add3-800.webp",
+    "author": "Turismo Maimará; fotógrafo sin identificar",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q07a-castillos-de-huichaira.webp",
+    "dimensions": [
+      800,
+      600
+    ],
+    "download_dimensions": [
+      800,
+      600
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "Dos excursionistas en cuclillas en el lecho seco de un río, con formaciones de arcilla y arena de color ocre detrás, bajo un cielo azul",
+    "source_context": "",
+    "region": "Quebrada",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 170854
+  },
+  {
+    "id": "q07b",
+    "lugar": "Puente Natural de Maimará",
+    "region_lista": "Quebrada",
+    "source": "https://www.turismomaimara.com.ar/guias-y-excursiones",
+    "image_url": "https://www.turismomaimara.com.ar/assets/img/circuito-puente-natural-c271188c-800.webp",
+    "author": "Turismo Maimará; fotógrafo sin identificar",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q07b-puente-natural-de-maimara.webp",
+    "dimensions": [
+      800,
+      706
+    ],
+    "download_dimensions": [
+      800,
+      706
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "Dos excursionistas observan desde adentro el arco de roca del Puente Natural, en la Quebrada del Cementerio",
+    "source_context": "",
+    "region": "Quebrada",
+    "notas": [
+      "Turismo Maimará lo sitúa en la Quebrada del Cementerio; distinto del circuito Castillos de Huichaira.",
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 172386
+  },
+  {
+    "id": "q08",
+    "lugar": "Laguna Leandro",
+    "region_lista": "Quebrada",
+    "source": "https://www.jujuyalmomento.com/destinos-jujuy/laguna-leandro-paisaje-y-leyenda-humahuaca-n63638",
+    "image_url": "https://media.jujuyalmomento.com/p/10f57b64554afcd64945e45c347d5d3d/adjuntos/260/imagenes/000/919/0000919351/lea_4683jpg.jpg",
+    "author": "Jujuy al Momento; fotógrafo no identificado",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q08-laguna-leandro.webp",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "download_dimensions": [
+      1200,
+      675
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "La Ministra de Ambiente y Cambio Climático, María Inés Zigarán, se reunió con el Comisionado Municipal de Palca de Aparzo, Abel Condorí, el Vocal Manuel Zerpa, y la dirigente de Chorcán, Norma Madrigal en la Laguna de Leandro, para dialogar sobre oportunidad de desarrollar un Plan de Manejo de este Monumento Natural Provincial, un área protegida de enorme valor ambiental y ecosistémico. Luego del encuentro, recorrieron la zona que estos años fue incorporada al Sistema Provincial de Áreas Protegi",
+    "license_url": "",
+    "region": "Quebrada",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 100266
+  },
+  {
+    "id": "q09",
+    "lugar": "Serranías del Hornocal",
+    "region_lista": "Quebrada",
+    "revision_visual": "revisada",
+    "source": "https://commons.wikimedia.org/wiki/File:Serran%C3%ADa_de_Hornocal_01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "local": "fotos/q09-serranias-del-hornocal.webp",
+    "dimensions": [
+      1920,
+      844
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Quebrada",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 520262
+  },
+  {
+    "id": "q10",
+    "lugar": "Inca Cueva",
+    "region_lista": "Quebrada",
+    "source": "https://leerdelviaje.com/2024/09/27/inca-cueva/",
+    "image_url": "https://leerdelviaje.com/wp-content/uploads/2024/09/20240331_153000-scaled.jpg",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/q10-inca-cueva.webp",
+    "dimensions": [
+      1920,
+      1002
+    ],
+    "download_dimensions": [
+      2560,
+      1336
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "og:image",
+    "source_context": "",
+    "region": "Quebrada",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 446850
+  },
+  {
+    "id": "v01",
+    "lugar": "Paredones de Yala",
+    "region_lista": "Valles",
+    "source": "https://leerdelviaje.com/2021/09/04/paredones-de-yala/",
+    "image_url": "https://leerdelviaje.com/wp-content/uploads/2021/09/20210831_1655361-scaled.jpg",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v01-paredones-de-yala.webp",
+    "dimensions": [
+      1920,
+      1082
+    ],
+    "download_dimensions": [
+      2560,
+      1442
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "og:image",
+    "source_context": "",
+    "region": "Valles",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 679752
+  },
+  {
+    "id": "v02",
+    "lugar": "Lagunas de Yala",
+    "region_lista": "Valles",
+    "revision_visual": "revisada",
+    "group": "yala-laguna",
+    "title": "File:Lagunas de Yala, 7.jpg",
+    "width": 6000,
+    "height": 4000,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lagunas_de_Yala%2C_7.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Lagunas_de_Yala%2C_7.jpg/960px-Lagunas_de_Yala%2C_7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lagunas_de_Yala,_7.jpg",
+    "author": "Luis Fernando Flores LAB",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Lagunas de Yala",
+    "credit": "Own work",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Lagunas_de_Yala%2C_7.jpg/1920px-Lagunas_de_Yala%2C_7.jpg",
+    "categories": [],
+    "metadata": {
+      "DateTime": {
+        "value": "2025-05-01 10:23:41",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Lagunas de Yala, 7",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Self-published work|Potrero de Yala Provincial Park",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Lagunas de Yala",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2024-10-28 13:43:19",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Luis_Fernando_Flores_LAB\" title=\"User:Luis Fernando Flores LAB\">Luis Fernando Flores LAB</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "local": "fotos/v02-lagunas-de-yala.webp",
+    "local_size": [
+      1920,
+      1280
+    ],
+    "local_bytes": 558472,
+    "changes": "Reduccion de tamano y conversion WebP; sin alterar la escena ni recortar.",
+    "role": "Valles / Lagunas de Yala",
+    "dimensions": [
+      1920,
+      1280
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Valles",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 506252
+  },
+  {
+    "id": "v03",
+    "lugar": "Los Coatíes Eco Parque",
+    "region_lista": "Valles",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467351/1467351542/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-8.JPEG",
+    "author": "Eco Lodge de la Selva, vía hotelesenjujuy.com; fotógrafo no identificado",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v03-los-coaties-eco-parque.webp",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "download_dimensions": [
+      1200,
+      670
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "",
+    "license_url": "",
+    "region": "Valles",
+    "notas": [
+      "Foto del circuito aéreo en la galería de Eco Lodge. DeJujuy vincula el alojamiento y Los Coatíes al mismo complejo. Confirmar identificación con el prestador antes de publicar.",
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "fuente_vinculo": "https://dejujuy.com/los-coaties-jujuy-parque-aereo/",
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 274338
+  },
+  {
+    "id": "v04",
+    "lugar": "Eco Lodge de la Selva",
+    "region_lista": "Valles",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467355/1467355028/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-3.JPEG",
+    "author": "Eco Lodge de la Selva, vía hotelesenjujuy.com; fotógrafo no identificado",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v04-eco-lodge-de-la-selva.webp",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "download_dimensions": [
+      450,
+      450
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "Reserva Avançada Data de check-in: 2026-11-15 Data de check-out: 2026-11-16",
+    "license_url": "",
+    "region": "Valles",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 352958
+  },
+  {
+    "id": "v05a",
+    "lugar": "Serranías de Zapla",
+    "region_lista": "Valles",
+    "source": "https://leerdelviaje.com/2022/02/12/chorro-ucumar/",
+    "image_url": "https://i0.wp.com/leerdelviaje.com/wp-content/uploads/2022/02/20220210_102446-scaled.jpg?resize=882%2C458&ssl=1",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v05a-serranias-de-zapla.webp",
+    "dimensions": [
+      882,
+      458
+    ],
+    "download_dimensions": [
+      882,
+      458
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "si es que ya no lo comenzaste antes). Ahí se deja el vehículo y hay que tomar por el camino que asciende en dirección a donde indica \"cerro Zapla\", a la izquierda. Si subiste en moto, es muy probable que puedas seguir ascendiendo en ella, y lo mismo pasa si subiste en bicicleta. A partir de ese lugar se ascienden unos 350 metros aproximadamente, es un poco cansadora la primera parte del sendero pero la vista que lo acompaña justifica el esfuerzo:",
+    "region": "Valles",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 98536
+  },
+  {
+    "id": "v05b",
+    "lugar": "Cascada Ucumar",
+    "region_lista": "Valles",
+    "source": "https://leerdelviaje.com/2022/02/12/chorro-ucumar/",
+    "image_url": "https://leerdelviaje.com/wp-content/uploads/2022/02/20220210_114832-scaled.jpg",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v05b-cascada-ucumar.webp",
+    "dimensions": [
+      1920,
+      864
+    ],
+    "download_dimensions": [
+      2560,
+      1152
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "og:image",
+    "source_context": "",
+    "region": "Valles",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 616772
+  },
+  {
+    "id": "v06a",
+    "lugar": "Dique La Ciénaga",
+    "region_lista": "Valles",
+    "revision_visual": "revisada",
+    "title": "File:Dique La Ciénaga.jpg",
+    "width": 4128,
+    "height": 2322,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dique_La_Ci%C3%A9naga.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dique_La_Ci%C3%A9naga.jpg/960px-Dique_La_Ci%C3%A9naga.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dique_La_Ci%C3%A9naga.jpg",
+    "author": "Lizcarit05",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Patos en Dique La Ciénaga",
+    "categories": "Patos (Paraíba)|Jujuy Province|Self-published work",
+    "local": "fotos/v06a-dique-la-cienaga.webp",
+    "dimensions": [
+      960,
+      540
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Valles",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 180638
+  },
+  {
+    "id": "v06b",
+    "lugar": "Dique Las Maderas",
+    "region_lista": "Valles",
+    "source": "https://leerdelviaje.com/2022/10/14/diques-ssj/",
+    "image_url": "https://i0.wp.com/leerdelviaje.com/wp-content/uploads/2022/09/20220912_223924.jpg?resize=868%2C1036&ssl=1",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v06b-dique-las-maderas.webp",
+    "dimensions": [
+      868,
+      1036
+    ],
+    "download_dimensions": [
+      868,
+      1036
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "",
+    "source_context": "e si se accede ingresando por el pueblo de El Carmen y tomando las RP42 y RP 51), a 38 kilómetros de la Plaza Belgrano en San Salvador de Jujuy. Gran parte de la costa está cercada con diferentes balnearios náuticos privados, y recién llegando a la parte del puente se puede tener una vista amplia de las aguas del Dique Las Maderas. Es el que menos infraestructura pública tiene de los tres, pero la vista es muy hermosa como en el Dique La Ciénaga.",
+    "region": "Valles",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 171762
+  },
+  {
+    "id": "v07a",
+    "lugar": "Mirador de Jaire",
+    "region_lista": "Valles",
+    "source": "https://www.travelagents10.com/AR/San-Salvador-de-Jujuy/484704621399629/Cabalgatas-El-Tipal",
+    "image_url": "https://img5.travelagents10.com/668/124/122160870086681247.jpg",
+    "author": "Cabalgatas El Tipal, vía TravelAgents10",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v07a-mirador-de-jaire.webp",
+    "dimensions": [
+      720,
+      960
+    ],
+    "download_dimensions": [
+      720,
+      960
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "Recorrimos senderos rodeados de yungas hasta llegar al Mirador de Jaire, donde las vistas panorámicas de Jujuy se disfru...",
+    "source_context": "14/03/2026 Recorrimos senderos rodeados de yungas hasta llegar al Mirador de Jaire, donde las vistas panorámicas de Jujuy se disfrutan aún más después de una linda cabalgata. Y para cerrar la experiencia… ¡un asado de Cordero entre amigos! 🐎🔥🌄” 22/01/2026 🌄🐎 Nuevo circuito : Mirador de Jaire 🐎🌄",
+    "region": "Valles",
+    "notas": [
+      "Muestra una cabalgata del circuito hacia el Mirador de Jaire, según el prestador; no es una panorámica tomada desde la cima.",
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 174892
+  },
+  {
+    "id": "v07b",
+    "lugar": "Tiraxi",
+    "region_lista": "Valles",
+    "source": "https://www.todojujuy.com/jujuy/el-paraiso-oculto-minutos-san-salvador-jujuy-n258238",
+    "image_url": "https://media.todojujuy.com/p/eb0f840175bbbdf7129c82e39e34bb1b/adjuntos/227/imagenes/003/369/0003369051/1200x675/smart/tiraxi.png",
+    "author": "Comisión de Filmaciones de Jujuy, según TodoJujuy",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/v07b-tiraxi.webp",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "download_dimensions": [
+      1200,
+      675
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "og:image",
+    "source_context": "",
+    "region": "Valles",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 266702
+  },
+  {
+    "id": "y01",
+    "lugar": "Parque Nacional Calilegua",
+    "region_lista": "Yungas",
+    "revision_visual": "revisada",
+    "source": "https://commons.wikimedia.org/wiki/File:Camino_interno_Parque_Nacional_Calilegua_(Jujuy).jpg",
+    "author": "Andrés Octavio Arias",
+    "license": "CC BY-SA 4.0",
+    "local": "fotos/y01-parque-nacional-calilegua.webp",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "uso": "licencia-reutilizable",
+    "region": "Yungas",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 1200908
+  },
+  {
+    "id": "y02",
+    "lugar": "Travesía Tilcara–Calilegua",
+    "region_lista": "Yungas",
+    "revision_visual": "revisada",
+    "width": 591,
+    "height": 394,
+    "source": "https://www.argentinaextrema.com/album/trekking-de-calilegua-a-tilcara-jujuy-noa-es-179.php",
+    "author": "Participantes AEX de la expedición, según Argentina Extrema",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "license_url": "",
+    "local": "fotos/y02-travesia-tilcaracalilegua.webp",
+    "dimensions": [
+      1600,
+      720
+    ],
+    "uso": "solo-referencia",
+    "image_url": "https://www.argentinaextrema.com/images/turismo-aventura-albunes/trekking-de-calilegua-a-tilcara-jujuy-noa-638.jpg",
+    "source_caption": "Trek en las yungas - Trek en las yungas",
+    "region": "Yungas",
+    "notas": [
+      "Trekking en las Yungas, del álbum de la travesía Calilegua–Tilcara. Se conserva el logo AEX integrado en la foto. No representa todo el recorrido."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 550738
+  },
+  {
+    "id": "y03",
+    "lugar": "Termas del Río Jordán",
+    "region_lista": "Yungas",
+    "source": "https://leerdelviaje.com/2021/09/21/las-termas-de-jordan/",
+    "image_url": "https://leerdelviaje.com/wp-content/uploads/2021/09/20210817_122233-scaled.jpg",
+    "author": "LeerdelViaje.com",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/y03-termas-del-rio-jordan.webp",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "download_dimensions": [
+      2560,
+      1440
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "og:image",
+    "source_context": "",
+    "region": "Yungas",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 608084
+  },
+  {
+    "id": "y04",
+    "lugar": "Fuente del Jaguar",
+    "region_lista": "Yungas",
+    "source": "https://www.sanfranciscojujuy.com.ar/fuente-del-jaguar-tapir-y-cascada-de-los-loros/",
+    "image_url": "https://d12a2883e7.clvaw-cdnwnd.com/40ce57e52c2b4db0068b92fc820f8ae2/200000016-006b7006b8/jaguar%20edit.jpeg?ph=d12a2883e7",
+    "author": "San Francisco Jujuy; fotógrafo sin identificar",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/y04-fuente-del-jaguar.webp",
+    "dimensions": [
+      1344,
+      857
+    ],
+    "download_dimensions": [
+      1344,
+      857
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "Fuente del jaguar con sol directo",
+    "source_context": "",
+    "region": "Yungas",
+    "notas": [],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 299144
+  },
+  {
+    "id": "y05",
+    "lugar": "Eco Portal de Piedra",
+    "region_lista": "Yungas",
+    "source": "https://reservasprivadas.org.ar/eco-portal-de-piedra/",
+    "image_url": "https://reservasprivadas.org.ar/wp-content/uploads/2017/07/Ecoportal-de-Piedra-01.jpg",
+    "author": "Red Argentina de Reservas Naturales Privadas; fotógrafo sin identificar",
+    "license": "No confirmada; permiso de publicación pendiente",
+    "uso": "solo-referencia",
+    "local": "fotos/y05-eco-portal-de-piedra.webp",
+    "dimensions": [
+      1000,
+      700
+    ],
+    "download_dimensions": [
+      1000,
+      700
+    ],
+    "revision_visual": "revisada",
+    "source_caption": "Ecoportal-de-Piedra-01",
+    "source_context": "Explorar Reservas Directorio de Reservas Mapa de reservas Turismo natural Contacto Search:",
+    "region": "Yungas",
+    "notas": [
+      "Resolución limitada: pedir original mayor si el uso final requiere una imagen grande."
+    ],
+    "transformaciones": "Conversión a WebP y reducción hasta 1920 px de lado máximo; sin ampliar ni recortar la escena.",
+    "bytes": 247876
+  }
+]

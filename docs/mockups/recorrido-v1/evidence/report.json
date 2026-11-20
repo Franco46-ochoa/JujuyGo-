@@ -1,0 +1,1436 @@
+{
+  "base": "http://127.0.0.1:55810",
+  "capturedAt": "2026-11-15T08:51:34.880Z",
+  "screens": [
+    {
+      "route": "home",
+      "width": 1440,
+      "title": "Home · JujuyGo · Maqueta",
+      "headings": [
+        "Jujuy se descubre.También se puederecorrer sin auto."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#home",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [
+          {
+            "text": "Leaflet",
+            "px": 12
+          },
+          {
+            "text": "Leaflet | © OpenStreetMap",
+            "px": 12
+          },
+          {
+            "text": "OpenStreetMap",
+            "px": 12
+          }
+        ],
+        "overImage": 67,
+        "texts": 67,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 17
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 3
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 22,
+              "uses": 14
+            },
+            {
+              "value": 10,
+              "uses": 2
+            },
+            {
+              "value": 5,
+              "uses": 2
+            }
+          ],
+          "distinct": 12,
+          "total": 233,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Descubrí rutas, paradas y locali",
+              "chars": 26,
+              "lines": 3
+            }
+          ],
+          "blocks": 1,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [
+          "Planificá tu viaje",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "explorar",
+      "width": 1440,
+      "title": "Explorar · JujuyGo · Maqueta",
+      "headings": [
+        "¿Qué te gustaría conocer?"
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#explorar",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 148,
+        "texts": 148,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 41
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 10,
+              "uses": 17
+            }
+          ],
+          "distinct": 11,
+          "total": 492,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [],
+          "blocks": 0,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "zonas",
+      "width": 1440,
+      "title": "Zonas · JujuyGo · Maqueta",
+      "headings": [
+        "Cuatro paisajes.Muchas formas de vivirlos."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#zonas",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 98,
+        "texts": 98,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 18
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 10,
+              "uses": 7
+            }
+          ],
+          "distinct": 12,
+          "total": 303,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [],
+          "blocks": 0,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "mapas",
+      "width": 1440,
+      "title": "Mapas · JujuyGo · Maqueta",
+      "headings": [
+        "Ubicá tu próximo destino."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#mapas",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [
+          {
+            "text": "Leaflet",
+            "px": 12
+          },
+          {
+            "text": "Leaflet | © OpenStreetMap",
+            "px": 12
+          },
+          {
+            "text": "OpenStreetMap",
+            "px": 12
+          }
+        ],
+        "overImage": 88,
+        "texts": 88,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 1,
+          "overImage": 43
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 22,
+              "uses": 34
+            },
+            {
+              "value": 3,
+              "uses": 6
+            },
+            {
+              "value": 10,
+              "uses": 2
+            },
+            {
+              "value": 5,
+              "uses": 2
+            }
+          ],
+          "distinct": 13,
+          "total": 285,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [],
+          "blocks": 0,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [
+          "Planificá tu viaje",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17"
+        ],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "imperdibles",
+      "width": 1440,
+      "title": "Imperdibles · JujuyGo · Maqueta",
+      "headings": [
+        "Hay lugares que se quedan con vos."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#imperdibles",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 70,
+        "texts": 70,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 17
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [],
+          "distinct": 11,
+          "total": 260,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [],
+          "blocks": 0,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "dormir",
+      "width": 1440,
+      "title": "Dormir · JujuyGo · Maqueta",
+      "headings": [
+        "Elegí dónde termina tu día."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#dormir",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 62,
+        "texts": 62,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 8
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 10,
+              "uses": 12
+            },
+            {
+              "value": 18,
+              "uses": 12
+            }
+          ],
+          "distinct": 12,
+          "total": 213,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Si querés conocer el Pucará y ca",
+              "chars": 25,
+              "lines": 4
+            },
+            {
+              "text": "Antes de elegir alojamiento, con",
+              "chars": 31,
+              "lines": 3
+            }
+          ],
+          "blocks": 2,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "travesia",
+      "width": 1440,
+      "title": "Travesía · JujuyGo · Maqueta",
+      "headings": [
+        "Armá tu travesía."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#travesia",
+        "viewport": "1440x1000",
+        "minText": 14,
+        "touch": false,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [
+          {
+            "text": "Leaflet",
+            "px": 12
+          },
+          {
+            "text": "Leaflet | © OpenStreetMap",
+            "px": 12
+          },
+          {
+            "text": "OpenStreetMap",
+            "px": 12
+          }
+        ],
+        "overImage": 58,
+        "texts": 58,
+        "smallTargets": [],
+        "noTouchAction": [],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 24
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 22,
+              "uses": 4
+            },
+            {
+              "value": 10,
+              "uses": 2
+            },
+            {
+              "value": 5,
+              "uses": 2
+            }
+          ],
+          "distinct": 13,
+          "total": 214,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [],
+          "blocks": 0,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "home",
+      "width": 390,
+      "title": "Home · JujuyGo · Maqueta",
+      "headings": [
+        "Jujuy se descubre.También se puederecorrer sin auto."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#home",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [
+          {
+            "text": "Leaflet",
+            "px": 12
+          },
+          {
+            "text": "Leaflet | © OpenStreetMap",
+            "px": 12
+          },
+          {
+            "text": "OpenStreetMap",
+            "px": 12
+          }
+        ],
+        "overImage": 59,
+        "texts": 59,
+        "smallTargets": [
+          {
+            "text": "Leaflet",
+            "w": 50,
+            "h": 24
+          },
+          {
+            "text": "OpenStreetMap",
+            "w": 85,
+            "h": 24
+          }
+        ],
+        "noTouchAction": [
+          "Estado",
+          "DesdeSan Salvador de JujuyTilcar",
+          "HastaElegí un lugarPurmamarca · ",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 18
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 22,
+              "uses": 14
+            },
+            {
+              "value": 10,
+              "uses": 2
+            },
+            {
+              "value": 5,
+              "uses": 2
+            }
+          ],
+          "distinct": 10,
+          "total": 218,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Elegí en qué pueblo hacer base p",
+              "chars": 19,
+              "lines": 3
+            }
+          ],
+          "blocks": 1,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "explorar",
+      "width": 390,
+      "title": "Explorar · JujuyGo · Maqueta",
+      "headings": [
+        "¿Qué te gustaría conocer?"
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#explorar",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 140,
+        "texts": 140,
+        "smallTargets": [],
+        "noTouchAction": [
+          "Estado",
+          "Nombre o localidad",
+          "RegiónTodo JujuyQuebradaVallesYu"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 42
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [],
+          "distinct": 7,
+          "total": 459,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Un pueblo para caminar, un cerro",
+              "chars": 40,
+              "lines": 3
+            },
+            {
+              "text": "Formaciones de distintos tonos r",
+              "chars": 35,
+              "lines": 3
+            },
+            {
+              "text": "Mirador de la serranía multicolo",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Estación del Tren Solar en Volcá",
+              "chars": 35,
+              "lines": 3
+            },
+            {
+              "text": "Gran salar de altura entre Jujuy",
+              "chars": 39,
+              "lines": 3
+            },
+            {
+              "text": "Pueblo de montaña en el entorno ",
+              "chars": 34,
+              "lines": 3
+            },
+            {
+              "text": "Conjunto de lagunas de altura de",
+              "chars": 34,
+              "lines": 3
+            }
+          ],
+          "blocks": 7,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "zonas",
+      "width": 390,
+      "title": "Zonas · JujuyGo · Maqueta",
+      "headings": [
+        "Cuatro paisajes.Muchas formas de vivirlos."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#zonas",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 90,
+        "texts": 90,
+        "smallTargets": [],
+        "noTouchAction": [
+          "Estado"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 19
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [],
+          "distinct": 7,
+          "total": 280,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "En pocos kilómetros, todo cambia",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Arrancá por Purmamarca, seguí po",
+              "chars": 44,
+              "lines": 3
+            },
+            {
+              "text": "La RN9 conecta varios pueblos. P",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Formaciones de distintos tonos r",
+              "chars": 35,
+              "lines": 3
+            },
+            {
+              "text": "Mirador de la serranía multicolo",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Estación del Tren Solar en Volcá",
+              "chars": 35,
+              "lines": 3
+            }
+          ],
+          "blocks": 6,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "mapas",
+      "width": 390,
+      "title": "Mapas · JujuyGo · Maqueta",
+      "headings": [
+        "Ubicá tu próximo destino."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#mapas",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [
+          {
+            "text": "Leaflet",
+            "px": 12
+          },
+          {
+            "text": "Leaflet | © OpenStreetMap",
+            "px": 12
+          },
+          {
+            "text": "OpenStreetMap",
+            "px": 12
+          }
+        ],
+        "overImage": 80,
+        "texts": 80,
+        "smallTargets": [
+          {
+            "text": "INPUT",
+            "w": 24,
+            "h": 24
+          },
+          {
+            "text": "INPUT",
+            "w": 24,
+            "h": 24
+          },
+          {
+            "text": "Leaflet",
+            "w": 50,
+            "h": 24
+          },
+          {
+            "text": "OpenStreetMap",
+            "w": 85,
+            "h": 24
+          }
+        ],
+        "noTouchAction": [
+          "Estado",
+          "RegiónTodo JujuyQuebradaVallesYu",
+          "Lugares para conocer",
+          "Paradas de transporte",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 1,
+          "overImage": 44
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 22,
+              "uses": 34
+            },
+            {
+              "value": 3,
+              "uses": 6
+            },
+            {
+              "value": 10,
+              "uses": 2
+            },
+            {
+              "value": 5,
+              "uses": 2
+            }
+          ],
+          "distinct": 11,
+          "total": 266,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Hay servicios regulares desde Sa",
+              "chars": 35,
+              "lines": 5
+            }
+          ],
+          "blocks": 1,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "imperdibles",
+      "width": 390,
+      "title": "Imperdibles · JujuyGo · Maqueta",
+      "headings": [
+        "Hay lugares que se quedan con vos."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#imperdibles",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 62,
+        "texts": 62,
+        "smallTargets": [],
+        "noTouchAction": [
+          "Estado",
+          "Elegí una regiónTodo JujuyQuebra"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 18
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [],
+          "distinct": 8,
+          "total": 244,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Si es tu primera vez en Jujuy, p",
+              "chars": 36,
+              "lines": 3
+            },
+            {
+              "text": "Formaciones de distintos tonos r",
+              "chars": 35,
+              "lines": 3
+            },
+            {
+              "text": "Hay servicios regulares desde Sa",
+              "chars": 44,
+              "lines": 4
+            },
+            {
+              "text": "Mirador de la serranía multicolo",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Gran salar de altura entre Jujuy",
+              "chars": 39,
+              "lines": 3
+            },
+            {
+              "text": "Conjunto de lagunas de altura de",
+              "chars": 34,
+              "lines": 3
+            }
+          ],
+          "blocks": 11,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "dormir",
+      "width": 390,
+      "title": "Dormir · JujuyGo · Maqueta",
+      "headings": [
+        "Elegí dónde termina tu día."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#dormir",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [],
+        "overImage": 54,
+        "texts": 54,
+        "smallTargets": [],
+        "noTouchAction": [
+          "Estado",
+          "RegiónTodo JujuyQuebradaVallesYu",
+          "LocalidadTodas las localidadesPu",
+          "TipoTodosHotelPosada"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 9
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 10,
+              "uses": 12
+            },
+            {
+              "value": 18,
+              "uses": 12
+            }
+          ],
+          "distinct": 10,
+          "total": 195,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Quedarte en un pueblo también es",
+              "chars": 35,
+              "lines": 3
+            },
+            {
+              "text": "Si querés conocer el Pucará y ca",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Antes de elegir alojamiento, con",
+              "chars": 31,
+              "lines": 3
+            }
+          ],
+          "blocks": 3,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "travesia",
+      "width": 390,
+      "title": "Travesía · JujuyGo · Maqueta",
+      "headings": [
+        "Armá tu travesía."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0,
+      "audit": {
+        "url": "http://127.0.0.1:55810/#travesia",
+        "viewport": "390x844",
+        "minText": 14,
+        "touch": true,
+        "hard": [],
+        "lowContrast": [],
+        "borderline": [],
+        "smallText": [
+          {
+            "text": "Leaflet",
+            "px": 12
+          },
+          {
+            "text": "Leaflet | © OpenStreetMap",
+            "px": 12
+          },
+          {
+            "text": "OpenStreetMap",
+            "px": 12
+          }
+        ],
+        "overImage": 50,
+        "texts": 50,
+        "smallTargets": [
+          {
+            "text": "Leaflet",
+            "w": 50,
+            "h": 24
+          },
+          {
+            "text": "OpenStreetMap",
+            "w": 85,
+            "h": 24
+          }
+        ],
+        "noTouchAction": [
+          "Estado",
+          "Desde",
+          "Hasta",
+          "¿Cómo llegás?En colectivoEn avió",
+          "¿Qué te gusta más?Paisajes y nat",
+          "Sumar otro lugarElegí un destino",
+          "1",
+          "2"
+        ],
+        "offScale": [],
+        "unbalanced": [],
+        "overflowing": [],
+        "zoomLocked": false,
+        "scrollX": false,
+        "controlContrast": {
+          "low": [],
+          "measured": 0,
+          "textOnly": 0,
+          "native": 0,
+          "overImage": 25
+        },
+        "nestedRadii": {
+          "off": [],
+          "pairs": 0
+        },
+        "spacingScale": {
+          "off": [
+            {
+              "value": 22,
+              "uses": 4
+            },
+            {
+              "value": 10,
+              "uses": 2
+            },
+            {
+              "value": 5,
+              "uses": 2
+            }
+          ],
+          "distinct": 11,
+          "total": 196,
+          "scale": "multiples of 4"
+        },
+        "lineLength": {
+          "long": [],
+          "short": [
+            {
+              "text": "Borrador de demostración · Dos d",
+              "chars": 33,
+              "lines": 3
+            },
+            {
+              "text": "Falta consultar traslados, acces",
+              "chars": 31,
+              "lines": 3
+            }
+          ],
+          "blocks": 2,
+          "min": 45,
+          "max": 80
+        },
+        "primaryActions": [],
+        "notMeasured": [
+          "focus: needs real Tab presses to compare focused and idle",
+          "stateContrast: needs forced hover and focus on each control",
+          "moving: needs a reload with prefers-reduced-motion: reduce",
+          "consoleErrors: needs to listen from page load",
+          "screenshots and other viewports: need to drive the browser"
+        ]
+      }
+    },
+    {
+      "route": "home",
+      "width": 320,
+      "title": "Home · JujuyGo · Maqueta",
+      "headings": [
+        "Jujuy se descubre.También se puederecorrer sin auto."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    },
+    {
+      "route": "explorar",
+      "width": 320,
+      "title": "Explorar · JujuyGo · Maqueta",
+      "headings": [
+        "¿Qué te gustaría conocer?"
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    },
+    {
+      "route": "zonas",
+      "width": 320,
+      "title": "Zonas · JujuyGo · Maqueta",
+      "headings": [
+        "Cuatro paisajes.Muchas formas de vivirlos."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    },
+    {
+      "route": "mapas",
+      "width": 320,
+      "title": "Mapas · JujuyGo · Maqueta",
+      "headings": [
+        "Ubicá tu próximo destino."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    },
+    {
+      "route": "imperdibles",
+      "width": 320,
+      "title": "Imperdibles · JujuyGo · Maqueta",
+      "headings": [
+        "Hay lugares que se quedan con vos."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    },
+    {
+      "route": "dormir",
+      "width": 320,
+      "title": "Dormir · JujuyGo · Maqueta",
+      "headings": [
+        "Elegí dónde termina tu día."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    },
+    {
+      "route": "travesia",
+      "width": 320,
+      "title": "Travesía · JujuyGo · Maqueta",
+      "headings": [
+        "Armá tu travesía."
+      ],
+      "overflow": false,
+      "badImages": [],
+      "smallText": 0
+    }
+  ],
+  "flows": [
+    "Explorar: tildes, intersección, vacío y limpiar",
+    "Ficha: datos completos, Escape y foco restaurado",
+    "Zonas → mapa, selección y capa de lugares",
+    "Dormir: seis registros, contacto ausente, filtros y vacío",
+    "Imperdibles → travesía: agregar, ordenar, quitar/deshacer, día, fechas, guardado y reload",
+    "21 estados de datos y siete reintentos",
+    "Menú móvil, Escape, SPEC y plan de pruebas"
+  ],
+  "errors": [],
+  "auditAvailable": true,
+  "passed": true
+}

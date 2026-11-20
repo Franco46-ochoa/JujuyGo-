@@ -1,0 +1,173 @@
+[
+  {
+    "key": "leandro-2",
+    "source": "https://prensa.jujuy.gob.ar/hacia-un-plan-gestion-la-laguna-leandro-n112635",
+    "image_url": "https://media.prensa.jujuy.gob.ar/p/7348874db0c99cab43bf11d2fa23dced/adjuntos/301/imagenes/000/386/0000386348/1200x0/smart/whatsapp-image-2023-09-11-at-204155jpeg.jpeg",
+    "local": "alternativas/leandro-2.webp",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "caption": "Hacia un plan de gestión de la Laguna de Leandro",
+    "page": "leandro-oficial",
+    "index": 2
+  },
+  {
+    "key": "leandro-4",
+    "source": "https://prensa.jujuy.gob.ar/hacia-un-plan-gestion-la-laguna-leandro-n112635",
+    "image_url": "https://media.prensa.jujuy.gob.ar/p/c7576343c63b2d16e83a704809d23c0c/adjuntos/301/imagenes/000/386/0000386350/1200x0/smart/whatsapp-image-2023-09-11-at-204156jpeg.jpeg",
+    "local": "alternativas/leandro-4.webp",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "caption": "Hacia un plan de gestión de la Laguna de Leandro",
+    "page": "leandro-oficial",
+    "index": 4
+  },
+  {
+    "key": "travesia-7",
+    "source": "https://www.argentinaextrema.com/album/trekking-de-calilegua-a-tilcara-jujuy-noa-es-179.php",
+    "image_url": "https://www.argentinaextrema.com/images/turismo-aventura-albunes/trekking-de-calilegua-a-tilcara-jujuy-noa-638.jpg",
+    "local": "alternativas/travesia-7.webp",
+    "dimensions": [
+      1600,
+      720
+    ],
+    "caption": "Trek en las yungas - Trek en las yungas",
+    "page": "travesia",
+    "index": 7
+  },
+  {
+    "key": "travesia-14",
+    "source": "https://www.argentinaextrema.com/album/trekking-de-calilegua-a-tilcara-jujuy-noa-es-179.php",
+    "image_url": "https://www.argentinaextrema.com/images/turismo-aventura-albunes/trekking-de-calilegua-a-tilcara-jujuy-noa-92.jpg",
+    "local": "alternativas/travesia-14.webp",
+    "dimensions": [
+      1067,
+      1422
+    ],
+    "caption": "Primer día a San Lucas - Primer día a San Lucas",
+    "page": "travesia",
+    "index": 14
+  },
+  {
+    "key": "garganta-27",
+    "source": "https://getlostandbefound.com/2015/05/18/tilcara-jujuy-argentina/",
+    "image_url": "https://i0.wp.com/getlostandbefound.com/wp-content/uploads/2015/05/26sm.jpg?resize=660%2C440&ssl=1",
+    "local": "alternativas/garganta-27.webp",
+    "dimensions": [
+      660,
+      440
+    ],
+    "caption": "26sm",
+    "page": "cruz",
+    "index": 27
+  },
+  {
+    "key": "garganta-29",
+    "source": "https://getlostandbefound.com/2015/05/18/tilcara-jujuy-argentina/",
+    "image_url": "https://i0.wp.com/getlostandbefound.com/wp-content/uploads/2015/05/28sm.jpg?resize=660%2C440&ssl=1",
+    "local": "alternativas/garganta-29.webp",
+    "dimensions": [
+      660,
+      440
+    ],
+    "caption": "28sm",
+    "page": "cruz",
+    "index": 29
+  },
+  {
+    "key": "coaties-prensa",
+    "source": "https://www.jujuyalmomento.com/usina-emprendedora/usina-emprendedora-yala-un-municipio-ecoturistico-n183102",
+    "image_url": "https://media.jujuyalmomento.com/p/4479eecc84c0ab1c419d46ebce7c0457/adjuntos/260/imagenes/002/227/0002227553/1200x675/smart/yalajpg.jpg",
+    "local": "alternativas/coaties-prensa.webp",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "caption": "og:image",
+    "page": "coaties-prensa",
+    "index": 0
+  },
+  {
+    "key": "leandro-prensa-16",
+    "source": "https://www.jujuyalmomento.com/destinos-jujuy/laguna-leandro-paisaje-y-leyenda-humahuaca-n63638",
+    "image_url": "https://media.jujuyalmomento.com/p/10f57b64554afcd64945e45c347d5d3d/adjuntos/260/imagenes/000/919/0000919351/lea_4683jpg.jpg",
+    "local": "alternativas/leandro-prensa-16.webp",
+    "dimensions": [
+      1200,
+      675
+    ]
+  },
+  {
+    "key": "leandro-prensa-17",
+    "source": "https://www.jujuyalmomento.com/destinos-jujuy/laguna-leandro-paisaje-y-leyenda-humahuaca-n63638",
+    "image_url": "https://media.jujuyalmomento.com/p/62f1c1c5a54a72da4b94cef736edcb4a/adjuntos/260/imagenes/000/919/0000919396/ndro_8602jpg.jpg",
+    "local": "alternativas/leandro-prensa-17.webp",
+    "dimensions": [
+      1200,
+      675
+    ]
+  },
+  {
+    "key": "ecolodge-grande",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/1080x700w/14673/1467354/1467354989/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-1.JPEG",
+    "local": "alternativas/ecolodge-grande.webp",
+    "dimensions": [
+      720,
+      700
+    ]
+  },
+  {
+    "key": "lodge-3",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467355/1467355028/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-3.JPEG",
+    "local": "alternativas/lodge-3.webp",
+    "dimensions": [
+      1280,
+      853
+    ]
+  },
+  {
+    "key": "lodge-6",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467355/1467355037/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-6.JPEG",
+    "local": "alternativas/lodge-6.webp",
+    "dimensions": [
+      1280,
+      853
+    ]
+  },
+  {
+    "key": "lodge-8",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467351/1467351542/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-8.JPEG",
+    "local": "alternativas/lodge-8.webp",
+    "dimensions": [
+      1200,
+      900
+    ]
+  },
+  {
+    "key": "lodge-10",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467339/1467339383/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-10.JPEG",
+    "local": "alternativas/lodge-10.webp",
+    "dimensions": [
+      1280,
+      436
+    ]
+  },
+  {
+    "key": "lodge-15",
+    "source": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/pt/",
+    "image_url": "https://eco-lodge-de-la-selva.hotelesenjujuy.com/data/Images/OriginalPhoto/14673/1467339/1467339329/image-san-salvador-de-jujuy-eco-lodge-de-la-selva-15.JPEG",
+    "local": "alternativas/lodge-15.webp",
+    "dimensions": [
+      1280,
+      571
+    ]
+  }
+]

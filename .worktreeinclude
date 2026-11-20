@@ -1,4 +1,5 @@
 # Archivos ignorados por git que se copian a cada worktree nuevo (uno por línea, sin globs).
 .env
 frontend/.env
-backend/.env
+# backend/.env NO se copia (B-01): contiene DATABASE_URL y DATABASE_URL_PROD.
+# scripts/wt-db.sh escribe un .env minimo por worktree con la base del pool.

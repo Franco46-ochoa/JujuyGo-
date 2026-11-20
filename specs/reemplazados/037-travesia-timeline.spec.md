@@ -1,5 +1,8 @@
 # Slice 037 — Travesía por día: timeline con horas, confianza y mapa por día
 
+> **REEMPLAZADO por `044-travesia-v2.spec.md`** (Franco, 2026-11-15).
+> No lanzar este slice.
+
 **Depende de:** 036 (el set canónico de badges
 de confianza se define ahí). Si se lanza antes, duplicar las clases de badge
 provisionalmente y declararlo en el recibo.

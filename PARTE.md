@@ -1,6 +1,8 @@
-# Parte — JujuyGo / Yapa
+# Parte — JujuyGo
 
-Fecha: 2026-11-13 · master: `75300bb` pusheado a origin · producción verificada: `75300bb` (main-FESCVGYX.js)
+Fecha: 2026-11-20 · master: `7bc370b` (solo docs/specs sobre `75300bb`) · producción: `75300bb` (frontend y backend idénticos a master) · checkout principal con cambios **sin commitear** del rediseño de pestañas + limpieza de código muerto (ver «Rediseño de pestañas» y «Limpieza»)
+
+Marca: **JujuyGo**. "Yapa(s)" = solo el sistema de recomendaciones; los identificadores `yapa*`, `TipoYapa`, `/api/yapa/*` no se renombran.
 
 Producto: itinerario operable sobre horarios reales + yapas que respetan el reloj del colectivo. Turistas sin auto. "Jujuy se descubre. Jujuy se recorre." MVP gratis, navegación abierta, login Google para generar/guardar/compartir travesías. Ruta piloto verificada: Terminal SS.Jujuy → Maimará → Tilcara → Humahuaca.
 
@@ -58,43 +60,140 @@ Nada — etapa 2 cerrada el 2026-11-13.
 - Imágenes: variantes derivadas del nombre en el frontend; DB intacta; JPG como fallback.
 - Juez: `subagent_explore` con contexto fresco por slice; push único al final de la tanda.
 
-## Etapa 3 — Rediseño (EN CURSO: specs escritos, pendiente de lanzamiento)
+## Etapa 3 — Rediseño + veracidad de horarios (EN CURSO: bloqueada por datos)
 
-- Los dos prototipos originales vivían en una sesión de Devin Cloud que **expiró y no se puede revivir** ("too old"; preview 401). Se reconstruyeron el 2026-11-13 y quedaron públicos en GitHub Pages (branch `gh-pages`, sin tocar master):
-  - Índice: https://franco46-ochoa.github.io/JujuyGo-/
-  - Home más corto con fotos: https://franco46-ochoa.github.io/JujuyGo-/home.html
-  - Plan con timeline/fotos/mapa por día: https://franco46-ochoa.github.io/JujuyGo-/travesia.html
-- Fuente local de los prototipos: `C:\Users\Elect\orca\projects\prototipos-jujuygo\` (repo propio, branch gh-pages). Sistema visual fiel a `docs/design.md` + home.css; fotos y coordenadas reales del catálogo.
-- **Revisión de Franco (2026-11-13)**: dirección visual y conceptual APROBADA en ambos (conservar como base, no empezar de cero). Copy favorito: "Los lugares que se sueñan, los colectivos que sí pasan y el día que cierra."
-- **Correcciones ya aplicadas** a los prototipos (commits gh-pages `4854d67` + `84d46dc`):
-  - Duración: "tres días, dos noches" (antes decía 3 noches).
-  - Home: la banda de horarios subió — ahora va zonas → banda operativa → imperdibles (el diferencial aparece temprano).
-  - **Horarios re-alineados al dataset autorizado** (`backend/src/data/horario-quebrada.js`, 896 servicios):
-    - Regreso día 3: **15:10 Evelia → SSJ** (antes 15:30, que el dataset confirma que va a Perico — lo detectó Franco). Plan B: 15:50 Jama Bus, 16:15 Panamericano directo, 17:15.
-    - Día 1: 08:00 Santa Ana local por Purmamarca → Humahuaca, bajada Tilcara ~09:50 (antes "08:10 Panamericano" inexistente en dataset).
-    - Día 2: 08:40 Evelia → SSJ **local por Purmamarca entra al pueblo** — bajada en la parada del centro, no en el cruce. Vuelta: 14:40 Evelia → Humahuaca **desde el pueblo** (antes "14:20 Panamericano desde el cruce").
-    - La caminata cruce↔pueblo (~2 km banquina) quedó como plan B con remis, NO como recomendación — pedido explícito de Franco hasta verificar el recorrido peatonal.
-    - Banda home: servicios reales (07:00 Evelia directo, 08:30 Panamericano→Humahuaca, 11:20 Evelia directo).
-  - Hornocal: traslado local etiquetado "sin horario fijo / verificar regreso".
-- **Pendiente de validación de mundo real** (no resoluble con el dataset; Franco pidió mantenerla viva cuando el prototipo pase a código): condiciones/safety del sendero cruce↔pueblo; existencia real y horarios de los traslados compartidos a Hornocal (el dataset solo cubre colectivos de línea); vigencia actual del horario publicado.
-- **APROBACIÓN DE FRANCO (2026-11-13)**: dirección conceptual y visual aprobada para ambos prototipos → se autorizaron los specs de etapa 3, sin ampliar alcance por iniciativa propia. Condiciones que quedan escritas dentro de los specs:
-  - Datos demostrativos nunca como garantía funcional — todo sale de la API validada.
-  - Hornocal conserva "sin horario fijo" + "verificar regreso".
-  - Purmamarca usa la parada del pueblo cuando el servicio "por Purmamarca" corresponde.
-  - La caminata por banquina nunca como opción recomendada (plan B con remis).
-  - Horarios desde la fuente autorizada + nota de vigencia.
-- **Specs escritos** (`specs/`, pendientes de lanzamiento):
-  - `036-home-rediseno.spec.md` — home corto: hero → zonas → banda operativa (endpoint real `/transporte/proximos` + badges de confianza) → imperdibles → pausa → footer.
-  - `037-travesia-timeline.spec.md` — plan por día: timeline con horas, badges por `confianza` real, foto por lugar, mapa Leaflet por día con fitBounds. Depende del 036 por las clases de badge.
-  - `038-yapas-inline.spec.md` — yapas insertadas dentro del timeline con línea "Cierra porque…" compuesta de datos reales (nunca genérica). Depende del 037.
-- **Siguiente paso**: lanzar la ola (036 y 037 son casi paralelizables — comparten solo clases de badge; 038 detrás del 037). `./slices lanzar <id>` por Orca/Copilot según `slices.conf`.
+Cambio de orden decidido por Franco: **primero la fuente de verdad de horarios, después el rediseño**. Un prototipo correcto no es un producto correcto.
+
+### Decidido (por Franco)
+
+**Diseño**
+- Home corto (prototipo `home.html`): dirección editorial aprobada.
+- Travesía **v2 map-first** aprobada como referencia de diseño (sujeta a revisión final de Franco en desktop y móvil): un solo mapa, días como objetos, paradas operables, hoja inferior en móvil. Publicada: https://franco46-ochoa.github.io/JujuyGo-/travesia-v2.html (gh-pages `0e415b2`, fuente en `C:\Users\Elect\orca\projects\prototipos-jujuygo\`, datos trazables en `data/`, 22 pruebas de interacción en `pruebas/`).
+- La v1 de Travesía (timeline) queda reemplazada por la v2 como dirección.
+- Identidad: `docs/design.md` ("revista para soñar, instrumento para moverse"). Marca visible **JujuyGo**; `design.md` todavía dice "Yapa" y debe alinearse (pendiente de confirmar, ver B1).
+- Líneas del mapa: solo conexiones esquemáticas; nunca OSRM presentado como recorrido del colectivo.
+- Sin distancia en km entre Purmamarca Cruce y Pueblo hasta medirla (el código dice 3 km, el prototipo v1 decía ~2 km).
+
+**Datos y transporte**
+- **Fuente única = dataset autorizado** (`backend/src/data/horario-quebrada.js`, 896 registros, `generado_en` 2026-11-10) para validador, `/api/transporte/proximos`, `/api/transporte/como-llegar` y la interfaz. Arquitectura aprobada como dirección.
+- **036 frenado**: no mergear mientras la banda muestre servicios del seed. No re-etiquetar el seed como "estimado": la banda espera datos válidos.
+- Slice de datos **039** antes de integrar 037/038. Incluye el cambio mínimo de `travesia.model.ts` (Purmamarca → pueblo) con test de regresión, sin cambios de diseño.
+- Reglas de cobertura (conservadoras):
+  - R0: un servicio se ofrece en una localidad solo con evidencia verificable de que permite subir o bajar ahí; si no, `cobertura-pendiente` (no se descarta).
+  - R1: subida = `origen_id` del registro (a nivel ciudad; la parada física depende de Q1).
+  - R2: `destino_id` = ciudad de referencia; `ciudad_destino` = destino final. Sin alias por nombre.
+  - R3: bajada confirmada solo si la localidad es `destino_id` y `ciudad_destino` es exactamente esa. Paradas intermedias: pendientes hasta entrada documentada en la tabla de cobertura. Sentido por orden sur→norte de la fuente. Iruya fuera.
+  - R4: frecuencias de la fuente (1 todos los días · 2 lun–vie no feriados · 3 sáb/dom/feriados · 4 sábados · 5 dom/feriados), fecha en `America/Argentina/Jujuy`.
+  - R5: Purmamarca Pueblo y Cruce son paradas distintas.
+  - R6: salida desde origen = publicada; llegada = estimada o `null`. El diccionario de tiempos nunca prueba cobertura.
+  - R7: líneas urbanas fuera de las consultas interurbanas.
+- `fuente.js` valida integridad al iniciar (estructura, 896 registros, hash del contenido normalizado, versión y fecha). Si falla: 503 en los endpoints de horarios, sin respuestas parciales ni fallback al seed. La tabla `horario` deja de leerse, sin borrado.
+- Consultas al titular: no se infieren respuestas. Q1 (¿la autorización incluye las paradas con coordenadas y tipos de servicio?) pendiente; Purmamarca Pueblo queda pendiente de autorización y verificación. Q2 (`rapid_stops`): política conservadora mientras tanto. Q3 (Local por Purmamarca entra al pueblo en ambos sentidos?): no inferir por nombre. Q4 (servicios que siguen a Perico/Salta u otros: ¿se sube/baja en la ciudad de referencia?): consultar.
+
+### Hallazgos verificados (2026-11-13/14)
+
+- **Producción publica horarios sin respaldo (P0)**:
+  - Home, banda (`frontend/src/app/home/home.html:300-333`, `home.ts:106`): 05:30, 06:15, 07:00 como "publicado" y la llegada también "publicado". 05:30 y 07:00 Panamericano no existen en el dataset; 06:15 es `hq-0016` (Local a La Quiaca) con Tilcara intermedia sin evidencia.
+  - Cómo llegar (`como-llegar.ts:459`): "salida 05:30, llegada 07:05" como "Horario publicado" (no existe).
+  - Travesía (`travesia.html:216-229`): "El plan cierra con los horarios cargados" con tramos del seed, Hornocal a las 19:05, días vacíos y último día sin regreso; eventos superpuestos sin aviso; texto genérico de yapa "sale de los horarios reales" (`travesia.html:249`).
+- **Seed** (`backend/src/seed.js:162-277`): 23 servicios armados con salida + deltas fijos, todos "diario". Ida: 7 de 14 tienen un registro equivalente en el dataset (con otro tipo/frecuencia); vuelta: 0 de 7. Es lo que consumen `/travesia/*`, `/transporte/proximos` y `/transporte/como-llegar`.
+- **`/api/hq/salidas`** (`backend/src/hq.js`): no incluye servicios que siguen viaje y mezcla ambos sentidos. Ninguna pantalla lo consume.
+- **Dataset del interior**: 613 registros interurbanos (596 sin Iruya): 468 confirmados (destino final = referencia), 116 pendientes (destino final más allá), 12 ambiguos (destino final "Purmamarca"), 17 de Iruya. 283 salidas "Urbano" (líneas 35, 36, 39 Santa Ana, SSJ↔León/Yala) disponibles y sin usar.
+- **Red urbana (colejuy, proxy en vivo `/api/urbano/*`)**: 54 líneas, 4.273 paradas, recorridos; **sin horarios**. Su línea `servicio-humahuaca` tiene recorrido pero 394 "Parada aproximada" (no sirven como paradas reales).
+- **Tabla de paradas de la fuente** (bundle público de horario-quebrada, no importada): 80 paradas con `serviceTypes`. Con ella, SSJ→Tilcara pasaría de 6 a 60 confirmados, Tilcara→Pueblo 25, SSJ→Maimará 34. **Uso sujeto a Q1.**
+- **Coordenadas**: terminal SSJ de la tabla `parada` corrida ~2 km y Tilcara ~550 m (colejuy y la fuente coinciden entre sí). No se corrigen hasta Q1.
+- Ruta piloto (día hábil, solo confirmados): SSJ→Tilcara 6 · Tilcara→Pueblo **0** · Pueblo→Humahuaca 14 · Humahuaca→SSJ 47 · Maimará 0.
+- Lo dicho antes y corregido: el 15:30 Panamericano (`hq-0761`) **no** "va a Perico en lugar de SSJ": tiene referencia San Salvador y destino final Perico → pendiente Q4. Los "6/14 y 5/7" del cruce seed-dataset eran incorrectos (valores reales arriba).
+- Otros (UX/visual, con evidencia en la auditoría): marca "Yapa" en toda la UI; sin menú en móvil (390/360); hero con título sobre el cerro y eyebrow con contraste bajo; Imperdibles = primeros 6 del catálogo (todo Quebrada); promesas sin función ("compartible", "cuánto falta", "con distancias", "cuánto toma"); fotos repetidas de otros lugares (Valles, Yungas, Puna, Paleta del Pintor); 6 hospedajes sin verificar y sin contacto; etiquetas del mapa superpuestas; sin `meta description`. Lighthouse móvil Home 57/97/100/83, LCP 5,1 s.
+- Suites (2026-11-14): backend 68/68, frontend master 80/80, frontend 036 83/83. Las de backend re-siembran la base de prueba local `jujuygo_test`.
+
+### Rediseño de pestañas — fases 1 a 3 (2026-11-15 a 2026-11-17)
+
+**Fase 1 — Arquitectura y SPECs: HECHA.** Paquete en `docs/maquetas-2026-11/fase-1/` (README, `design.md`, `arquitectura.md`, `implementacion.md`, tokens y contraste) y SPECs 048–055 completados. Revisión 2 autorizada por Franco:
+- Home nuevo «Revista para soñar, instrumento para moverse» (R5 reemplaza a R4): buscador hacia Explorar, cinco accesos, collage regional, mapa ilustrado y carrusel de Imperdibles.
+- Imperdibles: carrusel manual en el Home y grilla con filtros en su pestaña.
+- Regiones: collage de dos fotos que cambia una cada 7 s con fundido de 700 ms, con pausa y estático con movimiento reducido.
+- Mapa: búsqueda, lista y mapa amplio; ficha con foto y Cómo llegar a pedido.
+- Galería de actividades pasa a Explorar y guías a Zonas.
+- Confianza (pedido del jurado de la prehackathon): fotos de personas recorriendo lugares, equipo antes del footer, testimonios solo reales y autorizados, texto más cercano. No se generan testimonios ni guías con IA.
+- Referencia Adventor (ThemeForest): no se pudo inspeccionar (Cloudflare y demo inactiva); no se le atribuye nada.
+
+**Fase 2 — Revisión técnica: HECHA.** Stack compatible (Angular 22.2.4 sin Zone.js, TS 6.0.3, RxJS 7.8.2, Leaflet 1.9.4, Supabase JS 2.118.0). Seis ajustes marcados: borrador de Travesía que se pierde al navegar (servicio raíz), `ParadaMapa.slug` vs `PuntoTransporte.slug?` (TS2322), GPS entre pantallas, ciclo de vida de Leaflet, HTML sin escapar en pins/popups, guardado sin idempotencia (`insert` + UUID nuevo).
+
+**Fase 3 — Implementación: EN CURSO.** Por decisión de Franco se trabaja **directo en el checkout principal**, sin slice ni worktree, y sin commits. El header compartido se trajo como archivos de `integracion/ola1-042` (042 tiene CIERRA del juez, no mergeado) y se adaptó.
+
+Etapa 1 (Zonas y Mapa) — implementada y vista en el navegador con la base local:
+- `/zonas`: selector de cuatro regiones por query `zona`, descripción, localidades, tarjetas de lugares, guías de la región con fuente y verificación; vacío, error y reintento por fuente; respuesta vieja descartada.
+- `/mapas`: búsqueda sin tildes (`q`), región, capas (`capas`, alias `capa`), vista lista/mapa, ficha con foto y crédito, Cómo llegar bajo demanda hacia `/como-llegar/:slug?origen=`, lugares fuera de filtro, paradas sin ubicación listadas.
+- **Ruta entre paradas por el camino**: nuevo `GET /api/transporte/trazado` (`backend/src/transporte/trazado.js`), con OSRM y respaldo recto marcado `fuente: 'recto'`. RN9 completa Terminal → La Quiaca (3540 puntos). Se aclara que es la ruta, no el seguimiento del colectivo.
+- `yapa-mapa`: paradas validadas (`yapa-mapa.paradas.ts`), texto escapado en pins y popups, coordenadas inválidas sin pin, popups opcionales, reencuadre automático, estado de tiles, `invalidateSize` y corte si la página se destruye mientras carga Leaflet.
+- Comunes: `site-header` (cinco secciones + lupa a `/explorar`), `site-footer`, `ui/page-hero`, `ui/place-card`, `ui/credito-foto`, `editorial/fotos.ts` (foto solo si muestra ese lugar; las fotos de zona asignadas por la base no se presentan como del lugar) y `editorial/regiones.ts`.
+- `como-llegar.ts` lee `?origen=` (sin GPS por URL).
+- Tests corridos por área (no la suite completa): zonas, mapas, header, yapa-mapa y como-llegar 58/58; después del trazado, mapas + yapa-mapa 24/24; backend `trazado.test.js` 3/3. **Sin correr** la suite completa de frontend y backend ni `npm run build`.
+
+Hallazgos de esta etapa:
+- La base tiene **una sola línea**: RN9 (10 paradas, SSJ → La Quiaca). No hay líneas a Yungas, Valles ni Salinas Grandes (RN52): el mapa no puede dibujarlas sin datos reales (operadora, paradas en orden, horarios y fuente).
+- Etiquetas del mapa superpuestas con zoom provincial (C4 sigue abierta).
+- Vista móvil no verificada: el cambio de viewport no se aplicó en la captura.
+- OSRM es un servicio público sin garantía; para producción conviene guardar el trazado en la base.
+
+### Falta
+
+0. **Rediseño de pestañas**: Etapa 2 (Explorar, Imperdibles, Dormir; el header ya enlaza a esas rutas y hoy abren 404) → Etapa 3 (Home R5 y Travesía, coordinados con los cambios locales de Home y con 040/044/046) → suite completa, build, auditoría a 320–1440 y móvil real. Decidir con Franco: aviso «Sin línea de colectivo cargada» en Yungas/Valles o conseguir primero esas líneas; commit/PR de lo hecho (hoy todo sin commitear en master); consolidar 036/040/042/043/044 con los SPECs 049–055.
+1. **Hotfix A0** (P0, alcance listo, **esperando autorización**): retirar horas del seed del Home, Cómo llegar y Travesía y mostrar "Horarios en revisión con la fuente oficial". Solo texto/presentación; sin cambiar lógica de transporte. Decidir si suma el hero ("Todo se arma sobre horarios reales"), "cuatro movimientos" y el texto genérico de la yapa (A5).
+2. **Corregir el spec 039** (borrador sin commitear en `specs/039-fuente-horarios.spec.md`) con C1–C12: `servicios`/`pendientes` con motivo y pregunta; sin alias Purmamarca (12 registros); Q5; números del piloto; cruce seed 7/14 y 0/7; hash normalizado (`d4c832b4…`, igual en LF y CRLF); vigencia global; diccionario ≠ cobertura; Pueblo→Humahuaca 3 pendientes; pendientes agregados en la UI; aislar el fallo de la fuente para que no tire el catálogo. Más lo de la auditoría de transporte: tabla de cobertura desde las paradas de la fuente (si Q1), contradicción `rapid_stops` vs paradas, 283 salidas urbanas, coordenadas de terminal y Tilcara.
+3. **Enviar Q1–Q5 al titular** (lo hace Franco). Q5: ¿en qué localidades intermedias suben/bajan los Local y Local por Purmamarca?
+4. **Datos de JujuyBus y del interior recopilados por Franco**: no se encontraron en el repo ni en Downloads/Documents/Desktop. Falta la ubicación para inventariarlos.
+   - **2026-11-19**: Franco autorizó extraer los horarios del sitio del terminal (<https://terminaldeomnibusdejujuy.com.ar/horarios-locales/>). Extracción en `docs/investigacion/terminal-horarios/` (`extraer.py` + `anexos.json` + `llegadas-terminal.csv` + `lineas-indice.md`): ~50 líneas con paradas/días y 161 llegadas a terminal; cubre Yungas (Calilegua/Yuto/San Martín), Valles (San Pedro/El Brete/Ocloyas/Tumbaya/El Fuerte) y Puna (Susques/Abra Pampa/Rinconada/La Quiaca). **Limitaciones**: la tabla maestra solo da llegadas a terminal; varios anexos tienen horas corruptas del PDF→HTML (`calidad_tiempos` en `anexos.json`); cobertura parcial (un anexo por empresa); nombres de parada sin coordenadas ni correspondencia con el catálogo. **No es fuente autorizada**: falta validación y normalización antes de alimentar 039.
+   - **2026-11-20**: relevamiento de fuentes de recorridos/paradas en `docs/investigacion/fuentes-recorridos-paradas.md`. Hallazgos: KMZ oficiales de la Municipalidad (SUTU), Bondis-AR (GeoJSON urbanos), **SUBE provincial con 33 líneas del corredor Valles** vía Cuándo SUBO (API no pública, investigar), arbus.ar (8 líneas Valles con paradas+horarios), OSM/Overpass (951 paradas en bbox Quebrada+Valles) y **Nominatim geocodifica todas las localidades interurbanas**. Yungas/Puna siguen sin fuente estructurada: solo anexos + geocodificación + validación.
+   - **2026-11-20 (bis)**: `geocodificar.py` geocodificó las paradas de los anexos vía Nominatim → `paradas-geocodificadas.json` + `lineas-paradas-geo.csv`: **86% de las 570 paradas con coordenadas** (120/152 localidades). OSM casi no tiene paradas interurbanas (~5 en todo Yungas). MuniMAP (KMZ oficiales) requiere login → pedible al municipio. Pendiente: validar coordenadas, resolver ~9 localidades chicas sin OSM, y el artefacto `Sale`.
+   - **2026-11-20 (ter)**: geometría de trazas. `geocodificar-candidatos.py` pide varias ubicaciones por nombre y elige la que arma el recorrido más corto por línea (corrige Volcán→Tumbaya, Angosto→Yavi, Tres Pozos→Quebrada; descarta paradas con desvío absurdo). `generar-mapa.py` traza cada tramo con **OSRM** (mismo servicio que `backend/src/osrm.js`): 327/336 tramos por ruta, 9 punteados por falta de camino (ripio/huella Puna: Barrancas 84, Humahuaqueño 87, Gutiérrez 56). Terminal fijada en `-24.2128,-65.2891` (la del backend; sigue pendiente de verificación real). Mapa local Leaflet en `docs/investigacion/terminal-horarios/mapa.html` (servido en `127.0.0.1:8765`, `index.html` redirige): 61 trazas coloreadas por región, toggle por región, buscador por empresa/línea/parada, paradas descartadas listadas en popup. **Aprobado por Franco** ("me cuadra"). Sigue siendo investigación no autorizada.
+   - **2026-11-20 (cuater)**: **arbus.ar** (`extraer-arbus.py` → `arbus-lineas.json`): 8 líneas del corredor Valles (San Pedro–Arroyo Colorado/El Piquete/La Mendieta/Perico×2/Piedritas, Santa Clara–El Piquete, SSJ–Palma Sola) con **traza real del operador** (cientos/miles de puntos), paradas con coordenadas exactas en orden, **~659 horarios** y **~413 tarifas** extraídos del HTML. `mapa-arbus.html` las muestra; `mapa.html` quedó **combinada**: toggles independientes «Anexos del terminal (estimado)» y «arbus.ar (traza real)» + buscador compartido. Mejor fuente que tenemos para Valles (geometría real + horarios + tarifas de un operador que efectivamente corre ahí). **Cuándo SUBO**: la web está detrás de firewall anti-bots (302 en loop, ni siquiera abre); la app móvil es la única vía → verificar líneas jujeñas en el teléfono. **Bondis-AR**: `/map/jujuy.geojson` descargado venía truncado/malformado; queda como fuente urbana no verificada.
+   - **2026-11-20 (quinquies)**: vista previa dentro de la app en **`/mapas-preview`** (ruta aparte; `/mapas` intacto). `frontend/src/app/mapas-preview/` + `frontend/public/investigacion/lineas-preview.json` (358 kB, generado por `exportar-preview.mjs` con trazas simplificadas a ~30 m: 69 líneas, 13.747 puntos). Filtros por región/fuente, buscador, ficha por línea (paradas, descartadas, horarios de arbus.ar), banda «Vista previa interna… no usar para viajar». Capturas 1440/390 con Playwright MCP en `docs/investigacion/terminal-horarios/preview/`. Sin commit, sin tests; borrar ruta + carpeta + JSON si no se adopta. **Rehecha sobre la maqueta** «Explorá Jujuy en el mapa» (`Downloads/Maquetas web de JujuyGo.png`): hero con foto (h01 RN52) y header sobre foto, tarjeta «Filtros» con «¿Qué buscás?», Región, Desde/Hasta + «Buscar en el mapa» (filtra líneas que pasan por Desde y luego Hasta, en el orden de la fuente) y «Limpiar filtros», mapa en tarjeta con pins de colectivo y etiquetas, leyenda abajo a la izquierda. Choque a decidir: el SPEC 052 pide /mapas **sin** hero fotográfico alto (M13); la maqueta lo tiene. Desde/Hasta unifica solo las grafías de San Salvador de Jujuy (dato de investigación, no dataset autorizado).
+5. Implementar 039 → re-auditar la banda del 036 → revisión del 036 (incluye marca, hero, menú móvil, promesas) → aprobar v2 → reescribir 037/038 desde la v2.
+6. Prototipos: Travesía v2 debe marcar Tilcara→Pueblo (`hq-0595`) como "Sin cobertura confirmada" (día 2 condicional) y el 15:30→Perico como "Alternativa no verificable". Home prototipo: 07:00 (`hq-0023`) y 11:20 (`hq-0081`) corregibles (tipo Local por Purmamarca, llegada ~08:50/~13:10 estimada, lun–vie); 08:30 (`hq-0046`) pendiente Q5. Deuda visual v2: día 2 no entra en el panel desktop; etiqueta de Tilcara bajo marcadores atenuados.
+7. Decisiones abiertas para Franco: alcance de A0; marca JujuyGo en `design.md` (B1); criterio de Imperdibles (C2); aceptar que las suites re-siembren `jujuygo_test`.
+8. **Validación de mundo real** (no la resuelve ningún dataset): sendero cruce↔pueblo, traslados a Hornocal (sin horario fijo, verificar regreso), vigencia de los horarios publicados.
+
+### Plan (IDs de la auditoría)
+
+A0 hotfix · A1 corregir 039 · A2 consultas Q1–Q5 · A3 implementar 039 · A4 día con traslado sin horario = condicional · A5 yapa sin justificación genérica · A6 coordenadas (tras Q1) · A7 validador: último día sin regreso / eventos superpuestos no "cierran" · A8 textos de transporte del catálogo · B1 marca · B2 hero · B3 menú móvil · C1 promesas · C2 imperdibles · C3 dormir · C4 etiquetas del mapa · C5/C6 planificador y resultado (037/038) · C7 fotos de otros lugares · C8 mapa de Cómo llegar · D1 integración · E1 SEO · E2 escapar popups · E3 lógica duplicada front/back.
+
+## Limpieza de código muerto (2026-11-20)
+
+Auditoría read-only primero (`docs/auditoria-codigo-muerto.md`), después Franco autorizó borrar lo innecesario. Ejecutado:
+
+- Borrados ~48 MB: `nul`, `saluda.js`/`saluda.test.js`, 4 `pitch/shots-*.png`, `pitch/audit{,2,3}/`, `pitch/shots/` (vacía), `frontend/README.md`, `frontend/audit-fase0/` (14 MB, línea base de slices 22–25 ya cerrados; recuperable del historial), `tarifaGenerica` de `backend/src/hq.js` (sin llamadores), dependencia `@angular/forms`.
+- Conservados a propósito: `docs/mockups/` (en uso), endpoints `/api/hq/*` y `/api/urbano/paradas-cercanas` (con tests; fuente de horarios del 039 sigue abierta), `pitch/img/home-1440.png` (lo usa el pitch).
+- Verificación post-limpieza: backend 71/71, frontend 106/106 (18 archivos), build de producción OK.
+- **Sin commit**: todo queda en master junto al rediseño.
+
+## Herramientas — MCP de Devin (2026-11-20)
+
+Instalados a nivel usuario en `C:\Users\Elect\AppData\Roaming\Devin\mcp_config.json` (fuera del repo, sin secretos en archivos del proyecto). Todos autenticados por OAuth salvo Playwright (stdio, sin clave):
+
+- `firecrawl` → `https://mcp.firecrawl.dev/v2/mcp-oauth`
+- `posthog` → `https://mcp.posthog.com/mcp`
+- `composio` → `https://connect.composio.dev/mcp`
+- `playwright` → `npx -y @playwright/mcp@latest`
+- Ya estaban: `supabase`, `vercel`, `chrome-devtools`.
+- Perplexity: pedido y luego descartado por Franco (no instalado).
+
+Disponibles como herramientas MCP en la próxima sesión de Devin. Sirven para: scraping con Firecrawl (alternativa a los scripts Python de `docs/investigacion/`), analytics con PostHog, acciones externas con Composio y navegador automatizado con Playwright.
 
 ## Lo que no se toca (transversal)
 
-- **Rediseño** sin aprobación de Franco.
-- **Datos, migraciones y seeds**; los nombres de foto salen de la base.
+- **Rediseño** sin aprobación de Franco. Todo lo visual del Home va dentro del 036, rebasado sobre A0, para no tocar dos veces los mismos archivos.
+- **036**: no mergear ni desplegar. **037/038**: no reescribir ni lanzar hasta aprobar la v2 y los contratos de datos.
+- **Travesía v2 y prototipos**: no modificar sin pedido explícito.
+- **Dataset autorizado** (`horario-quebrada.js`): no se edita a mano. **Datos, migraciones y seeds**; los nombres de foto salen de la base. La tabla `horario` no se borra.
+- **Coordenadas** de paradas: no se corrigen hasta Q1. **Hospedajes**: no se completan con datos inventados.
+- **Horarios, paradas, recorridos y coberturas**: nunca inventados ni deducidos por nombre, distancia, dirección aparente, diccionario de tiempos o `rapid_stops`.
+- **Yapas**: no se usan para simular funcionalidad de transporte; no renombrar `yapa*`, `TipoYapa`, `/api/yapa/*`.
+- **Stack**: sin Tailwind, sin migrar de framework, sin dependencias nuevas sin justificar.
 - **Archivos fuera del "Alcance"** de cada spec: lo que sobra se declara como deuda en el recibo, no se arregla en silencio.
 - **Tokens globales y CSS** fuera del alcance de cada slice.
-- **Secretos** (Supabase, DATABASE_URL): no se exponen ni rotan.
-- **Git**: workers no commitean/pushean; solo `./slices` mergea; push único por tanda.
+- **Secretos** (Supabase, DATABASE_URL): no se exponen ni rotan. Supabase y producción: sin cambios fuera del flujo aprobado.
+- **Fuentes externas**: no evadir bloqueos (la fuente bloquea navegadores automatizados).
+- **Git y flujo**: spec → revisión de Franco → aprobación → worker aislado → recibo → verificación → juez → revisión del diff → merge autorizado. Workers no commitean/pushean; solo `./slices` mergea; push único por tanda.
 - **Diffs ajenos**: solapamientos entre slices se declaran antes de mergear.

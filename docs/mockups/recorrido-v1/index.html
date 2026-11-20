@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#19382f">
+  <title>JujuyGo · Maquetas para revisar</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="/leaflet/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/leaflet/leaflet.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <aside class="review" aria-label="Herramientas de revisión">
+    <span><strong>Maquetas · 01</strong><span class="review-note"> Propuesta con datos del repositorio</span></span>
+    <div>
+      <label for="review-state">Estado</label>
+      <select id="review-state">
+        <option value="normal">Con contenido</option>
+        <option value="loading">Cargando</option>
+        <option value="empty">Sin datos</option>
+        <option value="error">Error</option>
+      </select>
+      <button id="show-spec" type="button">Ver SPEC</button>
+      <button id="show-plan" type="button">Plan y pruebas</button>
+    </div>
+  </aside>
+  <div id="app"><p class="initial">Preparando las maquetas de JujuyGo…</p></div>
+  <div class="toast" id="notice" role="status" hidden></div>
+  <dialog id="detail" aria-labelledby="dialog-title">
+    <button class="dialog-close" aria-label="Cerrar detalle" type="button">Cerrar <span aria-hidden="true">×</span></button>
+    <div id="dialog-content"></div>
+  </dialog>
+  <noscript>Este prototipo necesita JavaScript para cambiar de pantalla. Los SPEC están en docs/maquetas-2026-11.</noscript>
+</body>
+</html>

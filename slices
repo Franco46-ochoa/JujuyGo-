@@ -307,7 +307,9 @@ cmd_lanzar() {
         -E PATH="$PATH" -E HOME="$HOME" -E SLICES_EJECUTOR="$EJECUTOR" -E SLICES_MODELO="$MODELO" \
         "$YO" _trabajar "$id"
     else
-      (cd "$RAIZ" && setsid nohup "$YO" _trabajar "$id" >/dev/null 2>&1 < /dev/null & echo $! > "$wt/$RECIBOS/$id/pid")
+      # setsid no existe en git-bash de Windows: nohup solo alcanza para desacoplar.
+      local detach="setsid"; command -v setsid >/dev/null 2>&1 || detach=""
+      (cd "$RAIZ" && $detach nohup "$YO" _trabajar "$id" >/dev/null 2>&1 < /dev/null & echo $! > "$wt/$RECIBOS/$id/pid")
     fi
     echo "$id: lanzado ($EJECUTOR${MODELO:+ $MODELO}) en $wt"
   done

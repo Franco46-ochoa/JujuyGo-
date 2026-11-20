@@ -1,0 +1,1088 @@
+diff --git a/frontend/src/app/home/home.css b/frontend/src/app/home/home.css
+index 9ee67c5..6ed34a9 100644
+--- a/frontend/src/app/home/home.css
++++ b/frontend/src/app/home/home.css
+@@ -189,128 +189,6 @@ h1, h2, h3 { text-wrap: balance; }
+ .zone-arrow { position: absolute; z-index: 1; top: 20px; right: 24px; font-size: 24px; transition: transform .2s ease; }
+ .zone-card:hover .zone-arrow { transform: translate(3px, -3px); }
+ 
+-/* ═══ MAPA INTERACTIVO Y SINCRONIZACIÓN ═══ */
+-.map-section { padding-top: 110px; }
+-.map-interactive-layout {
+-  display: grid;
+-  grid-template-columns: 1.618fr 1fr;
+-  gap: 32px;
+-  align-items: stretch;
+-}
+-.map-container-wrap {
+-  width: 100%;
+-}
+-.map-places-sidebar {
+-  display: flex;
+-  flex-direction: column;
+-  max-height: 560px;
+-  background: var(--arena);
+-  border: 1px solid var(--t14);
+-  border-radius: 4px;
+-  overflow: hidden;
+-}
+-.map-places-header {
+-  padding: 16px 20px;
+-  background: var(--papel);
+-  border-bottom: 1px solid var(--t14);
+-  display: flex;
+-  justify-content: space-between;
+-  align-items: baseline;
+-  flex-wrap: wrap;
+-  gap: 8px;
+-}
+-.map-places-count {
+-  font-size: 14px;
+-  color: var(--tinta);
+-  font-family: var(--sans);
+-}
+-.map-places-count strong {
+-  font-family: var(--serif);
+-  font-size: 18px;
+-  color: var(--oxido);
+-}
+-.map-hint {
+-  font-size: 14px;
+-  color: var(--t60);
+-  font-style: italic;
+-}
+-.map-places-list {
+-  padding: 12px;
+-  overflow-y: auto;
+-  display: flex;
+-  flex-direction: column;
+-  gap: 8px;
+-  flex: 1;
+-}
+-.map-place-card {
+-  display: flex;
+-  justify-content: space-between;
+-  align-items: center;
+-  gap: 16px;
+-  padding: 12px 16px;
+-  background: var(--papel);
+-  border: 1px solid var(--t14);
+-  border-radius: 4px;
+-  cursor: pointer;
+-  touch-action: manipulation;
+-  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+-}
+-.map-place-card:hover, .map-place-card:focus-visible {
+-  background: #ffffff;
+-  border-color: var(--oxido);
+-  transform: translateX(3px);
+-}
+-.map-place-card.active {
+-  background: #ffffff;
+-  border-color: var(--oxido);
+-  border-left: 4px solid var(--oxido);
+-  box-shadow: 0 4px 12px rgba(181, 73, 42, 0.15);
+-}
+-.map-card-info {
+-  display: flex;
+-  flex-direction: column;
+-  gap: 4px;
+-}
+-.map-card-kicker {
+-  font-size: 14px;
+-  letter-spacing: 0.14em;
+-  text-transform: uppercase;
+-  color: var(--oxido);
+-  font-weight: 600;
+-}
+-.map-card-title {
+-  font-family: var(--serif);
+-  font-size: 17px;
+-  font-weight: 500;
+-  color: var(--tinta);
+-  line-height: 1.2;
+-}
+-.map-card-alt {
+-  font-size: 14px;
+-  color: var(--verde);
+-  font-variant-numeric: tabular-nums;
+-}
+-.map-card-link {
+-  display: inline-flex;
+-  align-items: center;
+-  min-height: 44px;
+-  font-size: 14px;
+-  font-weight: 600;
+-  color: var(--oxido);
+-  text-decoration: none;
+-  padding: 6px 14px;
+-  border-radius: 999px;
+-  border: 1px solid var(--t14);
+-  background: var(--papel);
+-  flex-shrink: 0;
+-  transition: background 0.2s, color 0.2s, border-color 0.2s;
+-}
+-.map-card-link:hover {
+-  background: var(--oxido);
+-  color: #ffffff;
+-  border-color: var(--oxido);
+-}
+-
+ /* ═══ PANEL DE ZONA (sobre-ventana) ═══ */
+ .zona-backdrop {
+   position: fixed;
+@@ -416,7 +294,6 @@ h1, h2, h3 { text-wrap: balance; }
+ 
+ .place-row:last-child { border-bottom: 1px solid var(--t14); }
+ .place-row:hover { background: rgba(181,73,42,.04); }
+-.place-row.place-row-active { background: rgba(181,73,42,.08); border-left: 3px solid var(--oxido); padding-left: 8px; }
+ .place-number { color: var(--t60); font: italic 22px var(--serif); }
+ .place-thumb {
+   width: 96px;
+@@ -449,8 +326,6 @@ h1, h2, h3 { text-wrap: balance; }
+   .section-heading { grid-template-columns: 1fr; gap: 16px; }
+   .zone-collage { grid-template-columns: 1fr 1fr; }
+   .zone-card-large { min-height: 560px; }
+-  .map-interactive-layout { grid-template-columns: 1fr; gap: 20px; }
+-  .map-places-sidebar { max-height: 380px; }
+   .place-row { grid-template-columns: 42px 1fr auto 18px; gap: 18px; }
+   .place-description, .place-thumb { display: none; }
+ }
+@@ -505,24 +380,6 @@ h1, h2, h3 { text-wrap: balance; }
+   .hero-image { animation: none; }
+ }
+ 
+-.movements { padding-top: 110px; }
+-.movement-list {
+-  display: grid;
+-  grid-template-columns: repeat(4, minmax(0, 1fr));
+-  border-top: 1px solid var(--t14);
+-}
+-.movement {
+-  display: flex;
+-  flex-direction: column;
+-  align-items: flex-start;
+-  min-height: 220px;
+-  padding: 24px 24px 12px 0;
+-}
+-.movement + .movement { padding-left: 24px; border-left: 1px solid var(--t14); }
+-.movement-number { color: var(--oxido); font: italic 24px var(--serif); }
+-.movement h3 { margin-top: 28px; font: 500 var(--fs-2)/1.2 var(--serif); }
+-.movement p { max-width: 29ch; margin-top: 12px; color: var(--t60); font-size: 15px; line-height: 1.6; }
+-
+ .photo-quote {
+   position: relative;
+   display: flex;
+@@ -560,66 +417,6 @@ h1, h2, h3 { text-wrap: balance; }
+   text-transform: uppercase;
+ }
+ 
+-.stays { padding-top: 110px; }
+-.stay-list {
+-  display: grid;
+-  grid-template-columns: repeat(2, minmax(0, 1fr));
+-  column-gap: 56px;
+-}
+-.stay {
+-  display: grid;
+-  grid-template-columns: 72px minmax(0, 1fr);
+-  gap: 20px;
+-  padding: 24px 0;
+-  border-top: 1px solid var(--t14);
+-}
+-.stay-mark, .guide-mark {
+-  color: var(--oxido);
+-  font: italic 34px/1 var(--serif);
+-  letter-spacing: -.04em;
+-}
+-.stay-location { color: var(--t60); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+-.stay h3, .guide h3 { margin-top: 8px; font: 500 var(--fs-2)/1.2 var(--serif); }
+-.stay-description { margin-top: 8px; color: var(--t60); font-size: 14px; line-height: 1.55; }
+-.stay-availability { display: inline-block; margin-top: 16px; color: var(--oxido); font-size: 14px; font-weight: 600; }
+-.data-source { display: block; margin-top: 8px; color: var(--t60); font-size: 14px; line-height: 1.5; }
+-
+-.guides { padding-top: 110px; }
+-.guide-list {
+-  display: grid;
+-  grid-template-columns: repeat(2, minmax(0, 1fr));
+-  column-gap: 56px;
+-}
+-.guide {
+-  display: grid;
+-  grid-template-columns: 72px minmax(0, 1fr);
+-  gap: 20px;
+-  padding: 24px 0;
+-  border-top: 1px solid var(--t14);
+-}
+-.guide-mark { font-size: 32px; }
+-.guide p { margin-top: 8px; color: var(--t60); font-size: 14px; line-height: 1.55; }
+-.guides-empty {
+-  display: flex;
+-  align-items: center;
+-  justify-content: space-between;
+-  gap: 32px;
+-  padding: 24px 0;
+-  border-top: 1px solid var(--t14);
+-}
+-.guides-empty p { max-width: 58ch; color: var(--t60); font-size: 15px; line-height: 1.6; }
+-.guides-empty a {
+-  display: inline-flex;
+-  align-items: center;
+-  gap: 10px;
+-  min-height: 44px;
+-  color: var(--oxido);
+-  font-size: 14px;
+-  font-weight: 600;
+-  text-decoration-thickness: 1px;
+-  text-underline-offset: 4px;
+-}
+-
+ .transport-band {
+   width: 100%;
+   margin: 110px 0 0;
+@@ -680,25 +477,13 @@ h1, h2, h3 { text-wrap: balance; }
+ .transport-band .kicker, .transport-schedule li strong { color: #e1c98b; }
+ 
+ @media (max-width: 900px) {
+-  .movement-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+-  .movement:nth-child(3) { padding-left: 0; border-left: 0; }
+-  .movement:nth-child(n + 3) { border-top: 1px solid var(--t14); }
+   .transport-inner { gap: 40px; }
+ }
+ 
+ @media (max-width: 620px) {
+-  .movements, .stays, .guides { padding-top: 76px; }
+-  .movement-list, .stay-list, .guide-list { grid-template-columns: 1fr; }
+-  .movement { min-height: 0; padding: 18px 0 22px; }
+-  .movement + .movement { padding-left: 0; border-left: 0; border-top: 1px solid var(--t14); }
+-  .movement h3 { margin-top: 16px; }
+   .photo-quote { min-height: 520px; margin-top: 76px; padding: 56px 7%; }
+   .photo-quote blockquote { font-size: clamp(36px, 10vw, 52px); }
+   .photo-quote figcaption { bottom: 22px; font-size: 14px; }
+-  .stay, .guide { grid-template-columns: 52px minmax(0, 1fr); gap: 14px; }
+-  .stay-mark, .guide-mark { font-size: 28px; }
+-  .stay h3, .guide h3 { font-size: 22px; }
+-  .guides-empty { align-items: flex-start; flex-direction: column; gap: 12px; }
+   .transport-band { margin-top: 76px; padding: 60px 6%; }
+   .transport-inner { grid-template-columns: 1fr; gap: 40px; }
+ }
+diff --git a/frontend/src/app/home/home.html b/frontend/src/app/home/home.html
+index aa2a356..644972b 100644
+--- a/frontend/src/app/home/home.html
++++ b/frontend/src/app/home/home.html
+@@ -6,9 +6,8 @@
+     <div class="pillnav">
+       <a class="active" routerLink="/">Explorar</a>
+       <a href="#zonas">Zonas</a>
+-      <a href="#mapa">Mapa</a>
+       <a href="#imperdibles">Imperdibles</a>
+-      <a href="#hospedajes">Dormir</a>
++      <a routerLink="/travesia">Travesía</a>
+     </div>
+     <a class="nav-cta" routerLink="/travesia">Armá tu travesía</a>
+   </nav>
+@@ -80,106 +79,42 @@
+     }
+   </section>
+ 
+-  <section class="section movements" aria-labelledby="movements-title">
+-    <div class="section-heading">
+-      <div>
+-        <p class="kicker">Cómo funciona</p>
+-        <h2 id="movements-title">Un viaje en <em>cuatro movimientos</em></h2>
+-      </div>
+-      <p class="section-intro">Ni folleto ni trámite: la historia completa, de la idea a la parada.</p>
+-    </div>
+-    <div class="movement-list">
+-      <article class="movement">
+-        <span class="movement-number">i.</span>
+-        <h3>Imaginá</h3>
+-        <p>Las cuatro regiones en capítulos: qué se ve, cuándo ir, qué no te podés perder.</p>
+-      </article>
+-      <article class="movement">
+-        <span class="movement-number">ii.</span>
+-        <h3>Armalo</h3>
+-        <p>Elegí fechas; el plan se arma solo sobre los horarios reales del colectivo.</p>
+-      </article>
+-      <article class="movement">
+-        <span class="movement-number">iii.</span>
+-        <h3>Vivilo</h3>
+-        <p>La guía en la parada: qué línea, a qué hora, dónde bajar, cuánto falta.</p>
+-      </article>
+-      <article class="movement">
+-        <span class="movement-number">iv.</span>
+-        <h3>Acordate</h3>
+-        <p>Tu travesía guardada, compartible, con lo que viviste de verdad.</p>
+-      </article>
+-    </div>
+-  </section>
+-
+-  <section class="section map-section" id="mapa" aria-labelledby="map-title">
+-    <div class="section-heading">
+-      <div>
+-        <p class="kicker">Territorio vivo</p>
+-        <h2 id="map-title">El mapa de <em>nuestras cuatro regiones</em></h2>
++  <section class="transport-band" aria-labelledby="transport-title">
++    <div class="transport-inner">
++      <div class="transport-copy">
++        <p class="kicker">Por eso funciona</p>
++        <h2 id="transport-title">El plan que respeta <em>el reloj del colectivo</em></h2>
++        <p>Cada tramo se apoya en horarios publicados. Si el día no cierra, te avisamos antes de salir.</p>
++        <a routerLink="/travesia">Armá tu travesía <span aria-hidden="true">→</span></a>
+       </div>
+-      <p class="section-intro">
+-        Pueblos, salares, quebradas y selva. Los {{ lugares().length }} atractivos del catálogo georreferenciados con distancias y altitudes.
+-      </p>
+-    </div>
+-
+-    @if (!loading() && !errorMessage()) {
+-      <div class="map-interactive-layout">
+-        <!-- Componente de mapa Leaflet / OSM estilizado Yapa -->
+-        <div class="map-container-wrap">
+-          <yapa-mapa
+-            [lugares]="lugares()"
+-            [lugarSeleccionado]="lugarSeleccionado()"
+-            (lugarSelected)="onLugarSelectedDelMapa($event)"
+-            altura="540px"
+-          ></yapa-mapa>
+-        </div>
+-
+-        <!-- Directorio interactivo sincronizado con el mapa -->
+-        <div class="map-places-sidebar" aria-label="Directorio territorial sincronizado">
+-          <div class="map-places-header">
+-            <span class="map-places-count">
+-              <strong>{{ lugares().length }}</strong> lugares georreferenciados
+-            </span>
+-            <small class="map-hint">Pasá el cursor o tocá para ubicar</small>
++      <div class="transport-schedule">
++        <h3>Próximos servicios · Terminal a Tilcara</h3>
++        @if (transporteLoading()) {
++          <p role="status">Consultando horarios publicados…</p>
++        } @else if (transporteError()) {
++          <div class="transport-error" role="alert">
++            <p>{{ transporteError() }}</p>
++            <button type="button" (click)="cargarTransporte()">Reintentar</button>
+           </div>
+-          <div class="map-places-list" role="list">
+-            @for (lugar of lugares(); track lugar.slug) {
+-              <div
+-                class="map-place-card"
+-                [id]="'lugar-item-' + lugar.slug"
+-                [class.active]="lugarSeleccionado()?.slug === lugar.slug"
+-                (mouseenter)="onHoverLugar(lugar)"
+-                (mouseleave)="onLeaveLugarCard()"
+-                (focusout)="onLeaveLugarCard()"
+-                (click)="onClickLugarItem(lugar)"
+-                (keydown.enter)="onTeclaLugarItem(lugar, $event)"
+-                (keydown.space)="onTeclaLugarItem(lugar, $event)"
+-                tabindex="0"
+-                role="listitem"
+-                [attr.aria-label]="lugar.nombre + ', ' + lugar.zona"
+-              >
+-                <div class="map-card-info">
+-                  <span class="map-card-kicker">{{ lugar.zona }} · {{ lugar.datos_json.localidad || 'Jujuy' }}</span>
+-                  <strong class="map-card-title">{{ lugar.nombre }}</strong>
+-                  @if (lugar.altitud_m) {
+-                    <span class="map-card-alt">{{ lugar.altitud_m | number }} msnm</span>
+-                  }
+-                </div>
+-                <a
+-                  class="map-card-link"
+-                  [routerLink]="['/lugares', lugar.slug]"
+-                  [attr.aria-label]="'Ver detalle de ' + lugar.nombre"
+-                  (click)="$event.stopPropagation()"
+-                >
+-                  Detalle →
+-                </a>
+-              </div>
++        } @else if (proximos()?.servicios?.length) {
++          <ol>
++            @for (servicio of proximos()!.servicios.slice(0, 3); track servicio.servicio_id + servicio.hora_salida) {
++              <li>
++                <strong>{{ servicio.hora_salida }}</strong>
++                <span>{{ servicio.linea_nombre || 'Servicio RN9' }} · llegada {{ servicio.hora_llegada }}</span>
++                <small>
++                  <span [class]="'badge badge-' + servicio.confianza">{{ etiquetaConfianza(servicio.confianza) }}</span>
++                  {{ servicio.fuente }}
++                </small>
++              </li>
+             }
+-          </div>
+-        </div>
++          </ol>
++          <small class="schedule-note">Fuente y confianza corresponden al horario publicado; consultá vigencia antes de viajar.</small>
++        } @else {
++          <p>No hay más salidas publicadas para hoy en este tramo. Confirmá los horarios antes de viajar.</p>
++        }
+       </div>
+-    }
++    </div>
+   </section>
+ 
+   <section class="section highlights" id="imperdibles" aria-labelledby="highlights-title">
+@@ -193,12 +128,7 @@
+     @if (!loading() && !errorMessage()) {
+       <div class="place-list">
+         @for (lugar of lugares().slice(0, 6); track lugar.slug; let index = $index) {
+-          <a
+-            class="place-row"
+-            [class.place-row-active]="lugarSeleccionado()?.slug === lugar.slug"
+-            (mouseenter)="onHoverLugar(lugar)"
+-            [routerLink]="['/lugares', lugar.slug]"
+-          >
++          <a class="place-row" [routerLink]="['/lugares', lugar.slug]">
+             <span class="place-number">{{ index + 1 | number:'2.0-0' }}</span>
+             <img class="place-thumb" [src]="fotoUrl(lugar.foto, lugar.zona_slug)" [srcset]="fotoSrcset(lugar.foto, lugar.zona_slug)" sizes="96px" [alt]="lugar.nombre" loading="lazy" decoding="async">
+             <span class="place-title">
+@@ -225,112 +155,6 @@
+     <blockquote>“Un viaje no es una sucesión de visitas, es la historia que se cuenta después.”</blockquote>
+     <figcaption>Jujuy · una historia que sigue cuando volvés</figcaption>
+   </figure>
+-
+-  <section class="section stays" id="hospedajes" aria-labelledby="stays-title">
+-    <div class="section-heading">
+-      <div>
+-        <p class="kicker">Dónde dormir</p>
+-        <h2 id="stays-title">Tu <em>base</em> en la Quebrada</h2>
+-      </div>
+-      <p class="section-intro">Una base en la Quebrada para salir a recorrer. Consultá disponibilidad directamente con cada alojamiento.</p>
+-    </div>
+-    @if (hospedajesLoading()) {
+-      <p class="status" role="status">Cargando hospedajes…</p>
+-    } @else if (hospedajesError()) {
+-      <div class="status status-error" role="alert">
+-        <p>{{ hospedajesError() }}</p>
+-        <button type="button" (click)="cargarHospedajes()">Reintentar</button>
+-      </div>
+-    } @else {
+-      <div class="stay-list">
+-        @for (hospedaje of hospedajes(); track hospedaje.slug) {
+-          <article class="stay">
+-            <span class="stay-mark" aria-hidden="true">{{ iniciales(hospedaje.nombre) }}</span>
+-            <div class="stay-info">
+-              <p class="stay-location">{{ hospedaje.localidad }} · {{ etiquetaHospedaje(hospedaje.tipo) }}</p>
+-              <h3>{{ hospedaje.nombre }}</h3>
+-              @if (hospedaje.descripcion) { <p class="stay-description">{{ hospedaje.descripcion }}</p> }
+-              <span class="stay-availability">Consultá disponibilidad</span>
+-              <small class="data-source">{{ hospedaje.verificado ? 'Dato verificado' : 'Pendiente de verificar' }} · Fuente: {{ hospedaje.fuente }}</small>
+-            </div>
+-          </article>
+-        } @empty {
+-          <p class="status">Todavía no hay hospedajes cargados para esta zona.</p>
+-        }
+-      </div>
+-    }
+-  </section>
+-
+-  <section class="section guides" id="guias" aria-labelledby="guides-title">
+-    <div class="section-heading">
+-      <div>
+-        <p class="kicker">Guías registrados</p>
+-        <h2 id="guides-title">Los que conocen <em>el cerro</em></h2>
+-      </div>
+-      <p class="section-intro">Guías registrados por zona y especialidad. Cada dato conserva su fuente y estado de verificación.</p>
+-    </div>
+-    @if (guiasLoading()) {
+-      <p class="status" role="status">Consultando registros de guías…</p>
+-    } @else if (guiasError()) {
+-      <div class="status status-error" role="alert">
+-        <p>{{ guiasError() }}</p>
+-        <button type="button" (click)="cargarGuias()">Reintentar</button>
+-      </div>
+-    } @else if (guias().length) {
+-      <div class="guide-list">
+-        @for (guia of guias(); track guia.id) {
+-          <article class="guide">
+-            <span class="guide-mark" aria-hidden="true">{{ iniciales(guia.nombre) }}</span>
+-            <div>
+-              <h3>{{ guia.nombre }}</h3>
+-              <p>{{ guia.especialidad || 'Especialidad no informada' }}</p>
+-              <small class="data-source">{{ guia.verificado ? 'Dato verificado' : 'Pendiente de verificar' }} · Fuente: {{ guia.fuente }}</small>
+-            </div>
+-          </article>
+-        }
+-      </div>
+-    } @else {
+-      <div class="guides-empty">
+-        <p>No mostramos nombres sin una fuente confiable. Consultá el registro provincial para encontrar guías habilitados.</p>
+-        <a href="https://turismo.jujuy.gob.ar/" target="_blank" rel="noopener noreferrer">Registro Provincial de Guías <span aria-hidden="true">↗</span></a>
+-      </div>
+-    }
+-  </section>
+-
+-  <section class="transport-band" aria-labelledby="transport-title">
+-    <div class="transport-inner">
+-      <div class="transport-copy">
+-        <p class="kicker">Por eso funciona</p>
+-        <h2 id="transport-title">El plan que respeta <em>el reloj del colectivo</em></h2>
+-        <p>Cada tramo se apoya en horarios publicados. Si el día no cierra, te avisamos antes de salir.</p>
+-        <a routerLink="/travesia">Armá tu travesía <span aria-hidden="true">→</span></a>
+-      </div>
+-      <div class="transport-schedule">
+-        <h3>Próximos servicios · Terminal a Tilcara</h3>
+-        @if (transporteLoading()) {
+-          <p role="status">Consultando horarios publicados…</p>
+-        } @else if (transporteError()) {
+-          <div class="transport-error" role="alert">
+-            <p>{{ transporteError() }}</p>
+-            <button type="button" (click)="cargarTransporte()">Reintentar</button>
+-          </div>
+-        } @else if (proximos()?.servicios?.length) {
+-          <ol>
+-            @for (servicio of proximos()!.servicios.slice(0, 3); track servicio.servicio_id + servicio.hora_salida) {
+-              <li>
+-                <strong>{{ servicio.hora_salida }}</strong>
+-                <span>{{ servicio.linea_nombre }} · llegada {{ servicio.hora_llegada }}</span>
+-                <small>{{ servicio.confianza }} · {{ servicio.fuente }}</small>
+-              </li>
+-            }
+-          </ol>
+-          <small class="schedule-note">Fuente y confianza corresponden al horario publicado; consultá vigencia antes de viajar.</small>
+-        } @else {
+-          <p>No hay más salidas publicadas para hoy en este tramo. Confirmá los horarios antes de viajar.</p>
+-        }
+-      </div>
+-    </div>
+-  </section>
+ </main>
+ 
+ <!-- Panel de zona: se abre en la misma página, sin navegar -->
+diff --git a/frontend/src/app/home/home.spec.ts b/frontend/src/app/home/home.spec.ts
+index 9644efa..af6a6f0 100644
+--- a/frontend/src/app/home/home.spec.ts
++++ b/frontend/src/app/home/home.spec.ts
+@@ -1,10 +1,10 @@
+ import { provideRouter } from '@angular/router';
+ import { TestBed } from '@angular/core/testing';
+-import { of } from 'rxjs';
++import { Observable, of, throwError } from 'rxjs';
+ import { CatalogoService } from '../catalogo.service';
+ import { Lugar, Zona } from '../catalogo.types';
+-import { HospedajeService } from '../hospedaje.service';
+-import { TravesiaService } from '../travesia/travesia.service';
++import { TransporteService } from '../transporte.service';
++import { RespuestaProximos } from '../travesia/travesia.types';
+ import { HomePage } from './home';
+ 
+ const zonas: Zona[] = ['quebrada', 'puna', 'yungas', 'valles'].map((slug, index) => ({
+@@ -38,21 +38,26 @@ const lugares: Lugar[] = [{
+   datos_json: { localidad: 'Purmamarca' },
+ }];
+ 
+-const hospedajes = [{
+-  id: 1,
+-  nombre: 'Hotel de prueba',
+-  slug: 'hotel-de-prueba',
+-  tipo: 'hotel' as const,
+-  localidad: 'Tilcara',
+-  zona_slug: 'quebrada',
+-  descripcion: null,
+-  contacto_url: null,
+-  fuente: 'por verificar',
+-  verificado: false,
+-}];
++const proximosRespuesta: RespuestaProximos = {
++  origen: { slug: 'terminal-jjs', nombre: 'Terminal de Ómnibus SS.Jujuy' },
++  destino: { slug: 'tilcara', nombre: 'Tilcara' },
++  direccion: 'ida',
++  servicios: [{
++    servicio_id: 'servicio-1',
++    linea_nombre: 'RN9',
++    hora_salida: '08:00',
++    hora_llegada: '09:35',
++    confianza: 'publicado',
++    fuente: 'horario de prueba',
++    duracion_minutos: 95,
++  }],
++};
+ 
+ describe('HomePage', () => {
++  let proximos$: Observable<RespuestaProximos>;
++
+   beforeEach(async () => {
++    proximos$ = of(proximosRespuesta);
+     await TestBed.configureTestingModule({
+       imports: [HomePage],
+       providers: [
+@@ -65,29 +70,9 @@ describe('HomePage', () => {
+           },
+         },
+         {
+-          provide: HospedajeService,
+-          useValue: {
+-            getHospedajes: () => of(hospedajes),
+-            getGuias: () => of([]),
+-          },
+-        },
+-        {
+-          provide: TravesiaService,
++          provide: TransporteService,
+           useValue: {
+-            getProximos: () => of({
+-              origen: { slug: 'terminal-jjs', nombre: 'Terminal' },
+-              destino: { slug: 'tilcara', nombre: 'Tilcara' },
+-              direccion: 'ida',
+-              servicios: [{
+-                servicio_id: 'servicio-1',
+-                linea_nombre: 'RN9',
+-                hora_salida: '08:00',
+-                hora_llegada: '09:35',
+-                confianza: 'publicado',
+-                fuente: 'horario de prueba',
+-                duracion_minutos: 95,
+-              }],
+-            }),
++            getProximos: () => proximos$,
+           },
+         },
+       ],
+@@ -140,59 +125,72 @@ describe('HomePage', () => {
+     expect(link.textContent).toContain('Cerro de prueba');
+   });
+ 
+-  it('renders the interactive map section with the catalog places and syncs cross-selection', async () => {
++  it('orders sections as prototype: zonas -> banda operativa -> imperdibles -> pausa fotográfica', async () => {
+     const fixture = TestBed.createComponent(HomePage);
+     fixture.detectChanges();
+     await fixture.whenStable();
+     fixture.detectChanges();
+ 
+-    const mapSection = fixture.nativeElement.querySelector('#mapa');
+-    expect(mapSection).toBeTruthy();
+-    expect(mapSection.textContent).toContain('El mapa de nuestras cuatro regiones');
++    const el = fixture.nativeElement as HTMLElement;
++    const zonasEl = el.querySelector('#zonas') as HTMLElement;
++    const banda = el.querySelector('.transport-band') as HTMLElement;
++    const imperdibles = el.querySelector('#imperdibles') as HTMLElement;
++    const pausa = el.querySelector('.photo-quote') as HTMLElement;
+ 
+-    const mapa = fixture.nativeElement.querySelector('yapa-mapa');
+-    expect(mapa).toBeTruthy();
++    expect(zonasEl).toBeTruthy();
++    expect(banda).toBeTruthy();
++    expect(imperdibles).toBeTruthy();
++    expect(pausa).toBeTruthy();
+ 
+-    const placeCard = fixture.nativeElement.querySelector('.map-place-card') as HTMLElement;
+-    expect(placeCard).toBeTruthy();
+-    expect(placeCard.textContent).toContain('Cerro de prueba');
++    expect(zonasEl.compareDocumentPosition(banda) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
++    expect(banda.compareDocumentPosition(imperdibles) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
++    expect(imperdibles.compareDocumentPosition(pausa) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
++  });
+ 
+-    // Hover sincroniza selección Lista -> Mapa
+-    placeCard.dispatchEvent(new MouseEvent('mouseenter'));
++  it('renders the transport band with real services, confidence badges and the vigencia note', async () => {
++    const fixture = TestBed.createComponent(HomePage);
++    fixture.detectChanges();
++    await fixture.whenStable();
+     fixture.detectChanges();
+-    expect(placeCard.classList.contains('active')).toBe(true);
+ 
+-    const imperdibleRow = fixture.nativeElement.querySelector('.place-row') as HTMLElement;
+-    expect(imperdibleRow.classList.contains('place-row-active')).toBe(true);
++    const banda = fixture.nativeElement.querySelector('.transport-band') as HTMLElement;
++    expect(banda).toBeTruthy();
++    expect(banda.textContent).toContain('El plan que respeta el reloj del colectivo');
++    expect(banda.textContent).toContain('Próximos servicios · Terminal a Tilcara');
++    expect(banda.textContent).toContain('08:00');
++    expect(banda.textContent).toContain('horario de prueba');
++    expect(banda.textContent).toContain('Fuente y confianza corresponden al horario publicado; consultá vigencia antes de viajar.');
++
++    const badge = banda.querySelector('.badge-publicado') as HTMLElement;
++    expect(badge).toBeTruthy();
++    expect(badge.textContent).toContain('Publicado');
++
++    const cta = banda.querySelector('.transport-copy a') as HTMLAnchorElement;
++    expect(cta.getAttribute('href')).toBe('/travesia');
+   });
+ 
+-  it('renders editorial moments and keeps lodging, guide and transit data honest', async () => {
++  it('shows an honest error state (no invented times) when the endpoint fails', async () => {
++    proximos$ = throwError(() => new Error('backend caído'));
+     const fixture = TestBed.createComponent(HomePage);
+     fixture.detectChanges();
+     await fixture.whenStable();
+     fixture.detectChanges();
+ 
+-    expect(fixture.nativeElement.textContent).toContain('Un viaje en cuatro movimientos');
+-    expect(fixture.nativeElement.textContent).toContain('Un viaje no es una sucesión de visitas, es la historia que se cuenta después.');
+-    expect(fixture.nativeElement.textContent).toContain('Hotel de prueba');
+-    expect(fixture.nativeElement.textContent).toContain('Pendiente de verificar · Fuente: por verificar');
+-    expect(fixture.nativeElement.textContent).toContain('No mostramos nombres sin una fuente confiable.');
+-    expect(fixture.nativeElement.querySelector('.guides-empty a')?.getAttribute('href')).toBe('https://turismo.jujuy.gob.ar/');
+-    expect(fixture.nativeElement.textContent).toContain('08:00');
+-    expect(fixture.nativeElement.textContent).toContain('horario de prueba');
++    const banda = fixture.nativeElement.querySelector('.transport-band') as HTMLElement;
++    expect(banda).toBeTruthy();
++    expect(banda.textContent).toContain('No pudimos traer los próximos servicios');
++    expect(banda.textContent).toContain('consultá vigencia en la terminal');
++    expect(banda.querySelector('.transport-schedule ol')).toBeNull();
++    expect(banda.textContent).not.toContain('08:00');
+   });
+ 
+-  it('shows the real catalog count dynamically in the map section intro', async () => {
++  it('renders the photographic pause quote', async () => {
+     const fixture = TestBed.createComponent(HomePage);
+     fixture.detectChanges();
+     await fixture.whenStable();
+     fixture.detectChanges();
+ 
+-    const mapIntro = fixture.nativeElement.querySelector('#mapa .section-intro') as HTMLElement;
+-    expect(mapIntro).toBeTruthy();
+-    // The count must reflect lugares().length from the catalog API (not a hardcoded number)
+-    expect(mapIntro.textContent).toContain('1');
+-    expect(mapIntro.textContent).not.toContain('17');
++    expect(fixture.nativeElement.textContent).toContain('Un viaje no es una sucesión de visitas, es la historia que se cuenta después.');
+   });
+ 
+   it('fotoUrl returns zone-coherent fallback for NULL photos, never a photo from another zone', () => {
+diff --git a/frontend/src/app/home/home.ts b/frontend/src/app/home/home.ts
+index 6d72182..dcff3b7 100644
+--- a/frontend/src/app/home/home.ts
++++ b/frontend/src/app/home/home.ts
+@@ -4,15 +4,12 @@ import { DecimalPipe } from '@angular/common';
+ import { forkJoin } from 'rxjs';
+ import { CatalogoService } from '../catalogo.service';
+ import { Lugar, Zona } from '../catalogo.types';
+-import { HospedajeService } from '../hospedaje.service';
+-import { Guia, Hospedaje } from '../hospedaje.types';
+-import { TravesiaService } from '../travesia/travesia.service';
++import { TransporteService } from '../transporte.service';
+ import { RespuestaProximos } from '../travesia/travesia.types';
+-import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
+ import { fotoSrc, fotoSrcset } from '../foto';
+ 
+ @Component({
+-  imports: [DecimalPipe, RouterLink, YapaMapaComponent],
++  imports: [DecimalPipe, RouterLink],
+   selector: 'app-home',
+   templateUrl: './home.html',
+   styleUrl: './home.css',
+@@ -23,32 +20,23 @@ import { fotoSrc, fotoSrcset } from '../foto';
+ })
+ export class HomePage {
+   private readonly catalogo = inject(CatalogoService);
+-  private readonly hospedajeService = inject(HospedajeService);
+-  private readonly travesiaService = inject(TravesiaService);
++  private readonly transporteService = inject(TransporteService);
+ 
+   protected readonly zonas = signal<Zona[]>([]);
+   protected readonly lugares = signal<Lugar[]>([]);
+-  protected readonly hospedajes = signal<Hospedaje[]>([]);
+-  protected readonly guias = signal<Guia[]>([]);
+   protected readonly proximos = signal<RespuestaProximos | null>(null);
+-  protected readonly lugarSeleccionado = signal<Lugar | null>(null);
+   protected readonly zonaAbierta = signal<Zona | null>(null);
+   private readonly zonaPanelEl = viewChild<ElementRef<HTMLElement>>('zonaPanel');
+   private zonaTrigger: HTMLElement | null = null;
+-  private seleccionVinoDeHover = false;
+   protected readonly navFijada = signal(false);
+   protected readonly loading = signal(true);
+   protected readonly errorMessage = signal('');
+-  protected readonly hospedajesLoading = signal(true);
+-  protected readonly hospedajesError = signal('');
+-  protected readonly guiasLoading = signal(true);
+-  protected readonly guiasError = signal('');
+   protected readonly transporteLoading = signal(true);
+   protected readonly transporteError = signal('');
+ 
+   constructor() {
+     this.cargarCatalogo();
+-    this.cargarDatosEditoriales();
++    this.cargarTransporte();
+   }
+ 
+   protected cargarCatalogo(): void {
+@@ -70,63 +58,38 @@ export class HomePage {
+     });
+   }
+ 
+-  protected cargarHospedajes(): void {
+-    this.hospedajesLoading.set(true);
+-    this.hospedajesError.set('');
+-    this.hospedajeService.getHospedajes('quebrada').subscribe({
+-      next: hospedajes => {
+-        this.hospedajes.set(hospedajes);
+-        this.hospedajesLoading.set(false);
+-      },
+-      error: () => {
+-        this.hospedajesError.set('No pudimos cargar los hospedajes. Revisá tu conexión e intentá de nuevo.');
+-        this.hospedajesLoading.set(false);
+-      },
+-    });
+-  }
+-
+-  protected cargarGuias(): void {
+-    this.guiasLoading.set(true);
+-    this.guiasError.set('');
+-    this.hospedajeService.getGuias().subscribe({
+-      next: guias => {
+-        this.guias.set(guias);
+-        this.guiasLoading.set(false);
+-      },
+-      error: () => {
+-        this.guiasError.set('No pudimos consultar los registros de guías. Revisá tu conexión e intentá de nuevo.');
+-        this.guiasLoading.set(false);
+-      },
+-    });
+-  }
+-
++  /**
++   * Banda operativa: tramo real Terminal de Ómnibus SS.Jujuy -> Tilcara.
++   * El slug del dataset RN9 es `terminal-jjs` (verificado contra el endpoint
++   * real: `sansalvadordejujuy` responde 404).
++   */
+   protected cargarTransporte(): void {
+     this.transporteLoading.set(true);
+     this.transporteError.set('');
+-    this.travesiaService.getProximos('terminal-jjs', 'tilcara', this.horaActualJujuy()).subscribe({
++    this.transporteService.getProximos('terminal-jjs', 'tilcara', this.horaActualJujuy()).subscribe({
+       next: proximos => {
+         this.proximos.set(proximos);
+         this.transporteLoading.set(false);
+       },
+       error: () => {
+-        this.transporteError.set('No pudimos cargar los próximos servicios publicados. Revisá tu conexión e intentá de nuevo.');
++        this.transporteError.set('No pudimos traer los próximos servicios — consultá vigencia en la terminal.');
+         this.transporteLoading.set(false);
+       },
+     });
+   }
+ 
+-  protected etiquetaHospedaje(tipo: Hospedaje['tipo']): string {
+-    return {
+-      hotel: 'Hotel',
+-      hosteria: 'Hostería',
+-      posada: 'Posada',
+-      refugio: 'Refugio',
+-      camping: 'Camping',
+-    }[tipo];
+-  }
+-
+-  protected iniciales(nombre: string): string {
+-    return nombre.split(/\s+/).slice(0, 2).map(parte => parte[0]).join('');
++  /**
++   * Etiqueta legible del badge de confianza (set canónico:
++   * publicado / estimado / tiempo-real / local).
++   */
++  protected etiquetaConfianza(confianza: string): string {
++    const etiquetas: Record<string, string> = {
++      publicado: 'Publicado',
++      estimado: 'Estimado',
++      'tiempo-real': 'Tiempo real',
++      local: 'Local',
++    };
++    return etiquetas[confianza] ?? confianza;
+   }
+ 
+   /**
+@@ -149,49 +112,6 @@ export class HomePage {
+   protected readonly sizesZonaChica =
+     '(max-width: 620px) 90vw, (max-width: 900px) 45vw, (max-width: 1440px) 34vw, 480px';
+ 
+-  /**
+-   * Sincronización Mapa -> Lista: al cliquear un pin o seleccionarlo en el mapa
+-   */
+-  protected onLugarSelectedDelMapa(lugar: Lugar): void {
+-    this.lugarSeleccionado.set(lugar);
+-
+-    if (typeof document !== 'undefined') {
+-      const el = document.getElementById(`lugar-item-${lugar.slug}`);
+-      if (el) {
+-        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+-      }
+-    }
+-  }
+-
+-  /**
+-   * Sincronización Lista -> Mapa: al pasar el cursor sobre un ítem de la lista
+-   */
+-  protected onHoverLugar(lugar: Lugar | null): void {
+-    this.seleccionVinoDeHover = lugar !== null;
+-    this.lugarSeleccionado.set(lugar);
+-  }
+-
+-  protected onLeaveLugarCard(): void {
+-    if (!this.seleccionVinoDeHover) return;
+-    this.seleccionVinoDeHover = false;
+-    this.lugarSeleccionado.set(null);
+-  }
+-
+-  /**
+-   * Sincronización Lista -> Mapa: al cliquear un ítem de la lista
+-   */
+-  protected onClickLugarItem(lugar: Lugar): void {
+-    this.seleccionVinoDeHover = false;
+-    this.lugarSeleccionado.set(lugar);
+-  }
+-
+-  protected onTeclaLugarItem(lugar: Lugar, event: Event): void {
+-    const key = (event as KeyboardEvent).key;
+-    if (key !== 'Enter' && key !== ' ') return;
+-    event.preventDefault();
+-    this.onClickLugarItem(lugar);
+-  }
+-
+   /**
+    * La píldora de navegación acompaña el scroll: cambia de estilo hero
+    * (blanco sobre foto) a estilo papel (blur + tinta) al bajar.
+@@ -227,12 +147,6 @@ export class HomePage {
+     return this.lugares().filter(lugar => lugar.zona_slug === zona.slug);
+   }
+ 
+-  private cargarDatosEditoriales(): void {
+-    this.cargarHospedajes();
+-    this.cargarGuias();
+-    this.cargarTransporte();
+-  }
+-
+   private horaActualJujuy(): string {
+     return new Intl.DateTimeFormat('en-GB', {
+       timeZone: 'America/Argentina/Jujuy',
+diff --git a/frontend/src/app/transporte.service.spec.ts b/frontend/src/app/transporte.service.spec.ts
+new file mode 100644
+index 0000000..34cc3e3
+--- /dev/null
++++ b/frontend/src/app/transporte.service.spec.ts
+@@ -0,0 +1,70 @@
++import { provideHttpClient } from '@angular/common/http';
++import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
++import { TestBed } from '@angular/core/testing';
++import { afterEach, beforeEach, describe, expect, it } from 'vitest';
++import { environment } from '../environments/environment';
++import { TransporteService } from './transporte.service';
++import { RespuestaProximos } from './travesia/travesia.types';
++
++describe('TransporteService', () => {
++  let service: TransporteService;
++  let http: HttpTestingController;
++
++  beforeEach(() => {
++    TestBed.configureTestingModule({
++      providers: [provideHttpClient(), provideHttpClientTesting()],
++    });
++    service = TestBed.inject(TransporteService);
++    http = TestBed.inject(HttpTestingController);
++  });
++
++  afterEach(() => http.verify());
++
++  it('getProximos arma la URL con origen y destino y parsea servicios', () => {
++    const respuesta: RespuestaProximos = {
++      origen: { slug: 'terminal-jjs', nombre: 'Terminal de Ómnibus SS.Jujuy' },
++      destino: { slug: 'tilcara', nombre: 'Tilcara' },
++      direccion: 'ida',
++      servicios: [
++        {
++          servicio_id: 'rn9-ida-0700',
++          linea_nombre: 'Línea RN9 (Quebrada y Puna)',
++          hora_salida: '07:00',
++          hora_llegada: '08:35',
++          confianza: 'publicado',
++          fuente: 'horario-quebrada.netlify.app (Panamericano)',
++          duracion_minutos: 95,
++        },
++      ],
++    };
++
++    let resultado: RespuestaProximos | undefined;
++    service.getProximos('terminal-jjs', 'tilcara').subscribe(res => resultado = res);
++
++    const request = http.expectOne(r =>
++      r.url === `${environment.apiUrl}/transporte/proximos`
++      && r.params.get('origen') === 'terminal-jjs'
++      && r.params.get('destino') === 'tilcara',
++    );
++    expect(request.request.method).toBe('GET');
++    expect(request.request.params.has('hora')).toBe(false);
++    request.flush(respuesta);
++
++    expect(resultado).toEqual(respuesta);
++    expect(resultado?.servicios.length).toBe(1);
++    expect(resultado?.servicios[0].confianza).toBe('publicado');
++  });
++
++  it('getProximos agrega el parámetro hora cuando se pasa', () => {
++    service.getProximos('terminal-jjs', 'tilcara', '12:00').subscribe();
++
++    const request = http.expectOne(r =>
++      r.url === `${environment.apiUrl}/transporte/proximos`
++      && r.params.get('origen') === 'terminal-jjs'
++      && r.params.get('destino') === 'tilcara'
++      && r.params.get('hora') === '12:00',
++    );
++    expect(request.request.method).toBe('GET');
++    request.flush({ origen: {}, destino: {}, direccion: 'ida', servicios: [] });
++  });
++});
+diff --git a/frontend/src/app/transporte.service.ts b/frontend/src/app/transporte.service.ts
+index fc4f454..a70ad3a 100644
+--- a/frontend/src/app/transporte.service.ts
++++ b/frontend/src/app/transporte.service.ts
+@@ -3,6 +3,7 @@ import { Injectable, inject } from '@angular/core';
+ import { Observable } from 'rxjs';
+ import { environment } from '../environments/environment';
+ import { RespuestaComoLlegar, PuntoTransporte } from './como-llegar/como-llegar.types';
++import { RespuestaProximos } from './travesia/travesia.types';
+ 
+ @Injectable({ providedIn: 'root' })
+ export class TransporteService {
+@@ -29,4 +30,16 @@ export class TransporteService {
+     }
+     return this.http.get<RespuestaComoLlegar>(`${this.apiUrl}/transporte/como-llegar`, { params });
+   }
++
++  /**
++   * Próximos servicios entre dos paradas (slugs del dataset RN9).
++   * `hora` (HH:MM, hora de Jujuy) es opcional: filtra salidas posteriores.
++   */
++  getProximos(origen: string, destino: string, hora?: string): Observable<RespuestaProximos> {
++    let params = new HttpParams().set('origen', origen).set('destino', destino);
++    if (hora) {
++      params = params.set('hora', hora);
++    }
++    return this.http.get<RespuestaProximos>(`${this.apiUrl}/transporte/proximos`, { params });
++  }
+ }
+diff --git a/frontend/src/styles.css b/frontend/src/styles.css
+index d0dab04..cf8d089 100644
+--- a/frontend/src/styles.css
++++ b/frontend/src/styles.css
+@@ -94,6 +94,35 @@ button, a[href], select, input, textarea, [role="button"], [role="tab"],
+ 
+ .status-error a { color: var(--oxido); }
+ 
++/* ── Badges de confianza (set canónico, reusa el slice 037) ──
++   Etiqueta en small-caps Archivo, borde fino, sin relleno pesado.
++   Heredan el color del contexto: sirven sobre papel y sobre banda verde. */
++.badge {
++  display: inline-flex;
++  align-items: center;
++  gap: 6px;
++  padding: 1px 8px;
++  border: 1px solid color-mix(in srgb, currentColor 55%, transparent);
++  border-radius: 3px;
++  font-family: var(--sans);
++  font-size: 11px;
++  font-weight: 600;
++  letter-spacing: .14em;
++  line-height: 1.7;
++  text-transform: uppercase;
++  white-space: nowrap;
++}
++.badge-publicado { /* variante default: la clase queda como hook semántico para el 037 */ }
++.badge-estimado { border-style: dashed; }
++.badge-tiempo-real::before {
++  width: 6px;
++  height: 6px;
++  border-radius: 50%;
++  background: currentColor;
++  content: "";
++}
++.badge-local { font-style: italic; letter-spacing: .1em; }
++
+ @media (prefers-reduced-motion: reduce) {
+   html { scroll-behavior: auto; }
+ }

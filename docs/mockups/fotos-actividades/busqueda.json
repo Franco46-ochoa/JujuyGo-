@@ -1,0 +1,630 @@
+[
+  {
+    "id": "v01",
+    "region_lista": "Valles",
+    "lugar": "Paredones de Yala",
+    "query": "\"Paredones\" \"Yala\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "v02",
+    "region_lista": "Valles",
+    "lugar": "Lagunas de Yala",
+    "query": null,
+    "candidatas": [],
+    "estado": "existente-por-copiar"
+  },
+  {
+    "id": "v03",
+    "region_lista": "Valles",
+    "lugar": "Los Coatíes Eco Parque",
+    "query": "\"Coaties\"",
+    "candidatas": [
+      {
+        "title": "File:Coatirobando.jpg",
+        "width": 111,
+        "height": 269,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Coatirobando.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Coatirobando.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Coatirobando.jpg",
+        "author": "TetoMedina123",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Grupo de coaties, intentandole robar sus pertenencias a un turista.",
+        "categories": "GFDL|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Unidentified Nasua"
+      },
+      {
+        "title": "File:Crias de Coatie.JPG",
+        "width": 2816,
+        "height": 2112,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Crias_de_Coatie.JPG",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Crias_de_Coatie.JPG/960px-Crias_de_Coatie.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Crias_de_Coatie.JPG",
+        "author": "Rafael Moriyama Inukai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Coaties en la reserva ubicada en la cima del Tepozteco. Morelos",
+        "categories": "El Tepozteco|Self-published work|Animals of Morelos|Nasua narica in Mexico|Reto Wikimedia A00225540 (Moriyama)|Side views of Nasua narica"
+      },
+      {
+        "title": "File:Tejones Tepoztecos.jpeg",
+        "width": 2992,
+        "height": 2727,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tejones_Tepoztecos.jpeg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tejones_Tepoztecos.jpeg/960px-Tejones_Tepoztecos.jpeg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tejones_Tepoztecos.jpeg",
+        "author": "ChristianCesped",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "In this photo we see the representation of the fauna of Tepoztlan, Morelos Mexico. The coatis known as Tejones can be found on the hilltop of Tepoztlan. These are animals with very good agility, long nose (good nose) and very strong claws. The Tejones eat fruits and insects, but in times of shortage may turn to look at the food that is in the trash can. The Coati observed in the photograph is feeding on a banana discarded by a tourist.",
+        "categories": "Tepoztlán|Self-published work|Animals of Morelos|Tepoztlán en la Mirada project|Animals eating bananas|Procyonidae eating|Nasua narica in Mexico|Refuse-eating animals"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "v04",
+    "region_lista": "Valles",
+    "lugar": "Eco Lodge de la Selva",
+    "query": "\"Eco Lodge\" \"Jujuy\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "v05a",
+    "region_lista": "Valles",
+    "lugar": "Serranías de Zapla",
+    "query": "Zapla",
+    "candidatas": [
+      {
+        "title": "File:Altos Hornos Zapla II.jpg",
+        "width": 350,
+        "height": 263,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Altos_Hornos_Zapla_II.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/7/72/Altos_Hornos_Zapla_II.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Altos_Hornos_Zapla_II.jpg",
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "Altos Hornos Zapla, ubicado en provincia de Jujuy, Argentina.",
+        "categories": "PD-AR-Photo|Altos Hornos Zapla|History of Jujuy Province|Cooling towers in Argentina|Template Unknown (author)"
+      },
+      {
+        "title": "File:Horno de Aceros Zapla. Palpalá. Jujuy. Argentina 01.JPG",
+        "width": 2432,
+        "height": 3648,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina_01.JPG",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina_01.JPG/960px-Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina_01.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina_01.JPG",
+        "author": "Lpagola",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Horno de Aceros Zapla. Palpalá. Jujuy. Argentina",
+        "categories": "Taken with Canon PowerShot G12|Altos Hornos Zapla|Self-published work|Cooling towers in Argentina"
+      },
+      {
+        "title": "File:Horno de Aceros Zapla. Palpalá. Jujuy. Argentina. Vista desde el exterior.JPG",
+        "width": 3648,
+        "height": 2432,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina._Vista_desde_el_exterior.JPG",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina._Vista_desde_el_exterior.JPG/960px-Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina._Vista_desde_el_exterior.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Horno_de_Aceros_Zapla._Palpal%C3%A1._Jujuy._Argentina._Vista_desde_el_exterior.JPG",
+        "author": "Lpagola",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Horno de Aceros Zapla. Palpalá. Jujuy. Argentina",
+        "categories": "Taken with Canon PowerShot G12|Altos Hornos Zapla|Self-published work|Cooling towers in Argentina"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "v05b",
+    "region_lista": "Valles",
+    "lugar": "Cascada Ucumar",
+    "query": "Ucumar",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "v06a",
+    "region_lista": "Valles",
+    "lugar": "Dique La Ciénaga",
+    "query": "\"Dique\" \"Cienaga\" Jujuy",
+    "candidatas": [
+      {
+        "title": "File:Dique La Ciénaga.jpg",
+        "width": 4128,
+        "height": 2322,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dique_La_Ci%C3%A9naga.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dique_La_Ci%C3%A9naga.jpg/960px-Dique_La_Ci%C3%A9naga.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Dique_La_Ci%C3%A9naga.jpg",
+        "author": "Lizcarit05",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Patos en Dique La Ciénaga",
+        "categories": "Patos (Paraíba)|Jujuy Province|Self-published work"
+      },
+      {
+        "title": "File:Dique La Ciénaga 077.JPG",
+        "width": 2816,
+        "height": 2112,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Dique_La_Ci%C3%A9naga_077.JPG",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Dique_La_Ci%C3%A9naga_077.JPG/960px-Dique_La_Ci%C3%A9naga_077.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Dique_La_Ci%C3%A9naga_077.JPG",
+        "author": "Claudio Elias",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Dique La Ciénaga, El Carmen , Jujuy , Argentina",
+        "categories": "Taken with Olympus FE-170 / X-760|Dams in Argentina|El Carmen, Jujuy|Self-published work"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "v06b",
+    "region_lista": "Valles",
+    "lugar": "Dique Las Maderas",
+    "query": "\"Dique Las Maderas\"",
+    "candidatas": [
+      {
+        "title": "File:Menem inaugura central hidroeléctrica Las Maderas.jpg",
+        "width": 360,
+        "height": 304,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Menem_inaugura_central_hidroel%C3%A9ctrica_Las_Maderas.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/0/06/Menem_inaugura_central_hidroel%C3%A9ctrica_Las_Maderas.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Menem_inaugura_central_hidroel%C3%A9ctrica_Las_Maderas.jpg",
+        "author": "Víctor Bugge",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "description": "El presidente Carlos Menem encabezó la inauguración de la central hidroeléctrica del dique \"Las Maderas\", ubicado en las proximidades de la ciudad de Perico, a unos 35 kilómetros de la capital jujeña.",
+        "categories": "Carlos Ferraro|Items with VRTS permission confirmed|CC-AR-Presidency-old|Carlos Menem in 1996|Media from the Presidency of Argentina"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "v07a",
+    "region_lista": "Valles",
+    "lugar": "Mirador de Jaire",
+    "query": "Jaire Jujuy",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "v07b",
+    "region_lista": "Valles",
+    "lugar": "Tiraxi",
+    "query": "Tiraxi",
+    "candidatas": [
+      {
+        "title": "File:97-Pte sobre Rio Grande Quebrada de Humahuaca.jpg",
+        "width": 4608,
+        "height": 3072,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/97-Pte_sobre_Rio_Grande_Quebrada_de_Humahuaca.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/97-Pte_sobre_Rio_Grande_Quebrada_de_Humahuaca.jpg/960px-97-Pte_sobre_Rio_Grande_Quebrada_de_Humahuaca.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:97-Pte_sobre_Rio_Grande_Quebrada_de_Humahuaca.jpg",
+        "author": "miroab",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Puente sobre Rio Grande Quebrada de Humahuaca. Comunica a la ruta que va a la Reserva Natural Tiraxi",
+        "categories": "Doctor Manuel Belgrano Department|Quebrada de Humahuaca|Grande River (Jujuy)|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Bridges in Jujuy Province|Uploaded via Campaign:Municipios de Argentina"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "q01",
+    "region_lista": "Quebrada",
+    "lugar": "Cascada Santuyoc",
+    "query": "Santuyoc",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q02",
+    "region_lista": "Quebrada",
+    "lugar": "Cascada Arcoíris Tumbaya",
+    "query": "\"Cascada\" \"Tumbaya\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q03",
+    "region_lista": "Quebrada",
+    "lugar": "Paseo de los Colorados",
+    "query": "\"Paseo de los Colorados\"",
+    "candidatas": [
+      {
+        "title": "File:Paseos de los colorados - Purmamarca -Juyjuy - Argentina - panoramio.jpg",
+        "width": 6148,
+        "height": 1808,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Paseos_de_los_colorados_-_Purmamarca_-Juyjuy_-_Argentina_-_panoramio.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Paseos_de_los_colorados_-_Purmamarca_-Juyjuy_-_Argentina_-_panoramio.jpg/960px-Paseos_de_los_colorados_-_Purmamarca_-Juyjuy_-_Argentina_-_panoramio.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paseos_de_los_colorados_-_Purmamarca_-Juyjuy_-_Argentina_-_panoramio.jpg",
+        "author": "littletroll",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Paseos de los colorados - Purmamarca -Juyjuy - Argentina",
+        "categories": "Purmamarca|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Media needing category review as of 9 November 2016|Files with coordinates missing SDC location of creation|Photos from Panoramio ID 4432108"
+      },
+      {
+        "title": "File:Paseo de Los Colorados (Purmamarca).jpg",
+        "width": 3648,
+        "height": 2736,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Paseo_de_Los_Colorados_%28Purmamarca%29.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Paseo_de_Los_Colorados_%28Purmamarca%29.jpg/960px-Paseo_de_Los_Colorados_%28Purmamarca%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paseo_de_Los_Colorados_(Purmamarca).jpg",
+        "author": "Verokwa",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Fotografía del Paseo de Los Colorados (Purmamarca). \nRocas de tonalidades rojizas correspondientes a Grupo Salta (Subgrupo Pirgua) y depósitos cenozoicos.",
+        "categories": "Self-published work|Argentina photographs taken on 2016-01-08"
+      },
+      {
+        "title": "File:Paseo de los Colorados - Purmamarca.jpg",
+        "width": 4244,
+        "height": 1910,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Paseo_de_los_Colorados_-_Purmamarca.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Paseo_de_los_Colorados_-_Purmamarca.jpg/960px-Paseo_de_los_Colorados_-_Purmamarca.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paseo_de_los_Colorados_-_Purmamarca.jpg",
+        "author": "Littletroll",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Paseo de los Colorados, Purmamarca, Jujuy, Argentina",
+        "categories": "Self-published work|Files with coordinates missing SDC location of creation"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "q04",
+    "region_lista": "Quebrada",
+    "lugar": "Garganta del Diablo Tilcara",
+    "query": null,
+    "candidatas": [],
+    "estado": "existente-por-copiar"
+  },
+  {
+    "id": "q05a",
+    "region_lista": "Quebrada",
+    "lugar": "Cuevas del Wayra",
+    "query": "Wayra Tilcara",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q05b",
+    "region_lista": "Quebrada",
+    "lugar": "Cueva de Aguirre",
+    "query": "Aguirre Tilcara",
+    "candidatas": [
+      {
+        "title": "File:Conciertos \"Huella argentina\" Tilcara Jujuy (19260035911).jpg",
+        "width": 4717,
+        "height": 3145,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Conciertos_%22Huella_argentina%22_Tilcara_Jujuy_%2819260035911%29.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Conciertos_%22Huella_argentina%22_Tilcara_Jujuy_%2819260035911%29.jpg/960px-Conciertos_%22Huella_argentina%22_Tilcara_Jujuy_%2819260035911%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Conciertos_%22Huella_argentina%22_Tilcara_Jujuy_(19260035911).jpg",
+        "author": "Ministerio de Cultura de la Nación",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "28 de junio de 2015 - En el marco del el 4to. encuentro de músicos \"Huella argentina\" en Tilcara, Jujuy,  en el Centro Andino para la Educación y la Cultura (CApEC); organizado por Igualdad Cultural, a través del Ministerio de Cultura de la Nación y, el Ministerio de Planificación Federal Inversión Pública y Servicios, se presentaron en concierto: Santiago Arias (Jujuy), y como invitados Carolina Escobar, Elio González, y Juan Quintero; Lucas Mónzon (Chaco) que tuvo como invitado a Carlos Aguirre (Entre Rios); y, Carlos Aguirre  que tuvo como invitados a Álvaro Montenegro (La Paz), Polo (Menodoza), Coqui Ortiz y Juan Quintero.-\n\nFotos: Margarita Solé / Ministerio de Cultura de la Nación.",
+        "categories": "Night in Argentina|June 2015 in Argentina|Flickr images reviewed by FlickreviewR 2|Audiences in Argentina|Files from Ministerio de Cultura de la Nación Argentina Flickr stream"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "q06",
+    "region_lista": "Quebrada",
+    "lugar": "Cerro de la Cruz Tilcara",
+    "query": "\"Cerro de la Cruz\" Tilcara",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q07a",
+    "region_lista": "Quebrada",
+    "lugar": "Castillos de Huichaira",
+    "query": "Huichaira",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q07b",
+    "region_lista": "Quebrada",
+    "lugar": "Puente Natural Huichaira",
+    "query": "\"Puente\" \"Huichaira\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q08",
+    "region_lista": "Quebrada",
+    "lugar": "Laguna Leandro",
+    "query": "\"Laguna Leandro\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "q09",
+    "region_lista": "Quebrada",
+    "lugar": "Serranías del Hornocal",
+    "query": null,
+    "candidatas": [],
+    "estado": "existente-por-copiar"
+  },
+  {
+    "id": "q10",
+    "region_lista": "Quebrada",
+    "lugar": "Inca Cueva",
+    "query": "\"Inca Cueva\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "y01",
+    "region_lista": "Yungas",
+    "lugar": "Parque Nacional Calilegua",
+    "query": null,
+    "candidatas": [],
+    "estado": "existente-por-copiar"
+  },
+  {
+    "id": "y02",
+    "region_lista": "Yungas",
+    "lugar": "Travesía Tilcara–Calilegua",
+    "query": "\"Alto Calilegua\"",
+    "candidatas": [
+      {
+        "title": "File:Alto calilegua wikiprout.jpg",
+        "width": 591,
+        "height": 394,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Alto_calilegua_wikiprout.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/1/14/Alto_calilegua_wikiprout.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alto_calilegua_wikiprout.jpg",
+        "author": "Duschmoll wiki",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "maison du village",
+        "categories": "Taken with Canon EOS 60D|Jujuy Province|Self-published work"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "y03",
+    "region_lista": "Yungas",
+    "lugar": "Termas del Río Jordán",
+    "query": "\"Jordan\" \"Jujuy\"",
+    "candidatas": [
+      {
+        "title": "File:Todas las hojas son del Viento.jpg",
+        "width": 3008,
+        "height": 2000,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Todas_las_hojas_son_del_Viento.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Todas_las_hojas_son_del_Viento.jpg/960px-Todas_las_hojas_son_del_Viento.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Todas_las_hojas_son_del_Viento.jpg",
+        "author": "NicolásPalacios.ph",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Aguas termales y hojas flotando.  (Termas de Jordán Jujuy Argentina)",
+        "categories": "Self-published work|Categoría 1 - Cuerpos de agua naturales (Concurso Fotografía de Naturaleza 2025)|Uploaded via Campaign:Categoría 1 - Cuerpos de agua naturales (Concurso Fotografía de Naturaleza 2025)"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "y04",
+    "region_lista": "Yungas",
+    "lugar": "Fuente del Jaguar",
+    "query": "\"Fuente del Jaguar\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "y05",
+    "region_lista": "Yungas",
+    "lugar": "Eco Portal de Piedra",
+    "query": "\"Portal de Piedra\"",
+    "candidatas": [
+      {
+        "title": "File:Palacio de justicia (detalle 10), Nucleó Histórico.jpg",
+        "width": 546,
+        "height": 316,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Palacio_de_justicia_%28detalle_10%29%2C_Nucle%C3%B3_Hist%C3%B3rico.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Palacio_de_justicia_%28detalle_10%29%2C_Nucle%C3%B3_Hist%C3%B3rico.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_justicia_(detalle_10),_Nucle%C3%B3_Hist%C3%B3rico.jpg",
+        "author": "Heinekennb",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "description": "Fotografía tomada en diciembre del 2023 dentro del proyecto \"Registro Multimedia de Monumentos Históricos de la Zona Monumental del Cusco\" desarrollado por Wikimedia Perú y el Área funcional de patrimonio histórico Inmueble de la DDC-Cusco.\nLa fotografía presenta un inmueble \"Presunto Patrimonio Cultural\" ubicado en la \"Avenida Sol N° S/N\" bajo la categoría de catalogación \"CH / PI-II\".\n\nLa fotografía muestra una entrada monumental con un elaborado portal de piedra que incluye columnas, esculturas y relieves. Las puertas son de hierro forjado con detalles ornamentales. La entrada es parte de un edificio de color claro con una fachada clásica. En la base del portal, hay un jardín con flores, añadiendo un toque de color y vida al severo diseño arquitectónico.",
+        "categories": "Self-published work|Files with coordinates missing SDC location of creation|Registro Multimedia de Monumentos Históricos de la Zona Monumental del Cusco|Centro Histórico de Cusco"
+      },
+      {
+        "title": "File:Portal en el cementerio de Llallagua.jpg",
+        "width": 2136,
+        "height": 4624,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Portal_en_el_cementerio_de_Llallagua.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Portal_en_el_cementerio_de_Llallagua.jpg/960px-Portal_en_el_cementerio_de_Llallagua.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portal_en_el_cementerio_de_Llallagua.jpg",
+        "author": "Carlillasa",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Portal de piedra en el ingreso del cementerio de Llallagua en el departamento de Potosí, Bolivia",
+        "categories": "Cemetery gates|Self-published work|Uploaded via Campaign:Fiesta Plurinacional:Sitios y ritos mortuorios|Images from Fiesta Plurinacional: Sitios y ritos mortuorios|Cementerio de Llallagua"
+      },
+      {
+        "title": "File:Portal de piedra, Putre.jpg",
+        "width": 800,
+        "height": 537,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Portal_de_piedra%2C_Putre.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Portal_de_piedra%2C_Putre.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portal_de_piedra,_Putre.jpg",
+        "author": "Ximena Medina Sancho",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Chile. Provincia de Parinacota. Vista de uno de los portales de piedra tallada que quedan en el pueblo de Putre.",
+        "categories": "Taken with Nikon D40x|Putre|Self-published work"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "p01a",
+    "region_lista": "Puna",
+    "lugar": "Salinas Grandes",
+    "query": null,
+    "candidatas": [],
+    "estado": "existente-por-copiar"
+  },
+  {
+    "id": "p01b",
+    "region_lista": "Puna",
+    "lugar": "Ojo del Salar Salinas Grandes",
+    "query": "\"Salinas Grandes\" \"ojo\"",
+    "candidatas": [],
+    "estado": "sin-resultados-commons"
+  },
+  {
+    "id": "p02",
+    "region_lista": "Puna (lista original)",
+    "lugar": "Quebrada de las Señoritas Uquía",
+    "query": "\"Quebrada de las Señoritas\"",
+    "candidatas": [
+      {
+        "title": "File:Cementerio de Uquía, Jujuy.jpg",
+        "width": 3072,
+        "height": 2304,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Cementerio_de_Uqu%C3%ADa%2C_Jujuy.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Cementerio_de_Uqu%C3%ADa%2C_Jujuy.jpg/960px-Cementerio_de_Uqu%C3%ADa%2C_Jujuy.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cementerio_de_Uqu%C3%ADa,_Jujuy.jpg",
+        "author": "Wikiarchivista",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Uquía estuvo habitada por los indios uquías, de quien tomó su nombre. En el camino a la Quebrada de las señoritas, el cementerio. En todo el pueblo se materializa el encuentro de dos culturas, la conquista, la dominación y la mezcla de tradiciones.",
+        "categories": "Self-published work|Images from Wiki Loves Folklore 2026|Images from Wiki Loves Folklore 2026 to check|Uploaded via Campaign:wlf 2026|Images from Wiki Loves Folklore 2026 in Argentina"
+      },
+      {
+        "title": "File:Formaciones de Uquía.jpg",
+        "width": 2048,
+        "height": 1536,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Formaciones_de_Uqu%C3%ADa.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Formaciones_de_Uqu%C3%ADa.jpg/960px-Formaciones_de_Uqu%C3%ADa.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Formaciones_de_Uqu%C3%ADa.jpg",
+        "author": "Pablo Piñero",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Fotografía tomada en la Quebrada de las Señoritas, en Uquía, provincia de Jujuy",
+        "categories": "Self-published work|Imágenes de expresiones paisajísticas de Wiki Tour Argentina 2014|Wiki Tour Argentina 2014|Uploaded via Campaign:Wiki Tour Argentina 2014"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "p03",
+    "region_lista": "Puna",
+    "lugar": "Barrancas / Abdón Castro Tolay",
+    "query": "\"Barrancas\" \"Jujuy\"",
+    "candidatas": [
+      {
+        "title": "File:Atardecer en el pueblo de Barrancas, Jujuy, Argentina (2026).jpg",
+        "width": 4096,
+        "height": 3072,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Atardecer_en_el_pueblo_de_Barrancas%2C_Jujuy%2C_Argentina_%282026%29.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Atardecer_en_el_pueblo_de_Barrancas%2C_Jujuy%2C_Argentina_%282026%29.jpg/960px-Atardecer_en_el_pueblo_de_Barrancas%2C_Jujuy%2C_Argentina_%282026%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Atardecer_en_el_pueblo_de_Barrancas,_Jujuy,_Argentina_(2026).jpg",
+        "author": "Yasvt77",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "description": "Un pequeño pueblo descansa en medio de un paisaje árido y montañoso, rodeado por imponentes formaciones rocosas y bañado por la cálida luz del atardecer, que resalta la belleza y tranquilidad del lugar.",
+        "categories": "Self-published work|Creative Commons Attribution 4.0 missing SDC copyright license|Creative Commons Attribution missing SDC copyright status|Self-published work missing SDC copyright license|Taken with Motorola Moto G86 5G|Archivo Digital Comunitario de Memorias Territoriales y Diversidades en la Quebrada de Humahuaca y la Puna de Jujuy"
+      },
+      {
+        "title": "File:60 Antiguo Puerto de Santa Fe 01.jpg",
+        "width": 6382,
+        "height": 5267,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/60_Antiguo_Puerto_de_Santa_Fe_01.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/60_Antiguo_Puerto_de_Santa_Fe_01.jpg/960px-60_Antiguo_Puerto_de_Santa_Fe_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:60_Antiguo_Puerto_de_Santa_Fe_01.jpg",
+        "author": "Pedro Tappa",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "Desembarcadero del antiguo Puerto, donde un Vapor de la carrera se encuentra anclado a las barrancas que dan sobre calle Jujuy (hoy Rivadavia) y San Juan (hoy 1° Junta). Autor: Pedro Tappa. Colección Clementino Paredes - Museo Histórico Provincial de Santa Fe. Transcripción epígrafe C. Paredes: Reproducción de una vista tomada en 1865 por el primer fotógrafo establecido en Santa Fe Dn Pedro Tappa, cuyo original se encuentra en poder del Dr. Clementino S. Paredes. [Re]presenta el antiguo Puerto de Santa Fe donde un vapor de la carrera se encuentra [an]clado a las barrancas que dan sobre calle Jujuy (hoy Rivadavia) y San Juan (hoy 1a Junta)",
+        "categories": "PD-AR-Photo|Files provided by the Municipio de Santa Fe|Colección Clementino Paredes (Trama Urbana)"
+      },
+      {
+        "title": "File:Con don Hector.jpg",
+        "width": 240,
+        "height": 180,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Con_don_Hector.jpg",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Con_don_Hector.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Con_don_Hector.jpg",
+        "author": "Mariorabey",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "Hector Alancay and Mario Rabey, Esquina Azul (Barrancas), Jujuy, Argentina, april 2007",
+        "categories": "GFDL|1949 births|2014 deaths|Male politicians of Argentina|License migration redundant|Anthropologists from Argentina|Self-published work"
+      }
+    ],
+    "estado": "candidatas"
+  },
+  {
+    "id": "p04",
+    "region_lista": "Puna",
+    "lugar": "Laguna de los Pozuelos",
+    "query": null,
+    "candidatas": [],
+    "estado": "existente-por-copiar"
+  },
+  {
+    "id": "p05",
+    "region_lista": "Puna",
+    "lugar": "Volcán Tuzgle",
+    "query": "\"Tuzgle\"",
+    "candidatas": [
+      {
+        "title": "File:Cerro Tuzgle-01.JPG",
+        "width": 1632,
+        "height": 682,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cerro_Tuzgle-01.JPG",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cerro_Tuzgle-01.JPG/960px-Cerro_Tuzgle-01.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Cerro_Tuzgle-01.JPG",
+        "author": "DiverDave",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Cerro Tuzgle, an extinct stratovolcano in Susques Department, Jujuy Province, Argentina",
+        "categories": "Cerro Tuzgle|Taken with Sony DSC-T30|Self-published work|Lava fields in Argentina|Lava flows in Argentina"
+      },
+      {
+        "title": "File:El Tuzgle, volcan d'Argentine.JPG",
+        "width": 3037,
+        "height": 2025,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/El_Tuzgle%2C_volcan_d%27Argentine.JPG",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/El_Tuzgle%2C_volcan_d%27Argentine.JPG/960px-El_Tuzgle%2C_volcan_d%27Argentine.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Tuzgle,_volcan_d%27Argentine.JPG",
+        "author": "Bachelot Pierre J-P",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Tuzgle 5486m, south face seen from the RN40 (new route). It is located south of the department of Susques, province of Jujuy, Argentina.",
+        "categories": "Cerro Tuzgle|Taken with Olympus SP-550UZ|National Route 40 (Argentina)|Images with annotations|CC-BY-SA-3.0,2.5,2.0,1.0|Lava fields in Argentina|Lava flows in Argentina|Files with coordinates missing SDC location of creation"
+      },
+      {
+        "title": "File:El Tuzgle.jpg",
+        "width": 2048,
+        "height": 3072,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/El_Tuzgle.jpg",
+        "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/El_Tuzgle.jpg/960px-El_Tuzgle.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Tuzgle.jpg",
+        "author": "Bachelot Pierre J-P",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Seen of the southwest face of the Tuzgle volcano, 5530m high. Municipality of \"Puesto Sey\", department of \"Susques\", Province of \"Jujuy\", Argentina.",
+        "categories": "Cerro Tuzgle|Altiplano|Images with annotations|CC-BY-SA-3.0,2.5,2.0,1.0|Jujuy Province|Lava flows in Argentina"
+      }
+    ],
+    "estado": "candidatas"
+  }
+]

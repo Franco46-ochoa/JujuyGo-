@@ -1,0 +1,562 @@
+{
+  "source": "https://www.jujuyalmomento.com/usina-emprendedora/usina-emprendedora-yala-un-municipio-ecoturistico-n183102",
+  "images": [
+    {
+      "src": "https://media.jujuyalmomento.com/p/4479eecc84c0ab1c419d46ebce7c0457/adjuntos/260/imagenes/002/227/0002227553/1200x675/smart/yalajpg.jpg",
+      "alt": "og:image"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/assets/img/260/clima/svg/owm/04d.svg",
+      "class": "svg",
+      "height": "35",
+      "width": "35",
+      "alt": "icon",
+      "context_before": "Salud Espectáculos Nosotras Videos Multimedia Comercios"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/assets/img/260/clima/svg/owm/04d.svg",
+      "class": "svg",
+      "alt": "icon",
+      "context_before": "Videos Multimedia Comercios 22° San Salvador de Jujuy sábado 14 de noviembre de 2026 - San Salvador de Jujuy"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/assets/img/260/clima/svg/owm/10d.svg",
+      "class": "svg",
+      "alt": "icon",
+      "context_before": "Presión: 1012 hPA Viento: SE 2.27 Km/h Domingo."
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/assets/img/260/clima/svg/owm/03d.svg",
+      "class": "svg",
+      "alt": "icon",
+      "context_before": "25° Máxima 16° Mínima Lunes."
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/assets/img/260/clima/svg/owm/10d.svg",
+      "class": "svg",
+      "alt": "icon",
+      "context_before": "34° Máxima 18° Mínima Martes."
+    },
+    {
+      "xmlns:ll": "no",
+      "class": "logo-img",
+      "src": "https://www.jujuyalmomento.com/assets/img/260/logo.svg",
+      "alt": "Jujuy al Momento",
+      "title": "Jujuy al Momento",
+      "width": "474",
+      "height": "85",
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/000/000/0000000119.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Facebook",
+      "title": "Jujuy al Momento | Facebook",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/000/000/0000000120.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Facebook",
+      "title": "Jujuy al Momento | Facebook",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/000/000/0000000125.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Twitter",
+      "title": "Jujuy al Momento | Twitter",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/000/000/0000000126.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Twitter",
+      "title": "Jujuy al Momento | Twitter",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/021/0001021157.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Instagram",
+      "title": "Jujuy al Momento | Instagram",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/021/0001021180.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Instagram",
+      "title": "Jujuy al Momento | Instagram",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/291/0001291211.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Youtube",
+      "title": "Jujuy al Momento | Youtube",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/291/0001291213.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Youtube",
+      "title": "Jujuy al Momento | Youtube",
+      "\\": null,
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/assets/img/260/logo-ei-2018.png",
+      "alt": "Jujuy al Momento",
+      "title": "Jujuy al Momento",
+      "width": "243",
+      "height": "45",
+      "context_before": "Martes. 32° Máxima 18° Mínima"
+    },
+    {
+      "xmlns:ll": "no",
+      "width": "700",
+      "src": "https://media.jujuyalmomento.com/p/0c87b72a3bbd38c0a4cb5bdc860170f7/adjuntos/260/imagenes/002/227/0002227553/1200x0/smart/yalajpg.jpg",
+      "alt": "Usina Emprendedora: Yala, un municipio ecoturístico",
+      "title": "Usina Emprendedora: Yala, un municipio ecoturístico",
+      "\\": null,
+      "context_before": "Jujuy Usina Emprendedora: Yala, un municipio ecoturístico En un una nueva entrega conocemos la propuesta turística de Yala. Además recorremos el ecoparque aventura Los Coaties. 22 de enero de 2025 - 17:58 var vastPreRoll = \"\";"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/images/f_izq2.png",
+      "width": "53",
+      "height": "53",
+      "alt": "Anterior",
+      "title": "Anterior",
+      "\\": null,
+      "context_before": "Jujuy Usina Emprendedora: Yala, un municipio ecoturístico En un una nueva entrega conocemos la propuesta turística de Yala. Además recorremos el ecoparque aventura Los Coaties. 22 de enero de 2025 - 17:58 var vastPreRoll = \"\";"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/images/f_der2.png",
+      "width": "53",
+      "height": "53",
+      "alt": "Siguiente",
+      "title": "Siguiente",
+      "\\": null,
+      "context_before": "Jujuy Usina Emprendedora: Yala, un municipio ecoturístico En un una nueva entrega conocemos la propuesta turística de Yala. Además recorremos el ecoparque aventura Los Coaties. 22 de enero de 2025 - 17:58 var vastPreRoll = \"\";"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/adjuntos/260/banners/002/262/0002262525.gif",
+      "alt": "BANNER MEDIO NOTAS",
+      "title": "BANNER MEDIO NOTAS",
+      "style": "",
+      "id": "",
+      "border": "0",
+      "width": "300",
+      "height": "250",
+      "context_before": "var vastPreRoll = \"\"; Matías Puca, director de turismo de la Municipalidad de Yala , participó de Usina Emprendedora, detallando la oferta turística de uno de los destinos más encantadores de la provincia."
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/adjuntos/260/banners/002/278/0002278193.gif",
+      "alt": "BANNER WEISS",
+      "title": "BANNER WEISS",
+      "style": "",
+      "id": "",
+      "border": "0",
+      "width": "300",
+      "height": "250",
+      "context_before": "var vastPreRoll = \"\"; Matías Puca, director de turismo de la Municipalidad de Yala , participó de Usina Emprendedora, detallando la oferta turística de uno de los destinos más encantadores de la provincia."
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/540abcb3e5aec5913a5d30610d212a45/adjuntos/260/imagenes/002/303/0002303929/350x197/smart/image.png",
+      "alt": "Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada",
+      "title": "Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada",
+      "width": "350",
+      "height": "197",
+      "class": "img-fluid",
+      "context_before": " podes festejar acá con un montón de opciones que se adaptan a tu festejo. El eco parque está abierto de martes a domingo de 10 a 18hs. Podes reservar tu turno al 3884 10-6983 o contactarte por redes sociales @loscoatiesecoparque (adsbygoogle = window.adsbygoogle || []).push({}); Lo que se lee ahora"
+    },
+    {
+      "srcset": "",
+      "sizes": "",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/e557be1ccfdb0a32efb1914aaad620ac/adjuntos/260/imagenes/002/304/0002304207/350x197/smart/image.png",
+      "alt": "Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora",
+      "title": "Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora",
+      "class": "figure-img img-fluid",
+      "context_before": "Jujuy Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada (adsbygoogle = window.adsbygoogle || []).push({}); las más leídas Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora"
+    },
+    {
+      "srcset": "",
+      "sizes": "",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/344a853279a95a3cf8885b9e2e1575c6/adjuntos/260/imagenes/002/304/0002304167/350x197/smart/image.png",
+      "alt": "La mitad de Jujuy está bajo alerta por tormentas",
+      "title": "La mitad de Jujuy está bajo alerta por tormentas",
+      "class": "figure-img img-fluid",
+      "context_before": "Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada (adsbygoogle = window.adsbygoogle || []).push({}); las más leídas Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora La mitad de Jujuy está bajo alerta por tormentas"
+    },
+    {
+      "srcset": "",
+      "sizes": "",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/009cf119ffc1de5f1719b67a7d1e1c3b/adjuntos/260/imagenes/002/304/0002304278/350x197/smart/cuerpo.jpg",
+      "alt": "Imagen ilustrativa.",
+      "title": "Imagen ilustrativa.",
+      "class": "figure-img img-fluid",
+      "context_before": "(adsbygoogle = window.adsbygoogle || []).push({}); las más leídas Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora La mitad de Jujuy está bajo alerta por tormentas Conmoción en Alto Comedero: hallaron un cuerpo en descomposición en un baldío"
+    },
+    {
+      "srcset": "",
+      "sizes": "",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/b5b7f2ab8e0982636b50b6e483d4437b/adjuntos/260/imagenes/002/304/0002304269/350x197/smart/lujan.jpg",
+      "alt": "Imagen ilustrativa.",
+      "title": "Imagen ilustrativa.",
+      "class": "figure-img img-fluid",
+      "context_before": "as Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora La mitad de Jujuy está bajo alerta por tormentas Conmoción en Alto Comedero: hallaron un cuerpo en descomposición en un baldío Barrio Luján: entraron armados con un machete a un comercio e hirieron a empleados"
+    },
+    {
+      "srcset": "",
+      "sizes": "",
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/c1c20e6ab0ed8ce2af302e134ae0af7d/adjuntos/260/imagenes/002/304/0002304155/350x197/smart/image.png",
+      "alt": "Temporal en Maimará: lluvia torrencial anegó calles e inundó la estación del tren",
+      "title": "Temporal en Maimará: lluvia torrencial anegó calles e inundó la estación del tren",
+      "class": "figure-img img-fluid",
+      "context_before": "irectora La mitad de Jujuy está bajo alerta por tormentas Conmoción en Alto Comedero: hallaron un cuerpo en descomposición en un baldío Barrio Luján: entraron armados con un machete a un comercio e hirieron a empleados Temporal en Maimará: lluvia torrencial anegó calles e inundó la estación del tren"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/009c0f5db91b61795bed50253c1e440b/adjuntos/260/imagenes/002/304/0002304151/255x144/smart/usina-emprendedora-2026-arsmedica_portada-notajam.png",
+      "alt": "usina emprendedora: fundacion ars medica, un compromiso con el paciente oncologico y su familia",
+      "title": "usina emprendedora: fundacion ars medica, un compromiso con el paciente oncologico y su familia",
+      "width": "255",
+      "height": "144",
+      "context_before": "Temas Usina Emprendedora Yala Jujuy Te puede interesar"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/61218fb951878398b8fd860e5c711f59/adjuntos/260/imagenes/002/304/0002304103/255x144/smart/usina-emprendedora-2026-arsmedica_portada-notajam.png",
+      "alt": "usina emprendedora: fundacion ars medica, un compromiso con el paciente oncologico y su familia",
+      "title": "usina emprendedora: fundacion ars medica, un compromiso con el paciente oncologico y su familia",
+      "width": "255",
+      "height": "144",
+      "context_before": "Yala Jujuy Te puede interesar canal 2 de jujuy Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/9a9548e5ae2f3c73e83abf6243dad236/adjuntos/260/imagenes/002/304/0002304238/255x144/smart/image.png",
+      "alt": "alerta por incendios forestales: piden evitar quemas y extremar precauciones",
+      "title": "alerta por incendios forestales: piden evitar quemas y extremar precauciones",
+      "width": "255",
+      "height": "144",
+      "context_before": "Te puede interesar canal 2 de jujuy Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia canal 2 jujuy Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/d3f3edb0e661a991ffe650cf8a0e6aea/adjuntos/260/imagenes/002/303/0002303929/540x304/smart/image.png",
+      "alt": "Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada",
+      "title": "Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada",
+      "width": "540",
+      "height": "405",
+      "srcset": "",
+      "sizes": "",
+      "data-td-src-type": "Imagen",
+      "data-td-src-size": "Grande",
+      "data-td-src-id": "411804",
+      "context_before": "canal 2 jujuy Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia Bomberos de Perico Alerta por incendios forestales: piden evitar quemas y extremar precauciones infraestructura"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/ea584af9afba39e694550a92efa32cf2/adjuntos/260/imagenes/002/304/0002304238/350x197/smart/image.png",
+      "class": "figure-img img-fluid",
+      "alt": "Alerta por incendios forestales: piden evitar quemas y extremar precauciones",
+      "width": "350",
+      "height": "197",
+      "context_before": "Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia Bomberos de Perico Alerta por incendios forestales: piden evitar quemas y extremar precauciones infraestructura Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/ae77dcc7eb662234b3997523e96347da/adjuntos/260/imagenes/002/300/0002300130/350x197/smart/cannava.jpg",
+      "class": "figure-img img-fluid",
+      "alt": "El balance de Cannava expone $22.000 millones de pasivo y deudas por más de $1.500 millones",
+      "width": "350",
+      "height": "197",
+      "context_before": "Alerta por incendios forestales: piden evitar quemas y extremar precauciones infraestructura Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada Bomberos de Perico Alerta por incendios forestales: piden evitar quemas y extremar precauciones"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/3c211f876b72b7e44f4d08e73461c496/adjuntos/260/imagenes/002/304/0002304317/350x197/smart/fotojet.jpg",
+      "class": "figure-img img-fluid",
+      "alt": "Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande",
+      "width": "350",
+      "height": "197",
+      "context_before": "Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada Bomberos de Perico Alerta por incendios forestales: piden evitar quemas y extremar precauciones empresa estatal en la mira El balance de Cannava expone $22.000 millones de pasivo y deudas por más de $1.500 millones"
+    },
+    {
+      "src": "https://www.jujuyalmomento.com/css-custom/260/lazy.svg",
+      "longdesc": "https://media.jujuyalmomento.com/p/41b959ade0b167067c4cf7079515e31e/adjuntos/260/imagenes/002/304/0002304304/350x197/smart/legislatura-diputados.png",
+      "class": "figure-img img-fluid",
+      "alt": "Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura",
+      "width": "350",
+      "height": "197",
+      "context_before": "Alerta por incendios forestales: piden evitar quemas y extremar precauciones empresa estatal en la mira El balance de Cannava expone $22.000 millones de pasivo y deudas por más de $1.500 millones Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande"
+    },
+    {
+      "class": "logo-dac",
+      "src": "https://www.jujuyalmomento.com/assets/img/260/logo-ei-2018.png",
+      "alt": "Dos Al Cubo",
+      "width": "261",
+      "height": "42",
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/021/0001021046.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Facebook",
+      "title": "Jujuy al Momento | Facebook",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/021/0001021067.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Facebook",
+      "title": "Jujuy al Momento | Facebook",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/021/0001021110.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Twitter",
+      "title": "Jujuy al Momento | Twitter",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/021/0001021132.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Twitter",
+      "title": "Jujuy al Momento | Twitter",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/298/0001298229.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Instagram",
+      "title": "Jujuy al Momento | Instagram",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/298/0001298231.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Instagram",
+      "title": "Jujuy al Momento | Instagram",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/298/0001298232.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | Youtube",
+      "title": "Jujuy al Momento | Youtube",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/298/0001298234.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | Youtube",
+      "title": "Jujuy al Momento | Youtube",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/491/0001491544.svg",
+      "class": "img",
+      "alt": "Jujuy al Momento | CANAL 2 JUJUY OFICIAL",
+      "title": "Jujuy al Momento | CANAL 2 JUJUY OFICIAL",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/adjuntos/260/imagenes/001/491/0001491545.svg",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | CANAL 2 JUJUY OFICIAL",
+      "title": "Jujuy al Momento | CANAL 2 JUJUY OFICIAL",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/2cb4d756ddde5d60b79d1791cbb2ee18/adjuntos/260/imagenes/001/020/0001020377/antena_205xpng.png",
+      "class": "img",
+      "alt": "Jujuy al Momento | ANTENA",
+      "title": "Jujuy al Momento | ANTENA",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/8611bbd942745ea0e0d9c287e825962a/adjuntos/260/imagenes/001/038/0001038483/antena_205xpng.png",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | ANTENA",
+      "title": "Jujuy al Momento | ANTENA",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/734cde198739d76a40620e954f12d533/adjuntos/260/imagenes/001/020/0001020380/fiberway05xpng.png",
+      "class": "img",
+      "alt": "Jujuy al Momento | WEB FIBERWAY",
+      "title": "Jujuy al Momento | WEB FIBERWAY",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/a8b2e7b15f8ff61e71eaba11890e1d8c/adjuntos/260/imagenes/001/020/0001020381/fiberway05xpng.png",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | WEB FIBERWAY",
+      "title": "Jujuy al Momento | WEB FIBERWAY",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/22501fba5af6d9836ae0e606ec0859e6/adjuntos/260/imagenes/001/020/0001020386/radio_205xpng.png",
+      "class": "img",
+      "alt": "Jujuy al Momento | RADIO 2",
+      "title": "Jujuy al Momento | RADIO 2",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/cccb7bc852b9d8f2da23d32aba26162a/adjuntos/260/imagenes/001/020/0001020387/radio_205xpng.png",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | RADIO 2",
+      "title": "Jujuy al Momento | RADIO 2",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/d922e2d2902f1d3d0fec8e6f03eb703d/adjuntos/260/imagenes/001/020/0001020389/radio_ciudad05xpng.png",
+      "class": "img",
+      "alt": "Jujuy al Momento | RADIO CIUDAD",
+      "title": "Jujuy al Momento | RADIO CIUDAD",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "xmlns:ll": "no",
+      "src": "https://media.jujuyalmomento.com/p/537a7e729426291dee6092115302e0d1/adjuntos/260/imagenes/001/020/0001020391/radio_ciudad05xpng.png",
+      "class": "img_over",
+      "alt": "Jujuy al Momento | RADIO CIUDAD",
+      "title": "Jujuy al Momento | RADIO CIUDAD",
+      "\\": null,
+      "context_before": "Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario"
+    },
+    {
+      "src": "https://static.thinkindot.com/images/powered-by-dos-al-cubo-negro.svg",
+      "alt": "Dos Al Cubo",
+      "class": "logo-dac",
+      "width": "197",
+      "height": "40",
+      "context_before": "SALUD Suscribite al Newsletter Contactanos Términos y Condiciones JUJUY al Momento © 2019 Todos los derechos reservados. Hipólito Yrigoyen 1274. 4600 - San Salvador de Jujuy, Argentina (0388) 424-8925"
+    }
+  ],
+  "links": [
+    "https://www.jujuyalmomento.com/contenidos/politica.html",
+    "https://www.jujuyalmomento.com/contenidos/economia.html",
+    "https://www.jujuyalmomento.com/contenidos/deportes.html",
+    "https://www.jujuyalmomento.com/contenidos/policiales.html",
+    "https://www.jujuyalmomento.com/contenidos/mundo.html",
+    "https://www.jujuyalmomento.com/contenidos/salud.html",
+    "https://www.jujuyalmomento.com/contenidos/saludarte.html",
+    "https://www.jujuyalmomento.com/contenidos/Cultura.html",
+    "https://www.jujuyalmomento.com/contenidos/FNE.html",
+    "https://www.jujuyalmomento.com/contenidos/jujuy.html",
+    "https://www.jujuyalmomento.com/contenidos/nacionales.html",
+    "https://www.jujuyalmomento.com/contenidos/tecnologia.html",
+    "https://www.jujuyalmomento.com/contenidos/espectaculos.html",
+    "https://www.jujuyalmomento.com/contenidos/nosotras.html",
+    "https://www.jujuyalmomento.com/contenidos/Videos Multimedia.html",
+    "https://www.jujuyalmomento.com/contenidos/comercios.html",
+    "https://www.jujuyalmomento.com",
+    "https://www.facebook.com/jujuyalmomento",
+    "https://twitter.com/jujuyalmomento",
+    "https://www.instagram.com/jujuyalmomento/",
+    "https://www.youtube.com/user/JujuyalMomento",
+    "javascript:void(0)",
+    "https://www.facebook.com/dialog/feed?app_id=2176410772486586&link=https%3A%2F%2Fwww.jujuyalmomento.com%2Fusina-emprendedora%2Fusina-emprendedora-yala-un-municipio-ecoturistico-n183102&name=Usina+Emprendedora%3A+Yala%2C+un+municipio+ecotur%C3%ADstico&caption=Usina+Emprendedora&description=En+un+una+nueva+entrega+conocemos+la+propuesta+tur%C3%ADstica+de+Yala.+Adem%C3%A1s+recorremos+el+ecoparque+aventura+Los+Coaties.&redirect_uri=https%3A%2F%2Fwww.jujuyalmomento.com%2Fusina-emprendedora%2Fusina-emprendedora-yala-un-municipio-ecoturistico-n183102",
+    "https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.jujuyalmomento.com%2Fc183102&related=jujuyalmomento&text=Usina+Emprendedora%3A+Yala%2C+un+municipio+ecotur%C3%ADstico&via=jujuyalmomento",
+    "/cdn-cgi/l/email-protection#4a7528252e3377223e3e3a396f790b6f780c6f780c3d3d3d64203f203f332b262725272f243e25642925276f780c3f3923242b672f273a382f242e2f2e25382b6f780c3f3923242b672f273a382f242e2f2e25382b67332b262b673f2467273f242329233a2325672f29253e3f3823393e23292567247b72797b7a786c393f28202f293e776f0f786f727a6f73091f3923242b6f787a0f273a382f242e2f2e25382b6f790b6f787a132b262b6f78096f787a3f246f787a273f242329233a23256f787a2f29253e3f386f09796f0b0e393e2329256f0f786f727a6f730e",
+    "https://bit.ly/Sorteo2021C2F",
+    "https://www.jujuyalmomento.com/usina-emprendedora-a15753",
+    "https://www.jujuyalmomento.com/yala-a921",
+    "https://www.jujuyalmomento.com/jujuy-a12662",
+    "https://media.jujuyalmomento.com/p/0c87b72a3bbd38c0a4cb5bdc860170f7/adjuntos/260/imagenes/002/227/0002227553/1200x0/smart/yalajpg.jpg",
+    "https://www.instagram.com/yala.jujuy/",
+    "https://canal2jujuy.com/productos/",
+    "https://www.instagram.com/weissburger.ar/",
+    "https://www.instagram.com/loscoatiesecoparque/",
+    "https://www.jujuyalmomento.com/turismo/turismo-confirma-la-ejecucion-obras-mejorar-los-servicios-la-quebrada-n209795",
+    "https://www.jujuyalmomento.com/estudiantes/sentada-el-colegio-n-2-estudiantes-rechazan-el-posible-regreso-una-ex-directora-n209900",
+    "https://www.jujuyalmomento.com/jujuy/la-mitad-jujuy-esta-alerta-tormentas-n209885",
+    "https://www.jujuyalmomento.com/conmocion/conmocion-alto-comedero-hallaron-un-cuerpo-descomposicion-un-baldio-n209927",
+    "https://www.jujuyalmomento.com/barrio-lujan/barrio-lujan-entraron-armados-un-machete-un-comercio-e-hirieron-empleados-n209922",
+    "https://www.jujuyalmomento.com/temporal/temporal-maimara-lluvia-torrencial-anego-calles-e-inundo-la-estacion-del-tren-n209877",
+    "https://www.jujuyalmomento.com/jujuy/usina-emprendedora-fundacion-ars-medica-un-compromiso-el-paciente-oncologico-y-su-familia-n209875",
+    "https://www.jujuyalmomento.com/usina-emprendedora/usina-emprendedora-fundacion-ars-medica-un-compromiso-el-paciente-oncologico-y-su-familia-n209854",
+    "https://www.jujuyalmomento.com/alerta/alerta-incendios-forestales-piden-evitar-quemas-y-extremar-precauciones-n209907",
+    "https://www.jujuyalmomento.com/balance/el-balance-cannava-expone-22000-millones-pasivo-y-deudas-mas-1500-millones-n209918",
+    "https://www.jujuyalmomento.com/deportes/jujuy-esta-semifinales-del-nacional-sub-15-y-sigue-sonando-grande-n209939",
+    "https://www.jujuyalmomento.com/sesion/exigen-prorrogar-las-sesiones-ordinarias-la-escasa-actividad-la-legislatura-n209935",
+    "https://www.canal2jujuy.com.ar/",
+    "www.antena2.com.ar",
+    "https://www.fiberway.com.ar/",
+    "http://www.radio2jujuy.com.ar/",
+    "https://www.radiociudadjujuy.com.ar/",
+    "https://www.jujuyalmomento.com/educacion-a88",
+    "https://www.jujuyalmomento.com/transporte-a79",
+    "https://www.jujuyalmomento.com/inseguridad-a60",
+    "https://www.jujuyalmomento.com/salud-a27",
+    "https://www.jujuyalmomento.com/contenidos/suscripcion_newsletter.html",
+    "https://www.jujuyalmomento.com/contenidos/contacto.html",
+    "https://www.jujuyalmomento.com/",
+    "https://www.jujuyalmomento.com/contenidos/terminos.html",
+    "https://www.dosalcubo.com/"
+  ],
+  "text": "[{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"NewsArticle\",\"name\":\"Usina Emprendedora: Yala, un municipio ecotur\\u00edstico\",\"headline\":\"Usina Emprendedora: Yala, un municipio ecotur\\u00edstico\",\"isAccessibleForFree\":true,\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.jujuyalmomento.com\\/usina-emprendedora\\/usina-emprendedora-yala-un-municipio-ecoturistico-n183102\",\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/media.jujuyalmomento.com\\/p\\/4479eecc84c0ab1c419d46ebce7c0457\\/adjuntos\\/260\\/imagenes\\/002\\/227\\/0002227553\\/1200x675\\/smart\\/yalajpg.jpg\",\"width\":\"1200\",\"height\":\"675\"}},\"description\":\"En un una nueva entrega conocemos la propuesta tur\\u00edstica de Yala. Adem\\u00e1s recorremos el ecoparque aventura Los Coaties.\",\"url\":\"https:\\/\\/www.jujuyalmomento.com\\/usina-emprendedora\\/usina-emprendedora-yala-un-municipio-ecoturistico-n183102\",\"articleBody\":\"Mat\\u00edas Puca, director de turismo de la Municipalidad de Yala, particip\\u00f3 de Usina Emprendedora, detallando la oferta tur\\u00edstica de uno de los destinos m\\u00e1s encantadores de la provincia. Yala est\\u00e1 ubicado a pocos minutos de la capital, con gran variedad de atractivos naturales, lo que provoca la visita de miles de turistas y aventureros, ya que las actividades por excelencia son las caminatas, cabalgatas, senderismo, avistaje de aves, entre otros.  Est\\u00e1 conformado por San Pablo, Yala, lozano, Los Nogales, Lagunas de Yala, Tiraxi, Quebrada de Lozano, Jaire, Le\\u00f3n, Carahuaisi y paradores del cerro Cha\\u00f1i. Atraviesa el Parque Provincial Potrero de Yala, y gran parte del territorio fue integrado como reserva mundial de biosfera de las yungas, por la UNESCO en el a\\u00f1o 2002. Las Lagunas de Yala son el punto de inter\\u00e9s m\\u00e1s visitado por ciclistas, grupos de senderismo y trekking, familias y amigos que se acercan al lugar a tomar mates y disfrutar de una tarde relajada y conectados con la naturaleza.  Otro de los atractivos son los \\u201cParedones de Yala\\u201d, los cuales tienen sus recomendaciones y restricciones en temporada de verano, ya que las fuertes lluvias, lo convierten en un sitio peligroso. Por lo que recomiendan siempre consultar a la oficina de informaci\\u00f3n tur\\u00edstica, cuales son los lugares a visitar de acuerdo a las condiciones clim\\u00e1ticas. Adem\\u00e1s podes visitar: Las Horquetas, Cascada de Lozano, Mirador de Le\\u00f3n, Chorro de Varas, Angosto de Jaire, entre otros. El municipio cuenta con un balneario que ofrece camping, asadores, pileta para ni\\u00f1os y adultos, con entrada completamente accesible. En las actividades culturales se destaca la Feria del Pan Casero, que se realiza todos los domingos con espect\\u00e1culos en vivo y artistas. Contactate con la oficina de informaci\\u00f3n tur\\u00edstica via whatsapp +54 9 388 596-7880 o en redes sociales @yala.jujuy  Usina de Ideas: Actividades en el Eco Parque Los Coaties El eco parque Los Coaties est\\u00e1 ubicado en alto chijra a 10 minutos del centro sobre ruta provincial n\\u00ba 35. Tambi\\u00e9n podes llegar en transporte p\\u00fablico en la l\\u00ednea 43. Las actividades centrales del parque son: tirolesa, arborismo y muro de escalada para ni\\u00f1os y adultos. En la tirolesa vas a disfrutar de 300 metros de adrenalina total y la sensaci\\u00f3n m\\u00e1s cercana a volar entre tanta naturaleza. El desaf\\u00edo de arborismo pone a prueba tu equilibro entre los \\u00e1rboles. Es una actividad ideal para grandes y chicos donde desarrollas confianza y coordinaci\\u00f3n, esto es diversi\\u00f3n asegurada.  Una gran palestra de 15 metros te espera para llegar a la cima y disfrutar de una experiencia \\u00fanica. Adem\\u00e1s cuenta senderos de trekking, circuitos de DH o Mountain bike y podes desafiar tu destreza en arco y flecha. Cuentan con sistemas de seguridad y equipos homologados para que tu experiencia sea segura y de lo m\\u00e1s entretenida. Si queres un cumple o cualquier evento s\\u00faper aventurero, podes festejar ac\\u00e1 con un mont\\u00f3n de opciones que se adaptan a tu festejo. El eco parque est\\u00e1 abierto de martes a domingo de 10 a 18hs. Podes reservar tu turno al 3884 10-6983 o contactarte por redes sociales @loscoatiesecoparque\",\"datePublished\":\"2025-01-22T17:58:00-03:00\",\"dateCreated\":\"2025-01-22T17:58:00-03:00\",\"dateModified\":\"2025-01-23T08:57:31-03:00\",\"inLanguage\":\"es_AR\",\"publisher\":{\"@type\":\"NewsMediaOrganization\",\"name\":\"Jujuy al Momento\",\"url\":\"https:\\/\\/www.jujuyalmomento.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/www.jujuyalmomento.com\\/css-custom\\/260\\/images\\/mtg_logo-260.svg\"}},\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/media.jujuyalmomento.com\\/p\\/4479eecc84c0ab1c419d46ebce7c0457\\/adjuntos\\/260\\/imagenes\\/002\\/227\\/0002227553\\/1200x675\\/smart\\/yalajpg.jpg\",\"caption\":\"\",\"width\":\"1200\",\"height\":\"675\"}],\"articleSection\":\"Jujuy\",\"keywords\":[\"Usina Emprendedora\",\"Yala\",\"Jujuy\"],\"author\":{\"@type\":\"Organization\",\"name\":\"Jujuy al Momento\",\"url\":\"https:\\/\\/www.jujuyalmomento.com\",\"@id\":\"https:\\/\\/www.jujuyalmomento.com\"}},{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Jujuy al Momento\",\"item\":{\"@id\":\"https:\\/\\/www.jujuyalmomento.com\",\"name\":\"Jujuy al Momento\"}},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Usina Emprendedora\",\"item\":{\"@id\":\"https:\\/\\/www.jujuyalmomento.com\\/usina-emprendedora-a15753\",\"name\":\"Usina Emprendedora\"}},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Usina Emprendedora: Yala, un municipio ecotur\\u00edstico\",\"item\":{\"@id\":\"https:\\/\\/www.jujuyalmomento.com\\/usina-emprendedora\\/usina-emprendedora-yala-un-municipio-ecoturistico-n183102\",\"name\":\"Usina Emprendedora: Yala, un municipio ecotur\\u00edstico\"}}]}] :root{--blue:#007bff;--indigo:#6610f2;--purple:#6f42c1;--pink:#e83e8c;--red:#dc3545;--orange:#fd7e14;--yellow:#ffc107;--green:#28a745;--teal:#20c997;--cyan:#17a2b8;--white:#fff;--gray:#868e96;--gray-dark:#343a40;--primary:#007bff;--secondary:#868e96;--success:#28a745;--info:#17a2b8;--warning:#ffc107;--danger:#dc3545;--light:#f8f9fa;--dark:#343a40;--breakpoint-xs:0;--breakpoint-sm:576px;--breakpoint-md:768px;--breakpoint-lg:992px;--breakpoint-xl:1200px;--font-family-sans-serif:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\";--font-family-monospace:SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace}*,:after,:before{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-ms-overflow-style:scrollbar}article,aside,figure,footer,header,main,nav,section{display:block}body{background-color:#fff;color:#212529;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;font-size:1rem;font-weight:400;line-height:1.5;margin:0;text-align:left}h1,h2,h5,p,ul{margin-top:0}p,ul{margin-bottom:1rem}ul ul{margin-bottom:0}strong{font-weight:bolder}a{background-color:transparent;color:#007bff;-webkit-text-decoration-skip:objects}a:not([href]):not([tabindex]){color:inherit;text-decoration:none}figure{margin:0 0 1rem}img{border-style:none;vertical-align:middle}svg:not(:root){overflow:hidden}a,button,input:not([type=range]){touch-action:manipulation}button{border-radius:0}button,input{font-family:inherit;font-size:inherit;line-height:inherit;margin:0;overflow:visible}button{text-transform:none}[type=submit],button,html [type=button]{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}h1,h2,h5{color:inherit;font-family:inherit;font-weight:500;line-height:1.2;margin-bottom:.5rem}h1{font-size:2.5rem}h2{font-size:2rem}h5{font-size:1.25rem}.img-fluid{height:auto;max-width:100%}.figure{display:inline-block}.figure-img{line-height:1;margin-bottom:.5rem}.container{margin-left:auto;margin-right:auto;padding-left:15px;padding-right:15px;width:100%}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}.container-fluid{margin-left:auto;margin-right:auto;padding-left:15px;padding-right:15px;width:100%}.row{display:flex;flex-wrap:wrap;margin-left:-15px;margin-right:-15px}.no-gutters{margin-left:0;margin-right:0}.no-gutters>.col,.no-gutters>[class*=col-]{padding-left:0;padding-right:0}.col,.col-12,.col-3,.col-4,.col-6,.col-8,.col-9,.col-auto,.col-md-6,.col-sm-12,.col-sm-6{min-height:1px;padding-left:15px;padding-right:15px;position:relative;width:100%}.col{flex-basis:0;flex-grow:1;max-width:100%}.col-auto{flex:0 0 auto;max-width:none;width:auto}.col-3{flex:0 0 25%;max-width:25%}.col-4{flex:0 0 33.333333%;max-width:33.333333%}.col-6{flex:0 0 50%;max-width:50%}.col-8{flex:0 0 66.666667%;max-width:66.666667%}.col-9{flex:0 0 75%;max-width:75%}.col-12{flex:0 0 100%;max-width:100%}@media (min-width:576px){.col-sm-6{flex:0 0 50%;max-width:50%}.col-sm-12{flex:0 0 100%;max-width:100%}}@media (min-width:768px){.col-md-6{flex:0 0 50%;max-width:50%}}.fade{opacity:0}.collapse{display:none}.nav-link{display:block}.nav-link,.navbar{padding:.5rem 1rem}.navbar{position:relative}.navbar,.navbar>.container{align-items:center;display:flex;flex-wrap:wrap;justify-content:space-between}.navbar-brand{display:inline-block;font-size:1.25rem;line-height:inherit;margin-right:1rem;padding-bottom:.3125rem;padding-top:.3125rem;white-space:nowrap}.navbar-nav{display:flex;flex-direction:column;list-style:none;margin-bottom:0;padding-left:0}.navbar-nav .nav-link{padding-left:0;padding-right:0}.navbar-collapse{align-items:center;flex-basis:100%;flex-grow:1}.navbar-toggler{background-color:transparent;border:1px solid transparent;font-size:1.25rem;padding:.25rem .75rem}.badge,.navbar-toggler{border-radius:.25rem;line-height:1}.badge{display:inline-block;font-size:75%;padding:.25em .4em;text-align:center;vertical-align:baseline;white-space:nowrap}.badge,.close{font-weight:700}.close{color:#000;float:right;font-size:1.5rem;line-height:1;opacity:.5;text-shadow:0 1px 0 #fff}button.close{-webkit-appearance:none;background-color:transparent;border:0;padding:0}.modal{bottom:0;display:none;left:0;outline:0;overflow:hidden;position:fixed;right:0;top:0;z-index:1050}.modal-dialog{margin:.5rem;position:relative;width:auto}.modal.fade .modal-dialog{transform:translateY(-25%)}.modal-content{background-clip:padding-box;background-color:#fff;border:1px solid rgba(0,0,0,.2);border-radius:.3rem;display:flex;flex-direction:column;outline:0;position:relative;width:100%}.modal-header{align-items:flex-start;border-bottom:1px solid #e9ecef;border-top-left-radius:.3rem;border-top-right-radius:.3rem;display:flex;justify-content:space-between;padding:1rem}.modal-header .close{margin:-1rem -1rem -1rem auto;padding:1rem}.modal-title{line-height:1.5;margin-bottom:0}.modal-body{flex:1 1 auto;padding:1rem;position:relative}.modal-footer{align-items:center;border-top:1px solid #e9ecef;display:flex;justify-content:flex-end;padding:1rem}@media (min-width:576px){.modal-dialog{margin:1.75rem auto;max-width:500px}}.clearfix:after{clear:both;content:\"\";display:block}.align-items-center{align-items:center!important}.mr-auto{margin-right:auto!important}.text-center{text-align:center!important}.fa{display:inline-block;font:400 400 400 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-search:before{content:\"\\f002\"}.fa-user:before{content:\"\\f007\"}.fa-chevron-right:before{content:\"\\f054\"}.fa-twitter:before{content:\"\\f099\"}.fa-facebook-f:before{content:\"\\f09a\"}.fa-bars:before{content:\"\\f0c9\"}.fa-caret-down:before{content:\"\\f0d7\"}.fa-envelope:before{content:\"\\f0e0\"}html{color:rgba(0,0,0,.87);font-family:Roboto,sans-serif;font-weight:400;line-height:1.5}@media only screen and (min-width:0){html{font-size:14px}}@media only screen and (min-width:992px){html{font-size:14.5px}}@media only screen and (min-width:1200px){html{font-size:15px}}h1,h2,h5{font-weight:400;line-height:1.1}h2 a,h5 a{font-weight:inherit}h1{font-size:4.2rem;margin:2.1rem 0 1.68rem}h1,h2{line-height:110%}h2{font-size:3.56rem;margin:1.78rem 0 1.424rem}h5{font-size:1.64rem;line-height:110%;margin:.82rem 0 .656rem}strong{font-weight:500}html{box-sizing:border-box}*,:after,:before{box-sizing:inherit}ul:not(.browser-default){list-style-type:none;padding-left:0}ul:not(.browser-default)>li{list-style-type:none}a{color:#039be5;text-decoration:none}#content-gallery .pieFoto,.clearfix{clear:both}i{line-height:inherit}.hide{display:none!important}::-moz-placeholder{color:#d1d1d1}::placeholder{color:#d1d1d1}input[type=text]:not(.browser-default){background-color:transparent;border:0;border-bottom:1px solid #9e9e9e;border-radius:0;box-shadow:none;box-sizing:content-box;font-size:1rem;height:3rem;margin:0 0 20px;outline:0;padding:0;width:100%}a,article,aside,body,div,figure,footer,form,h1,h2,h5,header,html,i,img,ins,li,nav,p,section,span,strong,ul{border:0;font-size:100%;font:inherit;margin:0;padding:0;vertical-align:baseline}article,aside,figure,footer,header,nav,section{display:block}body{line-height:1}ul{list-style:none}body,html{max-width:100vw;overflow-x:hidden!important}body{font-family:Open Sans,sans-serif}body h1{font-size:54px}body h2{font-size:36px}body h5{font-size:10px}body h1,body h2,body h5{padding-bottom:10px;padding-top:20px}body p{font-family:Open Sans,sans-serif;font-size:20px}body img{max-width:100%}body .main-content{padding-top:40px}body a{text-decoration:none}body a,body a:link,body a:visited{color:inherit}body figure.figure{display:block;position:relative}body figure.figure :not(.btn){display:block}body .figure-img{margin-bottom:0}body .badge{background:#004094;border-radius:0;color:#fff;font-weight:400;max-width:85%;padding:10px 5px;position:relative;text-align:left;text-transform:uppercase;white-space:inherit}body .player{background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGRhdGEtbmFtZT0iQ2FwYSAxIiB2aWV3Qm94PSIwIDAgNjIgNjIuMDEiPjx0aXRsZT5wbGF5ZXI8L3RpdGxlPjxwYXRoIGQ9Ik0yMy40NSAzMi4xMmMwLTIuODMtLjE2LTUuNjYgMC04LjQ2czEuOC0zLjg3IDQuMzctMi4xOGMzLjg4IDIuNTYgNy42OSA1LjIxIDExLjUyIDcuODQgMi41NyAxLjc2IDIuNzMgMy42MS4wOCA1LjQ0LTMuODIgMi42NC03LjYzIDUuMzEtMTEuNTIgNy44NC0yLjkyIDEuOS00LjM0LjU5LTQuNDctMi41Mi0uMDgtMi42NS4wMS01LjMxLjAyLTcuOTYiIHN0eWxlPSJmaWxsOiNmYmZiZmIiLz48cGF0aCBkPSJNMzAuNjYgNTkuNTZhMjguNSAyOC41IDAgMSAxIDI4Ljc3LTI4LjM0IDI4LjYgMjguNiAwIDAgMS0yOC43NyAyOC4zNG0tNy4yMi0yNy40NGMwIDIuNjUtLjA5IDUuMzEgMCA4IC4xMyAzLjExIDEuNTUgNC40MiA0LjQ3IDIuNTIgMy44OS0yLjUzIDcuNy01LjIgMTEuNTItNy44NCAyLjY1LTEuODMgMi40OS0zLjY4LS4wOC01LjQ0LTMuODMtMi42My03LjY0LTUuMjgtMTEuNTItNy44NC0yLjU3LTEuNjktNC4xNi0uNzMtNC4zNyAyLjE4cy0uMDEgNS41OS0uMDIgOC40MiIgc3R5bGU9Im9wYWNpdHk6LjYiLz48cGF0aCBkPSJNMzEuNTggMEEzMSAzMSAwIDEgMCA2MiAzMS4xNyAzMS4xIDMxLjEgMCAwIDAgMzEuNTggMG0tLjg2IDU5LjY5YTI4LjY5IDI4LjY5IDAgMSAxIDI5LTI4LjUzIDI4LjggMjguOCAwIDAgMS0yOSAyOC41MyIgc3R5bGU9ImZpbGw6I2ZmZiIvPjwvc3ZnPg==);position:absolute;z-index:1}body .player.md,body .player.sm{height:45px;right:10px;top:10px;width:45px}body .container .container{margin-left:auto!important;margin-right:auto!important;min-width:0;padding:0!important;width:100%!important}body.detail{font-family:Open Sans,sans-serif}body.detail h1{font-size:52px}body.detail h2{font-size:32px}body.detail h5{font-size:10px}body.detail h1,body.detail h2,body.detail h5{padding-bottom:10px;padding-top:10px}body.detail p{font-family:Open Sans,sans-serif;font-size:22px}body.detail img{max-width:100%}body.detail .main-content{padding-top:20px}body.detail main.container{padding-left:50px}@media (min-width:1200px){body.detail main.container{max-width:1172px}}body.detail header.home-header{position:relative}figure img{height:auto;width:100%}.widget-content{margin-bottom:0}.user{display:none!important}.widget-content{background-position:50%;background-repeat:repeat;background-size:cover}strong{font-weight:500!important}script{display:none!important}footer{position:relative;z-index:2001}footer ul{margin-top:25px}footer ul li{margin-bottom:20px}footer ul li a{color:#000;font-size:14px}footer .footer-sociales{float:right;font-size:25px;text-align:right}footer .home-header-socials.social-bar{float:right;width:50%}footer .home-header-socials.social-bar .social-icon{padding-right:10px;padding-top:10px}footer .home-header-socials.social-bar .social-icon img{margin:0 auto;max-height:25px;max-width:25px}footer .footer-terminos{margin-top:0}footer .footer-terminos ul{display:inline-block;margin-top:5px}footer .footer-terminos ul li{display:inline-block;margin-bottom:5px;margin-left:10px}footer .footer-terminos ul li a{color:#717171;font-size:11px}footer .footer-terminos ul li:before{color:#bebebe;content:\"•\";font-size:20px;margin-left:-10px;position:absolute}footer .footer-terminos ul li:first-child{margin-left:0}footer .footer-terminos ul li:first-child:before{content:none}footer .footer-top-copy{color:#717171;font-size:14px;margin-top:0;text-align:right}footer .logo-dac{display:block;margin-left:auto;margin-top:0;width:115px}footer .footer-bottom-copy{margin-top:20px}footer .footer-bottom-copy,footer .footer-bottom-copy *,footer .footer-bottom-copy p{color:#717171;font-size:12px;font-weight:300;line-height:16px}footer .footer-top{background-color:#004094;padding:15px 0}footer .footer-top .logo-footer-top{filter:brightness(0) invert(1);height:42px}footer .footer-midle{background-color:#f2f2f2;padding:15px 0}footer .footer-bottom{background-color:#fff;padding:15px 0 30px}footer .acciones-footer{padding-bottom:0!important;padding-top:10px!important;width:105%}footer .acciones-footer a{color:#fff;font-family:Open Sans,sans-serif;font-size:14px;font-weight:600;text-transform:none}footer .acciones-footer:first-child{margin-top:55px}header{background-color:#fff;position:relative;z-index:1050}header .button-header{color:#000}header .top-header{background-color:#f2f2f2;max-height:48px;padding:0}header .top-header .menu-top-header{text-align:center}header .top-header .menu-top-header .item{display:inline-block;line-height:47px;margin-right:10px;position:relative}header .top-header .menu-top-header .item:last-child{margin-right:0}header .top-header .menu-top-header .item .item-link{color:#fff;font-family:Oswald,sans-serif;font-size:16px;font-weight:600;text-transform:uppercase}header .top-header .menu-top-header .item .arrow-wrapper{display:none}header .top-header .menu-top-header .item .sub-items-wrapper{background:#555;display:block;opacity:0;overflow:hidden;position:absolute;transform:scaleY(0);transform-origin:top;z-index:9999}header .top-header .menu-top-header .item .sub-items-wrapper .sub-items-list .sub-menu-item{background-color:transparent;line-height:1.2em;min-width:250px;padding:5px 10px;text-align:left}header .top-header .menu-top-header .item .sub-items-wrapper .sub-items-list .sub-menu-item .sub-item-link{color:#fff;font-family:Oswald,sans-serif;font-size:16px;font-weight:500;text-transform:uppercase}header .main-menu li.nav-item a.nav-link{color:#000;font-weight:500;padding-bottom:10px;padding-left:20px;padding-top:10px}header .main-menu>.nav-item{position:relative}header .main-menu>.nav-item .arrow-wrapper{color:#000;position:absolute;right:20px;top:9px;transform:rotate(0)}header .main-menu .submenu-wrapper{background-color:#5e5e5e;height:0;overflow:hidden;padding:0;z-index:1}header .main-menu .submenu-wrapper:before{border-color:transparent #fff transparent transparent;border-style:solid;border-width:10px 15px 10px 0;content:none;display:block;height:0;left:-15px;position:absolute;top:25px;width:0}header .main-menu .submenu-wrapper .submenu-list{font-size:16px;text-transform:capitalize}header .main-menu .submenu-wrapper .submenu-list .submenu-item{padding:10px 10px 10px 30px}header .main-menu .submenu-wrapper .submenu-list .submenu-item a{color:#fff}header .navbar-collapse{background:#f2f2f2;display:block;height:calc(100vh - 140px);left:0;margin:0;position:fixed;top:151px;transform:translateX(-200%);width:25%;z-index:1000}header .full-screen{width:100%}header .sticky-header{background-color:#f2f2f2;display:none;position:fixed;top:0;width:100%;z-index:1001}header .sticky-header .sticky-title span{color:#004094;font-size:23px;font-weight:400;line-height:1.2em;padding:10px 0 0}header.home-header{box-shadow:0 0 3px 0 rgba(0,0,0,.35);height:151px;left:0;max-height:151px;position:fixed;right:0;top:0;width:100%}header.home-header .button-logo button{float:left;font-size:26px;height:62px;margin-right:10px}header.home-header .button-logo:after,header.home-header .button-logo:before{content:\" \";display:table}header.home-header .button-logo:after{clear:both}header.home-header .button-logo .navbar-toggler{float:left}header.home-header .home-header-socials{color:#fff;display:inline-block}header.home-header .home-header-socials>div{display:inline-block}header.home-header .home-header-line{border-left:2px solid #555;display:inline-block;height:25px}header.home-header .home-header-tools{color:#000;display:inline-block}header.home-header .home-header-tools .search{margin-right:15px}header.home-header .home-header-tools .icon{font-size:24px;padding:0}header.home-header .home-header-tools>div{display:inline-block}header.home-header .navbar.container{padding-left:0;padding-right:0}header.home-header .navbar.container .button-logo{width:195px}header.home-header .navbar.container .button-logo .navbar-toggler{margin-right:40px!important;padding-left:15px}header.home-header .navbar.container .button-logo .navbar-toggler>i.fa{font-size:35px}header.home-header .navbar.container .navbar-brand{margin:0;padding:0}header.home-header .navbar.container .logo-img{height:85px}header.home-header .navbar.container .right-bar-wrapper{padding-right:15px;text-align:right;vertical-align:middle;width:195px}header.home-header .navbar.container .right-bar-wrapper>*{display:inline-block;vertical-align:middle}header.home-header .navbar.container .home-header-socials .social-icon{margin-right:15px}header.home-header .navbar.container .home-header-socials .social-icon img{max-height:25px;width:auto}header.home-header .navbar.container .home-header-tools{padding-left:15px}header.home-header .navbar.container .home-header-tools .user{margin-right:15px}header.home-header .navbar.container .home-header-tools .user .icon{padding:0}.search-form{backface-visibility:hidden;background-color:#000;bottom:0;min-height:70px;position:absolute;right:50px;top:50%;transform:translateY(-50%);transform-style:preserve-3d;width:0}.search-form input#search{border:0;box-sizing:border-box;color:#fff;height:70px;line-height:50px;margin:0;padding:0;vertical-align:middle;width:0}.search-form input#search::-webkit-input-placeholder{color:#fff;font-weight:300;text-transform:uppercase}.search-form input#search::-moz-placeholder{color:#fff;font-weight:300;text-transform:uppercase}.search-form input#search:-ms-input-placeholder{color:#fff;font-weight:300;text-transform:uppercase}.search-form input#search:-moz-placeholder{color:#fff;font-weight:300;text-transform:uppercase}.article-header .article-top span{color:#004094;display:inline-block;font-family:Oswald,sans-serif;font-size:16px;font-weight:500;margin-bottom:10px;margin-left:5px;margin-right:5px;text-transform:uppercase}.article-header .article-top .pipe{display:inline-block}.article-header .article-title h1{clear:both;font-size:52px;font-weight:700;padding-bottom:30px}.article-header .article-sub-title h2,.article-header .article-title h1{color:#000;font-family:Open Sans,sans-serif;line-height:1.2em;padding-top:0}.article-header .article-sub-title h2{font-size:20px;font-weight:300;padding-bottom:45px}.article-header .article-date{padding-bottom:30px}.article-header .article-date span{color:#717171;font-family:Oswald,sans-serif;font-size:16px;font-weight:300;text-transform:uppercase}.aside-section{display:block;margin-bottom:30px;width:100%}.aside-section.reading-now{background-color:#f2f2f2;padding:20px}.aside-section.reading-now .aside-article .a-article-img img{width:100%}.aside-section.reading-now .aside-article .a-article-agrup{background:#f2f2f2;color:#fff;display:block;font-family:Oswald,sans-serif;font-size:14px;margin-left:15px;margin-top:-54px;padding:10px 5px;position:absolute;text-transform:uppercase;width:auto}.aside-section.reading-now .aside-article .a-article-title h2{font-size:.5em;line-height:0;padding-bottom:0;padding-top:5px}.aside-section.reading-now .aside-article .a-article-title h2 a{color:#fff;font-family:Open Sans,sans-serif;font-size:24px;font-weight:700;line-height:1.3em;padding:0}.aside-section.reading-now .aside-titulo{margin-bottom:20px}.aside-section.reading-now .aside-titulo h2{color:#fff;font-family:Open Sans,sans-serif;font-size:24px;font-weight:300;padding:0;text-transform:uppercase}.aside-section.aside-lista{background-color:#e8e8e8;color:#000;padding:20px}.aside-section.aside-lista .figure{position:relative}.aside-section.aside-lista .figure:after{content:\"\";display:block;padding-top:56.25%;width:100%}.aside-section.aside-lista .figure>a:first-of-type{bottom:0;left:0;overflow:hidden;position:absolute;right:0;top:0}.aside-section.aside-lista .figure>a:first-of-type img{backface-visibility:hidden;position:absolute;top:50%;transform:translateY(-50%);transform-style:preserve-3d}.aside-section.aside-lista .aside-titulo{margin-bottom:20px}.aside-section.aside-lista .aside-titulo h2{color:#313131;font-family:Open Sans,sans-serif;font-size:24px;font-weight:300;padding:0;text-transform:uppercase}.aside-section.aside-lista ul li{margin-bottom:15px}.aside-section.aside-lista ul li+li{border-top:1px solid #ccc;padding-top:13px}.aside-section.aside-lista ul li article .a-article-title{font-weight:300;padding-right:5px}.aside-section.aside-lista ul li article .a-article-title h5{font-size:16px;line-height:1.2rem;line-height:1.2em;max-height:3.6em;overflow:hidden;padding:0}.aside-section.aside-lista ul li article .a-article-title h5 a{color:#000;font-family:Open Sans,sans-serif;font-weight:300;padding:0}.aside-section.aside-lista ul li article .a-article-img img{width:100%}.aside-section.aside-lista ul li:last-child{margin-bottom:0}.article-body{font-family:Open Sans,sans-serif;font-size:20px;font-weight:400;line-height:1.2em}.article-body .article-author{color:#004094;font-family:Oswald,sans-serif;font-size:20px;font-weight:500;padding-bottom:20px;padding-top:10px;text-transform:uppercase}.article-body .article-content{color:#555;font-family:Open Sans,sans-serif;font-size:20px;line-height:1.5em;text-align:left}.article-body .article-content ul{line-height:1.2em;margin-left:30px;padding-bottom:10px;padding-top:10px}.article-body .article-content ul li{list-style:disc}.article-body .article-content strong{font-weight:700!important}.article-body .article-content p{display:inline-block;font-size:20px;font-weight:300;line-height:1.5em;margin-bottom:15px;margin-top:15px;width:100%}.social-sidebar{color:#bebebe;font-size:17px;margin-left:-50px;position:fixed;text-align:center;top:227px;z-index:1}.social-sidebar a{color:#bebebe;display:table-cell;font-size:17px;vertical-align:middle;width:35px}.social-sidebar a.icon{border:2px solid #bebebe;border-radius:35px;height:35px}.social-sidebar .face-book a.icon{border:2px solid #364ea2;color:#364ea2}.social-sidebar .twitter a.icon{border:2px solid #4c9bd5;color:#4c9bd5}.social-sidebar>div{margin-bottom:10px}.articles-rel .article-rel-img img{width:100%}.articles-rel .article-rel-title{font-weight:300;margin-top:5px}.articles-rel .article-rel-title h2{line-height:0;padding:0}.articles-rel .article-rel-title h2 a{color:#000;font-family:Open Sans,sans-serif;font-size:20px;font-weight:300;line-height:1.2em}.articles-rel .w-article-rel-agrup{background:#004094;color:#fff;display:block;font-family:Oswald,sans-serif;font-size:14px;font-weight:300;margin-left:10px;margin-top:-49px;max-width:80%;overflow:hidden;padding:8px 5px;position:absolute;text-overflow:ellipsis;text-transform:uppercase;white-space:nowrap;width:auto}.articles-rel .articles-rel-list .article-rel-list{margin-bottom:20px}.article-comment{margin-bottom:30px}.article-comment .fb-comments{display:block!important}div[class^=banner]{text-align:center}div[class^=banner] *,div[class^=banner]>*{margin:0 auto;text-align:center}.banner-libre{margin-bottom:20px;text-align:center}.banner-libre.gray-border .banner-content{background-color:#eee;display:inline-block;min-width:1110px;padding:17.65px}.banner-libre.gray-border .banner-content *,.banner-libre.gray-border .banner-content>*{margin:0 auto;text-align:center}.container .banner-libre.gray-border .banner-content{min-width:0;width:100%}.slide-comment{background-color:#fff;height:calc(100vh - 64px);overflow-y:scroll;padding:36px 30px 20px;position:fixed;right:0;top:64px;transform:translateX(100%);width:30%;z-index:999}.slide-comment .close{float:right}.slide-comment span{font-weight:300;text-transform:uppercase}.article-badge-in-image{background-size:cover cover;color:#000;margin-bottom:20px}.article-badge-in-image .figure{position:relative}.article-badge-in-image .figure .badge{bottom:10px;left:10px;position:absolute}.article-badge-in-image .figure .agrup{font-family:Oswald,sans-serif;font-size:14px}.article-badge-in-image:not(.square) .figure{position:relative}.article-badge-in-image:not(.square) .figure:after{content:\"\";display:block;padding-top:56.25%;width:100%}.article-badge-in-image:not(.square) .figure>a:first-of-type{bottom:0;left:0;overflow:hidden;position:absolute;right:0;top:0}.article-badge-in-image:not(.square) .figure>a:first-of-type img{backface-visibility:hidden;position:absolute;top:50%;transform:translateY(-50%);transform-style:preserve-3d}.article-badge-in-image h2.title{font-family:Open Sans,sans-serif;font-size:20px;font-weight:300;line-height:1.2em;margin-top:10px;max-height:3.6em;min-height:3.6em;overflow:hidden;padding:0}.article-highlight-square{margin-bottom:20px}.article-highlight-square figure{position:relative}.article-highlight-square .badge{backface-visibility:hidden;bottom:20px;font-family:Oswald,sans-serif;font-size:14px;left:50%;position:absolute;transform:translateX(-50%);transform-style:preserve-3d}.article-highlight-square .info-wrapper{background-color:#004094;padding:20px}.article-highlight-square .title{color:#fff;font-family:Open Sans,sans-serif;font-size:30px;font-weight:700;line-height:38px;line-height:1.2em;max-height:3.6em;min-height:3.6em;overflow:hidden;padding:0;text-align:center}#content-gallery .pieFoto{background-color:#000;color:#fff;display:inline-block;font-size:14px;line-height:1.2em!important;padding:10px;width:100%}.gallery .col2{float:none;height:auto;width:100%}.gallery .galleft,.gallery .galright{position:absolute;top:170px;z-index:99}.gallery .galleft{left:20px}.gallery .galright{right:20px}.gallery .arrow-left,.gallery .arrow-right{height:53px;width:53px}.social-bar .social-icon{display:inline-block;font-size:20px;transform:rotate(0)}.social-bar .social-icon .social-link{color:#fff;display:block;min-height:25px;min-width:25px;position:relative;text-align:center}.social-bar .social-icon .social-link:before{background-position:50%;background-repeat:no-repeat;background-size:auto 100%;height:35px -15px;position:absolute;width:35px -15px}@media (max-width:576px){.social-bar .social-icon{font-size:15px}.social-bar .social-icon .social-link{height:25px;width:25px}.social-bar .social-icon .social-link:before{height:25px -13px;width:25px -13px}}.social-bar a.link img{height:auto;max-width:100%}.social-bar a.link .img{display:block}.social-bar a.link .img_over{display:none}.fecha-clima{display:inline-block;font-family:Open Sans,sans-serif;height:52px;width:inherit}.fecha-clima .city-wrapper{display:block;float:left;margin-left:0;width:77%}.fecha-clima .city-wrapper .city{font-size:13px}.fecha-clima #date{color:#fff;display:none;float:left;font-family:Open Sans,sans-serif;font-size:12px;font-weight:500;left:0;position:relative;text-align:left;text-transform:inherit;top:0;width:232px}.fecha-clima #weather-collapse{float:left;height:40px;margin:0;max-width:auto;top:0}.fecha-clima #weather-collapse .col-img{color:#000;padding:0;text-align:right}.fecha-clima #weather-collapse .col-img img{filter:brightness(0);height:auto;max-width:unset;width:35px}.fecha-clima #weather-collapse .col-temp{float:left;margin-top:5px;padding-right:0}.fecha-clima #weather-collapse .col-temp .temperature{color:#000;font-size:26px;font-weight:lighter}.fecha-clima #weather-collapse .col-trigger{margin-left:10px;margin-top:0;padding:0}.fecha-clima #weather-collapse .col-trigger .inner{margin-top:0}#weather-modal{background-color:rgba(0,0,0,.5);overflow-x:hidden;padding-right:0}#weather-modal .modal-dialog{margin-top:150px}#weather-modal .modal-dialog .modal-content{background-color:#fff;border:0;box-shadow:0 0 5px 0 #000;font-family:Open Sans,sans-serif;padding:5px}#weather-modal .modal-dialog .modal-content .modal-header{padding:20px;position:relative}#weather-modal .modal-dialog .modal-content .modal-header .close{color:#004094;height:auto;line-height:0;margin:0;opacity:1;padding:0;position:absolute;right:10px;top:8px;width:15px}#weather-modal .modal-dialog .modal-content .modal-body{font-family:Open Sans,sans-serif;padding:20px}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .aw-icon-now img{height:auto;max-width:unset;width:65px}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .number-big{color:#000;display:block;font-size:26px;font-weight:700;margin-bottom:10px;text-align:center}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .temperature-hot{font-size:13px;text-align:center}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .temperature-hot .small-number{color:#004094;font-size:26px}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .temperature-hot span{display:block}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .temperature-cold{font-size:13px;text-align:center}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .temperature-cold .small-number{color:#245f94;font-size:26px}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .temperature-cold span{display:block}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .weather-extended{font-size:13px;text-align:center}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .weather-extended li{margin-bottom:5px}#weather-modal .modal-dialog .modal-content .modal-body .weather-main .weather-extended li .item-description{font-size:13px}#weather-modal .modal-dialog .modal-content .modal-footer{font-family:Open Sans,sans-serif;padding:20px}#weather-modal .modal-dialog .modal-content .modal-footer .row .weather-extended-wrapper .aw-icon-week img{height:35px;margin-bottom:10px;max-width:unset;width:auto}#weather-modal .modal-dialog .modal-content .modal-footer .row .weather-extended-wrapper .weather-day{display:block;font-weight:700;margin-bottom:10px}#weather-modal img{filter:brightness(0)}@media screen and (max-width:1199px){footer .footer-bottom-copy{font-size:13px}footer .logo-dac{margin-top:0;position:absolute;right:15px}}@media screen and (max-width:991px){body .container{padding-left:15px}.social-sidebar{display:none}}@media screen and (min-width:1200px) and (max-width:1440px){.container{max-width:1030px}}@media screen and (max-width:1440px){.simple-list .article-badge-in-image h2.title{max-height:3.6em!important}.simple-list .article-badge-in-image h2.title a{font-size:19px}.simple-list.two-columns-wrapper .article-badge-in-image h2.title{font-size:17px;max-height:3.6em!important}.simple-list.two-columns-wrapper .article-badge-in-image h2.title a{font-size:17px}}body.detail header.home-header{overflow:hidden}header.main-header .navbar-toggler{border:0;box-sizing:content-box;min-height:30px;padding:0 15px 0 0;position:relative;width:30px;z-index:20}header.main-header .navbar-nav{z-index:12}body.detail header.home-header{margin-bottom:30px;overflow:visible}header .top-header .menu-top-header .item .item-link{color:#004094}header .sticky-header .logo-sticky img{height:43px;width:auto}header .sticky-header .sticky-title{max-height:unset;padding-left:20px}header.home-header .navbar.container .right-bar-wrapper{padding-right:0;width:auto}header.home-header .navbar.container .button-logo{width:auto}@media screen and (max-width:991px){header.home-header .navbar.container{margin-top:10px}header.home-header .navbar.container .logo-img{height:45px}header.home-header .navbar.container .button-logo .navbar-toggler{margin-right:15px!important}}.aside-section.reading-now{background-color:#004094}.aside-section.reading-now .aside-article .a-article-agrup{color:#000!important}footer .footer-top{background-color:#f2f2f2}footer .footer-top .logo-footer-top{filter:none}footer .footer-top .home-header-socials.social-bar{text-align:right;width:100%}footer .footer-top .home-header-socials.social-bar .social-icon{padding-right:15px}footer .footer-top .home-header-socials.social-bar .social-icon .social-link{color:#004094}footer .footer-midle{background-color:#004094;color:#f2f2f2}.owl-carousel{display:none;position:relative;width:100%;z-index:1} Usina Emprendedora: Yala, un municipio ecoturístico window.dataLayer = window.dataLayer || [];\n\nfunction gtag(){dataLayer.push(arguments);}\n\ngtag('js', new Date());\n\ngtag('config', 'G-BVLH3ZZP2T'); (function () {\n    try {\n        if (window.top !== window.self) {\n            var topUrl = \"\";\n            try { topUrl = window.top.location.href; }\n            catch (e) { topUrl = document.referrer || \"\"; }\n            var u = null; try { u = new URL(topUrl); } catch (e) { }\n            if (u && (/(^|\\.)backend\\.thinkindot\\.com$/i.test(u.hostname) || /(^|\\/)backend(\\/|$)/i.test(u.pathname))) return;\n        }\n    } catch (e) { }\n    function tdSyncUid() {\n        try {\n            var m = document.cookie.match(/(?:^|;\\s*)_tdot_uid=([^;]*)/);\n            var cookieUid = m ? decodeURIComponent(m[1]) : \"\";\n            var lsUid = \"\";\n            try { lsUid = localStorage.tracker_uid || \"\"; } catch (e) { }\n\n            if (lsUid && lsUid !== cookieUid) {\n                document.cookie = \"_tdot_uid=\" + encodeURIComponent(lsUid)\n                    + \";path=/;max-age=31536000;SameSite=Lax\"\n                    + (location.protocol === \"https:\" ? \";Secure\" : \"\");\n            } else if (!lsUid && cookieUid) {\n                try { localStorage.tracker_uid = cookieUid; } catch (e) { }\n            }\n        } catch (e) { }\n    }\n    tdSyncUid();\n\n    var userEmailCookie = document.cookie.replace(/(?:(?:^|.*;\\s*)TDEmail\\s*\\=\\s*([^;]*).*$)|^.*$/, \"$1\");\n\n    function tdLeerUsuario() {\n        var u = localStorage.getItem(\"apiuser-user\");\n        try { return u ? JSON.parse(u) : null; } catch (e) { return null; }\n    }\n    function tdCalcularTipo() {\n        var u = tdLeerUsuario();\n        var plan = (u && u.plan) ? u.plan : null;\n        if (!u || !u.email) return \"anonymous\";\n        return (u.isActivePlan == 1\n                || (plan && plan.payStatus && plan.payStatus.isActive == 1)\n                || (plan && plan.idStatusPay == 1)) ? \"subscriber\" : \"registered\";\n    }\n    var userLocal = tdLeerUsuario();\n    var userPlan = (userLocal && userLocal.plan) ? userLocal.plan : null;\n    var userEmail = (userLocal && userLocal.email) ? userLocal.email : '';\n    function tdTipoActual() {\n        if (tdLeerUsuario()) return tdCalcularTipo();\n        var m = document.cookie.match(/(?:^|;\\s*)TDUserType=(anonymous|registered|subscriber)(?:;|$)/);\n        return m ? m[1] : \"anonymous\";\n    }\n    var userType = tdTipoActual();\n\n    function tdEscribirCookieTipo(valor) {\n        if (!tdLeerUsuario()) return;\n        try {\n            document.cookie = \"TDUserType=\" + valor + \"; path=/; max-age=2592000; SameSite=Lax; Secure\";\n        } catch (e) { }\n    }\n    tdEscribirCookieTipo(userType);\n    function tdPushSubscribed() {\n        try {\n            if (!window.TdPushSetup) return \"\";\n            if (!(\"Notification\" in window)) return \"false\";\n            return (Notification.permission === \"granted\" && localStorage.getItem(\"tdpush:fingerprint\")) ? \"true\" : \"false\";\n        } catch (e) { return \"\"; }\n    }\n    function tdEscribirCookiePush(valor) {\n        try {\n            document.cookie = \"TDPushSub=\" + valor + \"; path=/; max-age=2592000; SameSite=Lax; Secure\";\n        } catch (e) { }\n    }\n    window.addEventListener(\"pagehide\", function () {\n        tdEscribirCookieTipo(tdCalcularTipo());\n        tdEscribirCookiePush(tdPushSubscribed());\n    });\n    var trackingEvent = {\n        url: \"https://tracker.thinkindot.com/ingest/event\",\n        url_frontend: window.location.origin,\n        object_id_regex: \"\",\n        event: {\n            organization_id: 5170,\n            application_id: \"cms-260\",\n            cms_user_id: userEmail,\n            cms_user_type: userType,\n            object_type: \"Nota\",\n            object_id: \"183102\",\n            object_url: window.location.href,\n            publication_date: (\"2025-01-22T17:58:00-03:00\" || new Date().toISOString()),\n            is_free: \"true\",\n            var_1: [\"Usina Emprendedora\", \"Yala\", \"Jujuy\"],\n            var_2: [\"Jujuy\", \"\", \"\"],\n            var_3: [\"\"],\n            var_4: [unescape(userEmailCookie)],\n            var_5: [],\n            tdpush_subscribed: \"\"\n        }\n    };\n    window.tdTracker = trackingEvent;\n    window.organization_id = 5170;\n    window.application_id = \"cms-260\";\n    window.objectType = \"Nota\";\n    var tra = document.createElement('script');\n    tra.type = 'text/javascript';\n    tra.async = true;\n    tra.src = 'https://cdn.thinkindot.com/tracker/tracker-latest.min.js';\n    tra.onload = tra.onreadystatechange = function () {\n        var rs = this.readyState;\n        if (rs && rs != 'complete' && rs != 'loaded') return;\n        trackingEvent.event.tdpush_subscribed = tdPushSubscribed();\n        tdEscribirCookiePush(trackingEvent.event.tdpush_subscribed);\n        if (typeof window.buildLivePayload === \"function\" && !window.buildLivePayload.tdPush) {\n            var tdBuildLivePayload = window.buildLivePayload;\n            window.buildLivePayload = function () {\n                var p = tdBuildLivePayload.apply(this, arguments);\n                if (p) p.tdpush_subscribed = tdPushSubscribed();\n                return p;\n            };\n            window.buildLivePayload.tdPush = true;\n        }\n        try { tracker_event(trackingEvent); } catch (e) { console.log(\"tracker error \" + e); }\n        try { tracker_live(trackingEvent);  } catch (e) { console.log(\"tracker_live error \" + e); }\n        tdSyncUid();\n    };\n    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(tra);\n})(); {\n    \"prefetch\": [\n        {\n            \"source\": \"document\",\n            \"where\": {\n                \"and\": [\n                    { \"href_matches\": \"https://www.jujuyalmomento.com/*\" },\n                    { \"not\": { \"selector_matches\": \"[rel~='nofollow']\" } },\n                    { \"not\": { \"selector_matches\": \"[rel~='noreferrer']\" } },\n                    { \"not\": { \"selector_matches\": \"[rel~='noopener']\" } },\n                    { \"not\": { \"selector_matches\": \"[rel~='noindex']\" } }\n                ]\n            },\n            \"eagerness\": \"moderate\"\n        }\n    ],\n    \"prerender\": [\n        {\n            \"source\": \"document\",\n            \"where\": {\n                \"and\": [\n                    { \"selector_matches\": \"h1 a\" },\n                    { \"not\": { \"selector_matches\": \"[rel~='nofollow']\" } },\n                    { \"not\": { \"selector_matches\": \"[rel~='noreferrer']\" } },\n                    { \"not\": { \"selector_matches\": \"[rel~='noopener']\" } },\n                    { \"not\": { \"selector_matches\": \"[rel~='noindex']\" } }\n                ]\n            },\n            \"eagerness\": \"moderate\"\n        }\n    ]\n} window.dataLayer = window.dataLayer || [];\n    function gtag() { dataLayer.push(arguments); }\n    gtag('js', new Date());\n    gtag('config', 'G-PV4FPQJV7K');\n    gtag('set',\n        {\n            'dimension1': 'Usina Emprendedora: Yala, un municipio ecotur&iacute;stico',\n            'dimension2': '',\n            'dimension3': 'Nota',\n            'dimension4': 'Jujuy',\n            'dimension5': '',\n            'dimension6': '',\n            'dimension7': 'Usina Emprendedora',\n            'dimension8': 'Yala',\n            'dimension9': 'Jujuy',\n        }); window.TdOneSingalSetup = {\"appId\":\"3eed376c-95dd-4967-bf30-d8650cb9a5b0\",\"autoRegister\":false,\"promptOptions\":{\"actionMessage\":\"Nos gustar\\u00eda mostrarle las \\u00faltimas noticias.\",\"exampleNotificationTitleDesktop\":\"Notificaci\\u00f3n de ejemplo\",\"exampleNotificationMessageDesktop\":\"As\\u00ed aparecer\\u00e1n las notificaciones\",\"exampleNotificationCaption\":\"Pod\\u00e9s desuscribirte en cualquier momento\",\"acceptButtonText\":\"SUSCRIBIRME\",\"cancelButtonText\":\"NO, GRACIAS\"},\"welcomeNotification\":{\"disable\":false,\"title\":\"Jujuy Al Momento\",\"message\":\"Gracias por suscribirte\"},\"notifyButton\":{\"enable\":true,\"showCredit\":false,\"text\":{\"tip.state.unsubscribed\":\"Suscribirse a notificaciones\",\"tip.state.subscribed\":\"Est\\u00e1s suscripto a notificaciones\",\"tip.state.blocked\":\"Bloqueaste notificaciones\",\"message.prenotify\":\"Click para suscribirse a notificaciones\",\"message.action.subscribed\":\"Gracias por suscribirse!\",\"message.action.resubscribed\":\"Te suscribiste a notificaciones\",\"message.action.unsubscribed\":\"No recibir\\u00e1s m\\u00e1s notificaciones\",\"dialog.main.title\":\"Configurar notificaciones\",\"dialog.main.button.subscribe\":\"SUSCRIBIRSE\",\"dialog.main.button.unsubscribe\":\"DESUSCRIBIRSE\",\"dialog.blocked.title\":\"Desbloquear notificaciones\",\"dialog.blocked.message\":\"Segu\\u00ed las instrucciones para recibir notificaciones:\"},\"colors\":{\"circle.background\":\"#e51732\"}},\"notificationClickHandlerMatch\":\"origin\",\"notificationClickHandlerAction\":\"focus\",\"tracking\":{\"utm_source\":\"pushnotificationh\",\"utm_medium\":\"web\",\"utm_campaign\":\"editorselection\"}} Política Economía Deportes Policiales Mundo Salud Saludarte Cultura FNE Jujuy Nacionales Mundo Deportes Policiales Política Economía Cultura FNE Tecnología Salud Espectáculos Nosotras Videos Multimedia Comercios 22° San Salvador de Jujuy sábado 14 de noviembre de 2026 - San Salvador de Jujuy 22° 30° Máxima 20° Mínima Humedad: 62% Presión: 1012 hPA Viento: SE 2.27 Km/h Domingo. 25° Máxima 16° Mínima Lunes. 34° Máxima 18° Mínima Martes. 32° Máxima 18° Mínima Jujuy | Usina Emprendedora | Yala | Jujuy Usina Emprendedora: Yala, un municipio ecoturístico En un una nueva entrega conocemos la propuesta turística de Yala. Además recorremos el ecoparque aventura Los Coaties. 22 de enero de 2025 - 17:58 var vastPreRoll = \"\"; Matías Puca, director de turismo de la Municipalidad de Yala , participó de Usina Emprendedora, detallando la oferta turística de uno de los destinos más encantadores de la provincia. Yala está ubicado a pocos minutos de la capital, con gran variedad de atractivos naturales, lo que provoca la visita de miles de turistas y aventureros, ya que las actividades por excelencia son las caminatas, cabalgatas, senderismo, avistaje de aves, entre otros. Yala es un paraíso sostenible, es a lo que apuntamos, al cuidado del medioambiente… que se mantenga en el tiempo, esto es algo único Yala es un paraíso sostenible, es a lo que apuntamos, al cuidado del medioambiente… que se mantenga en el tiempo, esto es algo único Está conformado por San Pablo, Yala, lozano, Los Nogales, Lagunas de Yala, Tiraxi, Quebrada de Lozano, Jaire, León, Carahuaisi y paradores del cerro Chañi. Atraviesa el Parque Provincial Potrero de Yala , y gran parte del territorio fue integrado como reserva mundial de biosfera de las yungas, por la UNESCO en el año 2002. Las Lagunas de Yala son el punto de interés más visitado por ciclistas, grupos de senderismo y trekking, familias y amigos que se acercan al lugar a tomar mates y disfrutar de una tarde relajada y conectados con la naturaleza. uno dice Yala y automáticamente lo que se te viene a la cabeza son lagunas...Es nuestro caballo de batalla teniendo en cuenta que están dentro de un parque provincial, la primer reserva natural en la provincia… estamos en bosque montano que es uno de los pisos de las yungas uno dice Yala y automáticamente lo que se te viene a la cabeza son lagunas...Es nuestro caballo de batalla teniendo en cuenta que están dentro de un parque provincial, la primer reserva natural en la provincia… estamos en bosque montano que es uno de los pisos de las yungas Otro de los atractivos son los “Paredones de Yala” , los cuales tienen sus recomendaciones y restricciones en temporada de verano, ya que las fuertes lluvias, lo convierten en un sitio peligroso. Por lo que recomiendan siempre consultar a la oficina de información turística, cuales son los lugares a visitar de acuerdo a las condiciones climáticas. Además podes visitar: Las Horquetas, Cascada de Lozano, Mirador de León, Chorro de Varas, Angosto de Jaire, entre otros. El municipio cuenta con un balneario que ofrece camping, asadores, pileta para niños y adultos, con entrada completamente accesible. En las actividades culturales se destaca la Feria del Pan Casero, que se realiza todos los domingos con espectáculos en vivo y artistas. Contactate con la oficina de información turística via whatsapp +54 9 388 596-7880 o en redes sociales @yala.jujuy Usina de Ideas: Actividades en el Eco Parque Los Coaties El eco parque Los Coaties está ubicado en alto chijra a 10 minutos del centro sobre ruta provincial nº 35. También podes llegar en transporte público en la línea 43. Las actividades centrales del parque son: tirolesa, arborismo y muro de escalada para niños y adultos. En la tirolesa vas a disfrutar de 300 metros de adrenalina total y la sensación más cercana a volar entre tanta naturaleza. El desafío de arborismo pone a prueba tu equilibro entre los árboles. Es una actividad ideal para grandes y chicos donde desarrollas confianza y coordinación, esto es diversión asegurada. Una gran palestra de 15 metros te espera para llegar a la cima y disfrutar de una experiencia única. Además cuenta senderos de trekking, circuitos de DH o Mountain bike y podes desafiar tu destreza en arco y flecha. Cuentan con sistemas de seguridad y equipos homologados para que tu experiencia sea segura y de lo más entretenida. Si queres un cumple o cualquier evento súper aventurero, podes festejar acá con un montón de opciones que se adaptan a tu festejo. El eco parque está abierto de martes a domingo de 10 a 18hs. Podes reservar tu turno al 3884 10-6983 o contactarte por redes sociales @loscoatiesecoparque (adsbygoogle = window.adsbygoogle || []).push({}); Lo que se lee ahora Jujuy Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada (adsbygoogle = window.adsbygoogle || []).push({}); las más leídas Sentada en el Colegio N° 2: estudiantes rechazan el posible regreso de una ex directora La mitad de Jujuy está bajo alerta por tormentas Conmoción en Alto Comedero: hallaron un cuerpo en descomposición en un baldío Barrio Luján: entraron armados con un machete a un comercio e hirieron a empleados Temporal en Maimará: lluvia torrencial anegó calles e inundó la estación del tren Temas Usina Emprendedora Yala Jujuy Te puede interesar canal 2 de jujuy Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia canal 2 jujuy Usina Emprendedora: Fundación Ars Médica, un compromiso con el paciente oncológico y su familia Bomberos de Perico Alerta por incendios forestales: piden evitar quemas y extremar precauciones infraestructura Turismo confirma la ejecución de obras para mejorar los servicios en la Quebrada Bomberos de Perico Alerta por incendios forestales: piden evitar quemas y extremar precauciones empresa estatal en la mira El balance de Cannava expone $22.000 millones de pasivo y deudas por más de $1.500 millones Vamos los pibes Jujuy está en semifinales del Nacional Sub 15 y sigue soñando en grande diputados Exigen prorrogar las sesiones ordinarias ante la escasa actividad en la Legislatura Dejá tu comentario Secciones Jujuy Nacionales Mundo Deportes Policiales Política Economía Cultura FNE Tecnología Temas del día EDUCACION TRANSPORTE INSEGURIDAD SALUD Suscribite al Newsletter Contactanos Términos y Condiciones JUJUY al Momento © 2019 Todos los derechos reservados. Hipólito Yrigoyen 1274. 4600 - San Salvador de Jujuy, Argentina (0388) 424-8925 var loadDeferredStyles = function() {\n              var addStylesNode = document.getElementById(\"deferred-styles\");\n              var replacement = document.createElement(\"div\");\n              replacement.setAttribute(\"id\", \"stylesheet-small\");\n              replacement.innerHTML = addStylesNode.textContent;\n              document.body.appendChild(replacement);\n              addStylesNode.parentElement.removeChild(addStylesNode);\n            };\n            var raf = requestAnimationFrame || mozRequestAnimationFrame ||\n                webkitRequestAnimationFrame || msRequestAnimationFrame;\n            if (raf) raf(function() { window.setTimeout(loadDeferredStyles, 0); });\n            else window.addEventListener(\"load\", loadDeferredStyles); var lazyLoad = new LazyLoad({type : 'onDemand' , isBackend : false}) window.fbAsyncInit = function() {\n          FB.init({\n            appId            : '2176410772486586',\n            autoLogAppEvents : false,\n            xfbml            : true,\n            version          : 'v8.0'\n          });\n        }; window.arrCMSRegions = {  region1 : 'block' , region2 : 'block' , region3 : 'block' , region4 : 'block' , region5 : 'block' , region6 : 'none' , region7 : 'none' , region8 : 'none' , region9 : 'none' , region10 : 'none' , region11 : 'none' , region12 : 'block'  }; var jq = jQuery.noConflict(); window.fbAsyncInit = function() {\n                FB.init({\n                appId      : '162957901051129',\n                xfbml      : true,\n                version    : 'v3.0'\n                });\n                FB.AppEvents.logPageView();\n            };\n            (function(d, s, id) {\n            var js, fjs = d.getElementsByTagName(s)[0];\n            if (d.getElementById(id)) return;\n            js = d.createElement(s); js.id = id;\n            js.src = 'https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v3.0&appId=162957901051129&autoLogAppEvents=1';\n            fjs.parentNode.insertBefore(js, fjs);\n            }(document, 'script', 'facebook-jssdk')); var stickyTitle = document.getElementById('sticky-title');\n        if(stickyTitle !== null && typeof stickyTitle !== 'undefined'){\n            stickyTitle.innerHTML = \"Usina Emprendedora: Yala, un municipio ecoturístico\";\n        } var arrIds2 = [];\n            var index = 0;\n            \n            arrIds2[index] = {idAdjunto:'335404', tipo:'Imagen'};\n            index++; function loadTdDefererJs(i){\n      var s = document.createElement(\"script\");\n      s.setAttribute(\"type\", \"text/javascript\");\n      if(i >= window.defererList.length){\n        return false;\n      }\n\n      if(typeof(window.defererList[i].src) != \"undefined\" && window.defererList[i].src != \"\"){\n        //console.log(\"Add SRC =>\",window.defererList[i].src);\n        s.onload = function() {\n          i++;\n          loadTdDefererJs(i);\n        };\n        s.onerror = function() {\n          i++;\n          loadTdDefererJs(i);\n        };\n        s.src = defererList[i].src;\n        document.getElementsByTagName(\"head\")[0].appendChild(s);\n      }else{\n        //console.log(\"Add TEXT =>\",window.defererList[i].innerText);\n        s.innerHTML = window.defererList[i].innerHTML;\n        try {\n          document.getElementsByTagName(\"head\")[0].appendChild(s);\n        }catch(error) {\n          console.error(error);\n        }\n        i++;\n        loadTdDefererJs(i);\n      }\n    }\n\n\n    var defererList = document.getElementById(\"tddefererjs\");\n    var replacement = document.createElement(\"div\");\n    replacement.setAttribute(\"id\", \"tddefererdiv\");\n    replacement.style.display = \"none\";\n    replacement.innerHTML = defererList.textContent;\n    document.body.appendChild(replacement);\n    window.defererList = document.getElementById(\"tddeferernodes\").querySelectorAll(\"script\");\n\n    var raf = requestAnimationFrame || mozRequestAnimationFrame || webkitRequestAnimationFrame || msRequestAnimationFrame;\n    if (raf){\n      raf(function() {\n        var time = 0;\n        window.setTimeout( function(){ loadTdDefererJs(0) }, time);\n      });\n    }else{\n      var time = 0;\n      window.addEventListener(\"load\", function(){loadTdDefererJs(0)} );\n    }"
+}

@@ -1,0 +1,59 @@
+EMPRESA,ORIGEN,SALIDA,DESTINO,,ORIGEN,LLEGADA,DESTINO
+BALUT HNOS S.R.L,Jujuy,0:30,Aguas Blanca,,Salta,0:20,Jujuy
+BALUT HNOS S.R.L,Salta (Jujuy),00.20,La Quiaca,,Salta,00.10,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,7:00,Salta,,Buenos Aires,0:30,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,9:00,Salta,,La Quiaca,5:30,Salta
+BALUT HNOS S.R.L,Jujuy,7:00,Buenos Aires,,Pocitos,7:00,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,12:00,Salta,,Salta,7:50,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,14:00,Salta,,Cordoba,8:30,Jujuy
+BALUT HNOS S.R.L,La Quiaca (jujuy),17:30,Salta,,Cordoba,8:45,Jujuy
+BALUT HNOS S.R.L,Jujuy,17:45,Cordoba,,Salta,9:00,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Pocitos (jujuy),19:00,Buenos Aires,,Buenos Aires,10:50,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,18:45,Salta,,Salta,11:55,Jujuy
+BALUT HNOS S.R.L,Jujuy,21:45,Buenos Aires,,Salta,11:55,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,20:20,Salta,,Salta,13:15,Jujuy
+BALUT HNOS S.R.L,Jujuy,20:30,Cordoba,,Salta,14:45,Jujuy
+BALUT HNOS S.R.L,Jujuy,20:45,Cordoba,,Buenos Aires,15:00,Jujuy
+BALUT HNOS S.R.L,Jujuy,23:55,Pocitos,,Salta,15:30,(Jujuy) La Quiaca
+BALUT HNOS S.R.L,Jujuy,15:30,Salta,,Aguas Blancas,19:40,Jujuy
+BALUT HNOS S.R.L,,,,,Salta,23:40,Jujuy
+,,,,,,,
+LA VELOZ DEL NORTE S.A,Jujuy,17:00,Tucuman,,Buenos Aires,8:30,(Jujuy) La Quiaca
+LA VELOZ DEL NORTE S.A,Jujuy,20:40,Buenos Aires,,Córdoba,10:00,Jujuy
+LA VELOZ DEL NORTE S.A,Jujuy,8:20,Salta,,Salta,10:40,Jujuy
+LA VELOZ DEL NORTE S.A,Jujuy,13:30,Salta,,Salta,18:40,Jujuy
+LA VELOZ DEL NORTE S.A,Jujuy,16:00,Salta,,La Quiaca,20:50,(Jujuy) Buenos Aires
+LA VELOZ DEL NORTE S.A,Jujuy,20:15,Cordoba,,Tucuman,22:30,Jujuy
+LA VELOZ DEL NORTE S.A,La Quiaca (Jujuy),0:10,Buenos Aires,,Salta,22:40,Jujuy
+,,,,,,,
+FLECHA BUS,Jujuy,7:00,Salta,,Neuquen,1:55,(Jujuy) Pocitos
+FLECHA BUS,Pocitos (Jujuy),7:00,Neuquen,,Salta,Susp,(Jujuy) La Quiaca
+FLECHA BUS,Jujuy,11:00,Salta,,Salta,10:50,Jujuy
+FLECHA BUS,Jujuy,14:30,Salta,,Salta,14:00,Jujuy
+FLECHA BUS,Jujuy,15:45,Salta,,Buenos Aires,16:35,Jujuy
+FLECHA BUS,Jujuy,17:15,Salta,,Salta,19:00,Jujuy
+FLECHA BUS,Jujuy,18:15,Salta,,Salta,21:00,Jujuy
+FLECHA BUS,Jujuy,susp,Buenos Aires,,Salta,22:30,Jujuy
+FLECHA BUS,Jujuy,19:10,Salta,,Salta,23:00,Jujuy
+FLECHA BUS,Jujuy,19:40,Salta,,Salta,23:40,Jujuy
+FLECHA BUS,Jujuy,21:10,Salta,,Jujuy,0:30,Jujuy
+FLECHA BUS,Jujuy,23:00,Salta,,Jujuy,1:55,Jujuy
+,,,,,,,
+ANDES MAR,Pocitos (Jujuy),1:00,Mendoza,,Caleta Olivia,7:30,Jujuy
+ANDES MAR,Jujuy,8:00,Rawson,,Salta,3:30,(Jujuy) Chile
+ANDES MAR,Jujuy,15:30,Mendoza,,Caleta Olivia,9:55,Jujuy
+ANDES MAR,Jujuy,17:15,Caleta Olivia,,Mendoza,13:00,Jujuy
+ANDES MAR,Jujuy,19:30,Mendoza,,Mendoza,23:30,(Jujuy) Pocitos
+ANDES MAR,,,,,Mendoza,22:30,Jujuy
+,,,,,,,
+VIA T.A.C,Jujuy,1:00,Esquel,,Esquel,3:45,Jujuy
+VIA T.A.C,Jujuy,6:30,Rio Gallegos,,Mendoza,9:00,(Jujuy) Pocitos
+VIA T.A.C,Pocitos (Jujuy),21:00,Mendoza,,Pocitos,20:45,(Jujuy)Mendoza
+VIA T.A.C,,,,,Rio Gallegos,22:30,Jujuy
+,,,,,,,
+EL RAPIDO INTERNACIONAL,Jujuy,12:00,Mendoza,,Mendoza,6:50,Jujuy
+EL RAPIDO INTERNACIONAL,Jujuy,12:45,Buenos Aires,,Mendoza,10:50,Jujuy
+EL RAPIDO INTERNACIONAL,Pocitos (Jujuy),19:35,Mendoza,,Mendoza,19:25,(Jujuy) Pocitos
+EL RAPIDO INTERNACIONAL,La Quiaca (Jujuy),22:50,Mendoza,,Mendoza,23:00,Jujuy
+,,,,,,,
+JUAREZ,Salta,0:15,Tarija,,Tarija,5:30,Salta

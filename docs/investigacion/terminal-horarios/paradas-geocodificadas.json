@@ -1,0 +1,2496 @@
+{
+ "SAN SALVADOR DE JUJUY": {
+  "key": "SAN SALVADOR DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "barranca/84",
+   "etel-viajes/74",
+   "t-cruz/73",
+   "transporte-nahuel/86",
+   "travil_sas/23"
+  ]
+ },
+ "San Salvador de Jujuy": {
+  "key": "SAN SALVADOR DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "barranca/84",
+   "etel-viajes/74",
+   "t-cruz/73",
+   "transporte-nahuel/86",
+   "travil_sas/23"
+  ]
+ },
+ "San Salvador de Jujuy.": {
+  "key": "SAN SALVADOR DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "barranca/84",
+   "etel-viajes/74",
+   "t-cruz/73",
+   "transporte-nahuel/86",
+   "travil_sas/23"
+  ]
+ },
+ "PURMAMARCA - PUEBLO": {
+  "key": "PURMAMARCA PUEBLO",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3",
+   "travil_sas/23",
+   "viento-del-norte/A"
+  ]
+ },
+ "PURMAMARCA Pueblo": {
+  "key": "PURMAMARCA PUEBLO",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3",
+   "travil_sas/23",
+   "viento-del-norte/A"
+  ]
+ },
+ "PURMAMARCA PUEBLO": {
+  "key": "PURMAMARCA PUEBLO",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3",
+   "travil_sas/23",
+   "viento-del-norte/A"
+  ]
+ },
+ "Purmamarca-Pueblo": {
+  "key": "PURMAMARCA PUEBLO",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3",
+   "travil_sas/23",
+   "viento-del-norte/A"
+  ]
+ },
+ "Purmamarca (Pueblo)": {
+  "key": "PURMAMARCA PUEBLO",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3",
+   "travil_sas/23",
+   "viento-del-norte/A"
+  ]
+ },
+ "Purmamarca-pueblo": {
+  "key": "PURMAMARCA PUEBLO",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3",
+   "travil_sas/23",
+   "viento-del-norte/A"
+  ]
+ },
+ "LIPAN": {
+  "key": "LIPAN",
+  "ok": true,
+  "lat": -23.8945134,
+  "lon": -65.9917163,
+  "osm_type": "hamlet",
+  "display_name": "Lipán, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "POTRERRILLO": {
+  "key": "POTRERRILLO",
+  "ok": true,
+  "lat": -23.5069838,
+  "lon": -65.4235263,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Potrerillos, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "travil_sas/23"
+  ]
+ },
+ "AGUAS BLANCAS": {
+  "key": "AGUAS BLANCAS",
+  "ok": true,
+  "lat": -22.7358802,
+  "lon": -64.3566781,
+  "osm_type": "village",
+  "display_name": "Aguas Blancas, Municipio de Aguas Blancas, Orán, Salta, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "CRUCE COLORADOS": {
+  "key": "CRUCE COLORADOS",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "EMPALME RUTA 72 (EX 40)": {
+  "key": "EMPALME RUTA 72 EX 40",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "travil_sas/23"
+  ]
+ },
+ "SANTUARIO TRES POZOS": {
+  "key": "SANTUARIO TRES POZOS",
+  "ok": true,
+  "lat": -23.5327393,
+  "lon": -65.9638003,
+  "osm_type": "police",
+  "display_name": "Destacamento Santuario de Tres Pozos - UR3, Avda Independencia, Santuario de Tres Pozos, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "CRUCE ABDON CASTRO TOLAY": {
+  "key": "CRUCE ABDON CASTRO TOLAY",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "SUSQUES": {
+  "key": "SUSQUES",
+  "ok": true,
+  "lat": -23.3991768,
+  "lon": -66.3675681,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Susques, Departamento Susques, Jujuy, 4641, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "POTRERRILLOS": {
+  "key": "POTRERRILLOS",
+  "ok": true,
+  "lat": -23.5069838,
+  "lon": -65.4235263,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Potrerillos, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-bus/23",
+   "travil_sas/23"
+  ]
+ },
+ "LIB GRAL SAN MARTIN": {
+  "key": "LIB GRAL SAN MARTIN",
+  "ok": true,
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "osm_type": "administrative",
+  "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36",
+   "el-quiaqueno-srl/?",
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "LIB. GRAL SAN MARTIN": {
+  "key": "LIB GRAL SAN MARTIN",
+  "ok": true,
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "osm_type": "administrative",
+  "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36",
+   "el-quiaqueno-srl/?",
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "LIB GRAL SAN MARTIN.": {
+  "key": "LIB GRAL SAN MARTIN",
+  "ok": true,
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "osm_type": "administrative",
+  "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36",
+   "el-quiaqueno-srl/?",
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "LIB. GRAL. SAN MARTIN": {
+  "key": "LIB GRAL SAN MARTIN",
+  "ok": true,
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "osm_type": "administrative",
+  "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36",
+   "el-quiaqueno-srl/?",
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "JORDAN": {
+  "key": "JORDAN",
+  "ok": true,
+  "lat": -23.664716,
+  "lon": -64.9533639,
+  "osm_type": "river",
+  "display_name": "Río Jordan, Municipio de San Francisco, Departamento Valle Grande, Jujuy, 4655, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36"
+  ]
+ },
+ "SAN FRANCISCO": {
+  "key": "SAN FRANCISCO",
+  "ok": true,
+  "lat": -23.6224496,
+  "lon": -64.9493572,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Francisco, Departamento Valle Grande, Jujuy, 4655, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36"
+  ]
+ },
+ "HUACANQUI": {
+  "key": "HUACANQUI",
+  "ok": true,
+  "lat": -23.5611039,
+  "lon": -64.9683912,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Huacanqui, Municipio de Valle Grande, Departamento Valle Grande, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36"
+  ]
+ },
+ "YERBA BUENA": {
+  "key": "YERBA BUENA",
+  "ok": true,
+  "lat": -24.066925,
+  "lon": -65.2317899,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Yerba Buena, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36"
+  ]
+ },
+ "VALLE GRANDE": {
+  "key": "VALLE GRANDE",
+  "ok": true,
+  "lat": -23.4767516,
+  "lon": -64.9460176,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Valle Grande, Departamento Valle Grande, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36",
+   "24-de-septiembre/36"
+  ]
+ },
+ "PEÑA ALTA": {
+  "key": "PENA ALTA",
+  "ok": true,
+  "lat": -23.9843834,
+  "lon": -65.8148687,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Peña Alta, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36"
+  ]
+ },
+ "PAMPICHELA": {
+  "key": "PAMPICHELA",
+  "ok": true,
+  "lat": -23.5550167,
+  "lon": -65.0087184,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Pampichuela, Departamento Valle Grande, Jujuy, 4513, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36"
+  ]
+ },
+ "VALLE COLORADO": {
+  "key": "VALLE COLORADO",
+  "ok": true,
+  "lat": -23.4136646,
+  "lon": -64.9334276,
+  "osm_type": "village",
+  "display_name": "Valle Colorado, Municipio de Santa Ana, Departamento Valle Grande, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "23-de-agosto/36"
+  ]
+ },
+ "CRUCE RUTA NAC. 40": {
+  "key": "CRUCE RUTA NAC 40",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "andes-bus/23"
+  ]
+ },
+ "LA QUIACA": {
+  "key": "LA QUIACA",
+  "ok": true,
+  "lat": -22.1044609,
+  "lon": -65.5966941,
+  "osm_type": "administrative",
+  "display_name": "Municipio de La Quiaca, Departamento Yavi, Jujuy, 4650, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-norte/67",
+   "el-yaveno/71",
+   "transporte-lopez/80",
+   "yasuvi-srl/88"
+  ]
+ },
+ "La Quiaca": {
+  "key": "LA QUIACA",
+  "ok": true,
+  "lat": -22.1044609,
+  "lon": -65.5966941,
+  "osm_type": "administrative",
+  "display_name": "Municipio de La Quiaca, Departamento Yavi, Jujuy, 4650, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-norte/67",
+   "el-yaveno/71",
+   "transporte-lopez/80",
+   "yasuvi-srl/88"
+  ]
+ },
+ "CIENEGUILLAS": {
+  "key": "CIENEGUILLAS",
+  "ok": true,
+  "lat": -22.1005373,
+  "lon": -65.8669361,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Cieneguillas, Departamento Santa Catalina, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-norte/67"
+  ]
+ },
+ "EMP. YOSCABA": {
+  "key": "EMP YOSCABA",
+  "ok": true,
+  "lat": -22.1662061,
+  "lon": -66.0250173,
+  "osm_type": "village",
+  "display_name": "Yoscaba, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-norte/67"
+  ]
+ },
+ "CUESTA DE URON": {
+  "key": "CUESTA DE URON",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "andes-norte/67"
+  ]
+ },
+ "ORATORIO": {
+  "key": "ORATORIO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "andes-norte/67"
+  ]
+ },
+ "FILDOS DE ORO": {
+  "key": "FILDOS DE ORO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "andes-norte/67"
+  ]
+ },
+ "CABRERIA": {
+  "key": "CABRERIA",
+  "ok": true,
+  "lat": -22.079165,
+  "lon": -66.2573068,
+  "osm_type": "hamlet",
+  "display_name": "Cabrería, Municipio de Cusi Cusi, Departamento Santa Catalina, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "andes-norte/67"
+  ]
+ },
+ "HUMAHUACA": {
+  "key": "HUMAHUACA",
+  "ok": true,
+  "lat": -23.2040265,
+  "lon": -65.3487763,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina",
+  "error": null,
+  "lineas": [
+   "armagedon/59",
+   "el-humahuaqueno/87",
+   "evelia/3",
+   "santa-ana-srl/3",
+   "transporte-fenix/59",
+   "transporte-iruya/70"
+  ]
+ },
+ "ACCESO VALIAZO": {
+  "key": "ACCESO VALIAZO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "PUCARA": {
+  "key": "PUCARA",
+  "ok": true,
+  "lat": -22.1097859,
+  "lon": -66.1363999,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Pucara, Oratorio, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "ABRA DE CIANZO": {
+  "key": "ABRA DE CIANZO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "armagedon/59"
+  ]
+ },
+ "APARZO": {
+  "key": "APARZO",
+  "ok": true,
+  "lat": -23.0996375,
+  "lon": -65.1864222,
+  "osm_type": "hamlet",
+  "display_name": "Aparzo, Municipio de Humahuaca, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "PALCA DE APARZO": {
+  "key": "PALCA DE APARZO",
+  "ok": true,
+  "lat": -24.2641438,
+  "lon": -65.2266761,
+  "osm_type": "residential",
+  "display_name": "Palca de Aparzo, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina",
+  "error": null,
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "VARAS": {
+  "key": "VARAS",
+  "ok": true,
+  "lat": -23.0988879,
+  "lon": -65.1090647,
+  "osm_type": "hamlet",
+  "display_name": "Varas, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "PUERTA DE ZENTA": {
+  "key": "PUERTA DE ZENTA",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "CIANZO": {
+  "key": "CIANZO",
+  "ok": true,
+  "lat": -23.1733166,
+  "lon": -65.1582974,
+  "osm_type": "hamlet",
+  "display_name": "Cianzo, Municipio de Humahuaca, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "armagedon/59",
+   "transporte-fenix/59"
+  ]
+ },
+ "L.G. SAN MARTIN": {
+  "key": "L G SAN MARTIN",
+  "ok": true,
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "osm_type": "administrative",
+  "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1"
+  ]
+ },
+ "F. PINTADO": {
+  "key": "F PINTADO",
+  "ok": true,
+  "lat": -23.9425671,
+  "lon": -64.8023369,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1"
+  ]
+ },
+ "CHALICAN": {
+  "key": "CHALICAN",
+  "ok": true,
+  "lat": -24.0704601,
+  "lon": -64.807087,
+  "osm_type": "village",
+  "display_name": "Chalicán, Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1"
+  ]
+ },
+ "EL QUEMADO": {
+  "key": "EL QUEMADO",
+  "ok": true,
+  "lat": -24.105548,
+  "lon": -64.8251158,
+  "osm_type": "administrative",
+  "display_name": "El Quemado, Comisión Municipal de Arrayanal, Departamento San Pedro, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1"
+  ]
+ },
+ "ARRAYANAL": {
+  "key": "ARRAYANAL",
+  "ok": true,
+  "lat": -24.1778729,
+  "lon": -64.8415548,
+  "osm_type": "village",
+  "display_name": "Arrayanal, Comisión Municipal de Arrayanal, Departamento San Pedro, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1"
+  ]
+ },
+ "SAN PEDRO": {
+  "key": "SAN PEDRO",
+  "ok": true,
+  "lat": -24.2689397,
+  "lon": -65.2208582,
+  "osm_type": "residential",
+  "display_name": "San Pedro (ex calle El Fuerte), Las Tipas, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613ATN, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?"
+  ]
+ },
+ "S.S. DE JUJUY": {
+  "key": "S S DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?",
+   "evelia/3",
+   "figueroa/50",
+   "futuro-srl/9",
+   "jama-bus/3",
+   "san-cayetano-srl/9",
+   "santa-ana-srl/3"
+  ]
+ },
+ "S S de JUJUY": {
+  "key": "S S DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?",
+   "evelia/3",
+   "figueroa/50",
+   "futuro-srl/9",
+   "jama-bus/3",
+   "san-cayetano-srl/9",
+   "santa-ana-srl/3"
+  ]
+ },
+ "S.S DE JUJUY": {
+  "key": "S S DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?",
+   "evelia/3",
+   "figueroa/50",
+   "futuro-srl/9",
+   "jama-bus/3",
+   "san-cayetano-srl/9",
+   "santa-ana-srl/3"
+  ]
+ },
+ "S.S.DE JUJUY": {
+  "key": "S S DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?",
+   "evelia/3",
+   "figueroa/50",
+   "futuro-srl/9",
+   "jama-bus/3",
+   "san-cayetano-srl/9",
+   "santa-ana-srl/3"
+  ]
+ },
+ "S. S. DE JUJUY": {
+  "key": "S S DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?",
+   "evelia/3",
+   "figueroa/50",
+   "futuro-srl/9",
+   "jama-bus/3",
+   "san-cayetano-srl/9",
+   "santa-ana-srl/3"
+  ]
+ },
+ "S. S. de JUJUY": {
+  "key": "S S DE JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "balut/1",
+   "el-quiaqueno-srl/?",
+   "evelia/3",
+   "figueroa/50",
+   "futuro-srl/9",
+   "jama-bus/3",
+   "san-cayetano-srl/9",
+   "santa-ana-srl/3"
+  ]
+ },
+ "BARRANCAS": {
+  "key": "BARRANCAS",
+  "ok": true,
+  "lat": -23.3420099,
+  "lon": -66.0914002,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, J4641, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84"
+  ]
+ },
+ "CASABINDO": {
+  "key": "CASABINDO",
+  "ok": true,
+  "lat": -22.9846344,
+  "lon": -66.0334001,
+  "osm_type": "village",
+  "display_name": "Casabindo, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84",
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "SANTA ANA": {
+  "key": "SANTA ANA",
+  "ok": true,
+  "lat": -23.3559711,
+  "lon": -64.9891473,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Santa Ana, Departamento Valle Grande, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84",
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "TUSAQUILLAS": {
+  "key": "TUSAQUILLAS",
+  "ok": true,
+  "lat": -23.1900615,
+  "lon": -65.9894411,
+  "osm_type": "village",
+  "display_name": "Tusaquillas, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84",
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "SAUZALITO": {
+  "key": "SAUZALITO",
+  "ok": true,
+  "lat": -23.6473948,
+  "lon": -64.5808185,
+  "osm_type": "river",
+  "display_name": "Arroyo Sauzalito, Municipio de Caimancito, Municipio de Yuto, Departamento Ledesma, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84"
+  ]
+ },
+ "ALFARCITO": {
+  "key": "ALFARCITO",
+  "ok": true,
+  "lat": -23.3198943,
+  "lon": -65.973485,
+  "osm_type": "village",
+  "display_name": "San Francisco de Alfarcito, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84",
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "RINCONADILLAS": {
+  "key": "RINCONADILLAS",
+  "ok": true,
+  "lat": -23.3850752,
+  "lon": -65.9567215,
+  "osm_type": "village",
+  "display_name": "Rinconadillas, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84",
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "TRES POZOS": {
+  "key": "TRES POZOS",
+  "ok": true,
+  "lat": -23.5325683,
+  "lon": -65.9633193,
+  "osm_type": "village",
+  "display_name": "Santuario de Tres Pozos, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84"
+  ]
+ },
+ "PURMAMARCA": {
+  "key": "PURMAMARCA",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "barranca/84",
+   "etel-viajes/74"
+  ]
+ },
+ "ABRA PAMPA": {
+  "key": "ABRA PAMPA",
+  "ok": true,
+  "lat": -22.7227697,
+  "lon": -65.6969972,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "fdo-gutierrez-e-hijos-srl/56",
+   "gch-gaspar/40",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65",
+   "transporte-zoe/40"
+  ]
+ },
+ "ABRA PAMPA.": {
+  "key": "ABRA PAMPA",
+  "ok": true,
+  "lat": -22.7227697,
+  "lon": -65.6969972,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "fdo-gutierrez-e-hijos-srl/56",
+   "gch-gaspar/40",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65",
+   "transporte-zoe/40"
+  ]
+ },
+ "Abra Pampa": {
+  "key": "ABRA PAMPA",
+  "ok": true,
+  "lat": -22.7227697,
+  "lon": -65.6969972,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "fdo-gutierrez-e-hijos-srl/56",
+   "gch-gaspar/40",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65",
+   "transporte-zoe/40"
+  ]
+ },
+ "Cara Cara": {
+  "key": "CARA CARA",
+  "ok": true,
+  "lat": -22.5637218,
+  "lon": -65.8615123,
+  "osm_type": "hamlet",
+  "display_name": "Cara Cara, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "CARA CARA": {
+  "key": "CARA CARA",
+  "ok": true,
+  "lat": -22.5637218,
+  "lon": -65.8615123,
+  "osm_type": "hamlet",
+  "display_name": "Cara Cara, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "CIENAGA": {
+  "key": "CIENAGA",
+  "ok": true,
+  "lat": -21.9575852,
+  "lon": -66.2675335,
+  "osm_type": "peak",
+  "display_name": "Cerro Cienaga, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39"
+  ]
+ },
+ "SANTO DOMINGO": {
+  "key": "SANTO DOMINGO",
+  "ok": true,
+  "lat": -24.3887183,
+  "lon": -65.1443651,
+  "osm_type": "suburb",
+  "display_name": "Santo Domingo, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "gral-savio/25",
+   "pana-bus/39"
+  ]
+ },
+ "LIVIARA": {
+  "key": "LIVIARA",
+  "ok": true,
+  "lat": -22.5202471,
+  "lon": -66.3379297,
+  "osm_type": "village",
+  "display_name": "Liviara, Municipio de Mina Pirquitas, Departamento Rinconada, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "Liviara": {
+  "key": "LIVIARA",
+  "ok": true,
+  "lat": -22.5202471,
+  "lon": -66.3379297,
+  "osm_type": "village",
+  "display_name": "Liviara, Municipio de Mina Pirquitas, Departamento Rinconada, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "LOMA BLANCA": {
+  "key": "LOMA BLANCA",
+  "ok": true,
+  "lat": -22.472178,
+  "lon": -66.4842206,
+  "osm_type": "hamlet",
+  "display_name": "Loma Blanca, Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39"
+  ]
+ },
+ "CUSI CUSI": {
+  "key": "CUSI CUSI",
+  "ok": true,
+  "lat": -22.3403128,
+  "lon": -66.4935689,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Cusi Cusi, Departamento Santa Catalina, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "burgos-bus/39",
+   "pana-bus/39"
+  ]
+ },
+ "CHORRILLOS": {
+  "key": "CHORRILLOS",
+  "ok": true,
+  "lat": -23.1292685,
+  "lon": -65.367137,
+  "osm_type": "hamlet",
+  "display_name": "Chorrillos, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "el-humahuaqueno/87",
+   "transporte-iruya/70"
+  ]
+ },
+ "HORNADITAS": {
+  "key": "HORNADITAS",
+  "ok": true,
+  "lat": -23.086688,
+  "lon": -65.3846514,
+  "osm_type": "hamlet",
+  "display_name": "Hornaditas, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "el-humahuaqueno/87",
+   "transporte-iruya/70"
+  ]
+ },
+ "CRUCE ITURBE": {
+  "key": "CRUCE ITURBE",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "el-humahuaqueno/87"
+  ]
+ },
+ "H. IRIGOYEN": {
+  "key": "H IRIGOYEN",
+  "ok": true,
+  "lat": -24.2228636,
+  "lon": -64.8378759,
+  "osm_type": "neighbourhood",
+  "display_name": "Hipolito Irigoyen, Lote Miraflores, Municipio de La Esperanza, Departamento San Pedro, Jujuy, 4503, Argentina",
+  "error": null,
+  "lineas": [
+   "el-humahuaqueno/87"
+  ]
+ },
+ "LA CUEVA": {
+  "key": "LA CUEVA",
+  "ok": true,
+  "lat": -22.9261692,
+  "lon": -65.3659143,
+  "osm_type": "hamlet",
+  "display_name": "La Cueva, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "el-humahuaqueno/87"
+  ]
+ },
+ "PUEBLO VIEJO": {
+  "key": "PUEBLO VIEJO",
+  "ok": true,
+  "lat": -22.8372669,
+  "lon": -65.2142794,
+  "osm_type": "village",
+  "display_name": "Pueblo Viejo, Municipio Iruya, Departamento Iruya, Salta, Argentina",
+  "error": null,
+  "lineas": [
+   "el-humahuaqueno/87"
+  ]
+ },
+ "CASILLAS": {
+  "key": "CASILLAS",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "el-humahuaqueno/87"
+  ]
+ },
+ "EL TALAR": {
+  "key": "EL TALAR",
+  "ok": true,
+  "lat": -23.5575972,
+  "lon": -64.3615471,
+  "osm_type": "administrative",
+  "display_name": "Municipio de El Talar, Departamento Santa Bárbara, Jujuy, 4542, Argentina",
+  "error": null,
+  "lineas": [
+   "el-quiaqueno-srl/?"
+  ]
+ },
+ "VINALITO": {
+  "key": "VINALITO",
+  "ok": true,
+  "lat": -23.6679072,
+  "lon": -64.4138166,
+  "osm_type": "village",
+  "display_name": "Vinalito, Municipio de Vinalito, Departamento Santa Bárbara, Jujuy, 4518, Argentina",
+  "error": null,
+  "lineas": [
+   "el-quiaqueno-srl/?"
+  ]
+ },
+ "CAIMANCITO": {
+  "key": "CAIMANCITO",
+  "ok": true,
+  "lat": -23.7399337,
+  "lon": -64.5928185,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Caimancito, Departamento Ledesma, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "el-quiaqueno-srl/?",
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "CALILEGUA": {
+  "key": "CALILEGUA",
+  "ok": true,
+  "lat": -23.774232,
+  "lon": -64.7701918,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Calilegua, Departamento Ledesma, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "el-quiaqueno-srl/?",
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "YAVI": {
+  "key": "YAVI",
+  "ok": true,
+  "lat": -22.1307255,
+  "lon": -65.4625162,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Yavi, Departamento Yavi, Jujuy, 4651, Argentina",
+  "error": null,
+  "lineas": [
+   "el-yaveno/71"
+  ]
+ },
+ "YAVI.": {
+  "key": "YAVI",
+  "ok": true,
+  "lat": -22.1307255,
+  "lon": -65.4625162,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Yavi, Departamento Yavi, Jujuy, 4651, Argentina",
+  "error": null,
+  "lineas": [
+   "el-yaveno/71"
+  ]
+ },
+ "YAVI CHICO": {
+  "key": "YAVI CHICO",
+  "ok": true,
+  "lat": -22.0983161,
+  "lon": -65.4549058,
+  "osm_type": "village",
+  "display_name": "Yavi Chico, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "el-yaveno/71"
+  ]
+ },
+ "LEÓN": {
+  "key": "LEON",
+  "ok": true,
+  "lat": -24.2038036,
+  "lon": -65.2628782,
+  "osm_type": "residential",
+  "display_name": "Leon, 13 de Julio, San Pedrito, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604DYF, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "Leon": {
+  "key": "LEON",
+  "ok": true,
+  "lat": -24.2038036,
+  "lon": -65.2628782,
+  "osm_type": "residential",
+  "display_name": "Leon, 13 de Julio, San Pedrito, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604DYF, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "LEON": {
+  "key": "LEON",
+  "ok": true,
+  "lat": -24.2038036,
+  "lon": -65.2628782,
+  "osm_type": "residential",
+  "display_name": "Leon, 13 de Julio, San Pedrito, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604DYF, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "Barcena": {
+  "key": "BARCENA",
+  "ok": true,
+  "lat": -24.199002,
+  "lon": -65.2832301,
+  "osm_type": "residential",
+  "display_name": "Barcena, Almirante Brown, 1 de Marzo, Almirante Brown, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604CFS, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "BARCENA": {
+  "key": "BARCENA",
+  "ok": true,
+  "lat": -24.199002,
+  "lon": -65.2832301,
+  "osm_type": "residential",
+  "display_name": "Barcena, Almirante Brown, 1 de Marzo, Almirante Brown, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604CFS, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "VOLCÁN": {
+  "key": "VOLCAN",
+  "ok": true,
+  "lat": -24.3857795,
+  "lon": -65.1186512,
+  "osm_type": "residential",
+  "display_name": "Volcan, SAN CAYETANO, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "VOLCAN": {
+  "key": "VOLCAN",
+  "ok": true,
+  "lat": -24.3857795,
+  "lon": -65.1186512,
+  "osm_type": "residential",
+  "display_name": "Volcan, SAN CAYETANO, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "Volcan": {
+  "key": "VOLCAN",
+  "ok": true,
+  "lat": -24.3857795,
+  "lon": -65.1186512,
+  "osm_type": "residential",
+  "display_name": "Volcan, SAN CAYETANO, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "Tumbaya": {
+  "key": "TUMBAYA",
+  "ok": true,
+  "lat": -23.8575495,
+  "lon": -65.4670199,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Tumbaya, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "TUMBAYA": {
+  "key": "TUMBAYA",
+  "ok": true,
+  "lat": -23.8575495,
+  "lon": -65.4670199,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Tumbaya, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74",
+   "evelia/3",
+   "jama-bus/3",
+   "santa-ana-srl/3",
+   "viento-del-norte/A"
+  ]
+ },
+ "CRECE COLORADO": {
+  "key": "CRECE COLORADO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "etel-viajes/74"
+  ]
+ },
+ "EL MORENO": {
+  "key": "EL MORENO",
+  "ok": true,
+  "lat": -23.8528347,
+  "lon": -65.8319821,
+  "osm_type": "village",
+  "display_name": "El Moreno, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "etel-viajes/74"
+  ]
+ },
+ "Purmamarca P.": {
+  "key": "PURMAMARCA P",
+  "ok": true,
+  "lat": -23.7480622,
+  "lon": -65.5058526,
+  "osm_type": "unclassified",
+  "display_name": "Paseo de los Colorados \"PAGO\", Quebrada Coquena, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3"
+  ]
+ },
+ "MAIMARA": {
+  "key": "MAIMARA",
+  "ok": true,
+  "lat": -23.624503,
+  "lon": -65.4086015,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Maimará, Departamento Tilcara, Jujuy, 4622, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "jama-bus/3",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3"
+  ]
+ },
+ "Maimara": {
+  "key": "MAIMARA",
+  "ok": true,
+  "lat": -23.624503,
+  "lon": -65.4086015,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Maimará, Departamento Tilcara, Jujuy, 4622, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "jama-bus/3",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3"
+  ]
+ },
+ "TILCARA": {
+  "key": "TILCARA",
+  "ok": true,
+  "lat": -23.5769014,
+  "lon": -65.393396,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "jama-bus/3",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3"
+  ]
+ },
+ "Tilcara": {
+  "key": "TILCARA",
+  "ok": true,
+  "lat": -23.5769014,
+  "lon": -65.393396,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "jama-bus/3",
+   "san-jose-s-a-3a/3-A",
+   "santa-ana-srl/3"
+  ]
+ },
+ "Huacalera": {
+  "key": "HUACALERA",
+  "ok": true,
+  "lat": -23.4335279,
+  "lon": -65.3509695,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Huacalera, Departamento Tilcara, Jujuy, 4626, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "santa-ana-srl/3"
+  ]
+ },
+ "HUACALERA": {
+  "key": "HUACALERA",
+  "ok": true,
+  "lat": -23.4335279,
+  "lon": -65.3509695,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Huacalera, Departamento Tilcara, Jujuy, 4626, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "santa-ana-srl/3"
+  ]
+ },
+ "SENADOR PEREZ": {
+  "key": "SENADOR PEREZ",
+  "ok": true,
+  "lat": -24.1786053,
+  "lon": -65.308979,
+  "osm_type": "secondary",
+  "display_name": "Senador Pérez, San Martín, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "santa-ana-srl/3"
+  ]
+ },
+ "Senador Perez": {
+  "key": "SENADOR PEREZ",
+  "ok": true,
+  "lat": -24.1786053,
+  "lon": -65.308979,
+  "osm_type": "secondary",
+  "display_name": "Senador Pérez, San Martín, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "santa-ana-srl/3"
+  ]
+ },
+ "Uquia": {
+  "key": "UQUIA",
+  "ok": true,
+  "lat": -24.2628966,
+  "lon": -65.2200715,
+  "osm_type": "residential",
+  "display_name": "Uquia, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "santa-ana-srl/3"
+  ]
+ },
+ "UQUIA": {
+  "key": "UQUIA",
+  "ok": true,
+  "lat": -24.2628966,
+  "lon": -65.2200715,
+  "osm_type": "residential",
+  "display_name": "Uquia, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina",
+  "error": null,
+  "lineas": [
+   "evelia/3",
+   "santa-ana-srl/3"
+  ]
+ },
+ "MIRAFLORES": {
+  "key": "MIRAFLORES",
+  "ok": true,
+  "lat": -22.866667,
+  "lon": -65.8,
+  "osm_type": "locality",
+  "display_name": "Miraflores, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "TAMBILLOS": {
+  "key": "TAMBILLOS",
+  "ok": true,
+  "lat": -22.8968768,
+  "lon": -65.9628641,
+  "osm_type": "hamlet",
+  "display_name": "Tambillos, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "SAUSALITO": {
+  "key": "SAUSALITO",
+  "ok": true,
+  "lat": -23.2862254,
+  "lon": -65.9671015,
+  "osm_type": "village",
+  "display_name": "Sausalito, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "fdo-gutierrez-e-hijos-srl/56"
+  ]
+ },
+ "PTE. DIQUE LOS ALISOS": {
+  "key": "PTE DIQUE LOS ALISOS",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "figueroa/50"
+  ]
+ },
+ "LOS ALISOS": {
+  "key": "LOS ALISOS",
+  "ok": true,
+  "lat": -24.2720245,
+  "lon": -65.293911,
+  "osm_type": "village",
+  "display_name": "Los Alisos, Municipio de San Antonio, Departamento San Antonio, Jujuy, Y4600AXX, Argentina",
+  "error": null,
+  "lineas": [
+   "figueroa/50",
+   "futuro-srl/9",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "EL CARMEN": {
+  "key": "EL CARMEN",
+  "ok": true,
+  "lat": -24.3888414,
+  "lon": -65.2615664,
+  "osm_type": "administrative",
+  "display_name": "Municipio de El Carmen, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "futuro-srl/9",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "MONTERRICO": {
+  "key": "MONTERRICO",
+  "ok": true,
+  "lat": -24.4415518,
+  "lon": -65.1646447,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Monterrico, Departamento El Carmen, Jujuy, 4608, Argentina",
+  "error": null,
+  "lineas": [
+   "futuro-srl/9",
+   "gral-savio/25",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "M. VERON": {
+  "key": "M VERON",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "futuro-srl/9",
+   "gral-savio/25"
+  ]
+ },
+ "PERICO": {
+  "key": "PERICO",
+  "ok": true,
+  "lat": -24.3761853,
+  "lon": -65.1181555,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Perico, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "futuro-srl/9",
+   "gral-savio/25"
+  ]
+ },
+ "COCHINOCA": {
+  "key": "COCHINOCA",
+  "ok": true,
+  "lat": -22.7449258,
+  "lon": -65.8960162,
+  "osm_type": "village",
+  "display_name": "Cochinoca, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gch-gaspar/40",
+   "transporte-zoe/40"
+  ]
+ },
+ "QUETA": {
+  "key": "QUETA",
+  "ok": true,
+  "lat": -22.679953,
+  "lon": -65.9722727,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Queta, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gch-gaspar/40",
+   "transporte-zoe/40"
+  ]
+ },
+ "ABRA DE QUETA": {
+  "key": "ABRA DE QUETA",
+  "ok": true,
+  "lat": -22.679953,
+  "lon": -65.9722727,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Queta, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gch-gaspar/40",
+   "transporte-zoe/40"
+  ]
+ },
+ "MUÑAYOC": {
+  "key": "MUNAYOC",
+  "ok": true,
+  "lat": -22.6986225,
+  "lon": -66.1298915,
+  "osm_type": "hamlet",
+  "display_name": "Muñayoc, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gch-gaspar/40",
+   "transporte-zoe/40"
+  ]
+ },
+ "OVEJERIA": {
+  "key": "OVEJERIA",
+  "ok": true,
+  "lat": -23.5487261,
+  "lon": -65.3375217,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Ovejeria, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "P. BLANCA.": {
+  "key": "P BLANCA",
+  "ok": true,
+  "lat": -24.535051,
+  "lon": -65.072471,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25"
+  ]
+ },
+ "PAMPA BLANCA": {
+  "key": "PAMPA BLANCA",
+  "ok": true,
+  "lat": -24.535051,
+  "lon": -65.072471,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-A",
+   "gral-savio/25-B",
+   "gral-savio/25-C"
+  ]
+ },
+ "PICHANAS": {
+  "key": "PICHANAS",
+  "ok": true,
+  "lat": -24.5755728,
+  "lon": -64.9625952,
+  "osm_type": "hamlet",
+  "display_name": "Las Pichanas, Municipio de Aguas Calientes, Departamento El Carmen, Jujuy, 4431, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-A"
+  ]
+ },
+ "MANANTIALES": {
+  "key": "MANANTIALES",
+  "ok": true,
+  "lat": -24.5339026,
+  "lon": -64.9772447,
+  "osm_type": "village",
+  "display_name": "Los Manantiales, Municipio de Puesto Viejo, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-A",
+   "gral-savio/25-B",
+   "gral-savio/25-C"
+  ]
+ },
+ "PUESTO VIEJO": {
+  "key": "PUESTO VIEJO",
+  "ok": true,
+  "lat": -24.4824596,
+  "lon": -64.9665538,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Puesto Viejo, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-B",
+   "gral-savio/25-C"
+  ]
+ },
+ "SAN ANTONIO": {
+  "key": "SAN ANTONIO",
+  "ok": true,
+  "lat": -24.3703757,
+  "lon": -65.3315958,
+  "osm_type": "administrative",
+  "display_name": "San Antonio, Municipio de San Antonio, Departamento San Antonio, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-B",
+   "gral-savio/25-C"
+  ]
+ },
+ "PAMPA VIEJA": {
+  "key": "PAMPA VIEJA",
+  "ok": true,
+  "lat": -24.5172039,
+  "lon": -65.0308976,
+  "osm_type": "isolated_dwelling",
+  "display_name": "Pampa Vieja, Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-B",
+   "gral-savio/25-C"
+  ]
+ },
+ "MANATIALES": {
+  "key": "MANATIALES",
+  "ok": true,
+  "lat": -24.5339026,
+  "lon": -64.9772447,
+  "osm_type": "village",
+  "display_name": "Los Manantiales, Municipio de Puesto Viejo, Departamento El Carmen, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-C"
+  ]
+ },
+ "MAQ VERON": {
+  "key": "MAQ VERON",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "gral-savio/25-C",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "MAQ . VERON": {
+  "key": "MAQ VERON",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "gral-savio/25-C",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "MAQ. VERON": {
+  "key": "MAQ VERON",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "gral-savio/25-C",
+   "san-cayetano-srl/9"
+  ]
+ },
+ "LA OVEJERIA X Alto Verde": {
+  "key": "LA OVEJERIA X ALTO VERDE",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "gral-savio/25-C"
+  ]
+ },
+ "CIUDAD PERICO": {
+  "key": "CIUDAD PERICO",
+  "ok": true,
+  "lat": -24.3692855,
+  "lon": -65.1072822,
+  "osm_type": "suburb",
+  "display_name": "La Nueva Ciudad, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina",
+  "error": null,
+  "lineas": [
+   "gral-savio/25-C"
+  ]
+ },
+ "PURMAMARCA CRUCE": {
+  "key": "PURMAMARCA CRUCE",
+  "ok": true,
+  "lat": -23.74655,
+  "lon": -65.4992167,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "jama-bus/3"
+  ]
+ },
+ "Sale": {
+  "key": "SALE",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "linea-60-jujuy-la-mendieta/60",
+   "san-jose-s-a-linea-15-60/60"
+  ]
+ },
+ "Rinconada": {
+  "key": "RINCONADA",
+  "ok": true,
+  "lat": -22.440454,
+  "lon": -66.1664137,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "RINCONADA": {
+  "key": "RINCONADA",
+  "ok": true,
+  "lat": -22.440454,
+  "lon": -66.1664137,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "pana-bus/39",
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "Rio Cincel": {
+  "key": "RIO CINCEL",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "Escuela Cienego Grande": {
+  "key": "ESCUELA CIENEGO GRANDE",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "Empalme Morros": {
+  "key": "EMPALME MORROS",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "Esc. Santo Domingo": {
+  "key": "ESC SANTO DOMINGO",
+  "ok": true,
+  "lat": -24.3860287,
+  "lon": -65.1472356,
+  "osm_type": "school",
+  "display_name": "Angelica Guevara. Esc. N° 24 Brig. Gra. Cornelio Saavedra., Los Paraísos, 100 Viviendas o Virgen de Guadalupe, Santo Domingo, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina",
+  "error": null,
+  "lineas": [
+   "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/65"
+  ]
+ },
+ "LOTE LIBERTAD": {
+  "key": "LOTE LIBERTAD",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "YUTO": {
+  "key": "YUTO",
+  "ok": true,
+  "lat": -23.6428337,
+  "lon": -64.4716037,
+  "osm_type": "administrative",
+  "display_name": "Yuto, Municipio de Yuto, Departamento Ledesma, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "purmamarca-jv-sas/68"
+  ]
+ },
+ "Rio Lozano": {
+  "key": "RIO LOZANO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "t-cruz/73"
+  ]
+ },
+ "Casa Condori": {
+  "key": "CASA CONDORI",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "t-cruz/73"
+  ]
+ },
+ "El Durazno": {
+  "key": "EL DURAZNO",
+  "ok": true,
+  "lat": -23.1971586,
+  "lon": -65.3446637,
+  "osm_type": "neighbourhood",
+  "display_name": "El Durazno, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina",
+  "error": null,
+  "lineas": [
+   "t-cruz/73"
+  ]
+ },
+ "Cementerio": {
+  "key": "CEMENTERIO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "t-cruz/73"
+  ]
+ },
+ "Rio Tesorero": {
+  "key": "RIO TESORERO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "t-cruz/73"
+  ]
+ },
+ "Laguna de Tesorero": {
+  "key": "LAGUNA DE TESORERO",
+  "ok": true,
+  "lat": -23.9524693,
+  "lon": -65.2980518,
+  "osm_type": "water",
+  "display_name": "Laguna de Tesorero, Tesorero, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "t-cruz/73"
+  ]
+ },
+ "FRAILE PINTADO": {
+  "key": "FRAILE PINTADO",
+  "ok": true,
+  "lat": -23.9425671,
+  "lon": -64.8023369,
+  "osm_type": "administrative",
+  "display_name": "Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina",
+  "error": null,
+  "lineas": [
+   "tasil/33"
+  ]
+ },
+ "L.Gral.S.M": {
+  "key": "L GRAL S M",
+  "ok": true,
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "osm_type": "administrative",
+  "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina",
+  "error": null,
+  "lineas": [
+   "tasil/33"
+  ]
+ },
+ "CRUCE RUTA 9/13": {
+  "key": "CRUCE RUTA 9 13",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "transporte-iruya/70"
+  ]
+ },
+ "ITURBE": {
+  "key": "ITURBE",
+  "ok": true,
+  "lat": -22.9786388,
+  "lon": -65.3534762,
+  "osm_type": "administrative",
+  "display_name": "Comisión Municipal de Hipólito Yrigoyen, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-iruya/70"
+  ]
+ },
+ "CHAUPI RODEO": {
+  "key": "CHAUPI RODEO",
+  "ok": true,
+  "lat": -22.9310342,
+  "lon": -65.3116762,
+  "osm_type": "hamlet",
+  "display_name": "Chaupi Rodeo, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-iruya/70"
+  ]
+ },
+ "CONDOR": {
+  "key": "CONDOR",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "transporte-iruya/70"
+  ]
+ },
+ "ABRA DEL CONDOR": {
+  "key": "ABRA DEL CONDOR",
+  "ok": true,
+  "lat": -22.8875727,
+  "lon": -65.2499296,
+  "osm_type": "saddle",
+  "display_name": "Abra del Cóndor, Municipio Iruya, Departamento Iruya, Salta, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-iruya/70"
+  ]
+ },
+ "CASTI": {
+  "key": "CASTI",
+  "ok": true,
+  "lat": -22.1624178,
+  "lon": -65.4448487,
+  "osm_type": "hamlet",
+  "display_name": "Casti, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-lopez/80"
+  ]
+ },
+ "EL CONDOR": {
+  "key": "EL CONDOR",
+  "ok": true,
+  "lat": -22.3884522,
+  "lon": -65.337405,
+  "osm_type": "administrative",
+  "display_name": "Comisión Municipal de El Cóndor, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-lopez/80"
+  ]
+ },
+ "CRUCE PERICO": {
+  "key": "CRUCE PERICO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "transporte-nahuel/86"
+  ]
+ },
+ "SAN PEDRO DE JUJUY": {
+  "key": "SAN PEDRO DE JUJUY",
+  "ok": true,
+  "lat": -24.2316261,
+  "lon": -64.8678819,
+  "osm_type": "town",
+  "display_name": "San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-nahuel/86",
+   "tu-argentina/29",
+   "tu-argentina/29-B"
+  ]
+ },
+ "RODEITO": {
+  "key": "RODEITO",
+  "ok": true,
+  "lat": -24.2707807,
+  "lon": -64.7684899,
+  "osm_type": "administrative",
+  "display_name": "Comisión Municipal de Rodeíto, Departamento San Pedro, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-nahuel/86",
+   "tu-argentina/29-B"
+  ]
+ },
+ "SANTA CLARA": {
+  "key": "SANTA CLARA",
+  "ok": true,
+  "lat": -24.3100735,
+  "lon": -64.6619555,
+  "osm_type": "residential",
+  "display_name": "Santa Clara, Municipio de Santa Clara, Departamento Santa Bárbara, Jujuy, 4501, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-nahuel/86",
+   "tu-argentina/29-B"
+  ]
+ },
+ "EL FUERTE": {
+  "key": "EL FUERTE",
+  "ok": true,
+  "lat": -24.2613091,
+  "lon": -64.4157327,
+  "osm_type": "village",
+  "display_name": "El Fuerte, Municipio de El Fuerte, Departamento Santa Bárbara, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "transporte-nahuel/86"
+  ]
+ },
+ "EL MOLLAR": {
+  "key": "EL MOLLAR",
+  "ok": true,
+  "lat": -24.2386346,
+  "lon": -65.3580363,
+  "osm_type": "residential",
+  "display_name": "BARRIO PRIVADO EL MOLLAR, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "tu-argentina/29"
+  ]
+ },
+ "EL ACHERAL": {
+  "key": "EL ACHERAL",
+  "ok": true,
+  "lat": -24.4036589,
+  "lon": -64.7998121,
+  "osm_type": "village",
+  "display_name": "El Acheral, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "tu-argentina/29"
+  ]
+ },
+ "SAN JUAN DE DIOS": {
+  "key": "SAN JUAN DE DIOS",
+  "ok": true,
+  "lat": -24.5048006,
+  "lon": -64.7107666,
+  "osm_type": "hamlet",
+  "display_name": "San Juan de Dios, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "tu-argentina/29",
+   "tu-argentina/29-B"
+  ]
+ },
+ "ARROYO COLORADO": {
+  "key": "ARROYO COLORADO",
+  "ok": true,
+  "lat": -24.3367966,
+  "lon": -64.6635438,
+  "osm_type": "village",
+  "display_name": "Arroyo Colorado, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Y4501, Argentina",
+  "error": null,
+  "lineas": [
+   "tu-argentina/29-B"
+  ]
+ },
+ "Jujuy": {
+  "key": "JUJUY",
+  "ok": true,
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "osm_type": "administrative",
+  "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "viento-del-norte/A"
+  ]
+ },
+ "La Cienaga": {
+  "key": "LA CIENAGA",
+  "ok": true,
+  "lat": -22.127487,
+  "lon": -65.7064003,
+  "osm_type": "isolated_dwelling",
+  "display_name": "La Cienaga, Municipio de La Quiaca, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "viento-del-norte/A"
+  ]
+ },
+ "Puerta de potrero": {
+  "key": "PUERTA DE POTRERO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "viento-del-norte/A"
+  ]
+ },
+ "Cruce Suripujio": {
+  "key": "CRUCE SURIPUJIO",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "no_geocodificable",
+  "lineas": [
+   "yasuvi-srl/88"
+  ]
+ },
+ "Inticancha": {
+  "key": "INTICANCHA",
+  "ok": true,
+  "lat": -22.1103708,
+  "lon": -65.3334501,
+  "osm_type": "river",
+  "display_name": "Río Inticancha, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "yasuvi-srl/88"
+  ]
+ },
+ "Angosto": {
+  "key": "ANGOSTO",
+  "ok": true,
+  "lat": -23.9972878,
+  "lon": -66.621325,
+  "osm_type": "peak",
+  "display_name": "Cerro Angosto de Sijes, Municipio de Susques, Departamento Susques, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "yasuvi-srl/88"
+  ]
+ },
+ "Saladillos": {
+  "key": "SALADILLOS",
+  "ok": false,
+  "lat": null,
+  "lon": null,
+  "osm_type": null,
+  "display_name": null,
+  "error": "sin_resultado",
+  "lineas": [
+   "yasuvi-srl/88"
+  ]
+ },
+ "Larcas": {
+  "key": "LARCAS",
+  "ok": true,
+  "lat": -22.1036825,
+  "lon": -65.2490797,
+  "osm_type": "hamlet",
+  "display_name": "Larcas, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "yasuvi-srl/88"
+  ]
+ },
+ "Suripujio": {
+  "key": "SURIPUJIO",
+  "ok": true,
+  "lat": -22.1898183,
+  "lon": -65.3220582,
+  "osm_type": "hamlet",
+  "display_name": "Suripujio, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina",
+  "error": null,
+  "lineas": [
+   "yasuvi-srl/88"
+  ]
+ }
+}

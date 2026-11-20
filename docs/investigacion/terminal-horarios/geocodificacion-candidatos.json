@@ -1,0 +1,3260 @@
+{
+ "SAN SALVADOR DE JUJUY": {
+  "nombre": "San Salvador de Jujuy",
+  "query": "San Salvador de Jujuy",
+  "candidatos": [
+   {
+    "lat": -24.18526,
+    "lon": -65.29948,
+    "tipo": "administrative",
+    "importancia": 0.5206133612386116,
+    "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   }
+  ]
+ },
+ "PURMAMARCA PUEBLO": {
+  "nombre": "Purmamarca-pueblo",
+  "query": "Purmamarca",
+  "candidatos": [
+   {
+    "lat": -23.74655,
+    "lon": -65.49922,
+    "tipo": "administrative",
+    "importancia": 0.36054710293380643,
+    "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "LIPAN": {
+  "nombre": "LIPAN",
+  "query": "LIPAN",
+  "candidatos": [
+   {
+    "lat": -23.89451,
+    "lon": -65.99172,
+    "tipo": "hamlet",
+    "importancia": 0.1333833348592355,
+    "display_name": "Lipán, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.64837,
+    "lon": -65.82771,
+    "tipo": "trunk",
+    "importancia": 0.1679799034751623,
+    "display_name": "Cuesta de Lipán, Saladillo, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.70911,
+    "lon": -65.67496,
+    "tipo": "trunk",
+    "importancia": 0.1679799034751623,
+    "display_name": "Cuesta de Lipán, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.69845,
+    "lon": -65.55534,
+    "tipo": "trunk",
+    "importancia": 0.1679799034751623,
+    "display_name": "Cuesta de Lipán, La Ciénaga, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.73626,
+    "lon": -65.51127,
+    "tipo": "tertiary",
+    "importancia": 0.1679799034751623,
+    "display_name": "Cuesta de Lipán, Quebrada Coquena, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.70529,
+    "lon": -65.53675,
+    "tipo": "trunk",
+    "importancia": 0.1679799034751623,
+    "display_name": "Cuesta de Lipán, Patacal, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.73134,
+    "lon": -65.51598,
+    "tipo": "tertiary",
+    "importancia": 0.1679799034751623,
+    "display_name": "Cuesta de Lipán, Chalala, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "POTRERRILLO": {
+  "nombre": "POTRERRILLO",
+  "query": "Potrerillos, Jujuy",
+  "candidatos": [
+   {
+    "lat": -23.50698,
+    "lon": -65.42353,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067127893492027,
+    "display_name": "Potrerillos, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina"
+   }
+  ]
+ },
+ "AGUAS BLANCAS": {
+  "nombre": "AGUAS BLANCAS",
+  "query": "AGUAS BLANCAS",
+  "candidatos": [
+   {
+    "lat": -22.73588,
+    "lon": -64.35668,
+    "tipo": "village",
+    "importancia": 0.3090170114439377,
+    "display_name": "Aguas Blancas, Municipio de Aguas Blancas, Orán, Salta, Argentina"
+   },
+   {
+    "lat": -23.70276,
+    "lon": -65.67612,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10671666819256884,
+    "display_name": "Aguas Blancas, Municipio de Tumbaya, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.75495,
+    "lon": -65.1762,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670689936675057,
+    "display_name": "Aguas Blancas, Corpusnioc, Municipio Iruya, Departamento Iruya, Salta, 4633, Argentina"
+   },
+   {
+    "lat": -24.72686,
+    "lon": -65.40279,
+    "tipo": "residential",
+    "importancia": 0.05339352025635153,
+    "display_name": "Aguas Blancas, U.N.Sa., B° Castañares, Bº Leopoldo Lugones, Salta, Capital, Salta, Argentina"
+   },
+   {
+    "lat": -24.26035,
+    "lon": -65.21565,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Aguas Blancas, Paso de Jama, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   }
+  ]
+ },
+ "CRUCE COLORADOS": {
+  "nombre": "CRUCE COLORADOS",
+  "query": null,
+  "candidatos": []
+ },
+ "EMPALME RUTA 72 EX 40": {
+  "nombre": "EMPALME RUTA 72 (EX 40)",
+  "query": null,
+  "candidatos": []
+ },
+ "SANTUARIO TRES POZOS": {
+  "nombre": "SANTUARIO TRES POZOS",
+  "query": "SANTUARIO TRES POZOS",
+  "candidatos": [
+   {
+    "lat": -23.53274,
+    "lon": -65.9638,
+    "tipo": "police",
+    "importancia": 3.75242236972155e-05,
+    "display_name": "Destacamento Santuario de Tres Pozos - UR3, Avda Independencia, Santuario de Tres Pozos, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CRUCE ABDON CASTRO TOLAY": {
+  "nombre": "CRUCE ABDON CASTRO TOLAY",
+  "query": null,
+  "candidatos": []
+ },
+ "SUSQUES": {
+  "nombre": "SUSQUES",
+  "query": "SUSQUES",
+  "candidatos": [
+   {
+    "lat": -23.39918,
+    "lon": -66.36757,
+    "tipo": "administrative",
+    "importancia": 0.3453315576369598,
+    "display_name": "Municipio de Susques, Departamento Susques, Jujuy, 4641, Argentina"
+   }
+  ]
+ },
+ "POTRERRILLOS": {
+  "nombre": "POTRERRILLOS",
+  "query": "Potrerillos, Jujuy",
+  "candidatos": [
+   {
+    "lat": -23.50698,
+    "lon": -65.42353,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067127893492027,
+    "display_name": "Potrerillos, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina"
+   }
+  ]
+ },
+ "LIB GRAL SAN MARTIN": {
+  "nombre": "LIB GRAL SAN MARTIN",
+  "query": "Libertador General San Martín",
+  "candidatos": [
+   {
+    "lat": -23.80934,
+    "lon": -64.79217,
+    "tipo": "administrative",
+    "importancia": 0.3809657170471295,
+    "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina"
+   }
+  ]
+ },
+ "JORDAN": {
+  "nombre": "JORDAN",
+  "query": "JORDAN",
+  "candidatos": [
+   {
+    "lat": -23.66475,
+    "lon": -64.9539,
+    "tipo": "locality",
+    "importancia": 0.06670229877164874,
+    "display_name": "Termas del Jordán, Municipio de Valle Grande, Departamento Valle Grande, Jujuy, 4655, Argentina"
+   },
+   {
+    "lat": -24.23818,
+    "lon": -64.88102,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Ricardo López Jórdan, La Merced, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -23.64855,
+    "lon": -64.93761,
+    "tipo": "attraction",
+    "importancia": 3.000152590214416e-05,
+    "display_name": "Río Jordan, Ruta Provincial 83, Municipio de San Francisco, Departamento Valle Grande, Jujuy, 4655, Argentina"
+   }
+  ]
+ },
+ "SAN FRANCISCO": {
+  "nombre": "SAN FRANCISCO",
+  "query": "SAN FRANCISCO",
+  "candidatos": [
+   {
+    "lat": -23.62245,
+    "lon": -64.94936,
+    "tipo": "administrative",
+    "importancia": 0.2133633348592355,
+    "display_name": "Municipio de San Francisco, Departamento Valle Grande, Jujuy, 4655, Argentina"
+   },
+   {
+    "lat": -22.00101,
+    "lon": -66.17351,
+    "tipo": "hamlet",
+    "importancia": 0.13337461280231935,
+    "display_name": "San Francisco, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.41489,
+    "lon": -65.25799,
+    "tipo": "hamlet",
+    "importancia": 0.13336833524071104,
+    "display_name": "San Francisco, Municipio de Nazareno, Santa Victoria, Salta, Argentina"
+   },
+   {
+    "lat": -23.70616,
+    "lon": -64.54257,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670433127336536,
+    "display_name": "San Francisco, Municipio de Caimancito, Departamento Ledesma, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.22485,
+    "lon": -64.87092,
+    "tipo": "neighbourhood",
+    "importancia": 0.08005000152590216,
+    "display_name": "San Francisco, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -23.80077,
+    "lon": -64.78573,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004517509727624,
+    "display_name": "San Francisco, Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina"
+   },
+   {
+    "lat": -24.43901,
+    "lon": -65.16376,
+    "tipo": "neighbourhood",
+    "importancia": 0.08003960860608832,
+    "display_name": "San Francisco, Municipio de Monterrico, Departamento El Carmen, Jujuy, 4608, Argentina"
+   }
+  ]
+ },
+ "HUACANQUI": {
+  "nombre": "HUACANQUI",
+  "query": "HUACANQUI",
+  "candidatos": [
+   {
+    "lat": -23.54153,
+    "lon": -64.95318,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670647364003964,
+    "display_name": "Huacanqui, Municipio de Valle Grande, Departamento Valle Grande, Jujuy, Argentina"
+   }
+  ]
+ },
+ "YERBA BUENA": {
+  "nombre": "YERBA BUENA",
+  "query": "YERBA BUENA",
+  "candidatos": [
+   {
+    "lat": -24.06693,
+    "lon": -65.23179,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10672449759670402,
+    "display_name": "Yerba Buena, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.50823,
+    "lon": -64.94435,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670647364003964,
+    "display_name": "Yerba Buena, Municipio de Valle Grande, Departamento Valle Grande, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.22911,
+    "lon": -65.17487,
+    "tipo": "unclassified",
+    "importancia": 0.05337894331273362,
+    "display_name": "Yerba Buena, Centro Forestal, Forestal, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4612XAS, Argentina"
+   }
+  ]
+ },
+ "VALLE GRANDE": {
+  "nombre": "VALLE GRANDE",
+  "query": "VALLE GRANDE",
+  "candidatos": [
+   {
+    "lat": -23.47675,
+    "lon": -64.94602,
+    "tipo": "administrative",
+    "importancia": 0.21337314030670632,
+    "display_name": "Municipio de Valle Grande, Departamento Valle Grande, Jujuy, Argentina"
+   }
+  ]
+ },
+ "PENA ALTA": {
+  "nombre": "PEÑA ALTA",
+  "query": "PEÑA ALTA",
+  "candidatos": [
+   {
+    "lat": -23.98438,
+    "lon": -65.81487,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10671666819256884,
+    "display_name": "Peña Alta, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.58408,
+    "lon": -64.97574,
+    "tipo": "locality",
+    "importancia": 0.06670229877164874,
+    "display_name": "Peña Alta, Municipio de Valle Grande, Departamento Valle Grande, Jujuy, 4655, Argentina"
+   }
+  ]
+ },
+ "PAMPICHELA": {
+  "nombre": "PAMPICHELA",
+  "query": "Pampichuela, Jujuy",
+  "candidatos": [
+   {
+    "lat": -23.55502,
+    "lon": -65.00872,
+    "tipo": "administrative",
+    "importancia": 0.21336896543831538,
+    "display_name": "Municipio de Pampichuela, Departamento Valle Grande, Jujuy, 4513, Argentina"
+   }
+  ]
+ },
+ "VALLE COLORADO": {
+  "nombre": "VALLE COLORADO",
+  "query": "VALLE COLORADO",
+  "candidatos": [
+   {
+    "lat": -23.41366,
+    "lon": -64.93343,
+    "tipo": "village",
+    "importancia": 0.14670327687495227,
+    "display_name": "Valle Colorado, Municipio de Santa Ana, Departamento Valle Grande, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.25447,
+    "lon": -65.27522,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Valle Colorado, Bicentenario, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "CRUCE RUTA NAC 40": {
+  "nombre": "CRUCE RUTA NAC. 40",
+  "query": null,
+  "candidatos": []
+ },
+ "LA QUIACA": {
+  "nombre": "La Quiaca",
+  "query": "La Quiaca",
+  "candidatos": [
+   {
+    "lat": -22.10446,
+    "lon": -65.59669,
+    "tipo": "administrative",
+    "importancia": 0.4032238424858545,
+    "display_name": "Municipio de La Quiaca, Departamento Yavi, Jujuy, 4650, Argentina"
+   },
+   {
+    "lat": -22.10868,
+    "lon": -65.59956,
+    "tipo": "administrative",
+    "importancia": 0.186713982604715,
+    "display_name": "La Quiaca, Municipio de La Quiaca, Departamento Yavi, Jujuy, 4650, Argentina"
+   }
+  ]
+ },
+ "CIENEGUILLAS": {
+  "nombre": "CIENEGUILLAS",
+  "query": "CIENEGUILLAS",
+  "candidatos": [
+   {
+    "lat": -22.10054,
+    "lon": -65.86694,
+    "tipo": "administrative",
+    "importancia": 0.21335437628747994,
+    "display_name": "Municipio de Cieneguillas, Departamento Santa Catalina, Jujuy, Argentina"
+   }
+  ]
+ },
+ "EMP YOSCABA": {
+  "nombre": "EMP. YOSCABA",
+  "query": "Yoscaba, Jujuy",
+  "candidatos": [
+   {
+    "lat": -22.16621,
+    "lon": -66.02502,
+    "tipo": "village",
+    "importancia": 0.14668770962081326,
+    "display_name": "Yoscaba, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.26288,
+    "lon": -65.22754,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Yoscaba, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   }
+  ]
+ },
+ "CUESTA DE URON": {
+  "nombre": "CUESTA DE URON",
+  "query": "Cuesta de Urón, Jujuy",
+  "candidatos": []
+ },
+ "ORATORIO": {
+  "nombre": "ORATORIO",
+  "query": null,
+  "candidatos": []
+ },
+ "FILDOS DE ORO": {
+  "nombre": "FILDOS DE ORO",
+  "query": "FILDOS DE ORO",
+  "candidatos": []
+ },
+ "CABRERIA": {
+  "nombre": "CABRERIA",
+  "query": "CABRERIA",
+  "candidatos": [
+   {
+    "lat": -22.07916,
+    "lon": -66.25731,
+    "tipo": "hamlet",
+    "importancia": 0.13337461280231935,
+    "display_name": "Cabrería, Municipio de Cusi Cusi, Departamento Santa Catalina, Jujuy, Argentina"
+   }
+  ]
+ },
+ "HUMAHUACA": {
+  "nombre": "HUMAHUACA",
+  "query": "HUMAHUACA",
+  "candidatos": [
+   {
+    "lat": -23.20403,
+    "lon": -65.34878,
+    "tipo": "administrative",
+    "importancia": 0.39862612808608605,
+    "display_name": "Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina"
+   },
+   {
+    "lat": -23.2067,
+    "lon": -65.34957,
+    "tipo": "administrative",
+    "importancia": 0.186713894102388,
+    "display_name": "Humahuaca, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina"
+   }
+  ]
+ },
+ "ACCESO VALIAZO": {
+  "nombre": "ACCESO VALIAZO",
+  "query": null,
+  "candidatos": []
+ },
+ "PUCARA": {
+  "nombre": "PUCARA",
+  "query": "PUCARA",
+  "candidatos": [
+   {
+    "lat": -22.10979,
+    "lon": -66.1364,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670794613565268,
+    "display_name": "Pucara, Oratorio, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.22432,
+    "lon": -64.8575,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Pucara, Túpac Amaru, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -23.77702,
+    "lon": -64.76636,
+    "tipo": "residential",
+    "importancia": 0.05337283970397494,
+    "display_name": "Pucara, Municipio de Calilegua, Departamento Ledesma, Jujuy, 4512, Argentina"
+   },
+   {
+    "lat": -23.20218,
+    "lon": -65.24844,
+    "tipo": "hamlet",
+    "importancia": 0.1333805607690547,
+    "display_name": "Pucará, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.19693,
+    "lon": -65.20617,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10671389410238802,
+    "display_name": "Pucará, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.23653,
+    "lon": -65.27203,
+    "tipo": "living_street",
+    "importancia": 0.053391164263370684,
+    "display_name": "Pucará, Asentamiento Aeroclub Sector 1, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.22616,
+    "lon": -64.85325,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Pucará, 195 VIVIENDAS, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -23.57724,
+    "lon": -65.3922,
+    "tipo": "living_street",
+    "importancia": 0.053379456015869346,
+    "display_name": "Pucará, Centro, Tilcara, Municipio de Tilcara, Departamento Tilcara, Jujuy, Y4624AFN, Argentina"
+   }
+  ]
+ },
+ "ABRA DE CIANZO": {
+  "nombre": "ABRA DE CIANZO",
+  "query": "ABRA DE CIANZO",
+  "candidatos": []
+ },
+ "APARZO": {
+  "nombre": "APARZO",
+  "query": "APARZO",
+  "candidatos": [
+   {
+    "lat": -23.09964,
+    "lon": -65.18642,
+    "tipo": "hamlet",
+    "importancia": 0.1333833348592355,
+    "display_name": "Aparzo, Municipio de Humahuaca, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.15267,
+    "lon": -65.12967,
+    "tipo": "administrative",
+    "importancia": 0.2133833348592355,
+    "display_name": "Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "PALCA DE APARZO": {
+  "nombre": "PALCA DE APARZO",
+  "query": "PALCA DE APARZO",
+  "candidatos": [
+   {
+    "lat": -24.26414,
+    "lon": -65.22668,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Palca de Aparzo, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   },
+   {
+    "lat": -23.12318,
+    "lon": -65.13364,
+    "tipo": "hamlet",
+    "importancia": 0.04539457909600718,
+    "display_name": "Palca de Aparzo, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.1227,
+    "lon": -65.1346,
+    "tipo": "alpine_hut",
+    "importancia": 5.000152590214416e-05,
+    "display_name": "Palca de Aparzo, 21 de Enero, Palca de Aparzo, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "VARAS": {
+  "nombre": "VARAS",
+  "query": "VARAS",
+  "candidatos": [
+   {
+    "lat": -23.09889,
+    "lon": -65.10906,
+    "tipo": "hamlet",
+    "importancia": 0.1333833348592355,
+    "display_name": "Varas, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.10061,
+    "lon": -65.11144,
+    "tipo": "alpine_hut",
+    "importancia": 5.000152590214416e-05,
+    "display_name": "Varas palca de aparzo, 21 de Enero, Palca de Aparzo, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "PUERTA DE ZENTA": {
+  "nombre": "PUERTA DE ZENTA",
+  "query": null,
+  "candidatos": []
+ },
+ "CIANZO": {
+  "nombre": "CIANZO",
+  "query": "CIANZO",
+  "candidatos": [
+   {
+    "lat": -23.17332,
+    "lon": -65.1583,
+    "tipo": "hamlet",
+    "importancia": 0.1333833348592355,
+    "display_name": "Cianzo, Municipio de Humahuaca, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.26102,
+    "lon": -66.09113,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067041908903639,
+    "display_name": "Cianzo, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.22675,
+    "lon": -65.27249,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Cianzo, 127 Viviendas (Barrio de Gendarmeria Nacional), 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.22833,
+    "lon": -65.27232,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Cianzo, Las Marías, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.23001,
+    "lon": -65.27228,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Cianzo, El Paraíso, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -23.17299,
+    "lon": -65.15858,
+    "tipo": "alpine_hut",
+    "importancia": 5.000152590214416e-05,
+    "display_name": "Cianzo, Ruta Provincial 73, Municipio de Palca de Aparzo, Departamento Humahuaca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "L G SAN MARTIN": {
+  "nombre": "L.G. SAN MARTIN",
+  "query": "Libertador General San Martín",
+  "candidatos": [
+   {
+    "lat": -23.80934,
+    "lon": -64.79217,
+    "tipo": "administrative",
+    "importancia": 0.3809657170471295,
+    "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina"
+   }
+  ]
+ },
+ "F PINTADO": {
+  "nombre": "F. PINTADO",
+  "query": "F. PINTADO",
+  "candidatos": [
+   {
+    "lat": -23.94316,
+    "lon": -64.80094,
+    "tipo": "station",
+    "importancia": 3.813153276870401e-05,
+    "display_name": "Fraile Pintado, Acceso a la estación, Ferrocarril, Fraile Pintado, Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina"
+   },
+   {
+    "lat": -23.94272,
+    "lon": -64.80129,
+    "tipo": "neighbourhood",
+    "importancia": 0.08003813153276872,
+    "display_name": "Ferrocarril, Fraile Pintado, Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina"
+   },
+   {
+    "lat": -23.94257,
+    "lon": -64.80234,
+    "tipo": "administrative",
+    "importancia": 0.3212490653681812,
+    "display_name": "Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina"
+   }
+  ]
+ },
+ "CHALICAN": {
+  "nombre": "CHALICAN",
+  "query": "CHALICAN",
+  "candidatos": [
+   {
+    "lat": -24.07046,
+    "lon": -64.80709,
+    "tipo": "village",
+    "importancia": 0.14670479819943538,
+    "display_name": "Chalicán, Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.26792,
+    "lon": -65.22056,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Chalicán, Las Tipas, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613ATN, Argentina"
+   }
+  ]
+ },
+ "EL QUEMADO": {
+  "nombre": "EL QUEMADO",
+  "query": "EL QUEMADO",
+  "candidatos": [
+   {
+    "lat": -24.10555,
+    "lon": -64.82512,
+    "tipo": "administrative",
+    "importancia": 0.16005000152590218,
+    "display_name": "El Quemado, Comisión Municipal de Arrayanal, Departamento San Pedro, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.10537,
+    "lon": -64.82517,
+    "tipo": "hamlet",
+    "importancia": 0.1333833348592355,
+    "display_name": "El Quemado, Comisión Municipal de Arrayanal, Departamento San Pedro, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.95268,
+    "lon": -65.27815,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670647364003964,
+    "display_name": "El Quemado, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.23088,
+    "lon": -65.27387,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Quemado, El Paraíso, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.22678,
+    "lon": -65.274,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Quemado, 127 Viviendas (Barrio de Gendarmeria Nacional), 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.2282,
+    "lon": -65.27396,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Quemado, Las Marías, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.27547,
+    "lon": -65.22306,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "El Quemado, Las Tipas, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613ATN, Argentina"
+   }
+  ]
+ },
+ "ARRAYANAL": {
+  "nombre": "ARRAYANAL",
+  "query": "ARRAYANAL",
+  "candidatos": [
+   {
+    "lat": -24.17787,
+    "lon": -64.84155,
+    "tipo": "village",
+    "importancia": 0.14671666819256882,
+    "display_name": "Arrayanal, Comisión Municipal de Arrayanal, Departamento San Pedro, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.86142,
+    "lon": -65.09179,
+    "tipo": "hamlet",
+    "importancia": 0.13337146486610207,
+    "display_name": "Arrayanal, Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.12835,
+    "lon": -64.77183,
+    "tipo": "administrative",
+    "importancia": 0.21336924773022045,
+    "display_name": "Comisión Municipal de Arrayanal, Departamento San Pedro, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SAN PEDRO": {
+  "nombre": "SAN PEDRO",
+  "query": "SAN PEDRO",
+  "candidatos": [
+   {
+    "lat": -22.62846,
+    "lon": -65.02174,
+    "tipo": "administrative",
+    "importancia": 0.18671166781109327,
+    "display_name": "San Pedro, Municipio Iruya, Departamento Iruya, Salta, Argentina"
+   },
+   {
+    "lat": -22.64345,
+    "lon": -65.12018,
+    "tipo": "hamlet",
+    "importancia": 0.13337833447775996,
+    "display_name": "San Pedro, Municipio Iruya, Departamento Iruya, Salta, Argentina"
+   },
+   {
+    "lat": -22.4,
+    "lon": -64.03333,
+    "tipo": "locality",
+    "importancia": 0.06670239490348669,
+    "display_name": "San Pedro, Municipio de General Mosconi, General San Martín, Salta, Argentina"
+   },
+   {
+    "lat": -24.79678,
+    "lon": -65.45126,
+    "tipo": "residential",
+    "importancia": 0.05339352025635153,
+    "display_name": "San Pedro, B° San Pablo, Nueva Esperanza (Asentamiento), Salta, Capital, Salta, A4400GHA, Argentina"
+   },
+   {
+    "lat": -24.26894,
+    "lon": -65.22086,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "San Pedro (ex calle El Fuerte), Las Tipas, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613ATN, Argentina"
+   },
+   {
+    "lat": -23.80599,
+    "lon": -64.79488,
+    "tipo": "residential",
+    "importancia": 0.05337850843060956,
+    "display_name": "San Pedro, Nuestra Señora del Milagro (518 Viv), 40 Hectáreas, Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina"
+   },
+   {
+    "lat": -24.37762,
+    "lon": -65.28316,
+    "tipo": "unclassified",
+    "importancia": 0.05337583199816888,
+    "display_name": "San Pedro, Barrio Finca 23 de Agosto ex El Tipal, Loteo Apaza, Municipio de El Carmen, Departamento El Carmen, Jujuy, Y4603, Argentina"
+   },
+   {
+    "lat": -24.36801,
+    "lon": -65.11876,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "San Pedro, San Mateo, CARLOS PELLIGRINI, Santa Rosa, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   }
+  ]
+ },
+ "S S DE JUJUY": {
+  "nombre": "S.S.DE JUJUY",
+  "query": "S.S.DE JUJUY",
+  "candidatos": [
+   {
+    "lat": -24.18526,
+    "lon": -65.29948,
+    "tipo": "administrative",
+    "importancia": 0.5206133612386116,
+    "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.23163,
+    "lon": -64.86788,
+    "tipo": "town",
+    "importancia": 0.4041879687077734,
+    "display_name": "San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -24.45745,
+    "lon": -64.68293,
+    "tipo": "administrative",
+    "importancia": 0.2133833348592355,
+    "display_name": "Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Argentina"
+   }
+  ]
+ },
+ "BARRANCAS": {
+  "nombre": "BARRANCAS",
+  "query": "BARRANCAS",
+  "candidatos": [
+   {
+    "lat": -23.34201,
+    "lon": -66.0914,
+    "tipo": "administrative",
+    "importancia": 0.31017616620231897,
+    "display_name": "Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, J4641, Argentina"
+   },
+   {
+    "lat": -22.4345,
+    "lon": -66.42192,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670479819943539,
+    "display_name": "Barrancas, Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CASABINDO": {
+  "nombre": "CASABINDO",
+  "query": "CASABINDO",
+  "candidatos": [
+   {
+    "lat": -22.98463,
+    "lon": -66.0334,
+    "tipo": "village",
+    "importancia": 0.2507397701059262,
+    "display_name": "Casabindo, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.19641,
+    "lon": -65.30064,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Casabindo, Alto Gorriti, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607BLB, Argentina"
+   },
+   {
+    "lat": -24.1962,
+    "lon": -65.30171,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Casabindo, Alto Gorriti, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607BLB, Argentina"
+   },
+   {
+    "lat": -24.19632,
+    "lon": -65.30172,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Casabindo, Mariano Moreno, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607BLB, Argentina"
+   },
+   {
+    "lat": -24.26206,
+    "lon": -65.2231,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Casabindo, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   },
+   {
+    "lat": -24.38349,
+    "lon": -65.12227,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Casabindo, La Esperanza, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina"
+   }
+  ]
+ },
+ "SANTA ANA": {
+  "nombre": "SANTA ANA",
+  "query": "SANTA ANA",
+  "candidatos": [
+   {
+    "lat": -23.35597,
+    "lon": -64.98915,
+    "tipo": "administrative",
+    "importancia": 0.2772938966131108,
+    "display_name": "Municipio de Santa Ana, Departamento Valle Grande, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.45222,
+    "lon": -66.40639,
+    "tipo": "hamlet",
+    "importancia": 0.13337146486610207,
+    "display_name": "Santa Ana, Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.16008,
+    "lon": -65.77139,
+    "tipo": "hamlet",
+    "importancia": 0.13336986114290073,
+    "display_name": "Santa Ana, Municipio de Abralaite, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.2189,
+    "lon": -64.8674,
+    "tipo": "neighbourhood",
+    "importancia": 0.08005000152590216,
+    "display_name": "Santa Ana, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -24.38504,
+    "lon": -65.262,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004249866483555,
+    "display_name": "SANTA ANA, Loteo Apaza, Municipio de El Carmen, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.39187,
+    "lon": -65.11376,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004207446402682,
+    "display_name": "Santa Ana, La Paz, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina"
+   },
+   {
+    "lat": -24.44531,
+    "lon": -65.16221,
+    "tipo": "neighbourhood",
+    "importancia": 0.08003960860608832,
+    "display_name": "Santa Ana, La Caravana, Municipio de Monterrico, Departamento El Carmen, Jujuy, 4608, Argentina"
+   }
+  ]
+ },
+ "TUSAQUILLAS": {
+  "nombre": "TUSAQUILLAS",
+  "query": "TUSAQUILLAS",
+  "candidatos": [
+   {
+    "lat": -23.19006,
+    "lon": -65.98944,
+    "tipo": "village",
+    "importancia": 0.09078915819201436,
+    "display_name": "Tusaquillas, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SAUZALITO": {
+  "nombre": "SAUZALITO",
+  "query": "SAUZALITO",
+  "candidatos": []
+ },
+ "ALFARCITO": {
+  "nombre": "ALFARCITO",
+  "query": "ALFARCITO",
+  "candidatos": [
+   {
+    "lat": -23.31989,
+    "lon": -65.97348,
+    "tipo": "village",
+    "importancia": 0.14389741120638372,
+    "display_name": "San Francisco de Alfarcito, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.75571,
+    "lon": -65.07102,
+    "tipo": "hamlet",
+    "importancia": 0.13337833447775996,
+    "display_name": "Alfarcito, Santa Rosa y Arpero, Municipio Iruya, Departamento Iruya, Salta, Argentina"
+   },
+   {
+    "lat": -23.58772,
+    "lon": -65.36343,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067127893492027,
+    "display_name": "Alfarcito, Municipio de Tilcara, Departamento Tilcara, Jujuy, Y4624AFN, Argentina"
+   },
+   {
+    "lat": -22.14058,
+    "lon": -65.99047,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10669666819256883,
+    "display_name": "Alfarcito, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.25002,
+    "lon": -65.27365,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Alfarcito, Asentamiento Arroyo Las Martas, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "RINCONADILLAS": {
+  "nombre": "RINCONADILLAS",
+  "query": "RINCONADILLAS",
+  "candidatos": [
+   {
+    "lat": -23.38508,
+    "lon": -65.95672,
+    "tipo": "village",
+    "importancia": 0.09078915819201436,
+    "display_name": "Rinconadillas, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "TRES POZOS": {
+  "nombre": "TRES POZOS",
+  "query": "TRES POZOS",
+  "candidatos": [
+   {
+    "lat": -24.09701,
+    "lon": -66.1605,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670956359197373,
+    "display_name": "Tres Pozos, Municipio de La Poma, Departemento La Poma, Salta, Argentina"
+   }
+  ]
+ },
+ "PURMAMARCA": {
+  "nombre": "PURMAMARCA",
+  "query": "PURMAMARCA",
+  "candidatos": [
+   {
+    "lat": -23.74655,
+    "lon": -65.49922,
+    "tipo": "administrative",
+    "importancia": 0.36054710293380643,
+    "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "ABRA PAMPA": {
+  "nombre": "Abra Pampa",
+  "query": "Abra Pampa",
+  "candidatos": [
+   {
+    "lat": -22.72277,
+    "lon": -65.697,
+    "tipo": "administrative",
+    "importancia": 0.3583819294050449,
+    "display_name": "Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina"
+   },
+   {
+    "lat": -22.72353,
+    "lon": -65.69442,
+    "tipo": "administrative",
+    "importancia": 0.18671166781109327,
+    "display_name": "Abra Pampa, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina"
+   }
+  ]
+ },
+ "CARA CARA": {
+  "nombre": "Cara Cara",
+  "query": "Cara Cara",
+  "candidatos": [
+   {
+    "lat": -22.56372,
+    "lon": -65.86151,
+    "tipo": "hamlet",
+    "importancia": 0.1333737018387121,
+    "display_name": "Cara Cara, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CIENAGA": {
+  "nombre": "CIENAGA",
+  "query": "CIENAGA",
+  "candidatos": [
+   {
+    "lat": -24.41849,
+    "lon": -65.29357,
+    "tipo": "suburb",
+    "importancia": 0.14670916533150222,
+    "display_name": "Barrio Parque La Ciénaga, Municipio de El Carmen, Departamento El Carmen, Jujuy, Y4603, Argentina"
+   },
+   {
+    "lat": -21.96241,
+    "lon": -66.26254,
+    "tipo": "village",
+    "importancia": 0.14670794613565266,
+    "display_name": "La Ciénaga, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SANTO DOMINGO": {
+  "nombre": "SANTO DOMINGO",
+  "query": "SANTO DOMINGO",
+  "candidatos": [
+   {
+    "lat": -24.38872,
+    "lon": -65.14437,
+    "tipo": "suburb",
+    "importancia": 0.1467087411306935,
+    "display_name": "Santo Domingo, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina"
+   },
+   {
+    "lat": -22.54242,
+    "lon": -66.22241,
+    "tipo": "hamlet",
+    "importancia": 0.1333737018387121,
+    "display_name": "Santo Domingo, Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.65286,
+    "lon": -64.02724,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670433127336536,
+    "display_name": "Santo Domingo, Municipio de Joaquín V. González, Anta, Salta, Argentina"
+   },
+   {
+    "lat": -24.40847,
+    "lon": -65.1487,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004207446402682,
+    "display_name": "Santo Domingo, Coronel Arias, Municipio de Perico, Departamento El Carmen, Jujuy, 4608, Argentina"
+   },
+   {
+    "lat": -24.79031,
+    "lon": -65.45649,
+    "tipo": "residential",
+    "importancia": 0.05339352025635153,
+    "display_name": "Santo Domingo, B° Gral M.M. De Guemes (oeste), Bº Soberania Nacional, Salta, Capital, Salta, A4400GHA, Argentina"
+   },
+   {
+    "lat": -24.24415,
+    "lon": -64.86714,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Santo Domingo, El Milagro, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -24.24332,
+    "lon": -64.87007,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Santo Domingo, Prolongación Divino Niño Jesús, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -23.40015,
+    "lon": -66.36436,
+    "tipo": "residential",
+    "importancia": 0.053374913405050704,
+    "display_name": "Santo Domingo, Municipio de Susques, Departamento Susques, Jujuy, 4641, Argentina"
+   }
+  ]
+ },
+ "LIVIARA": {
+  "nombre": "LIVIARA",
+  "query": "LIVIARA",
+  "candidatos": [
+   {
+    "lat": -22.52025,
+    "lon": -66.33793,
+    "tipo": "village",
+    "importancia": 0.07194870560319186,
+    "display_name": "Liviara, Municipio de Mina Pirquitas, Departamento Rinconada, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.52131,
+    "lon": -66.33764,
+    "tipo": "camp_site",
+    "importancia": 3.813153276870401e-05,
+    "display_name": "Liviara, Ruta Nacional 40, Orosmayo, Liviara, Municipio de Mina Pirquitas, Departamento Rinconada, Jujuy, Argentina"
+   }
+  ]
+ },
+ "LOMA BLANCA": {
+  "nombre": "LOMA BLANCA",
+  "query": "LOMA BLANCA",
+  "candidatos": [
+   {
+    "lat": -22.47218,
+    "lon": -66.48422,
+    "tipo": "hamlet",
+    "importancia": 0.13337146486610207,
+    "display_name": "Loma Blanca, Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CUSI CUSI": {
+  "nombre": "CUSI CUSI",
+  "query": "CUSI CUSI",
+  "candidatos": [
+   {
+    "lat": -22.34031,
+    "lon": -66.49357,
+    "tipo": "administrative",
+    "importancia": 0.21336924773022045,
+    "display_name": "Municipio de Cusi Cusi, Departamento Santa Catalina, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CHORRILLOS": {
+  "nombre": "CHORRILLOS",
+  "query": "CHORRILLOS",
+  "candidatos": [
+   {
+    "lat": -23.12927,
+    "lon": -65.36714,
+    "tipo": "hamlet",
+    "importancia": 0.1333805607690547,
+    "display_name": "Chorrillos, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.75677,
+    "lon": -65.74482,
+    "tipo": "hamlet",
+    "importancia": 0.1333711352712291,
+    "display_name": "Chorrillos, Municipio de Campo Quijano, Rosario de Lerma, Salta, Argentina"
+   },
+   {
+    "lat": -24.75721,
+    "lon": -65.74459,
+    "tipo": "station",
+    "importancia": 0.10540294855860563,
+    "display_name": "Chorrillos, Acceso a la estación, Chorrillos, Municipio de Campo Quijano, Rosario de Lerma, Salta, Argentina"
+   },
+   {
+    "lat": -24.2351,
+    "lon": -66.4115,
+    "tipo": "locality",
+    "importancia": 0.06671377660791943,
+    "display_name": "Chorrillos, Municipio de San Antonio de los Cobres, Los Andes, Salta, Argentina"
+   }
+  ]
+ },
+ "HORNADITAS": {
+  "nombre": "HORNADITAS",
+  "query": "HORNADITAS",
+  "candidatos": [
+   {
+    "lat": -23.08669,
+    "lon": -65.38465,
+    "tipo": "hamlet",
+    "importancia": 0.1333805607690547,
+    "display_name": "Hornaditas, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CRUCE ITURBE": {
+  "nombre": "CRUCE ITURBE",
+  "query": null,
+  "candidatos": []
+ },
+ "H IRIGOYEN": {
+  "nombre": "H. IRIGOYEN",
+  "query": "H. IRIGOYEN",
+  "candidatos": [
+   {
+    "lat": -24.22286,
+    "lon": -64.83788,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004759822995343,
+    "display_name": "Hipolito Irigoyen, Lote Miraflores, Municipio de La Esperanza, Departamento San Pedro, Jujuy, 4503, Argentina"
+   },
+   {
+    "lat": -24.22939,
+    "lon": -64.86195,
+    "tipo": "tertiary",
+    "importancia": 0.053383334859235486,
+    "display_name": "Hipólito Irigoyen, Las Maderas, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -24.22257,
+    "lon": -64.83869,
+    "tipo": "residential",
+    "importancia": 0.05338093156328676,
+    "display_name": "Hipólito Irigoyen, Miguel Aquino, Lote Miraflores, Municipio de La Esperanza, Departamento San Pedro, Jujuy, 4503, Argentina"
+   },
+   {
+    "lat": -24.22312,
+    "lon": -64.83527,
+    "tipo": "tertiary",
+    "importancia": 0.05338093156328676,
+    "display_name": "Hipólito Irigoyen, Mitre, Lote Miraflores, Municipio de La Esperanza, Departamento San Pedro, Jujuy, 4503, Argentina"
+   },
+   {
+    "lat": -24.22322,
+    "lon": -64.83401,
+    "tipo": "unclassified",
+    "importancia": 0.05338093156328676,
+    "display_name": "Hipólito Irigoyen, Mitre, Lote Miraflores, Municipio de La Esperanza, Departamento San Pedro, Jujuy, 4503, Argentina"
+   },
+   {
+    "lat": -23.97524,
+    "lon": -64.30466,
+    "tipo": "residential",
+    "importancia": 0.05337159151598379,
+    "display_name": "Hipólito Irigoyen, Palma Sola, 18 Viviendas, Palma Sola, Municipio de Palma Sola, Departamento Santa Bárbara, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.25008,
+    "lon": -64.96713,
+    "tipo": "residential",
+    "importancia": 0.05336846494239716,
+    "display_name": "Hipólito Irigoyen, Santa Victoria, Santa Victoria Oeste, Santa Victoria, Salta, Argentina"
+   },
+   {
+    "lat": -23.64514,
+    "lon": -64.46789,
+    "tipo": "residential",
+    "importancia": 0.05336833524071104,
+    "display_name": "Hipolito Irigoyen, Yuto, Municipio de Yuto, Departamento Ledesma, Jujuy, 4518, Argentina"
+   }
+  ]
+ },
+ "LA CUEVA": {
+  "nombre": "LA CUEVA",
+  "query": "LA CUEVA",
+  "candidatos": [
+   {
+    "lat": -22.92617,
+    "lon": -65.36591,
+    "tipo": "hamlet",
+    "importancia": 0.13337314030670633,
+    "display_name": "La Cueva, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.40645,
+    "lon": -64.43471,
+    "tipo": "convenience",
+    "importancia": 4.5001144426596745e-05,
+    "display_name": "La Cueva, Avenida de los Inmigrantes, 30 de Agosto, Colonia Santa Rosa, Municipio de Colonia Santa Rosa, Orán, Salta, Argentina"
+   }
+  ]
+ },
+ "PUEBLO VIEJO": {
+  "nombre": "PUEBLO VIEJO",
+  "query": "Pueblo Viejo",
+  "candidatos": [
+   {
+    "lat": -22.83727,
+    "lon": -65.21428,
+    "tipo": "village",
+    "importancia": 0.14670689936675055,
+    "display_name": "Pueblo Viejo, Municipio Iruya, Departamento Iruya, Salta, Argentina"
+   },
+   {
+    "lat": -23.04724,
+    "lon": -65.31056,
+    "tipo": "hamlet",
+    "importancia": 0.1333805607690547,
+    "display_name": "Pueblo Viejo, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.38807,
+    "lon": -65.38893,
+    "tipo": "hamlet",
+    "importancia": 0.13337356603341724,
+    "display_name": "Pueblo Viejo, Municipio de San Antonio, Departamento San Antonio, Jujuy, 4605, Argentina"
+   },
+   {
+    "lat": -22.82902,
+    "lon": -65.37049,
+    "tipo": "hamlet",
+    "importancia": 0.13337314030670633,
+    "display_name": "Pueblo Viejo, Comisión Municipal de Hipólito Yrigoyen, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.49405,
+    "lon": -65.64244,
+    "tipo": "hamlet",
+    "importancia": 0.13337165407797358,
+    "display_name": "Pueblo Viejo, Municipio de Puesto del Marqués, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.14707,
+    "lon": -65.72375,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10671398260471501,
+    "display_name": "Pueblo Viejo, Municipio de La Quiaca, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.70505,
+    "lon": -65.96306,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067101297016861,
+    "display_name": "Pueblo Viejo, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.16569,
+    "lon": -66.21903,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670794613565268,
+    "display_name": "Pueblo Viejo, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CASILLAS": {
+  "nombre": "CASILLAS",
+  "query": null,
+  "candidatos": []
+ },
+ "EL TALAR": {
+  "nombre": "EL TALAR",
+  "query": "EL TALAR",
+  "candidatos": [
+   {
+    "lat": -23.5576,
+    "lon": -64.36155,
+    "tipo": "administrative",
+    "importancia": 0.31353539144981896,
+    "display_name": "Municipio de El Talar, Departamento Santa Bárbara, Jujuy, 4542, Argentina"
+   }
+  ]
+ },
+ "VINALITO": {
+  "nombre": "VINALITO",
+  "query": "VINALITO",
+  "candidatos": [
+   {
+    "lat": -23.66791,
+    "lon": -64.41382,
+    "tipo": "village",
+    "importancia": 0.14670416800183103,
+    "display_name": "Vinalito, Municipio de Vinalito, Departamento Santa Bárbara, Jujuy, 4518, Argentina"
+   },
+   {
+    "lat": -24.2459,
+    "lon": -65.26011,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Vinalito, Sector B3, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.27158,
+    "lon": -65.23673,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Vinalito, 47 Hectareas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4613AEB, Argentina"
+   },
+   {
+    "lat": -24.27349,
+    "lon": -65.22259,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Vinalito, Las Tipas, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613ATN, Argentina"
+   },
+   {
+    "lat": -23.72121,
+    "lon": -64.3495,
+    "tipo": "administrative",
+    "importancia": 0.21335010376134886,
+    "display_name": "Municipio de Vinalito, Departamento Santa Bárbara, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CAIMANCITO": {
+  "nombre": "CAIMANCITO",
+  "query": "CAIMANCITO",
+  "candidatos": [
+   {
+    "lat": -23.73993,
+    "lon": -64.59282,
+    "tipo": "administrative",
+    "importancia": 0.31353539144981896,
+    "display_name": "Municipio de Caimancito, Departamento Ledesma, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.73998,
+    "lon": -64.59373,
+    "tipo": "administrative",
+    "importancia": 0.18670433127336533,
+    "display_name": "Caimancito, Departamento Ledesma, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CALILEGUA": {
+  "nombre": "CALILEGUA",
+  "query": "CALILEGUA",
+  "candidatos": [
+   {
+    "lat": -23.77423,
+    "lon": -64.77019,
+    "tipo": "administrative",
+    "importancia": 0.33155205287302,
+    "display_name": "Municipio de Calilegua, Departamento Ledesma, Jujuy, Argentina"
+   }
+  ]
+ },
+ "YAVI": {
+  "nombre": "YAVI",
+  "query": "YAVI",
+  "candidatos": [
+   {
+    "lat": -22.13073,
+    "lon": -65.46252,
+    "tipo": "administrative",
+    "importancia": 0.35352855872429106,
+    "display_name": "Municipio de Yavi, Departamento Yavi, Jujuy, 4651, Argentina"
+   }
+  ]
+ },
+ "YAVI CHICO": {
+  "nombre": "YAVI CHICO",
+  "query": "YAVI CHICO",
+  "candidatos": [
+   {
+    "lat": -22.09832,
+    "lon": -65.45491,
+    "tipo": "village",
+    "importancia": 0.09078915819201436,
+    "display_name": "Yavi Chico, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   }
+  ]
+ },
+ "LEON": {
+  "nombre": "Leon",
+  "query": "Leon",
+  "candidatos": [
+   {
+    "lat": -24.2038,
+    "lon": -65.26288,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Leon, 13 de Julio, San Pedrito, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604DYF, Argentina"
+   },
+   {
+    "lat": -24.03692,
+    "lon": -65.43084,
+    "tipo": "village",
+    "importancia": 0.16273786379520622,
+    "display_name": "León, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, 4616, Argentina"
+   }
+  ]
+ },
+ "BARCENA": {
+  "nombre": "BARCENA",
+  "query": "BARCENA",
+  "candidatos": [
+   {
+    "lat": -24.199,
+    "lon": -65.28323,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Barcena, Almirante Brown, 1 de Marzo, Almirante Brown, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604CFS, Argentina"
+   },
+   {
+    "lat": -24.19613,
+    "lon": -65.28004,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Barcena, Almirante Brown, 1 de Marzo, Almirante Brown, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604ETT, Argentina"
+   },
+   {
+    "lat": -23.98255,
+    "lon": -65.45195,
+    "tipo": "village",
+    "importancia": 0.1467060173952849,
+    "display_name": "Bárcena, Municipio de Tumbaya, Departamento Tumbaya, Jujuy, 4616, Argentina"
+   }
+  ]
+ },
+ "VOLCAN": {
+  "nombre": "VOLCÁN",
+  "query": "VOLCÁN",
+  "candidatos": [
+   {
+    "lat": -23.9171,
+    "lon": -65.46402,
+    "tipo": "administrative",
+    "importancia": 0.2133726840619516,
+    "display_name": "Municipio de Volcán, Departamento Tumbaya, Jujuy, 4616, Argentina"
+   },
+   {
+    "lat": -24.06269,
+    "lon": -65.7462,
+    "tipo": "volcano",
+    "importancia": 0.23648094285300414,
+    "display_name": "Cerro Nevado de Chañi, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.0559,
+    "lon": -66.47865,
+    "tipo": "volcano",
+    "importancia": 0.22274623325780465,
+    "display_name": "Cerro Tuzgle, Municipio de Susques, Departamento Susques, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.30822,
+    "lon": -66.73235,
+    "tipo": "volcano",
+    "importancia": 0.19938740066310082,
+    "display_name": "Nevado de Quehuar, Municipio de San Antonio de los Cobres, Los Andes, Salta, Argentina"
+   },
+   {
+    "lat": -22.34134,
+    "lon": -65.17217,
+    "tipo": "hamlet",
+    "importancia": 0.13336846494239718,
+    "display_name": "Volcán, Santa Victoria Oeste, Santa Victoria, Salta, Argentina"
+   }
+  ]
+ },
+ "TUMBAYA": {
+  "nombre": "TUMBAYA",
+  "query": "TUMBAYA",
+  "candidatos": [
+   {
+    "lat": -23.85755,
+    "lon": -65.46702,
+    "tipo": "administrative",
+    "importancia": 0.21337379034103912,
+    "display_name": "Municipio de Tumbaya, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.71512,
+    "lon": -65.70751,
+    "tipo": "administrative",
+    "importancia": 0.3363461829037416,
+    "display_name": "Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CRECE COLORADO": {
+  "nombre": "CRECE COLORADO",
+  "query": "CRECE COLORADO",
+  "candidatos": []
+ },
+ "EL MORENO": {
+  "nombre": "EL MORENO",
+  "query": "EL MORENO",
+  "candidatos": [
+   {
+    "lat": -23.85283,
+    "lon": -65.83198,
+    "tipo": "village",
+    "importancia": 0.14671666819256882,
+    "display_name": "El Moreno, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.85331,
+    "lon": -65.83098,
+    "tipo": "residential",
+    "importancia": 0.08005000152590216,
+    "display_name": "El Moreno, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.24981,
+    "lon": -65.27445,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Moreno, 13 de Junio I Etapa, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.25869,
+    "lon": -65.25843,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Moreno, 9ª Etapa de la Túpac, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.26061,
+    "lon": -65.25866,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Moreno, 72 Viviendas del IVUJ, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.24716,
+    "lon": -65.27384,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Moreno, Asentamiento Arroyo Las Martas, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.26363,
+    "lon": -65.22654,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "El Moreno, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   }
+  ]
+ },
+ "PURMAMARCA P": {
+  "nombre": "Purmamarca P.",
+  "query": "Purmamarca",
+  "candidatos": [
+   {
+    "lat": -23.74655,
+    "lon": -65.49922,
+    "tipo": "administrative",
+    "importancia": 0.36054710293380643,
+    "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "MAIMARA": {
+  "nombre": "MAIMARA",
+  "query": "MAIMARA",
+  "candidatos": [
+   {
+    "lat": -23.6245,
+    "lon": -65.4086,
+    "tipo": "administrative",
+    "importancia": 0.33478681080244976,
+    "display_name": "Municipio de Maimará, Departamento Tilcara, Jujuy, 4622, Argentina"
+   },
+   {
+    "lat": -23.81785,
+    "lon": -64.8062,
+    "tipo": "residential",
+    "importancia": 0.05337850843060956,
+    "display_name": "Maimara, Cristo Rey, 40 Hectáreas, Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina"
+   },
+   {
+    "lat": -24.38046,
+    "lon": -65.12319,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Maimara, SAN ISIDRO LABRADOR, CARLOS PELLIGRINI, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   },
+   {
+    "lat": -24.38289,
+    "lon": -65.12071,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Maimara, SANTA RITA, CARLOS PELLIGRINI, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   }
+  ]
+ },
+ "TILCARA": {
+  "nombre": "TILCARA",
+  "query": "TILCARA",
+  "candidatos": [
+   {
+    "lat": -23.5769,
+    "lon": -65.3934,
+    "tipo": "administrative",
+    "importancia": 0.38780733368428255,
+    "display_name": "Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina"
+   }
+  ]
+ },
+ "HUACALERA": {
+  "nombre": "HUACALERA",
+  "query": "HUACALERA",
+  "candidatos": [
+   {
+    "lat": -23.43353,
+    "lon": -65.35097,
+    "tipo": "administrative",
+    "importancia": 0.2133718982223239,
+    "display_name": "Municipio de Huacalera, Departamento Tilcara, Jujuy, 4626, Argentina"
+   },
+   {
+    "lat": -23.43606,
+    "lon": -65.351,
+    "tipo": "residential",
+    "importancia": 0.08003856488899058,
+    "display_name": "Huacalera, Municipio de Huacalera, Departamento Tilcara, Jujuy, 4626, Argentina"
+   }
+  ]
+ },
+ "SENADOR PEREZ": {
+  "nombre": "Senador Perez",
+  "query": "Senador Perez",
+  "candidatos": [
+   {
+    "lat": -24.1854,
+    "lon": -65.3082,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Centro, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AJR, Argentina"
+   },
+   {
+    "lat": -24.17509,
+    "lon": -65.30934,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Asentamiento El Sauzal, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4602BKD, Argentina"
+   },
+   {
+    "lat": -24.17968,
+    "lon": -65.30886,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, San Martín, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina"
+   },
+   {
+    "lat": -24.18094,
+    "lon": -65.30872,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Centro, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina"
+   },
+   {
+    "lat": -24.17649,
+    "lon": -65.30921,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Asentamiento El Sauzal, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina"
+   },
+   {
+    "lat": -24.17807,
+    "lon": -65.30904,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Belgrano, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina"
+   },
+   {
+    "lat": -24.18896,
+    "lon": -65.30783,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Centro, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607AHH, Argentina"
+   },
+   {
+    "lat": -24.18906,
+    "lon": -65.30782,
+    "tipo": "secondary",
+    "importancia": 0.053391164263370684,
+    "display_name": "Senador Pérez, Dirección Criminalística, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607AHH, Argentina"
+   }
+  ]
+ },
+ "UQUIA": {
+  "nombre": "UQUIA",
+  "query": "UQUIA",
+  "candidatos": [
+   {
+    "lat": -24.2629,
+    "lon": -65.22007,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Uquia, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   },
+   {
+    "lat": -23.30297,
+    "lon": -65.35571,
+    "tipo": "village",
+    "importancia": 0.14671666819256882,
+    "display_name": "Uquía, Municipio de Uquía, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.30437,
+    "lon": -65.35667,
+    "tipo": "residential",
+    "importancia": 0.08005000152590216,
+    "display_name": "Uquía, Municipio de Uquía, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.38641,
+    "lon": -65.11944,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Uquía, San Cayetano, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina"
+   },
+   {
+    "lat": -24.38823,
+    "lon": -65.11765,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Uquía, Río Blanco, San Nicolás, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina"
+   },
+   {
+    "lat": -23.31801,
+    "lon": -65.37423,
+    "tipo": "administrative",
+    "importancia": 0.2133833348592355,
+    "display_name": "Municipio de Uquía, Departamento Humahuaca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "MIRAFLORES": {
+  "nombre": "MIRAFLORES",
+  "query": "MIRAFLORES",
+  "candidatos": [
+   {
+    "lat": -22.86667,
+    "lon": -65.8,
+    "tipo": "locality",
+    "importancia": 0.06671012970168612,
+    "display_name": "Miraflores, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.24733,
+    "lon": -65.27279,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Miraflores, Asentamiento Arroyo Las Martas, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604, Argentina"
+   },
+   {
+    "lat": -22.91809,
+    "lon": -65.58681,
+    "tipo": "residential",
+    "importancia": 0.053372941939421645,
+    "display_name": "Miraflores, Tres Cruces, Comisión Municipal de Tres Cruces, Departamento Humahuaca, Jujuy, 4634, Argentina"
+   },
+   {
+    "lat": -24.22419,
+    "lon": -64.82185,
+    "tipo": "suburb",
+    "importancia": 0.1467142648966201,
+    "display_name": "Lote Miraflores, Municipio de La Esperanza, Departamento San Pedro, Jujuy, 4503, Argentina"
+   }
+  ]
+ },
+ "TAMBILLOS": {
+  "nombre": "TAMBILLOS",
+  "query": "TAMBILLOS",
+  "candidatos": [
+   {
+    "lat": -22.89688,
+    "lon": -65.96286,
+    "tipo": "hamlet",
+    "importancia": 0.13337679636835276,
+    "display_name": "Tambillos, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.73068,
+    "lon": -65.6969,
+    "tipo": "residential",
+    "importancia": 0.05337833447775994,
+    "display_name": "Tambillos, 23 de Agosto, Abra Pampa, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina"
+   }
+  ]
+ },
+ "SAUSALITO": {
+  "nombre": "SAUSALITO",
+  "query": "SAUSALITO",
+  "candidatos": [
+   {
+    "lat": -23.28623,
+    "lon": -65.9671,
+    "tipo": "village",
+    "importancia": 0.14670419089036388,
+    "display_name": "Sausalito, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.24571,
+    "lon": -65.25827,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Sausalito, Sector B3, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "PTE DIQUE LOS ALISOS": {
+  "nombre": "PTE. DIQUE LOS ALISOS",
+  "query": "PTE. DIQUE LOS ALISOS",
+  "candidatos": []
+ },
+ "LOS ALISOS": {
+  "nombre": "LOS ALISOS",
+  "query": "LOS ALISOS",
+  "candidatos": [
+   {
+    "lat": -24.27202,
+    "lon": -65.29391,
+    "tipo": "village",
+    "importancia": 0.14670689936675055,
+    "display_name": "Los Alisos, Municipio de San Antonio, Departamento San Antonio, Jujuy, Y4604, Argentina"
+   },
+   {
+    "lat": -24.7548,
+    "lon": -65.39735,
+    "tipo": "residential",
+    "importancia": 0.05339352025635153,
+    "display_name": "Los Alisos, Bº Mariano Moreno, Salta, Capital, Salta, A4400ABL, Argentina"
+   },
+   {
+    "lat": -24.24981,
+    "lon": -65.26088,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Los Alisos, Sector B5, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.25394,
+    "lon": -65.26134,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Los Alisos, 2º Etapa Tupac Amaru, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   },
+   {
+    "lat": -24.38914,
+    "lon": -65.14427,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Los Alisos, Sam Domingo, Santo Domingo, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, 4610, Argentina"
+   },
+   {
+    "lat": -24.26931,
+    "lon": -65.27297,
+    "tipo": "pitch",
+    "importancia": 4.023270008387911e-05,
+    "display_name": "Los Alisos, El Alamo, Hugo Navea o Ruth Navea 1, Los Alisos, Municipio de San Antonio, Departamento San Antonio, Jujuy, Y4604, Argentina"
+   }
+  ]
+ },
+ "EL CARMEN": {
+  "nombre": "EL CARMEN",
+  "query": "EL CARMEN",
+  "candidatos": [
+   {
+    "lat": -24.38884,
+    "lon": -65.26157,
+    "tipo": "administrative",
+    "importancia": 0.35323154899007886,
+    "display_name": "Municipio de El Carmen, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.88568,
+    "lon": -66.79563,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670824673838404,
+    "display_name": "El Carmen, Municipio de Susques, Departamento Susques, Jujuy, Argentina"
+   }
+  ]
+ },
+ "MONTERRICO": {
+  "nombre": "MONTERRICO",
+  "query": "MONTERRICO",
+  "candidatos": [
+   {
+    "lat": -24.44155,
+    "lon": -65.16464,
+    "tipo": "administrative",
+    "importancia": 0.3378692872294172,
+    "display_name": "Municipio de Monterrico, Departamento El Carmen, Jujuy, 4608, Argentina"
+   },
+   {
+    "lat": -23.24865,
+    "lon": -65.95671,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067041908903639,
+    "display_name": "Monterrico, Municipio de Abdón Castro Tolay, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "M VERON": {
+  "nombre": "M. VERON",
+  "query": "M. VERON",
+  "candidatos": []
+ },
+ "PERICO": {
+  "nombre": "PERICO",
+  "query": "PERICO",
+  "candidatos": [
+   {
+    "lat": -24.37619,
+    "lon": -65.11816,
+    "tipo": "administrative",
+    "importancia": 0.3501849283177136,
+    "display_name": "Municipio de Perico, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.39381,
+    "lon": -65.11529,
+    "tipo": "administrative",
+    "importancia": 0.3501849283177136,
+    "display_name": "Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Argentina"
+   }
+  ]
+ },
+ "COCHINOCA": {
+  "nombre": "COCHINOCA",
+  "query": "COCHINOCA",
+  "candidatos": [
+   {
+    "lat": -22.74493,
+    "lon": -65.89602,
+    "tipo": "village",
+    "importancia": 0.25876906166717667,
+    "display_name": "Cochinoca, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.19592,
+    "lon": -65.30089,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Cochinoca, Alto Gorriti, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607BLB, Argentina"
+   },
+   {
+    "lat": -24.21753,
+    "lon": -64.86093,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Cochinoca, Albornoz, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -24.26107,
+    "lon": -65.22473,
+    "tipo": "tertiary",
+    "importancia": 0.05337894331273362,
+    "display_name": "Cochinoca, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   },
+   {
+    "lat": -24.26408,
+    "lon": -65.22563,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Cochinoca, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   },
+   {
+    "lat": -22.72814,
+    "lon": -65.69627,
+    "tipo": "residential",
+    "importancia": 0.05337833447775994,
+    "display_name": "Cochinoca, Abra Pampa, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina"
+   },
+   {
+    "lat": -24.3778,
+    "lon": -65.28375,
+    "tipo": "unclassified",
+    "importancia": 0.05337583199816888,
+    "display_name": "Cochinoca, Barrio Finca 23 de Agosto ex El Tipal, Loteo Apaza, Municipio de El Carmen, Departamento El Carmen, Jujuy, Y4603, Argentina"
+   },
+   {
+    "lat": -24.38474,
+    "lon": -65.11642,
+    "tipo": "residential",
+    "importancia": 0.05337540779736016,
+    "display_name": "Cochinoca, 23 DE AGOSTO, Jardín, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   }
+  ]
+ },
+ "QUETA": {
+  "nombre": "QUETA",
+  "query": "QUETA",
+  "candidatos": [
+   {
+    "lat": -22.67995,
+    "lon": -65.97227,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067101297016861,
+    "display_name": "Queta, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "ABRA DE QUETA": {
+  "nombre": "ABRA DE QUETA",
+  "query": "ABRA DE QUETA",
+  "candidatos": [
+   {
+    "lat": -22.67995,
+    "lon": -65.97227,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067101297016861,
+    "display_name": "Queta, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   }
+  ]
+ },
+ "MUNAYOC": {
+  "nombre": "MUÑAYOC",
+  "query": "MUÑAYOC",
+  "candidatos": [
+   {
+    "lat": -22.69862,
+    "lon": -66.12989,
+    "tipo": "hamlet",
+    "importancia": 0.13337679636835276,
+    "display_name": "Muñayoc, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.72867,
+    "lon": -65.69635,
+    "tipo": "residential",
+    "importancia": 0.05337833447775994,
+    "display_name": "Muñayoc, Abra Pampa, Municipio de Abra Pampa, Departamento Cochinoca, Jujuy, 4640, Argentina"
+   }
+  ]
+ },
+ "OVEJERIA": {
+  "nombre": "OVEJERIA",
+  "query": "OVEJERIA",
+  "candidatos": [
+   {
+    "lat": -23.54873,
+    "lon": -65.33752,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067127893492027,
+    "display_name": "Ovejeria, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.02263,
+    "lon": -65.33458,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670504997329669,
+    "display_name": "Ovejeria, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.23912,
+    "lon": -65.38275,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670856870374607,
+    "display_name": "Ovejería, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.38965,
+    "lon": -65.55294,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670689936675057,
+    "display_name": "Ovejería, Municipio de San Antonio, Departamento San Antonio, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.06298,
+    "lon": -65.64525,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670504997329669,
+    "display_name": "Ovejería, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   }
+  ]
+ },
+ "P BLANCA": {
+  "nombre": "P. BLANCA.",
+  "query": "Pampa Blanca",
+  "candidatos": [
+   {
+    "lat": -24.53505,
+    "lon": -65.07247,
+    "tipo": "administrative",
+    "importancia": 0.21337049286640722,
+    "display_name": "Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.53442,
+    "lon": -65.07422,
+    "tipo": "administrative",
+    "importancia": 0.18670382619974055,
+    "display_name": "Pampa Blanca, Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina"
+   }
+  ]
+ },
+ "PAMPA BLANCA": {
+  "nombre": "PAMPA BLANCA",
+  "query": "PAMPA BLANCA",
+  "candidatos": [
+   {
+    "lat": -24.53505,
+    "lon": -65.07247,
+    "tipo": "administrative",
+    "importancia": 0.21337049286640722,
+    "display_name": "Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.53442,
+    "lon": -65.07422,
+    "tipo": "administrative",
+    "importancia": 0.18670382619974055,
+    "display_name": "Pampa Blanca, Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina"
+   }
+  ]
+ },
+ "PICHANAS": {
+  "nombre": "PICHANAS",
+  "query": "PICHANAS",
+  "candidatos": [
+   {
+    "lat": -24.57557,
+    "lon": -64.9626,
+    "tipo": "hamlet",
+    "importancia": 0.13337034180209045,
+    "display_name": "Las Pichanas, Municipio de Aguas Calientes, Departamento El Carmen, Jujuy, 4431, Argentina"
+   }
+  ]
+ },
+ "MANANTIALES": {
+  "nombre": "MANANTIALES",
+  "query": "Manantiales",
+  "candidatos": [
+   {
+    "lat": -24.5339,
+    "lon": -64.97724,
+    "tipo": "village",
+    "importancia": 0.14670382619974054,
+    "display_name": "Los Manantiales, Municipio de Puesto Viejo, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.26377,
+    "lon": -65.52525,
+    "tipo": "hamlet",
+    "importancia": 0.13336951781490805,
+    "display_name": "Los Manantiales de Barrios, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.17537,
+    "lon": -65.29862,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Los Manantiales, Chijra, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina"
+   }
+  ]
+ },
+ "PUESTO VIEJO": {
+  "nombre": "PUESTO VIEJO",
+  "query": "PUESTO VIEJO",
+  "candidatos": [
+   {
+    "lat": -24.48246,
+    "lon": -64.96655,
+    "tipo": "administrative",
+    "importancia": 0.21337049286640722,
+    "display_name": "Municipio de Puesto Viejo, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.49542,
+    "lon": -65.38481,
+    "tipo": "hamlet",
+    "importancia": 0.13337056763561453,
+    "display_name": "Puesto Viejo, Comisión Municipal de El Cóndor, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.0277,
+    "lon": -66.2813,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670794613565268,
+    "display_name": "Puesto Viejo, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.71296,
+    "lon": -64.96609,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670661860074766,
+    "display_name": "Puesto Viejo, Municipio de General Güemes, General Güemes, Salta, Argentina"
+   }
+  ]
+ },
+ "SAN ANTONIO": {
+  "nombre": "SAN ANTONIO",
+  "query": "SAN ANTONIO",
+  "candidatos": [
+   {
+    "lat": -24.37038,
+    "lon": -65.3316,
+    "tipo": "administrative",
+    "importancia": 0.18670689936675056,
+    "display_name": "San Antonio, Municipio de San Antonio, Departamento San Antonio, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.75639,
+    "lon": -65.26496,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067127893492027,
+    "display_name": "San Antonio, Municipio de Tilcara, Departamento Tilcara, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.82578,
+    "lon": -64.96969,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670689936675057,
+    "display_name": "San Antonio, Municipio Iruya, Departamento Iruya, Salta, Argentina"
+   },
+   {
+    "lat": -22.17479,
+    "lon": -64.93496,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067017982757305,
+    "display_name": "San Antonio, Santa Victoria Oeste, Santa Victoria, Salta, Argentina"
+   },
+   {
+    "lat": -24.23868,
+    "lon": -64.85856,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004759822995343,
+    "display_name": "San Antonio, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -23.21019,
+    "lon": -65.34746,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004722743572135,
+    "display_name": "San Antonio, Humahuaca, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina"
+   },
+   {
+    "lat": -24.19835,
+    "lon": -65.29739,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "San Antonio, Alto Gorriti, 1 de Marzo, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607BLB, Argentina"
+   },
+   {
+    "lat": -24.20103,
+    "lon": -65.29835,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "San Antonio, Kennedy, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4607BLB, Argentina"
+   }
+  ]
+ },
+ "PAMPA VIEJA": {
+  "nombre": "PAMPA VIEJA",
+  "query": "PAMPA VIEJA",
+  "candidatos": [
+   {
+    "lat": -24.5172,
+    "lon": -65.0309,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670382619974057,
+    "display_name": "Pampa Vieja, Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.50866,
+    "lon": -65.0462,
+    "tipo": "residential",
+    "importancia": 0.0800371595330739,
+    "display_name": "Pampa Vieja, Municipio de Pampa Blanca, Departamento El Carmen, Jujuy, Argentina"
+   }
+  ]
+ },
+ "MANATIALES": {
+  "nombre": "MANATIALES",
+  "query": "Manantiales",
+  "candidatos": [
+   {
+    "lat": -24.5339,
+    "lon": -64.97724,
+    "tipo": "village",
+    "importancia": 0.14670382619974054,
+    "display_name": "Los Manantiales, Municipio de Puesto Viejo, Departamento El Carmen, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.26377,
+    "lon": -65.52525,
+    "tipo": "hamlet",
+    "importancia": 0.13336951781490805,
+    "display_name": "Los Manantiales de Barrios, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.17537,
+    "lon": -65.29862,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Los Manantiales, Chijra, Asentamiento Puente Otero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXO, Argentina"
+   }
+  ]
+ },
+ "MAQ VERON": {
+  "nombre": "MAQ VERON",
+  "query": null,
+  "candidatos": []
+ },
+ "LA OVEJERIA X ALTO VERDE": {
+  "nombre": "LA OVEJERIA X Alto Verde",
+  "query": "LA OVEJERIA X Alto Verde",
+  "candidatos": []
+ },
+ "CIUDAD PERICO": {
+  "nombre": "CIUDAD PERICO",
+  "query": "CIUDAD PERICO",
+  "candidatos": [
+   {
+    "lat": -24.36929,
+    "lon": -65.10728,
+    "tipo": "suburb",
+    "importancia": 0.1467087411306935,
+    "display_name": "La Nueva Ciudad, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   },
+   {
+    "lat": -24.3695,
+    "lon": -65.10201,
+    "tipo": "pitch",
+    "importancia": 4.207446402681037e-05,
+    "display_name": "Polideportivo de la nueva ciudad, Las Peñas, Los Diamantes, Los Diamantes Ex 16º Etapa CCC, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   },
+   {
+    "lat": -24.36859,
+    "lon": -65.11501,
+    "tipo": "pharmacy",
+    "importancia": 4.207446402681037e-05,
+    "display_name": "Farmacia Nueva Ciudad, Mama Pacha, Cultural, Santa Cecilia (Ex V Etapa), Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   },
+   {
+    "lat": -24.37619,
+    "lon": -65.11806,
+    "tipo": "memorial",
+    "importancia": 4.207446402681037e-05,
+    "display_name": "Plaza de la Ciudad, 9 de Julio, CARLOS PELLIGRINI, Centro, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   },
+   {
+    "lat": -24.36997,
+    "lon": -65.11698,
+    "tipo": "studio",
+    "importancia": 4.207446402681037e-05,
+    "display_name": "FM LA NUEVA CIUDAD 88.9 MHZ, Luna Jujeña, 8 de Marzo, CARLOS PELLIGRINI, Santa Rosa, Perico, Municipio de Perico, Departamento El Carmen, Jujuy, Y4610, Argentina"
+   }
+  ]
+ },
+ "PURMAMARCA CRUCE": {
+  "nombre": "PURMAMARCA CRUCE",
+  "query": "Purmamarca",
+  "candidatos": [
+   {
+    "lat": -23.74655,
+    "lon": -65.49922,
+    "tipo": "administrative",
+    "importancia": 0.36054710293380643,
+    "display_name": "Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SALE": {
+  "nombre": "Sale",
+  "query": "Sale",
+  "candidatos": [
+   {
+    "lat": -24.7268,
+    "lon": -65.48255,
+    "tipo": "chalet",
+    "importancia": 6.480582894631903e-05,
+    "display_name": "La Serena Cabanas Boutique, 440, Colombia, Bº San Agustin, San Lorenzo, Municipio de San Lorenzo, Capital, Salta, A4401, Argentina"
+   },
+   {
+    "lat": -24.16733,
+    "lon": -65.32501,
+    "tipo": "chalet",
+    "importancia": 5.7830930037339094e-05,
+    "display_name": "Cabañas El Durmiente, Avenida Presidente Arturo Illia, Los Perales, Villa Achava, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4602FSB, Argentina"
+   },
+   {
+    "lat": -23.57317,
+    "lon": -65.39169,
+    "tipo": "chalet",
+    "importancia": 4.612268253600393e-05,
+    "display_name": "Costa Tilcara, Avenida Costanera, Pueblo Nuevo, Tilcara, Municipio de Tilcara, Departamento Tilcara, Jujuy, 4624, Argentina"
+   },
+   {
+    "lat": -23.57789,
+    "lon": -65.39676,
+    "tipo": "chalet",
+    "importancia": 4.612268253600393e-05,
+    "display_name": "Aquacanto, Manuel Corte, Centro, Tilcara, Municipio de Tilcara, Departamento Tilcara, Jujuy, 4624, Argentina"
+   },
+   {
+    "lat": -23.57648,
+    "lon": -65.39162,
+    "tipo": "chalet",
+    "importancia": 4.612268253600393e-05,
+    "display_name": "Posada de Uriel, Alverro, Malka, Tilcara, Municipio de Tilcara, Departamento Tilcara, Jujuy, Y4624AFN, Argentina"
+   },
+   {
+    "lat": -24.6902,
+    "lon": -65.39829,
+    "tipo": "chalet",
+    "importancia": 4.5001144426596745e-05,
+    "display_name": "Cabañas El Vergel, 233, Balbin Gallo, Bº San Nicolas, Vaqueros, Municipio de Vaqueros, La Caldera, Salta, A4401, Argentina"
+   },
+   {
+    "lat": -23.74419,
+    "lon": -65.50025,
+    "tipo": "chalet",
+    "importancia": 4.298542763404314e-05,
+    "display_name": "Chilcagua Cabañas, Avenida San Martín, Quebrada Coquena, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.74624,
+    "lon": -65.5001,
+    "tipo": "chalet",
+    "importancia": 4.298542763404314e-05,
+    "display_name": "El Rincón del Oso, Florida, Quebrada Coquena, Municipio de Purmamarca, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "RINCONADA": {
+  "nombre": "Rinconada",
+  "query": "Rinconada",
+  "candidatos": [
+   {
+    "lat": -22.44045,
+    "lon": -66.16641,
+    "tipo": "administrative",
+    "importancia": 0.3294460664555125,
+    "display_name": "Municipio de Rinconada, Departamento Rinconada, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.62444,
+    "lon": -66.52013,
+    "tipo": "administrative",
+    "importancia": 0.3492426022163027,
+    "display_name": "Departamento Rinconada, Jujuy, 4643, Argentina"
+   }
+  ]
+ },
+ "RIO CINCEL": {
+  "nombre": "Rio Cincel",
+  "query": null,
+  "candidatos": []
+ },
+ "ESCUELA CIENEGO GRANDE": {
+  "nombre": "Escuela Cienego Grande",
+  "query": null,
+  "candidatos": []
+ },
+ "EMPALME MORROS": {
+  "nombre": "Empalme Morros",
+  "query": null,
+  "candidatos": []
+ },
+ "ESC SANTO DOMINGO": {
+  "nombre": "Esc. Santo Domingo",
+  "query": "Esc. Santo Domingo",
+  "candidatos": []
+ },
+ "LOTE LIBERTAD": {
+  "nombre": "LOTE LIBERTAD",
+  "query": null,
+  "candidatos": []
+ },
+ "YUTO": {
+  "nombre": "YUTO",
+  "query": "YUTO",
+  "candidatos": [
+   {
+    "lat": -23.64283,
+    "lon": -64.4716,
+    "tipo": "administrative",
+    "importancia": 0.29396319343666205,
+    "display_name": "Yuto, Municipio de Yuto, Departamento Ledesma, Jujuy, Argentina"
+   }
+  ]
+ },
+ "RIO LOZANO": {
+  "nombre": "Rio Lozano",
+  "query": null,
+  "candidatos": []
+ },
+ "CASA CONDORI": {
+  "nombre": "Casa Condori",
+  "query": "Casa Condori",
+  "candidatos": []
+ },
+ "EL DURAZNO": {
+  "nombre": "El Durazno",
+  "query": "El Durazno",
+  "candidatos": [
+   {
+    "lat": -23.19716,
+    "lon": -65.34466,
+    "tipo": "neighbourhood",
+    "importancia": 0.08004722743572135,
+    "display_name": "El Durazno, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina"
+   },
+   {
+    "lat": -24.78333,
+    "lon": -65.53333,
+    "tipo": "locality",
+    "importancia": 0.06673147249561302,
+    "display_name": "El Durazno, Municipio de San Lorenzo, Capital, Salta, Argentina"
+   }
+  ]
+ },
+ "CEMENTERIO": {
+  "nombre": "Cementerio",
+  "query": null,
+  "candidatos": []
+ },
+ "RIO TESORERO": {
+  "nombre": "Rio Tesorero",
+  "query": null,
+  "candidatos": []
+ },
+ "LAGUNA DE TESORERO": {
+  "nombre": "Laguna de Tesorero",
+  "query": "Laguna de Tesorero",
+  "candidatos": [
+   {
+    "lat": -23.95247,
+    "lon": -65.29805,
+    "tipo": "water",
+    "importancia": 0.10670504997329669,
+    "display_name": "Laguna de Tesorero, Tesorero, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.95349,
+    "lon": -65.29512,
+    "tipo": "locality",
+    "importancia": 0.06670504997329671,
+    "display_name": "Laguna de Tesorero, Tesorero, Municipio de Yala, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   }
+  ]
+ },
+ "FRAILE PINTADO": {
+  "nombre": "FRAILE PINTADO",
+  "query": "FRAILE PINTADO",
+  "candidatos": [
+   {
+    "lat": -23.94257,
+    "lon": -64.80234,
+    "tipo": "administrative",
+    "importancia": 0.3212490653681812,
+    "display_name": "Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina"
+   },
+   {
+    "lat": -23.94169,
+    "lon": -64.80399,
+    "tipo": "administrative",
+    "importancia": 0.1867047981994354,
+    "display_name": "Fraile Pintado, Municipio de Fraile Pintado, Departamento Ledesma, Jujuy, 4506, Argentina"
+   }
+  ]
+ },
+ "L GRAL S M": {
+  "nombre": "L.Gral.S.M",
+  "query": "Libertador General San Martín",
+  "candidatos": [
+   {
+    "lat": -23.80934,
+    "lon": -64.79217,
+    "tipo": "administrative",
+    "importancia": 0.3809657170471295,
+    "display_name": "Libertador General San Martín, Municipio de Libertador General San Martín, Departamento Ledesma, Jujuy, 4512, Argentina"
+   }
+  ]
+ },
+ "CRUCE RUTA 9 13": {
+  "nombre": "CRUCE RUTA 9/13",
+  "query": null,
+  "candidatos": []
+ },
+ "ITURBE": {
+  "nombre": "ITURBE",
+  "query": "ITURBE",
+  "candidatos": [
+   {
+    "lat": -22.97864,
+    "lon": -65.35348,
+    "tipo": "administrative",
+    "importancia": 0.21337314030670632,
+    "display_name": "Comisión Municipal de Hipólito Yrigoyen, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.20152,
+    "lon": -65.29256,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Iturbe, Santa Rosa, Coronel Arias, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, 4600, Argentina"
+   },
+   {
+    "lat": -24.22315,
+    "lon": -64.85091,
+    "tipo": "residential",
+    "importancia": 0.053383334859235486,
+    "display_name": "Iturbe, Eva Perón, El Palomar, San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   },
+   {
+    "lat": -24.26239,
+    "lon": -65.22111,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Iturbe, San José, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   }
+  ]
+ },
+ "CHAUPI RODEO": {
+  "nombre": "CHAUPI RODEO",
+  "query": "CHAUPI RODEO",
+  "candidatos": [
+   {
+    "lat": -22.93103,
+    "lon": -65.31168,
+    "tipo": "hamlet",
+    "importancia": 0.13337314030670633,
+    "display_name": "Chaupi Rodeo, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.26818,
+    "lon": -65.23156,
+    "tipo": "residential",
+    "importancia": 0.05337894331273362,
+    "display_name": "Chaupi Rodeo, 100 Viviendas de UPCN, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613AEB, Argentina"
+   }
+  ]
+ },
+ "CONDOR": {
+  "nombre": "CONDOR",
+  "query": null,
+  "candidatos": []
+ },
+ "ABRA DEL CONDOR": {
+  "nombre": "ABRA DEL CONDOR",
+  "query": "ABRA DEL CONDOR",
+  "candidatos": [
+   {
+    "lat": -22.88757,
+    "lon": -65.24993,
+    "tipo": "saddle",
+    "importancia": 0.10670689936675057,
+    "display_name": "Abra del Cóndor, Municipio Iruya, Departamento Iruya, Salta, Argentina"
+   },
+   {
+    "lat": -22.39786,
+    "lon": -65.28376,
+    "tipo": "saddle",
+    "importancia": 0.10670390096894787,
+    "display_name": "Abra del Cóndor, Santa Victoria Oeste, Santa Victoria, Salta, Argentina"
+   },
+   {
+    "lat": -22.39754,
+    "lon": -65.2841,
+    "tipo": "attraction",
+    "importancia": 3.723430228117827e-05,
+    "display_name": "Abra del Cóndor, Ruta Provincial 145-S, Comisión Municipal de El Cóndor, Santa Victoria Oeste, Santa Victoria, Salta, Argentina"
+   }
+  ]
+ },
+ "CASTI": {
+  "nombre": "CASTI",
+  "query": "CASTI",
+  "candidatos": [
+   {
+    "lat": -22.16242,
+    "lon": -65.44485,
+    "tipo": "hamlet",
+    "importancia": 0.13337523537041274,
+    "display_name": "Casti, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   }
+  ]
+ },
+ "EL CONDOR": {
+  "nombre": "EL CONDOR",
+  "query": "EL CONDOR",
+  "candidatos": [
+   {
+    "lat": -22.38845,
+    "lon": -65.33741,
+    "tipo": "administrative",
+    "importancia": 0.21337056763561452,
+    "display_name": "Comisión Municipal de El Cóndor, Departamento Yavi, Jujuy, Argentina"
+   }
+  ]
+ },
+ "CRUCE PERICO": {
+  "nombre": "CRUCE PERICO",
+  "query": null,
+  "candidatos": []
+ },
+ "SAN PEDRO DE JUJUY": {
+  "nombre": "SAN PEDRO DE JUJUY",
+  "query": "SAN PEDRO DE JUJUY",
+  "candidatos": [
+   {
+    "lat": -24.23163,
+    "lon": -64.86788,
+    "tipo": "town",
+    "importancia": 0.4041879687077734,
+    "display_name": "San Pedro de Jujuy, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, 4500, Argentina"
+   }
+  ]
+ },
+ "RODEITO": {
+  "nombre": "RODEITO",
+  "query": "RODEITO",
+  "candidatos": [
+   {
+    "lat": -24.27078,
+    "lon": -64.76849,
+    "tipo": "administrative",
+    "importancia": 0.21335187685969326,
+    "display_name": "Comisión Municipal de Rodeíto, Departamento San Pedro, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SANTA CLARA": {
+  "nombre": "SANTA CLARA",
+  "query": "SANTA CLARA",
+  "candidatos": [
+   {
+    "lat": -24.31007,
+    "lon": -64.66196,
+    "tipo": "residential",
+    "importancia": 0.3294460664555125,
+    "display_name": "Santa Clara, Municipio de Santa Clara, Departamento Santa Bárbara, Jujuy, 4501, Argentina"
+   },
+   {
+    "lat": -24.30937,
+    "lon": -64.66176,
+    "tipo": "village",
+    "importancia": 0.14670680781261916,
+    "display_name": "Santa Clara, Municipio de Santa Clara, Departamento Santa Bárbara, Jujuy, Y4501, Argentina"
+   },
+   {
+    "lat": -24.6882,
+    "lon": -65.04061,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670661860074766,
+    "display_name": "Santa Clara, Central Térmica Güemes, General Martín Miguel de Güemes, Municipio de General Güemes, General Güemes, Salta, A4430, Argentina"
+   },
+   {
+    "lat": -24.24595,
+    "lon": -65.26149,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Santa Clara, Sector B3, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "EL FUERTE": {
+  "nombre": "EL FUERTE",
+  "query": "EL FUERTE",
+  "candidatos": [
+   {
+    "lat": -24.26131,
+    "lon": -64.41573,
+    "tipo": "village",
+    "importancia": 0.14670416800183103,
+    "display_name": "El Fuerte, Municipio de El Fuerte, Departamento Santa Bárbara, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.78889,
+    "lon": -64.4615,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10669840009155411,
+    "display_name": "El Fuerte, Municipio de Las Lajitas, Anta, Salta, Argentina"
+   },
+   {
+    "lat": -24.26113,
+    "lon": -64.41497,
+    "tipo": "residential",
+    "importancia": 0.08003750133516438,
+    "display_name": "El Fuerte, Municipio de El Fuerte, Departamento Santa Bárbara, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.24595,
+    "lon": -65.26227,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Fuerte, Sector B3, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "EL MOLLAR": {
+  "nombre": "EL MOLLAR",
+  "query": "EL MOLLAR",
+  "candidatos": [
+   {
+    "lat": -24.23863,
+    "lon": -65.35804,
+    "tipo": "residential",
+    "importancia": 0.08005783093003735,
+    "display_name": "BARRIO PRIVADO EL MOLLAR, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   }
+  ]
+ },
+ "EL ACHERAL": {
+  "nombre": "EL ACHERAL",
+  "query": "EL ACHERAL",
+  "candidatos": [
+   {
+    "lat": -24.40366,
+    "lon": -64.79981,
+    "tipo": "village",
+    "importancia": 0.14671666819256882,
+    "display_name": "El Acheral, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Argentina"
+   },
+   {
+    "lat": -24.22971,
+    "lon": -65.27148,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "El Acheral, El Paraíso, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "SAN JUAN DE DIOS": {
+  "nombre": "SAN JUAN DE DIOS",
+  "query": "SAN JUAN DE DIOS",
+  "candidatos": [
+   {
+    "lat": -24.5048,
+    "lon": -64.71077,
+    "tipo": "hamlet",
+    "importancia": 0.1333833348592355,
+    "display_name": "San Juan de Dios, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Argentina"
+   }
+  ]
+ },
+ "ARROYO COLORADO": {
+  "nombre": "ARROYO COLORADO",
+  "query": "ARROYO COLORADO",
+  "candidatos": [
+   {
+    "lat": -24.3368,
+    "lon": -64.66354,
+    "tipo": "village",
+    "importancia": 0.14671666819256882,
+    "display_name": "Arroyo Colorado, Municipio de San Pedro de Jujuy, Departamento San Pedro, Jujuy, Y4501, Argentina"
+   },
+   {
+    "lat": -24.25591,
+    "lon": -65.27129,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "Arroyo Colorado, Bicentenario, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4604, Argentina"
+   }
+  ]
+ },
+ "JUJUY": {
+  "nombre": "Jujuy",
+  "query": "San Salvador de Jujuy",
+  "candidatos": [
+   {
+    "lat": -24.18526,
+    "lon": -65.29948,
+    "tipo": "administrative",
+    "importancia": 0.5206133612386116,
+    "display_name": "Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Argentina"
+   }
+  ]
+ },
+ "LA CIENAGA": {
+  "nombre": "La Cienaga",
+  "query": "La Cienaga",
+  "candidatos": [
+   {
+    "lat": -22.12749,
+    "lon": -65.7064,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10671398260471501,
+    "display_name": "La Cienaga, Municipio de La Quiaca, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -21.96241,
+    "lon": -66.26254,
+    "tipo": "village",
+    "importancia": 0.14670794613565266,
+    "display_name": "La Ciénaga, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.70087,
+    "lon": -65.54232,
+    "tipo": "hamlet",
+    "importancia": 0.1333763187609674,
+    "display_name": "La Ciénaga, Municipio de Tumbaya, Departamento Tumbaya, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.92715,
+    "lon": -65.34483,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670647364003964,
+    "display_name": "La Ciénaga, Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.26053,
+    "lon": -64.95508,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.1067017982757305,
+    "display_name": "La Ciénaga, Santa Victoria, Santa Victoria Oeste, Santa Victoria, Salta, Argentina"
+   },
+   {
+    "lat": -24.24807,
+    "lon": -65.26562,
+    "tipo": "residential",
+    "importancia": 0.053391164263370684,
+    "display_name": "La Ciénaga, La Bombonera, 337 Viviendas, Alto Comedero, Municipio de San Salvador de Jujuy, Departamento Doctor Manuel Belgrano, Jujuy, Y4600AXX, Argentina"
+   }
+  ]
+ },
+ "PUERTA DE POTRERO": {
+  "nombre": "Puerta de potrero",
+  "query": null,
+  "candidatos": []
+ },
+ "CRUCE SURIPUJIO": {
+  "nombre": "Cruce Suripujio",
+  "query": null,
+  "candidatos": []
+ },
+ "INTICANCHA": {
+  "nombre": "Inticancha",
+  "query": "Inticancha",
+  "candidatos": []
+ },
+ "ANGOSTO": {
+  "nombre": "Angosto",
+  "query": "Angosto",
+  "candidatos": [
+   {
+    "lat": -23.25108,
+    "lon": -64.72276,
+    "tipo": "village",
+    "importancia": 0.14670932249942775,
+    "display_name": "El Angosto de Parani, Municipio de San Ramón de la Nueva Orán, Orán, Salta, Argentina"
+   },
+   {
+    "lat": -21.87774,
+    "lon": -66.18603,
+    "tipo": "village",
+    "importancia": 0.14670794613565266,
+    "display_name": "El Angosto, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.14229,
+    "lon": -65.27092,
+    "tipo": "hamlet",
+    "importancia": 0.13337523537041274,
+    "display_name": "El Angosto, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -23.46996,
+    "lon": -65.35804,
+    "tipo": "hamlet",
+    "importancia": 0.13337189822232393,
+    "display_name": "Angosto de Perchel, Municipio de Huacalera, Departamento Tilcara, Jujuy, 4626, Argentina"
+   },
+   {
+    "lat": -24.58481,
+    "lon": -65.36175,
+    "tipo": "hamlet",
+    "importancia": 0.13337056763561453,
+    "display_name": "El Angosto, La Caldera, Municipio de La Caldera, La Caldera, Salta, Argentina"
+   },
+   {
+    "lat": -23.69812,
+    "lon": -65.73511,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10671666819256884,
+    "display_name": "Ronqui Angosto, Municipio de Tumbaya, Municipio de El Moreno, Departamento Tumbaya, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SALADILLOS": {
+  "nombre": "Saladillos",
+  "query": "Saladillos",
+  "candidatos": []
+ },
+ "LARCAS": {
+  "nombre": "Larcas",
+  "query": "Larcas",
+  "candidatos": [
+   {
+    "lat": -22.10368,
+    "lon": -65.24908,
+    "tipo": "hamlet",
+    "importancia": 0.13337523537041274,
+    "display_name": "Larcas, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   }
+  ]
+ },
+ "SURIPUJIO": {
+  "nombre": "Suripujio",
+  "query": "Suripujio",
+  "candidatos": [
+   {
+    "lat": -22.18982,
+    "lon": -65.32206,
+    "tipo": "hamlet",
+    "importancia": 0.13337523537041274,
+    "display_name": "Suripujio, Municipio de Yavi, Departamento Yavi, Jujuy, Argentina"
+   },
+   {
+    "lat": -22.23908,
+    "lon": -66.16116,
+    "tipo": "isolated_dwelling",
+    "importancia": 0.10670794613565268,
+    "display_name": "Suripujio, Municipio de Santa Catalina, Departamento Santa Catalina, Jujuy, Argentina"
+   }
+  ]
+ }
+}

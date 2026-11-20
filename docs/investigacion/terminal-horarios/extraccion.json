@@ -1,0 +1,13 @@
+{
+ "fuente": "https://terminaldeomnibusdejujuy.com.ar",
+ "extraido": "2026-11-19",
+ "llegadas-terminal": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/horarios-locales/",
+  "filas": 162
+ },
+ "nacionales": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/horarios-nacionales/",
+  "filas": 59
+ },
+ "anexos": 39
+}

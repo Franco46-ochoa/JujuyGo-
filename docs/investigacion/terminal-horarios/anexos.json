@@ -1,0 +1,7663 @@
+{
+ "travil_sas": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/travil_sas/",
+  "empresa": "EMPRESA \"TRAVIL\" SAS",
+  "modificado": "2024-09-12T23:12:06",
+  "lineas": [
+   {
+    "linea": "23",
+    "titulo": "SAN SALVADOR DE JUJUY - SUSQUES",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "14:00",
+         "15:00",
+         "17:00",
+         "22:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA - PUEBLO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:20",
+         "16:20",
+         "18:20",
+         "23:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIPAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:50",
+         "16:50",
+         "18:50",
+         "23:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "POTRERRILLO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:05",
+         "17:05",
+         "19:05",
+         "0:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "AGUAS BLANCAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:15",
+         "17:15",
+         "19:15",
+         "0:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE COLORADOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:20",
+         "17:20",
+         "19:20",
+         "0:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EMPALME RUTA 72 (EX 40)",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:40",
+         "17.40",
+         "19:40",
+         "0:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTUARIO TRES POZOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:50",
+         "17:50",
+         "19:50",
+         "0:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE ABDON CASTRO TOLAY",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "17:20",
+         "18:20",
+         "20:20",
+         "1:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SUSQUES",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "18:15",
+         "19.15",
+         "21:15",
+         "2:15"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "SUSQUES",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "2:00",
+         "4:00",
+         "13:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE ABDON CASTRO TOLAY",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "2:40",
+         "4:40",
+         "13:40",
+         "9:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTUARIO TRES POZOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:10",
+         "5:10",
+         "14:10",
+         "2:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EMPALME RUTA 72 (EX 40)",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:20",
+         "5:20",
+         "14:20",
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE COLORADOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:45",
+         "5:45",
+         "14:45",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "AGUAS BLANCAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:50",
+         "5:50",
+         "14:50",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "POTRERRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:05",
+         "6:05",
+         "15:05",
+         "1:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIPAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:20",
+         "6:20",
+         "15:20",
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA - PUEBLO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:00",
+         "7:00",
+         "16:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:10",
+         "8:10",
+         "17:10",
+         "2:24"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1 - Servicio a realizarse los dias Lunes, Miercoles y Viernes",
+     "2 - Servcio a realizarse los dias Sabados",
+     "3 - Servicio a realizarse los dias Jueves",
+     "4 - Serivico a realizarse los dias Domingos",
+     "5 - Servicio a realizarse los dias Lunes",
+     "6 - Servicios a realizarse los dias Jueves y Viernes",
+     "7 - Servicio a realizarse los dias Martes",
+     "8 - Servicio a realizarse los dias Viernes"
+    ],
+    "region": "mixta:puna+quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.825
+ },
+ "24-de-septiembre": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/24-de-septiembre/",
+  "empresa": "24-de-septiembre",
+  "modificado": "2024-10-01T18:10:55",
+  "lineas": [
+   {
+    "linea": "36",
+    "titulo": "LIBERTADOR GRAL SAN MARTIN - VALLE GRANDE y viceversa.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "LIB. GRAL SAN MARTIN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "JORDAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN FRANCISCO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HUACANQUI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "YERBA BUENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VALLE GRANDE",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "14:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VALLE GRANDE",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "15:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "YERBA BUENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HUACANQUI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "18:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN FRANCISCO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "18:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "JORDAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "19:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB GRAL SAN MARTIN.",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "21:30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "Servicios a Realizarse los dias Lunes, Jueves y Sabados."
+    ],
+    "region": "yungas"
+   }
+  ],
+  "calidad_tiempos": 0.917
+ },
+ "23-de-agosto": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/23-de-agosto/",
+  "empresa": "EMPRESA 23 DE AGOSTO",
+  "modificado": "2024-10-01T18:05:36",
+  "lineas": [
+   {
+    "linea": "36",
+    "titulo": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "LIB GRAL SAN MARTIN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:30",
+         "8:30",
+         "8:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "JORDAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:40",
+         "9:40",
+         "10:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN FRANCISCO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:15",
+         "10:15",
+         "11:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PEÑA ALTA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "HUACANQUI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "0:00"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "PAMPICHELA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "13.30"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "YERBA BUENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:45",
+         "10:48"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "VALLE GRANDE",
+        "operacion": "LLEGA / PASA",
+        "tiempos_crudos": [
+         "13:15",
+         "3:36"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "VALLE COLORADO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "VALLE COLORADO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "14:30"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "VALLE GRANDE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:00",
+         "15:00"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "YERBA BUENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:30",
+         "15:30"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "PAMPICHELA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "14:00"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "HUACANQUI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "PEÑA ALTA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:30"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "SAN FRANCISCO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "0:00",
+         "16:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "JORDAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12",
+         "17.30",
+         "17:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB. GRAL SAN MARTIN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "19:15",
+         "3:36",
+         "18:30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1- Servicios a realizarse los dias Martes, Miercoles, Viernes y Domingos.",
+     "2- Servicio a realizarse los dias Miercoles y Viernes.",
+     "3- Servicios a realizarse los dias Viernes y Domingos."
+    ],
+    "region": "yungas"
+   }
+  ],
+  "calidad_tiempos": 0.611
+ },
+ "andes-bus": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/andes-bus/",
+  "empresa": "EMPRESA “ANDES BUS”",
+  "modificado": "2024-10-01T18:12:09",
+  "lineas": [
+   {
+    "linea": "23",
+    "titulo": "San Salvador de Jujuy – Susques.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca (Pueblo)",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "14:00",
+         "13.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca (Pueblo)",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "14:10"
+        ],
+        "notas": [
+         "- - - - - -"
+        ]
+       },
+       {
+        "localidad": "LIPAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:00",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "POTRERRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:30",
+         "14.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "AGUAS BLANCAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:00",
+         "14.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE COLORADOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:15",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE RUTA NAC. 40",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:35",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTUARIO TRES POZOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "17:00",
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE ABDON CASTRO TOLAY",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "17:10",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SUSQUES",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "18:00",
+         "3:36"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "SUSQUES",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:00",
+         "16:00",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE ABDON CASTRO TOLAY",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:45",
+         "16:45",
+         "6:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTUARIO TRES POZOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:00",
+         "17:00",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE RUTA NAC. 40",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:15",
+         "17:15",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE COLORADOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:40",
+         "17:40",
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "AGUAS BLANCAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:00",
+         "18:00"
+        ],
+        "notas": [
+         "- - - - - -"
+        ]
+       },
+       {
+        "localidad": "POTRERRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:15",
+         "18:15"
+        ],
+        "notas": [
+         "- - - - - -"
+        ]
+       },
+       {
+        "localidad": "LIPAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:40",
+         "18:40",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca (Pueblo)",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "16:15",
+         "19:15",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca (Pueblo)",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "16:20",
+         "19:20"
+        ],
+        "notas": [
+         "- - - - - -"
+        ]
+       },
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "17:30",
+         "20:30",
+         "10:48"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1.- Servicios a realizarse los Dias Sabados",
+     "2.- Servicio a Realizarse los dias Miercoles y Viernes",
+     "3.- Servicio a realizarse los dias Domingos"
+    ],
+    "region": "mixta:puna+quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.706
+ },
+ "andes-norte": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/andes-norte/",
+  "empresa": "EMPRESA ANDES NORTE",
+  "modificado": "2024-10-01T18:13:09",
+  "lineas": [
+   {
+    "linea": "67",
+    "titulo": "LA QUIACA - CABRERIA y viceversa.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "LA QUIACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5:00",
+         "9:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIENEGUILLAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:50",
+         "10:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EMP. YOSCABA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:05",
+         "10:35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CUESTA DE URON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:00"
+        ],
+        "notas": [
+         "- - - - - - -"
+        ]
+       },
+       {
+        "localidad": "ORATORIO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:35",
+         "11:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "FILDOS DE ORO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:40",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CABRERIA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:10",
+         "12:30"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "CABRERIA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:00",
+         "9:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "FILDOS DE ORO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:20"
+        ],
+        "notas": [
+         "**"
+        ]
+       },
+       {
+        "localidad": "ORATORIO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:05",
+         "10:35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CUESTA DE URON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36"
+        ],
+        "notas": [
+         "- - - - - - -"
+        ]
+       },
+       {
+        "localidad": "EMP. YOSCABA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:35",
+         "11:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIENEGUILLAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:55",
+         "11:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA QUIACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:40",
+         "12:00"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1 - SERVICIOS A REALIZARSE LOS DIAS LUNES.",
+     "2- SERVICIOS A REALIZARSE LOS DIAS MIERCOLES Y VIERNES.-"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.68
+ },
+ "armagedon": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/armagedon/",
+  "empresa": "EMPRESA ARMAGEDON",
+  "modificado": "2024-10-01T18:13:59",
+  "lineas": [
+   {
+    "linea": "59",
+    "titulo": "HUMAHUACA - CIANZO Y VICEVERSA",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5.30",
+         "12.00",
+         "13.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ACCESO VALIAZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5.50",
+         "12.20",
+         "13.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUCARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.00",
+         "12.30",
+         "13.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA DE CIANZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.30",
+         "13.00",
+         "14.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.10",
+         "13.40",
+         "14.40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PALCA DE APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.30",
+         "15.00"
+        ],
+        "notas": [
+         "****"
+        ]
+       },
+       {
+        "localidad": "VARAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.45",
+         "15.15"
+        ],
+        "notas": [
+         "****"
+        ]
+       },
+       {
+        "localidad": "PUERTA DE ZENTA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8.05",
+         "15.45"
+        ],
+        "notas": [
+         "****"
+        ]
+       },
+       {
+        "localidad": "CIANZO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8.20",
+         "16.00"
+        ],
+        "notas": [
+         "****"
+        ]
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "CIANZO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6.00",
+         "13.00"
+        ],
+        "notas": [
+         "*******"
+        ]
+       },
+       {
+        "localidad": "PUERTA DE ZENTA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.15",
+         "13.15"
+        ],
+        "notas": [
+         "*******"
+        ]
+       },
+       {
+        "localidad": "VARAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.45",
+         "13.45"
+        ],
+        "notas": [
+         "*******"
+        ]
+       },
+       {
+        "localidad": "PALCA DE APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.00",
+         "14.00"
+        ],
+        "notas": [
+         "*******"
+        ]
+       },
+       {
+        "localidad": "APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.20",
+         "14.20",
+         "13.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA DE CIANZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8.00",
+         "15.00",
+         "14.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUCARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8.30",
+         "15.30",
+         "14.55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ACCESO VALIAZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8.40",
+         "15.40",
+         "15.05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9.00",
+         "16.00",
+         "15.25"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1- SERVICIOS A REALIZARSE DIAS LUNES A VIERNES (PERIODO LECTIVO)",
+     "2- SERVICIOS A REALIZARSE DIAS MARTES JUEVES Y SABADOS",
+     "3- SERVICIOS A REALIZARSE DIAS LUNES , MIERCOLES Y VIERNES",
+     ","
+    ],
+    "region": "quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.87
+ },
+ "balut": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/balut/",
+  "empresa": "EMPRESA BALUT HNOS S.R.L.",
+  "modificado": "2024-10-01T18:15:03",
+  "lineas": [
+   {
+    "linea": "1",
+    "titulo": "LIB.GRAL.SAN MARTIN - S.S. DE JUJUY.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "L.G. SAN MARTIN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "11.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "F. PINTADO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CHALICAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL QUEMADO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ARRAYANAL",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1 - SERVICIOS DE LUNES A VIERNES DIAS HABILES."
+    ],
+    "region": "mixta:valles+yungas"
+   }
+  ],
+  "calidad_tiempos": 0.571
+ },
+ "barranca": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/barranca/",
+  "empresa": "EMPRESA BARRANCAS",
+  "modificado": "2024-10-01T18:16:01",
+  "lineas": [
+   {
+    "linea": "84",
+    "titulo": "JUJUY- CASABINDO Y Viceversa",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "BARRANCAS",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "08.30",
+         "22.10",
+         "10.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASABINDO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:20",
+         "1:00",
+         "13:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA ANA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:40",
+         "1:20",
+         "13:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TUSAQUILLAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:50",
+         "1:30",
+         "13:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAUZALITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:10",
+         "1:50",
+         "13:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ALFARCITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:30",
+         "2:10",
+         "14:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADILLAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:40",
+         "2:20",
+         "14:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TRES POZOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:20",
+         "3:00",
+         "15:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "15:00",
+         "4:40",
+         "16:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "15:05",
+         "4:45",
+         "16:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "16:20",
+         "6:00",
+         "18:00"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1- Servicio a realizarse los dias Domingos",
+     "2- Servicio a Realizarse los dias Miercoles",
+     "3- Servicio a realizarse los dias Viernes.",
+     "REGRESOS:",
+     "LOCALIDADES: | HORARIOS",
+     "4",
+     "SAN SALVADOR DE JUJUY | Sale | 22:30",
+     "PURMAMARCA | Llega | 23:45",
+     "PURMAMARCA | Sale | 23:50",
+     "TRES POZOS | Pasa | 1:30",
+     "RINCONADILLAS | Pasa | 2:10",
+     "ALFARCITO | Pasa | 2:20",
+     "SAUSALITO | Pasa | 2:40",
+     "TUSAQUILLAS | Pasa | 3:00",
+     "SANTA ANA | Pasa | 3:10",
+     "CASABINDO | Pasa | 3:30",
+     "BARRANCAS | Llega | 4:48",
+     "4- Servicio a Realizarse los Dias Miercoles, Viernes y Domingos"
+    ],
+    "region": "mixta:puna+quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.909
+ },
+ "burgos-bus": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/burgos-bus/",
+  "empresa": "EMPRESA “BURGOS BUS”",
+  "modificado": "2024-10-01T18:16:44",
+  "lineas": [
+   {
+    "linea": "39",
+    "titulo": "ABRA PAMPA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "9:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CARA CARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIENAGA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTO DOMINGO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIVIARA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIVIARA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "12:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOMA BLANCA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CUSI CUSI",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "14:20"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "CUSI CUSI",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOMA BLANCA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIVIARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTO DOMINGO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIENAGA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "2:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CARA CARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "Servicios a realizarse los días Lunes y Viernes"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.4
+ },
+ "el-humahuaqueno": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/el-humahuaqueno/",
+  "empresa": "el-humahuaqueno",
+  "modificado": "2024-10-01T18:17:25",
+  "lineas": [
+   {
+    "linea": "87",
+    "titulo": "HUMAHUACA - H. IRIGOYEN - CASILLAS Y VICEVERSA.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CHORRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HORNADITAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE ITURBE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "H. IRIGOYEN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA CUEVA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUEBLO VIEJO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASILLAS",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:00"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "CASILLAS",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUEBLO VIEJO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA CUEVA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "H. IRIGOYEN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE ITURBE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HORNADITAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CHORRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "14:35"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "Servicio a Realizarse Lunes y Viernes .-"
+    ],
+    "region": "quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.75
+ },
+ "el-quiaqueno-srl": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/el-quiaqueno-srl/",
+  "empresa": "el-quiaqueno-srl",
+  "modificado": "2024-10-01T18:18:14",
+  "lineas": [
+   {
+    "linea": null,
+    "titulo": "ANEXO I",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "EL TALAR",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "08.40",
+         "19.40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VINALITO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "09.10",
+         "20.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CAIMANCITO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "09.55",
+         "20.55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CALILEGUA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10.25",
+         "21.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB. GRAL SAN MARTIN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10.40",
+         "21.40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB. GRAL SAN MARTIN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "10.45",
+         "21.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "11.25",
+         "22.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "11.30",
+         "22.40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S.S.DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12.30",
+         "23.30"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "S.S.DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "04.45",
+         "14.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "05.35",
+         "15.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "05.40",
+         "15.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB. GRAL SAN MARTIN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "06.30",
+         "16.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB. GRAL SAN MARTIN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "06.35",
+         "16.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CALILEGUA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "06.50",
+         "16.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CAIMANCITO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "07.20",
+         "17.05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VINALITO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "08.05",
+         "17.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL TALAR",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "08.35",
+         "18.20"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "Observaciones:"
+    ],
+    "region": "mixta:puna+valles+yungas"
+   }
+  ],
+  "calidad_tiempos": 1.0
+ },
+ "el-yaveno": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/el-yaveno/",
+  "empresa": "el-yaveno",
+  "modificado": "2024-10-01T18:19:06",
+  "lineas": [
+   {
+    "linea": "71",
+    "titulo": "LA QUIACA - YAVI - YAVI CHICO Y VICEVERSA",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "LA QUIACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:30",
+         "10:48",
+         "12:55",
+         "19:30"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "YAVI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:00",
+         "7:05",
+         "8:00",
+         "3:36",
+         "13:25",
+         "20:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "YAVI CHICO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:30",
+         "7:35",
+         "8:30",
+         "10:48",
+         "13:55"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "YAVI CHICO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:35",
+         "7:40",
+         "8:35",
+         "18:00"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "YAVI.",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:55",
+         "8:00",
+         "8:55",
+         "13:12",
+         "18:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA QUIACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:25",
+         "8:30",
+         "9:25",
+         "6:00",
+         "18:50"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- Servicios Lunes a Viernes",
+     "2-Servicios a realizarse Los Dias Sabados"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.759
+ },
+ "etel-viajes": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/etel-viajes/",
+  "empresa": "EMPRESA ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "modificado": "2024-10-01T18:22:02",
+  "lineas": [
+   {
+    "linea": "74",
+    "titulo": "SAN SALVADOR DE JUJUY - EL MORENO",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00",
+         "6:15",
+         "21:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LEON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:00",
+         "6:40",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "BARCENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12",
+         "6:45",
+         "1:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:24",
+         "12:00",
+         "22:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "9:36",
+         "13:12",
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TUMBAYA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48",
+         "0:00",
+         "22:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "1:12",
+         "3:36",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "2:24",
+         "7:25",
+         "22:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRECE COLORADO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36",
+         "9:36",
+         "23:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL MORENO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48",
+         "1:30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIO A REALIZARSE LOS DIAS MIERCOLES",
+     "2- SERVICIO A REALIZARSE LOS DIAS VIERNES",
+     "3- SERVICIOS A REALIZARSE LOS DIAS DOMINGOS (FEBRERO A DICIEMBRE) | 3- SERVICIOS A REALIZARSE LOS DIAS DOMINGOS",
+     "LLEGADAS:",
+     "LOCALIDADES: | 2 | 1 - 2.",
+     "EL MORENO | SALE | 3:30 | 13:00",
+     "CRUCE COLORADO | PASA | 4:50 | 14:10",
+     "PURMAMARCA- PUEBLO | PASA | 10:48 | 15:45",
+     "PURMAMARCA- PUEBLO | LLEGA | 12:00 | 12:00",
+     "Tumbaya. | PASA | 6:05 | 16:05",
+     "Volcan | LLEGA | 2:24 | 2:24",
+     "Volcan | SALE | 3:36 | 3:36",
+     "Barcena | PASA | 4:48 | 16:20",
+     "Leon | PASA | 8:24 | 16:35",
+     "SAN SALVADOR DE JUJUY | LLEGA | 3:36 | 2:24",
+     "SERVICIO A REALIZARSE LOS DIAS MIERCOLES Y VIERNES.",
+     "2 - SERVICIOS A REALIZARSE LOS DIAS LUNES"
+    ],
+    "region": "mixta:quebrada+valles+yungas"
+   }
+  ],
+  "calidad_tiempos": 0.367
+ },
+ "evelia": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/evelia/",
+  "empresa": "evelia",
+  "modificado": "2024-10-01T18:22:35",
+  "lineas": [
+   {
+    "linea": "3",
+    "titulo": "EVELIA S.A.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "S. S. de JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5:30",
+         "7:00",
+         "7:05",
+         "9:15",
+         "0:00",
+         "10:30",
+         "11:30",
+         "12:00",
+         "13:30",
+         "15:15",
+         "15:30",
+         "0:00",
+         "17:30",
+         "19:45",
+         "21:00",
+         "22:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Leon",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:00",
+         "7:30",
+         "7:35",
+         "9:45",
+         "7:12",
+         "11:00",
+         "12:00",
+         "12:30",
+         "14:00",
+         "15:45",
+         "16:00",
+         "7:12",
+         "18:00",
+         "20:15",
+         "21:30",
+         "23:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Barcena",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:05",
+         "7:35",
+         "7:40",
+         "9:55",
+         "8:24",
+         "11:05",
+         "12:05",
+         "12:35",
+         "14:05",
+         "15:50",
+         "16:05",
+         "8:24",
+         "18:05",
+         "20:20",
+         "21:35",
+         "23:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Volcan",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:15",
+         "7:45",
+         "7:50",
+         "10:00",
+         "10:48",
+         "11:15",
+         "12:10",
+         "12:40",
+         "14:10",
+         "16:00",
+         "16:15",
+         "10:48",
+         "18:15",
+         "20:30",
+         "21:45",
+         "23:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Volcan",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:20",
+         "7:50",
+         "7:55",
+         "10:05",
+         "12:00",
+         "11:20",
+         "12:15",
+         "12:45",
+         "14:15",
+         "16:05",
+         "16:20",
+         "12:00",
+         "18:20",
+         "20:35",
+         "21:50",
+         "23:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Tumbaya",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:25",
+         "13:12",
+         "0:00",
+         "10:10",
+         "13:12",
+         "11:25",
+         "12:20",
+         "12:50",
+         "14:20",
+         "16:10",
+         "16:25",
+         "13:12",
+         "18:25",
+         "20:40",
+         "21:55",
+         "23:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca P.",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9:36",
+         "8:10",
+         "8:15",
+         "10:25",
+         "2:24",
+         "11:40",
+         "12:35",
+         "13:05",
+         "14:35",
+         "16:25",
+         "16:40",
+         "2:24",
+         "18:40",
+         "20:55",
+         "22:10",
+         "23:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca P.",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "10:48",
+         "8:15",
+         "8:20",
+         "10:30",
+         "3:36",
+         "11:45",
+         "9:36",
+         "13:10",
+         "14:40",
+         "16:30",
+         "16:45",
+         "3:36",
+         "18:45",
+         "21:00",
+         "22:15",
+         "23:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Maimara",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:00",
+         "8:30",
+         "8:35",
+         "10:45",
+         "7:12",
+         "12:00",
+         "12:55",
+         "13:25",
+         "14:55",
+         "16:45",
+         "17:00",
+         "7:12",
+         "19:00",
+         "21:15",
+         "22:30",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Tilcara",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:10",
+         "8:40",
+         "8:45",
+         "10:55",
+         "9:36",
+         "12:10",
+         "13:00",
+         "13:30",
+         "15:00",
+         "16:55",
+         "17:10",
+         "9:36",
+         "19:10",
+         "21:25",
+         "22:40",
+         "0:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Tilcara",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:15",
+         "12:00",
+         "11:00",
+         "13:05",
+         "13:35",
+         "15:05",
+         "17:00",
+         "10:48",
+         "19:15",
+         "21:30",
+         "22:45",
+         "0:15"
+        ],
+        "notas": [
+         "......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "Huacalera",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:30",
+         "1:12",
+         "11:25",
+         "13:15",
+         "13:50",
+         "15:15",
+         "17:15",
+         "0:00",
+         "19:30",
+         "21:45",
+         "23:00",
+         "0:30"
+        ],
+        "notas": [
+         "......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "Senador Perez",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:24",
+         "2:24",
+         "7:12",
+         "6:00",
+         "13:12",
+         "6:00",
+         "4:48",
+         "1:12",
+         "8:24",
+         "12:00",
+         "1:12",
+         "8:24"
+        ],
+        "notas": [
+         "......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "UQUIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48",
+         "4:48",
+         "9:36",
+         "8:24",
+         "1:12",
+         "8:24",
+         "7:12",
+         "3:36",
+         "10:48",
+         "0:00",
+         "3:36",
+         "10:48"
+        ],
+        "notas": [
+         "......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:55",
+         "7:12",
+         "11:50",
+         "13:45",
+         "14:15",
+         "15:45",
+         "17:40",
+         "6:00",
+         "19:55",
+         "22:10",
+         "23:25",
+         "0:55"
+        ],
+        "notas": [
+         "......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "4:50",
+         "6:15",
+         "4:48",
+         "9:00",
+         "7:12",
+         "12:30",
+         "15:10",
+         "17:30",
+         "7:12",
+         "20:15"
+        ],
+        "notas": [
+         "......",
+         ".......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "Uquia",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "6:00",
+         "7:12",
+         "2:24",
+         "9:36",
+         "9:36",
+         "4:48",
+         "9:36",
+         "9:36",
+         "6:00"
+        ],
+        "notas": [
+         "......",
+         ".......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "Senador Perez",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "2:24",
+         "8:24",
+         "9:36",
+         "4:48",
+         "12:00",
+         "12:00",
+         "7:12",
+         "12:00",
+         "12:00",
+         "8:24"
+        ],
+        "notas": [
+         "......",
+         ".......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "Huacalera",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:15",
+         "6:40",
+         "10:48",
+         "9:25",
+         "13:12",
+         "12:55",
+         "15:35",
+         "17:55",
+         "13:12",
+         "20:40"
+        ],
+        "notas": [
+         "......",
+         ".......",
+         "......",
+         "......",
+         "......"
+        ]
+       },
+       {
+        "localidad": "Tilcara",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "5:30",
+         "6:55",
+         "0:00",
+         "9:40",
+         "2:24",
+         "13:10",
+         "15:50",
+         "18:10",
+         "2:24",
+         "20:55"
+        ],
+        "notas": [
+         "......",
+         ".......",
+         "......",
+         "......",
+         "…….."
+        ]
+       },
+       {
+        "localidad": "Tilcara",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5:35",
+         "7:00",
+         "1:12",
+         "8:50",
+         "9:45",
+         "3:36",
+         "13:15",
+         "12:30",
+         "10:48",
+         "14:15",
+         "15:55",
+         "18:15",
+         "18:15",
+         "3:36",
+         "21:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Maimara",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:45",
+         "7:10",
+         "3:36",
+         "9:00",
+         "9:55",
+         "6:00",
+         "13:25",
+         "12:40",
+         "12:55",
+         "14:25",
+         "16:05",
+         "18:25",
+         "18:25",
+         "6:00",
+         "21:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca P.",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:00",
+         "7:25",
+         "7:12",
+         "9:15",
+         "10:10",
+         "9:36",
+         "13:40",
+         "12:55",
+         "2:24",
+         "14:40",
+         "16:20",
+         "18:40",
+         "18:40",
+         "9:36",
+         "21:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca P.",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:05",
+         "7:30",
+         "8:24",
+         "9:20",
+         "10:15",
+         "10:48",
+         "13:45",
+         "13:00",
+         "3:36",
+         "14:45",
+         "6:00",
+         "18:45",
+         "18:45",
+         "10:48",
+         "21:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Tumbaya",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:20",
+         "7:45",
+         "12:00",
+         "9:35",
+         "10:30",
+         "0:00",
+         "14:00",
+         "13:15",
+         "7:12",
+         "15:00",
+         "16:40",
+         "19:00",
+         "19:00",
+         "0:00",
+         "21:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Volcan",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:25",
+         "7:50",
+         "13:12",
+         "9:40",
+         "10:35",
+         "1:12",
+         "14:05",
+         "13:20",
+         "8:24",
+         "15:05",
+         "16:45",
+         "19:05",
+         "19:05",
+         "1:12",
+         "21:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Volcan",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:30",
+         "7:55",
+         "0:00",
+         "9:45",
+         "10:40",
+         "2:24",
+         "14:10",
+         "13:25",
+         "9:36",
+         "15:10",
+         "16:50",
+         "19:10",
+         "19:10",
+         "2:24",
+         "21:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Barcena",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:40",
+         "8:05",
+         "2:24",
+         "9:55",
+         "10:50",
+         "4:48",
+         "14:20",
+         "13:35",
+         "12:00",
+         "15:20",
+         "17:00",
+         "19:20",
+         "19:20",
+         "4:48",
+         "22:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Leon",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:45",
+         "8:10",
+         "3:36",
+         "10:05",
+         "10:55",
+         "6:00",
+         "14:25",
+         "13:40",
+         "13:12",
+         "15:25",
+         "17:05",
+         "19:25",
+         "19:25",
+         "6:00",
+         "22:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S. S. de JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:15",
+         "8:40",
+         "10:48",
+         "10:35",
+         "11:25",
+         "13:12",
+         "14:55",
+         "14:10",
+         "14:25",
+         "15:55",
+         "17:35",
+         "19:55",
+         "19:55",
+         "13:12",
+         "22:40"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [],
+    "region": "mixta:quebrada+valles"
+   }
+  ],
+  "calidad_tiempos": 0.698
+ },
+ "fdo-gutierrez-e-hijos-srl": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/fdo-gutierrez-e-hijos-srl/",
+  "empresa": "EMPRESA FACUNDO GUTIERREZ E HIJOS SRL.",
+  "modificado": "2024-10-01T18:23:25",
+  "lineas": [
+   {
+    "linea": "56",
+    "titulo": "ABRA PAMPA - RINCONADILLAS",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MIRAFLORES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TAMBILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:12",
+         "13:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASABINDO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASABINDO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:00",
+         "6:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA ANA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:48",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA ANA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "12:00",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TUSAQUILLAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAUSALITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ALFARCITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:36",
+         "9:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADILLAS",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADILLAS",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ALFARCITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAUSALITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TUSAQUILLAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA ANA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA ANA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASABINDO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "13:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASABINDO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00",
+         "14.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TAMBILLOS",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:00",
+         "14.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MIRAFLORES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00",
+         "14.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA PAMPA.",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48",
+         "15.20"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "OBSERVACIONES.",
+     "1 | SERVICIOS A REALIZARSE LOS DIAS LUNES durante el ciclo escolar",
+     "2 | SERVICIOS A REALIZARSE LOS DIAS MIERCOLES Y VIERNES",
+     "3 | SERVICIOS A REALIZARSE LOS DIAS LUNES - MIERCOLES Y VIERNES durante periodo NO Lectivo",
+     "4 | SERVICIOS A REALIZARSE LOS DIAS LUNES A VIERNES durante el ciclo escolar",
+     "X notas 303 y 304 se modifica los horarios y dias se ingresa un horario de hs. 06 a riconadillas de lalinea N° 61, y de hs. 14,00 de casabindo"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.189
+ },
+ "figueroa": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/figueroa/",
+  "empresa": "EMPRESA “TRANSPORTE FIGUEROA S.A..”",
+  "modificado": "2024-10-01T18:34:52",
+  "lineas": [
+   {
+    "linea": "50",
+    "titulo": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "06.20",
+         "07.20",
+         "14.30",
+         "17.10"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "PTE. DIQUE LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "06.55",
+         "07.55",
+         "15.00",
+         "17.40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12",
+         "08.05",
+         "05.10",
+         "17.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S. S. DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:00",
+         "08.25",
+         "15.30",
+         "18.10"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1,-Servicios de Lunes a Viernes dias habiles",
+     "EMPRESA “TRANSPORTE FIGUEROA S.A..”"
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "50",
+    "titulo": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "07.55",
+         "18.30"
+        ],
+        "notas": [
+         "10..00"
+        ]
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "PTE. DIQUE LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "08.30",
+         "10.30",
+         "19.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:36",
+         "10.40",
+         "19.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S. S. DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "0:00",
+         "11.00",
+         "19.30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 2,-Servicios de SABADOS Y DOMINGOS Y FERIADOS"
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 0.815
+ },
+ "futuro-srl": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/futuro-srl/",
+  "empresa": "EMPRESA TRANSPORTE FUTURO SRL.",
+  "modificado": "2024-10-01T18:35:34",
+  "lineas": [
+   {
+    "linea": "9",
+    "titulo": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:00",
+         "7:00",
+         "8:15",
+         "9:15",
+         "10:45",
+         "12:30",
+         "10:48",
+         "13:15",
+         "14:45",
+         "16:30",
+         "17:15",
+         "6:00",
+         "19:00",
+         "4:48",
+         "20:45",
+         "21:40",
+         "0:00",
+         "23:30"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:20",
+         "7:20",
+         "8:35",
+         "9:35",
+         "11:05",
+         "12:50",
+         "1:12",
+         "13:35",
+         "15:05",
+         "16:50",
+         "17:35",
+         "10:48",
+         "19:20",
+         "9:36",
+         "21:05",
+         "22:00",
+         "4:48",
+         "23:50"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "EL CARMEN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:40",
+         "7:40",
+         "8:55",
+         "9:55",
+         "11:25",
+         "13:10",
+         "6:00",
+         "13:55",
+         "15:25",
+         "17:10",
+         "17:55",
+         "1:12",
+         "19:40",
+         "0:00",
+         "21:25",
+         "22:20",
+         "9:36",
+         "0:10"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:10",
+         "8:00",
+         "9:15",
+         "10:15",
+         "11:45",
+         "13:30",
+         "10:48",
+         "14:15",
+         "15:45",
+         "17:30",
+         "18:15",
+         "6:00",
+         "4:48",
+         "21:45",
+         "22:40",
+         "0:00",
+         "0:30"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:40",
+         "20:00"
+        ],
+        "notas": [
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "M. VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:30",
+         "8:20"
+        ],
+        "notas": [
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "PERICO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:55",
+         "8:45",
+         "9:45",
+         "10:40",
+         "12:30",
+         "14:40",
+         "14:05",
+         "16:30",
+         "17:55",
+         "18:40",
+         "22:30",
+         "23:05",
+         "0:55"
+        ],
+        "notas": [
+         "***",
+         "***",
+         "***",
+         "***",
+         "***"
+        ]
+       }
+      ]
+     },
+     "llegadas": {
+      "paradas": [
+       {
+        "localidad": "PERICO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12",
+         "6:15",
+         "6:40",
+         "7:30",
+         "10:00",
+         "11:20",
+         "13:15",
+         "0:00",
+         "16:30",
+         "4:48",
+         "19:00",
+         "4:48",
+         "21:30"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "M. VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:50"
+        ],
+        "notas": [
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "5:55",
+         "13:40",
+         "20:10"
+        ],
+        "notas": [
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:40",
+         "7:25",
+         "8:10",
+         "10:40",
+         "12:25",
+         "13:55",
+         "15:45",
+         "16:55",
+         "10:48",
+         "19:25",
+         "20:55",
+         "21:55"
+        ],
+        "notas": [
+         "***",
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "EL CARMEN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:15",
+         "7:00",
+         "7:45",
+         "8:30",
+         "11:00",
+         "12:45",
+         "14:15",
+         "16:05",
+         "17:15",
+         "1:12",
+         "19:45",
+         "20:30",
+         "21:15",
+         "22:15"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:35",
+         "7:20",
+         "8:05",
+         "8:50",
+         "11:20",
+         "13:05",
+         "14:35",
+         "16:25",
+         "17:35",
+         "6:00",
+         "20:05",
+         "20:50",
+         "21:35",
+         "22:35"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "M. VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [],
+        "notas": []
+       },
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:50",
+         "7:35",
+         "8:20",
+         "9:05",
+         "11:35",
+         "13:20",
+         "14:50",
+         "16:40",
+         "17:50",
+         "9:36",
+         "20:20",
+         "21:05",
+         "21:50",
+         "22:50"
+        ],
+        "notas": [
+         "***"
+        ]
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIOS DIARIOS.",
+     "Modalidad: | 2- SERVICIOS DE LUNES A VIERNES.",
+     "Modalidad: | 3- SERVICIO EN PERIODO LECTIVO POR ESC SUNCHAL.",
+     "Modalidad: | 4- SERVICIO EN PERIODO NO LECTIVO.-"
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 0.811
+ },
+ "gch-gaspar": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/gch-gaspar/",
+  "empresa": "EMPRESA \"GCH GASPAR\"",
+  "modificado": "2024-10-01T18:24:12",
+  "lineas": [
+   {
+    "linea": "40",
+    "titulo": "ABRA PAMPA - MUÑAYOC Y Viceversa",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "10.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "11.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "11.40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA DE QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MUÑAYOC",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "13.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MUÑAYOC",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "15.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA DE QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "16.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "17.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "17.45"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1-Servicios a Realizarse los Dias Lunes y Viernes"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 1.0
+ },
+ "gral-savio": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/gral-savio/",
+  "empresa": "EMPRESA GRAL SAVIO SRL.",
+  "modificado": "2024-10-01T18:25:03",
+  "lineas": [
+   {
+    "linea": "25",
+    "titulo": "PERICO- MONTERRICO- OVEJERIA- M.VERON-P BLANCA- Y VICEVERSA.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "PERICO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12",
+         "10:00",
+         "12:00",
+         "15:00",
+         "18:30",
+         "21:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTO DOMINGO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:36",
+         "10:10",
+         "12:10",
+         "15:10",
+         "18:40",
+         "21:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48",
+         "10:15",
+         "12:15",
+         "15:15",
+         "18:45",
+         "21:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "OVEJERIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:12",
+         "10:25",
+         "12:25",
+         "15:25",
+         "18:55",
+         "21:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "M. VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12",
+         "10:35",
+         "12:35",
+         "15:35",
+         "19:05",
+         "22:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "P. BLANCA.",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:12",
+         "11:00",
+         "13:05",
+         "16:00",
+         "19:30",
+         "22:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "P. BLANCA.",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "9:00",
+         "11:00",
+         "7:12",
+         "16:30",
+         "19:40",
+         "22:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "M. VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:25",
+         "11:25",
+         "13:12",
+         "16:55",
+         "20:05",
+         "22:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "OVEJERIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:35",
+         "11:35",
+         "1:12",
+         "17:05",
+         "20:15",
+         "23:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:45",
+         "11:45",
+         "3:36",
+         "17:15",
+         "20:25",
+         "23:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTO DOMINGO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:55",
+         "11:55",
+         "6:00",
+         "17:25",
+         "20:35",
+         "23:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PERICO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:00",
+         "12:00",
+         "7:12",
+         "17:30",
+         "20:40",
+         "23:30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIOS DIARIOS.",
+     "2- SERVICIOS A REALIZARSE DE LUNES A VIERNES DURANTE PERIODO ESCOLAR",
+     "EMPRESA GRAL SAVIO SRL."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "25-A",
+    "titulo": "PAMPA BLANCA - PICHANAS - MANANTIALES- PAMPA VIEJA.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:15",
+         "13:05",
+         "19:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PICHANAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:40",
+         "13:30",
+         "19:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MANANTIALES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:50",
+         "13:40",
+         "20:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9:00",
+         "13:50",
+         "20:15"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIOS DIARIOS.",
+     "EMPRESA GRAL SAVIO SRL."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "25-B",
+    "titulo": "Puesto Viejo - Pampa Blanca y Viceversa.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "PUESTO VIEJO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:00",
+         "12:20",
+         "17:00",
+         "18:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN ANTONIO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:10",
+         "12:30",
+         "17:10",
+         "18:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MANANTIALES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:15",
+         "12:35",
+         "17:15",
+         "18:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA VIEJA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:50",
+         "13:10",
+         "17:50",
+         "18:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:00",
+         "13:20",
+         "18:00",
+         "19:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:30",
+         "13:30",
+         "18:30",
+         "19:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA VIEJA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:40",
+         "13:40",
+         "18:40",
+         "19:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MANANTIALES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:15",
+         "14:15",
+         "19:15",
+         "20:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN ANTONIO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:20",
+         "14:20",
+         "19:20",
+         "20:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUESTO VIEJO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9:30",
+         "14:30",
+         "19:30",
+         "20:30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- Servicios Diarios.",
+     "2- Servicios dias Miercoles.",
+     "3-Servicios dias Lunes, Martes, Jueves,Viernes,Sabado y Domingo",
+     "EMPRESA GRAL SAVIO SRL."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "25-C",
+    "titulo": "PUESTO VIEJO- PAMPA BLANCA - PERICO Y VICEVERSA.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "PUESTO VIEJO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "9:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN ANTONIO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MANATIALES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA VIEJA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "10:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAQ . VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA OVEJERIA X Alto Verde",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIUDAD PERICO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIUDAD PERICO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "11:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA OVEJERIA X Alto Verde",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAQ . VERON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "11:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA BLANCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "11:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PAMPA VIEJA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "11:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MANANTIALES",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN ANTONIO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUESTO VIEJO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:20"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- Servicios Diarios."
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 0.852
+ },
+ "jama-bus": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/jama-bus/",
+  "empresa": "EMPRESA JAMA BUS S.A.",
+  "modificado": "2024-10-01T18:26:55",
+  "lineas": [
+   {
+    "linea": "3",
+    "titulo": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "S. S. DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:00",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LEON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:35",
+         "1:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "BARCENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:45",
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:00",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TUMBAYA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:05",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA CRUCE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:20",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAIMARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "14:55",
+         "6:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "15:00",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "15:30",
+         "9:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAIMARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:35",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA CRUCE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:15",
+         "6:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TUMBAYA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:25",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCÁN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:35",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "BARCENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:40",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LEÓN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:55",
+         "1:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S S de JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "17:30",
+         "9:36"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIOS DIARIOS.-"
+    ],
+    "region": "mixta:quebrada+valles"
+   }
+  ],
+  "calidad_tiempos": 0.5
+ },
+ "linea-60-jujuy-la-mendieta": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/linea-60-jujuy-la-mendieta/",
+  "empresa": "EMPRESA",
+  "modificado": "2024-10-01T18:27:44",
+  "lineas": [
+   {
+    "linea": "60",
+    "titulo": "SAN SALVADOR DE JUJUY – LA MENDIETA y VICEVERSA.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "Sale",
+        "operacion": "PASA",
+        "tiempos_crudos": [],
+        "notas": [
+         "Pasa",
+         "Pasa",
+         "Pasa"
+        ]
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "Sale",
+        "operacion": "PASA",
+        "tiempos_crudos": [],
+        "notas": [
+         "Pasa",
+         "Pasa",
+         "Llega"
+        ]
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- Servicio a realizarse de Lunes A Viernes. Periodo Lectivo.,",
+     "SALIDAS: | ANEXO II",
+     "LOCALIDADES:",
+     "S. S. DE JUJUY | PALPALA | CENTRO FORESTAL | CARAHUNCO | LA MENDIETA",
+     "Sale | Pasa | Pasa | Pasa | LLEGA",
+     "05.00 | 05.15 | 05.25 | 05.40 | 06.05",
+     "07.05 | 07.20 | 07.30 | 07.45 | 08.10",
+     "08.30 | 08.45 | 08.55 | 09.10 | 09.35",
+     "10.30 | 10.45 | 10.55 | 11.10 | 11.35",
+     "11.25 | 11.40 | 11.50 | 12.05 | 12.30",
+     "12.45 | 13.00 | 13.10 | 13.25 | 13.50",
+     "13.50 | 14.05 | 14.15 | 14.30 | 14.55",
+     "15.10 | 15.25 | 15.35 | 15.50 | 16.15",
+     "17.20 | 17.35 | 17.45 | 18.00 | 18.25",
+     "18.20 | 18.35 | 18.45 | 19.00 | 19.25",
+     "19.40 | 19.55 | 20.05 | 20.20 | 20.45",
+     "21.30 | 21.45 | 21.55 | 22.10 | 22.35",
+     "22.45 | 23.00 | 23.10 | 23.25 | 23.50",
+     "REGRESO:",
+     "LOCALIDADES:",
+     "LA MENDIETA | CARAHUNCO | CENTRO FORESTAL | PALPALA | S. SALVADOR JUJUY",
+     "SALE | Pasa | Pasa | Pasa | Llega",
+     "5:45 | 6:05 | 6:20 | 6:30 | 6:50",
+     "06.50 | 07.15 | 07.25 | 07.35 | 07.50",
+     "09.00 | 09.25 | 09.35 | 09.45 | 10.00",
+     "10.35 | 11.00 | 11.10 | 11.20 | 11.35",
+     "12.25 | 12.50 | 13.00 | 13.10 | 13.25",
+     "13.25 | 13.50 | 14.00 | 14.10 | 14.25",
+     "14.35 | 15.00 | 15.10 | 15.20 | 15.35",
+     "15.40 | 16.05 | 16.15 | 16.25 | 16.40",
+     "17.10 | 17.35 | 17.45 | 17.55 | 18.10",
+     "19.25 | 19.50 | 20.00 | 20.10 | 20.25",
+     "20.45 | 21.10 | 21.20 | 21.30 | 21.45",
+     "21.45 | 22.10 | 22.20 | 22.30 | 22.45",
+     "23.15 | 23.40 | 23.50 | 24.00 | 00.15",
+     "0:30 | 0:55 | 1:05 | 1:15 | ****",
+     "| Servicios a realizarse los dias Sabados.",
+     "SALIDAS: | ANEXO III",
+     "LOCALIDADES:",
+     "S. S. DE JUJUY | PALPALA | CENTRO FORESTAL | CARAHUNCO | LA MENDIETA",
+     "Sale | Pasa | Pasa | Pasa | Pasa",
+     "05.00 | 05.15 | 05.25 | 05.40 | 06.05",
+     "08.30 | 08.45 | 08.55 | 09.10 | 09.35",
+     "10.30 | 10.45 | 10.55 | 11.10 | 11.35",
+     "12.45 | 13.00 | 13.10 | 13.25 | 13.50",
+     "15.10 | 15.25 | 15.35 | 15.50 | 16.15",
+     "17.20 | 17.35 | 17.45 | 18.00 | 18.25",
+     "19.40 | 19.55 | 20.05 | 20.20 | 20.45",
+     "21.30 | 21.45 | 21.55 | 22.10 | 22.35",
+     "REGRESO:",
+     "LOCALIDADES:",
+     "LA MENDIETA | CARAHUNCO | CENTRO FORESTAL | PALPALA | S. SALVADOR JUJUY",
+     "Sale | Pasa | Pasa | Pasa | Llega",
+     "06.50 | 07.15 | 07.25 | 07.35 | 07.50",
+     "10.35 | 11.00 | 11.10 | 11.20 | 11.35",
+     "12.25 | 12.50 | 13.00 | 13.10 | 13.25",
+     "15:25 | 15:50 | 16:00 | 16:10 | 16:30",
+     "17.10 | 17.35 | 17.45 | 17.55 | 18.10",
+     "19.25 | 19.50 | 20.00 | 20.10 | 20.25",
+     "21.45 | 22.10 | 22.20 | 22.30 | 22.45",
+     "23.15 | 23.40 | 23.50 | 24.00 | 00.15",
+     "| Servicios a Realizarse los Dias Domingos y Feriados.",
+     "SALIDA: | LOCALIDADES | HORARIO",
+     "S.S DE JUJUY | SALE | 12:00",
+     "PALPALA | PASA | 1:12",
+     "C. FORESTAL | LLEGA | 3:36",
+     "LLEGADA: | LOCALIDADES | HORARIO",
+     "C. FORESTAL | SALE | 16:20",
+     "PALPALA | PASA | 16:30",
+     "S.S. DE JUJUY | LLEGA | 16:45",
+     "| Servicios a Realizarse de Lunes a Viernes en Periodo Lectivo."
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": null
+ },
+ "pal-bus": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/pal-bus/",
+  "empresa": "pal-bus",
+  "modificado": "2024-10-01T18:28:19",
+  "lineas": [
+   {
+    "linea": "10",
+    "titulo": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista) Sale de Palpala | Pasa x Jujuy | Llega a Palpala | Sale de Palpala | Pasa x Jujuy | Llega a Palpala 4:30 | 5:10 | 12:00 | 14:47 | 15:27 | 1:40 5:00 | 5:40 | 4:48 | 14:55 | 15:35 | 3:36 5:25 | 6:05 | 10:48 | 15:03 | 15:43 | 5:31 5:35 | 6:15 | 13:12 | 15:11 | 15:51 | 7:26 5:45 | 6:25 | 1:12 | 15:19 | 15:59 | 9:21 5:55 | 6:35 | 3:36 | 15:27 | 16:07 | 11:16 6:05 | 6:45 | 6:00 | 15:35 | 16:15 | 13:12 6:15 | 6:55 | 8:24 | 15:43 | 16:23 | 0:43 6:23 | 7:03 | 10:19 | 15:51 | 16:31 | 2:38 6:31 | 7:11 | 12:14 | 15:59 | 16:39 | 4:33 6:39 | 7:19 | 14:09 | 16:07 | 16:47 | 6:28 6:47 | 7:27 | 1:40 | 16:15 | 16:55 | 8:24 6:55 | 7:35 | 3:36 | 16:23 | 17:03 | 10:19 7:03 | 10:19 | 5:31 | 16:31 | 17:11 | 12:14 7:11 | 12:14 | 7:26 | 16:39 | 17:19 | 14:09 7:19 | 7:59 | 9:50 | 16:47 | 17:23 | 0:43 7:27 | 8:07 | 11:16 | 16:55 | 17:35 | 3:36 7:35 | 8:15 | 13:12 | 17:03 | 17:43 | 5:31 7:43 | 8:23 | 0:43 | 17:11 | 17:51 | 7:26 7:51 | 8:31 | 2:38 | 17:19 | 17:59 | 9:21 7:59 | 8:39 | 6:57 | 17:27 | 18:07 | 11:16 8:07 | 8:47 | 6:28 | 17:35 | 18:15 | 13:12 8:15 | 8:55 | 8:24 | 17:43 | 5:31 | 0:43 8:23 | 0:43 | 10:19 | 17:51 | 18:31 | 2:38 8:31 | 9:11 | 12:14 | 17:59 | 18:39 | 4:33 8:39 | 9:19 | 14:09 | 18:07 | 18:47 | 6:28 8:47 | 9:27 | 1:40 | 18:15 | 18:55 | 8:24 8:55 | 9:35 | 3:36 | 18:23 | 19:03 | 10:19 9:03 | 9:43 | 5:31 | 18:31 | 19:11 | 12:14 9:11 | 9:51 | 7:26 | 18:39 | 19:19 | 14:09 9:19 | 9:59 | 9:21 | 11:16 | 6:28 | 1:40 6:28 | 1:40 | 11:16 | 13:12 | 8:24 | 3:36 9:35 | 10:15 | 13:12 | 19:03 | 19:43 | 5:31 9:43 | 10:23 | 0:43 | 19:11 | 19:51 | 7:26 9:51 | 10:31 | 2:38 | 19:19 | 19:59 | 9:21 9:59 | 10:39 | 4:33 | 19:27 | 20:07 | 11:16 10:07 | 10:47 | 6:28 | 19:35 | 20:15 | 13:12 10:15 | 10:55 | 8:24 | 19:43 | 20:23 | 0:43 10:23 | 11:03 | 10:19 | 19:51 | 20:31 | 2:38",
+    "secciones": {},
+    "observaciones": [
+     "Servicios a realizarse de Lunes a Viernes unicamente.-",
+     "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "10",
+    "titulo": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista) Sale de Palpala | Pasa X Jujuy | Llega a Palpala | Sale de Palpala | Pasa X Jujuy | Llega a Palpala 10:31 | 11:11 | 12:14 | 19:59 | 20:39 | 4:33 10:39 | 11:19 | 14:09 | 20:07 | 20:47 | 6:28 10:47 | 11:27 | 1:40 | 20:15 | 20:55 | 8:24 10:55 | 11:35 | 3:36 | 20:23 | 21:03 | 10:19 11:03 | 11:43 | 5:31 | 20:31 | 21:11 | 12:14 11:11 | 11:51 | 7:26 | 20:39 | 21:19 | 14:09 11:19 | 11:59 | 11:45 | 20:47 | 21:27 | 1:40 11:27 | 1:40 | 11:16 | 20:55 | 8:24 | 3:36 11:35 | 12:15 | 13:12 | 21:03 | 21:43 | 5:31 11:43 | 12:23 | 0:43 | 21:11 | 12:14 | 7:26 11:51 | 12:31 | 2:38 | 21:19 | 21:59 | 9:21 11:59 | 12:39 | 4:33 | 21:27 | 22:07 | 11:16 12:07 | 12:47 | 6:28 | 21:35 | 22:15 | 13:12 12:15 | 13:12 | 8:24 | 21:45 | 22:25 | 1:12 12:23 | 13:03 | 10:19 | 21:55 | 22:35 | 3:36 12:31 | 13:11 | 12:14 | 22:05 | 22:45 | 6:00 12:39 | 13:19 | 14:09 | 22:15 | 22:55 | 8:24 12:47 | 13:27 | .14.07 | 22:25 | 23:05 | 10:48 12:55 | 13:35 | 3:36 | 22:35 | 23:15 | 13:12 13:03 | 13:43 | 5:31 | 22:45 | 23:25 | 1:12 13:11 | 13:51 | 7:26 | 22:55 | 23:35 | 3:36 13:19 | 13:59 | 9:21 | 23:05 | 23:45 | 6:00 13:27 | 14:07 | 11:16 | 23:15 | 23:55 | 8:24 13:35 | 14:15 | 13:12 | 23:25 | 0:05 | 10:48 13:43 | 14:23 | 0:43 | 23:35 | 0:15 | 13:12 13:51 | 14:31 | 2:38 | 23:45 | 0:25 | 1:12 13:59 | 14:39 | 5:02 | 0:05 | 0:45 | 6:00 14:07 | 14:47 | 8:52 | 0:20 | 0:00 | 9:36 14:15 | 14:55 | 8:24 | 0:40 | 4:48 | 0:00 14:23 | 15:03 | 10:19 | 1:00 | 1:40 | 4:48 14:31 | 15:11 | 12:14 | *** | *** | *** 14:39 | 15:19 | 14:09 | *** | *** | ***",
+    "secciones": {},
+    "observaciones": [
+     "Servicios a realizarse de lunes a Viernes unicamente.-",
+     "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "10",
+    "titulo": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista) Sale de Palpala | Pasa X Jujuy | Llega a Palpala | Sale de Palpala | Pasa X Jujuy | Llega a Palpala 4:30 | 5:10 | 12:00 | 17:05 | 10:48 | 6:00 5:00 | 5:40 | 4:48 | 17:15 | 17:55 | 8:24 5:20 | 6:00 | 9:36 | 17:25 | 18:05 | 10:48 5:40 | 6:20 | 0:00 | 17:35 | 3:36 | 13:12 6:00 | 6:40 | 4:48 | 17:45 | 18:25 | 1:12 6:15 | 6:55 | 8:24 | 17:55 | 18:35 | 3:36 6:25 | 7:05 | 10:48 | 18:05 | 18:45 | 6:00 6:35 | 7:15 | 13:12 | 18:15 | 18:55 | 8:24 6:45 | 7:25 | 1:12 | 18:25 | 19:05 | 10:48 6:55 | 7:35 | 3:36 | 18:35 | 19:15 | 13:12 7:05 | 7:45 | 6:00 | 18:45 | 19:25 | 1:12 7:15 | 13:12 | 8:24 | 18:55 | 19:35 | 3:36 7:25 | 8:05 | 10:48 | 19:05 | 19:45 | 6:00 7:35 | 3:36 | 13:12 | 19:15 | 19:55 | 8:24 7:45 | 6:00 | 1:12 | 19:25 | 20:05 | 10:48 7:55 | 8:35 | 3:36 | 19:35 | 20:15 | 13:12 8:05 | 8:45 | 6:00 | 19:45 | 20:25 | 1:12 8:15 | 8:55 | 8:24 | 19:55 | 20:35 | 3:36 8:25 | 1:12 | 10:48 | 20:05 | 20:45 | 6:00 8:35 | 9:15 | 13:12 | 20:15 | 20:55 | 8:24 8:45 | 9:25 | 1:12 | 20:25 | 21:05 | 10:48 8:55 | 9:35 | 3:36 | 20:35 | 21:15 | 13:12 9:05 | 10:48 | 6:00 | 20:45 | 21:25 | 1:12 9:15 | 13:12 | 8:24 | 20:55 | 21:35 | 3:36 9:25 | 10:05 | 10:48 | 21:05 | 21:45 | 6:00 9:35 | 10:15 | 13:12 | 21:15 | 21:55 | 8:24 9:45 | 6:00 | 1:12 | 21:25 | 22:05 | 10:48 9:55 | 10:35 | 3:36 | 21:35 | 22:15 | 13:12 10:05 | 10:45 | 6:00 | 21:45 | 22:25 | 1:12 10:15 | 10:55 | 8:24 | 21:55 | 22:35 | 1:12 10:25 | 11:05 | 10:48 | 22:05 | 22:45 | 6:00 10:35 | 3:36 | 13:12 | 22:20 | 23:00 | 9:36 10:45 | 6:00 | 1:12 | 22:40 | 23:20 | 0:00 10:55 | 11:35 | 3:36 | 23:00 | 23:40 | 4:48 11:05 | 11:45 | 6:00 | 23:20 | 0:00 | 9:36 11:15 | 11:55 | 8:24 | 23:40 | 0:20 | 0:00 11:25 | 12:05 | 10:48 | 0:00 | 9:36 | 4:48 11:35 | 3:36 | 13:12 | 0:20 | 1:00 | 9:36 11:45 | 6:00 | 1:12 | 0:40 | 1:20 | 0:00",
+    "secciones": {},
+    "observaciones": [
+     "Servicios a realizarse Sabados unicamente.-",
+     "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "10",
+    "titulo": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista) Sale de Palpala | Pasa X Jujuy | Llega a Palpala | Sale de Palpala | Pasa X Jujuy | Llega a Palpala 11:55 | 12:35 | 3:36 | 1:00 | 1:40 | 4:48 12:05 | 12:45 | 6:00 12:15 | 12:55 | 8:24 12:25 | 13:05 | 10:48 12:35 | 13:15 | 13:12 12:45 | 13:25 | 1:12 12:55 | 13:35 | 3:36 13:05 | 13:45 | 6:00 13:15 | 13:55 | 8:24 13:25 | 14:05 | 10:48 13:35 | 14:15 | 13:12 13:45 | 14:25 | 1:12 13:55 | 14:35 | 3:36 14:05 | 14:45 | 6:00 14:15 | 14:55 | 8:24 14:25 | 15:05 | 10:48 14:35 | 15:15 | 13:12 14:45 | 15:25 | 1:12 14:55 | 15:35 | 3:36 15:05 | 15:45 | 6:00 15:15 | 13:12 | 8:24 15:25 | 1:12 | 10:48 15:35 | 16:15 | 13:12 15:45 | 16:25 | 1:12 15:55 | 16:35 | 3:36 16:05 | 16:45 | 6:00 16:15 | 16:55 | 8:24 16:25 | 17:05 | 10:48 16:35 | 17:15 | 13:12 16:45 | 17:25 | 1:12 16:55 | 17:35 | 3:36",
+    "secciones": {},
+    "observaciones": [
+     "Servicios a realizarse Sabados unicamente.-",
+     "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "10",
+    "titulo": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista) Sale de Palpala | Pasa X Jujuy | Llega a Palpala | Sale de Palpala | Pasa X Jujuy | Llega a Palpala 4:30 | 5:00 | 7:12 | 19:00 | 19:35 | 1:12 5:00 | 5:35 | 1:12 | 19:20 | 19:55 | 6:00 5:20 | 5:55 | 6:00 | 19:40 | 20:15 | 10:48 5:40 | 6:15 | 10:48 | 20:00 | 20:35 | 1:12 6:00 | 6:35 | 1:12 | 20:20 | 20:55 | 6:00 6:20 | 6:55 | 6:00 | 20:40 | 21:15 | 10:48 6:40 | 7:15 | 10:48 | 21:00 | 21:35 | 1:12 7:00 | 7:35 | 1:12 | 21:20 | 21:55 | 6:00 7:20 | 7:55 | 6:00 | 21:40 | 22:15 | 10:48 7:40 | 8:15 | 10:48 | 22:00 | 22:35 | 1:12 8:00 | 8:35 | 1:12 | 22:20 | 22:55 | 6:00 8:20 | 8:55 | 6:00 | 22:40 | 23:15 | 10:48 8:40 | 9:15 | 10:48 | 23:00 | 23:35 | 1:12 9:00 | 9:35 | 1:12 | 23:20 | 23:55 | 6:00 9:20 | 9:55 | 6:00 | 23:40 | 0:15 | 10:48 9:40 | 10:15 | 10:48 | 0:00 | 0:35 | 1:12 10:00 | 10:35 | 1:12 | 0:35 | 1:15 | 10:48 10:20 | 10:55 | 6:00 | 1:00 | 1:35 | 1:12 10:40 | 11:15 | 10:48 | ***** | ***** | ***** 11:00 | 11:35 | 1:12 | ***** | ***** | ***** 11:20 | 11:55 | 6:00 | ***** | ***** | ***** 11:40 | 12:15 | 10:48 | ***** | ***** | ***** 12:00 | 12:35 | 1:12 | ***** | ***** | ***** 12:20 | 12:55 | 6:00 | ***** | ***** | ***** 12:40 | 13:15 | 10:48 | ***** | ***** | ***** 13:00 | 13:35 | 1:12 | ***** | ***** | ***** 13:20 | 13:55 | 6:00 | ***** | ***** | ***** 13:40 | 14:15 | 10:48 | ***** | ***** | ***** 14:00 | 14:35 | 1:12 | ***** | ***** | ***** 14:20 | 14:55 | 6:00 | ***** | ***** | ***** 14:40 | 15:15 | 10:48 | ***** | ***** | ***** 15:00 | 15:35 | 1:12 | ***** | ***** | ***** 15:20 | 15:55 | 6:00 | ***** | ***** | ***** 15:40 | 16:15 | 10:48 | ***** | ***** | ***** 16:00 | 16:35 | 1:12 | ***** | ***** | ***** 16:20 | 16:55 | 6:00 | ***** | ***** | ***** 16:40 | 17:15 | 10:48 | ***** | ***** | ***** 17:00 | 17:35 | 1:12 | ***** | ***** | ***** 17:20 | 17:55 | 6:00 | ***** | ***** | ***** 17:40 | 18:15 | 10:48 | ***** | ***** | ***** 18:00 | 18:35 | 1:12 | ***** | ***** | ***** 18:20 | 18:55 | 6:00 | ***** | ***** | ***** 18:40 | 19:15 | 10:48 | ***** | ***** | *****",
+    "secciones": {},
+    "observaciones": [
+     "| Servicios a realizarse los dias Domingos y feriados unicamente",
+     "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA."
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "10",
+    "titulo": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista) Sale de 10 Has | Llega a Calle Iguazu Jujuy | Llega de 10 Has 4:48 | 1:12 | 12:00 2:24 | 13:12 | 9:36 12:00 | 8:24 | 7:12 9:36 | 6:00 | 4:48 7:12 | 3:36 | 13:12 4:48 | 1:12 | 10:48 13:12 | 9:36 | 6:00 10:48 | 7:12 | 3:36 6:00 | 2:24 | 12:00 3:36 | 0:00 | 9:36 12:00 | 8:24 | 4:48 9:36 | 6:00 | 2:24 4:48 | 1:12 | 0:00 2:24 | 13:12 | 12:00 0:00 | 10:48 | 6:00 12:00 | 8:24 | 3:36 6:00 | 2:24 | 13:12 3:36 | 0:00 | 10:48 0:00 | 10:48 | 8:24 10:48 | 6:00 | 2:24 8:24 | 4:48 | 0:00 2:24 | 13:12 | 8:24 0:00 | 10:48 | 4:48",
+    "secciones": {},
+    "observaciones": [
+     "Servicios a realizarse los dias Lunes A Sabados"
+    ],
+    "region": "otra"
+   }
+  ],
+  "calidad_tiempos": null
+ },
+ "pana-bus": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/pana-bus/",
+  "empresa": "EMPRESA PUNA BUS SRL.",
+  "modificado": "2024-10-01T18:29:55",
+  "lineas": [
+   {
+    "linea": "39",
+    "titulo": "ABRA PAMPA- RINCONADA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CARA CARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIENAGA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTO DOMINGO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIVIARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOMA BLANCA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CUSI CUSI",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "1:12"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "CUSI CUSI",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOMA BLANCA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIVIARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTO DOMINGO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "16.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RINCONADA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "17.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIENAGA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "17.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CARA CARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "18.05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "18.35"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "Servicios a realizarse los días MARTES Y JUEVES",
+     "."
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.278
+ },
+ "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/",
+  "empresa": "EMPRESA \"PANAMERICANO DE JUJUY S. A.\"",
+  "modificado": "2024-10-01T18:29:21",
+  "lineas": [
+   {
+    "linea": "65",
+    "titulo": "Abra Pampa - Rinconada - Liviara y Viceversa.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "Abra Pampa",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Cara Cara",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rio Cincel",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Escuela Cienego Grande",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rinconada",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rinconada",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Empalme Morros",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Esc. Santo Domingo",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Liviara",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "Liviara",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Esc. Santo Domingo",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Empalme Morros",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rinconada",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rinconada",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Escuela Cienego Grande",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rio Cincel",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Cara Cara",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Abra Pampa",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:24"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1,- Servicios a Realizarse los Dias Lunes y Viernes Periodo Lectivo."
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.056
+ },
+ "purmamarca-jv-sas": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/purmamarca-jv-sas/",
+  "empresa": "EMPRESA PURMAMARCA SAS",
+  "modificado": "2024-10-01T18:30:48",
+  "lineas": [
+   {
+    "linea": "68",
+    "titulo": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "LIB. GRAL. SAN MARTIN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "12:00",
+         "7:12",
+         "10:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CALILEGUA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "12:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOTE LIBERTAD",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12",
+         "12:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CAIMANCITO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48",
+         "13:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CAIMANCITO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:00",
+         "13:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "YUTO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "0:00",
+         "13:40"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "YUTO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "3:36",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CAIMANCITO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CAIMANCITO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:12",
+         "9:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOTE LIBERTAD",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "2:24",
+         "13:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CALILEGUA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LIB. GRAL. SAN MARTIN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:00",
+         "2:24"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIOS A REALIZARSE DE LUNES A VIERNES.",
+     "(SABADOS, DOMINGOS Y FERIADOS NO SE REALIZAN.)"
+    ],
+    "region": "yungas"
+   }
+  ],
+  "calidad_tiempos": 0.32
+ },
+ "san-cayetano-srl": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/san-cayetano-srl/",
+  "empresa": "EMPRESA SAN CAYETANO SRL.",
+  "modificado": "2024-10-01T18:33:23",
+  "lineas": [
+   {
+    "linea": "9",
+    "titulo": "S.S. DE JUJUY - MAQ VERON Y VICEVERSA.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "22:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "22:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL CARMEN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "22:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "23:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "OVEJERIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "23:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAQ. VERON",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "23:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAQ VERON",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "23:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "OVEJERIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "23:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MONTERRICO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "23:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL CARMEN",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LOS ALISOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S.S DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "0:35"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1-SERVICIOS DIARIOS."
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 0.917
+ },
+ "san-jose-s-a-linea-15-60": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/san-jose-s-a-linea-15-60/",
+  "empresa": "san-jose-s-a-linea-15-60",
+  "modificado": "2024-10-01T18:31:22",
+  "lineas": [
+   {
+    "linea": "60",
+    "titulo": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "Sale",
+        "operacion": "PASA",
+        "tiempos_crudos": [],
+        "notas": [
+         "Pasa",
+         "Pasa",
+         "Pasa",
+         "Llega"
+        ]
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "Sale",
+        "operacion": "PASA",
+        "tiempos_crudos": [],
+        "notas": [
+         "Pasa",
+         "Pasa",
+         "Pasa",
+         "Llega"
+        ]
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- Servicio a realizarse de Lunes A Viernes. Periodo Lectivo.,",
+     "SALIDAS: | ANEXO II",
+     "LOCALIDADES:",
+     "S.. SALVADOR DE JUJUY | PALPALA | CENTRO FORESTAL | CARAHUNCO | LA | SAN PEDRO DE JUJUY",
+     "MENDIETA",
+     "Sale | Pasa | Pasa | Pasa | Pasa | Llega",
+     "05.00 | 05.15 | 05.25 | 05.40 | 06.05 | 06.20",
+     "07.05 | 07.20 | 07.30 | 07.45 | 08.10 | 08.25",
+     "08.30 | 08.45 | 08.55 | 09.10 | 09.35 | 09.50",
+     "10.30 | 10.45 | 10.55 | 11.10 | 11.35 | 11.50",
+     "11.25 | 11.40 | 11.50 | 12.05 | 12.30 | 12.45",
+     "12.45 | 13.00 | 13.10 | 13.25 | 13.50 | 14.05",
+     "13.50 | 14.05 | 14.15 | 14.30 | 14.55 | 15.10",
+     "15.10 | 15.25 | 15.35 | 15.50 | 16.15 | 16.30",
+     "17.20 | 17.35 | 17.45 | 18.00 | 18.25 | 18.40",
+     "18.20 | 18.35 | 18.45 | 19.00 | 19.25 | 19.40",
+     "19.40 | 19.55 | 20.05 | 20.20 | 20.45 | 21.00",
+     "21.30 | 21.45 | 21.55 | 22.10 | 22.35 | 22.50",
+     "22.45 | 23.00 | 23.10 | 23.25 | 23.50 | 00.05",
+     "REGRESO:",
+     "LOCALIDADES:",
+     "SAN PEDRO DE JUJUY | LA | CARAHUNCO | CENTRO FORESTAL | PALPALA | S. SALVADOR JUJUY",
+     "MENDIETA",
+     "Sale | Pasa | Pasa | Pasa | Pasa | Llega",
+     "5:30 | 5:45 | 6:05 | 6:20 | 6:30 | 6:50",
+     "06.35 | 06.50 | 07.15 | 07.25 | 07.35 | 07.50",
+     "08.45 | 09.00 | 09.25 | 09.35 | 09.45 | 10.00",
+     "10.20 | 10.35 | 11.00 | 11.10 | 11.20 | 11.35",
+     "12.10 | 12.25 | 12.50 | 13.00 | 13.10 | 13.25",
+     "13.10 | 13.25 | 13.50 | 14.00 | 14.10 | 14.25",
+     "14.20 | 14.35 | 15.00 | 15.10 | 15.20 | 15.35",
+     "15.25 | 15.40 | 16.05 | 16.15 | 16.25 | 16.40",
+     "16.55 | 17.10 | 17.35 | 17.45 | 17.55 | 18.10",
+     "19.10 | 19.25 | 19.50 | 20.00 | 20.10 | 20.25",
+     "20.30 | 20.45 | 21.10 | 21.20 | 21.30 | 21.45",
+     "21.30 | 21.45 | 22.10 | 22.20 | 22.30 | 22.45",
+     "23.00 | 23.15 | 23.40 | 23.50 | 24.00 | 00.15",
+     "0:15 | 0:30 | 0:55 | 1:05 | 1:15 | ****",
+     "| Servicios a realizarse los dias Sabados.",
+     "SALIDAS: | ANEXO III",
+     "LOCALIDADES:",
+     "S.. SALVADOR DE JUJUY | PALPALA | CENTRO FORESTAL | CARAHUNCO | LA | SAN PEDRO DE JUJUY",
+     "MENDIETA",
+     "Sale | Pasa | Pasa | Pasa | Pasa | Llega",
+     "05.00 | 05.15 | 05.25 | 05.40 | 06.05 | 06.20",
+     "08.30 | 08.45 | 08.55 | 09.10 | 09.35 | 09.50",
+     "10.30 | 10.45 | 10.55 | 11.10 | 11.35 | 11.50",
+     "12.45 | 13.00 | 13.10 | 13.25 | 13.50 | 14.05",
+     "15.10 | 15.25 | 15.35 | 15.50 | 16.15 | 16.30",
+     "17.20 | 17.35 | 17.45 | 18.00 | 18.25 | 18.40",
+     "19.40 | 19.55 | 20.05 | 20.20 | 20.45 | 21.00",
+     "21.30 | 21.45 | 21.55 | 22.10 | 22.35 | 22.50",
+     "REGRESO:",
+     "LOCALIDADES:",
+     "SAN PEDRO DE JUJUY | LA | CARAHUNCO | CENTRO FORESTAL | PALPALA | S. SALVADOR JUJUY",
+     "MENDIETA",
+     "Sale | Pasa | Pasa | Pasa | Pasa | Llega",
+     "06.35 | 06.50 | 07.15 | 07.25 | 07.35 | 07.50",
+     "10.20 | 10.35 | 11.00 | 11.10 | 11.20 | 11.35",
+     "12.10 | 12.25 | 12.50 | 13.00 | 13.10 | 13.25",
+     "15:10 | 15:25 | 15:50 | 16:00 | 16:10 | 16:30",
+     "16.55 | 17.10 | 17.35 | 17.45 | 17.55 | 18.10",
+     "19.10 | 19.25 | 19.50 | 20.00 | 20.10 | 20.25",
+     "21.30 | 21.45 | 22.10 | 22.20 | 22.30 | 22.45",
+     "23.00 | 23.15 | 23.40 | 23.50 | 24.00 | 00.15",
+     "| Servicios a Realizarse los Dias Domingos y Feriados.",
+     "SALIDA: | LOCALIDADES | HORARIO",
+     "S.S DE JUJUY | SALE | 12:00",
+     "PALPALA | PASA | 1:12",
+     "C. FORESTAL | LLEGA | 3:36",
+     "LLEGADA: | LOCALIDADES | HORARIO",
+     "C. FORESTAL | SALE | 16:20",
+     "PALPALA | PASA | 16:30",
+     "S.S. DE JUJUY | LLEGA | 16:45",
+     "| Servicios a Realizarse de Lunes a Viernes en Periodo Lectivo."
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": null
+ },
+ "san-jose-s-a-3a": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/san-jose-s-a-3a/",
+  "empresa": "san-jose-s-a-3a",
+  "modificado": "2024-10-01T18:32:17",
+  "lineas": [
+   {
+    "linea": "3-A",
+    "titulo": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "TILCARA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "2:24",
+         "0:00",
+         "0:00",
+         "3:36",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAIMARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "2:24",
+         "2:24",
+         "6:00",
+         "2:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA PUEBLO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9:36",
+         "7:12",
+         "7:12",
+         "10:48",
+         "7:12"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "llegadas": {
+      "paradas": [
+       {
+        "localidad": "PURMAMARCA PUEBLO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "11.00",
+         "13.00",
+         "15.55",
+         "18.00",
+         "20.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MAIMARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48",
+         "3:36",
+         "4:48",
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:12",
+         "7:12",
+         "6:00",
+         "7:12",
+         "7:12"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [],
+    "region": "quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.133
+ },
+ "santa-ana-srl": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/santa-ana-srl/",
+  "empresa": "santa-ana-srl",
+  "modificado": "2024-10-01T18:32:45",
+  "lineas": [
+   {
+    "linea": "3",
+    "titulo": "HUMAHUACA- TILCARA- JUJUY Y VICEVERSA.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5:15",
+         "10:00",
+         "10:40",
+         "16:25",
+         "17:40",
+         "21:10"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "UQUIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:20",
+         "10:05",
+         "10:45",
+         "16:30",
+         "17:45",
+         "21:15"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "SENADOR PEREZ",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:30",
+         "10:25",
+         "10:55",
+         "16:45",
+         "18:00",
+         "21:30"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "HUACALERA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5:40",
+         "10:40",
+         "11:00",
+         "16:50",
+         "18:05",
+         "21:35"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "5:50",
+         "10:55",
+         "11:15",
+         "17:05",
+         "18:20",
+         "21:50"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "06.00",
+         "11:00",
+         "11:20",
+         "17:10",
+         "18:25",
+         "21:55"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "MAIMARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "06.05",
+         "11:05",
+         "11:25",
+         "17:15",
+         "18:35",
+         "22:05"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "PURMAMARCA Pueblo",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:30",
+         "3:36",
+         "11:20",
+         "11:55",
+         "17:40",
+         "22:30"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "TUMBAYA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:45",
+         "8:24",
+         "11:45",
+         "12:20",
+         "18:05",
+         "19:10",
+         "22:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "6:50",
+         "9:36",
+         "11:50",
+         "12:25",
+         "18:10",
+         "19:15",
+         "23:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:55",
+         "12:30",
+         "18:20",
+         "19:20",
+         "23:05"
+        ],
+        "notas": [
+         "__*__",
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "BARCENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:05",
+         "13:12",
+         "12:05",
+         "12:35",
+         "18:25",
+         "19:25",
+         "23:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LEON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "07.15",
+         "0:00",
+         "12:15",
+         "12:45",
+         "18:35",
+         "19:35",
+         "23:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "07.50",
+         "7:12",
+         "12:50",
+         "13:20",
+         "19:10",
+         "20:00",
+         "23:40"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "S.S. DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12",
+         "6:45",
+         "8:00",
+         "13:15",
+         "14:45",
+         "18:15",
+         "21.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LEON",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12",
+         "7:20",
+         "8:30",
+         "13:50",
+         "15:15",
+         "18:50",
+         "22.05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "BARCENA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36",
+         "7:30",
+         "8:35",
+         "14:00",
+         "15:20",
+         "18:55",
+         "22:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:12",
+         "7:45",
+         "8:45",
+         "14:10",
+         "15:35",
+         "19:05",
+         "22:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VOLCAN",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:50",
+         "14:15",
+         "15:40",
+         "19:10",
+         "22:30"
+        ],
+        "notas": [
+         "__*__",
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "TUMBAYA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:24",
+         "7:50",
+         "8:55",
+         "14:20",
+         "15:45",
+         "19:15",
+         "22.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PURMAMARCA PUEBLO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "8:20",
+         "9:20",
+         "16:05",
+         "19:45",
+         "23.05"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "MAIMARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:40",
+         "9:40",
+         "14:50",
+         "16:25",
+         "19:55",
+         "23.25"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:45",
+         "9:45",
+         "14:55",
+         "16:30",
+         "20:00",
+         "23.30"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "TILCARA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:50",
+         "9:50",
+         "15:00",
+         "16:35",
+         "20:05",
+         "23:35"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "HUACALERA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:05",
+         "10:05",
+         "15:15",
+         "16:50",
+         "20:15",
+         "23:50"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "SENADOR PEREZ",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:10",
+         "10:10",
+         "15:20",
+         "16:55",
+         "20:20",
+         "23:55"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "UQUIA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:20",
+         "10:20",
+         "15:30",
+         "17:05",
+         "20:35",
+         "0:05"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9:25",
+         "10:25",
+         "15:35",
+         "17:10",
+         "20:40",
+         "0:10"
+        ],
+        "notas": [
+         "__*__"
+        ]
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "SERVICIOS DIARIOS"
+    ],
+    "region": "mixta:quebrada+valles"
+   }
+  ],
+  "calidad_tiempos": 0.915
+ },
+ "t-cruz": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/t-cruz/",
+  "empresa": "EMPRESA TRANSPORTE CRUZ.",
+  "modificado": "2024-10-01T18:34:09",
+  "lineas": [
+   {
+    "linea": "73",
+    "titulo": "SAN SALVADOR DE JUJUY - LAGUNA TESORERO Y Viceversa",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "San Salvador de Jujuy",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "14:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rio Lozano",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Casa Condori",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "El Durazno",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "15:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Cementerio",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rio Tesorero",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "16:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Laguna de Tesorero",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "17:00"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "llegadas": {
+      "paradas": [
+       {
+        "localidad": "Laguna de Tesorero",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "17:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rio Tesorero",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "18:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Cementerio",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "18:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "El Durazno",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "18:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Casa Condori",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "19:10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Rio Lozano",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "19:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "San Salvador de Jujuy.",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "19:40"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "Modalidad 1 | Servicios a realizarse dias Miercoles, Viernes y Domingos."
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 1.0
+ },
+ "tasil": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/tasil/",
+  "empresa": "EMPRESA T.A.SAN ISIDRO LABRADOR. SRL.",
+  "modificado": "2024-10-01T18:36:08",
+  "lineas": [
+   {
+    "linea": "33",
+    "titulo": "",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "FRAILE PINTADO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "4:20",
+         "6:00",
+         "6:30",
+         "7:00",
+         "7:30",
+         "8:00",
+         "8:30",
+         "9:00",
+         "9:30",
+         "10:00",
+         "10:30",
+         "11:00",
+         "11:30",
+         "12:00",
+         "12:15",
+         "12:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "L.Gral.S.M",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:50",
+         "6:25",
+         "6:55",
+         "7:25",
+         "8:00",
+         "8:30",
+         "9:00",
+         "9:30",
+         "10:00",
+         "10:30",
+         "11:00",
+         "11:30",
+         "12:00",
+         "12:30",
+         "12:45",
+         "13:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "L.Gral.S.M",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5:00",
+         "6:30",
+         "7:00",
+         "7:30",
+         "8:05",
+         "8:35",
+         "9:05",
+         "9:35",
+         "10:05",
+         "10:35",
+         "11:05",
+         "11:35",
+         "12:05",
+         "12:35",
+         "12:50",
+         "13:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "FRAILE PINTADO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "5:30",
+         "6:55",
+         "7:25",
+         "7:55",
+         "8:25",
+         "8:55",
+         "9:35",
+         "9:55",
+         "10:35",
+         "10:55",
+         "11:25",
+         "11:55",
+         "12:25",
+         "13:05",
+         "13:10",
+         "13:35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "FRAILE PINTADO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:20",
+         "14:00",
+         "15:30",
+         "16:00",
+         "16:30",
+         "17:00",
+         "17:30",
+         "18:00",
+         "18:30",
+         "19:00",
+         "19:30",
+         "20:00",
+         "20:20",
+         "20:30",
+         "22:00",
+         "22:30",
+         "23:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "L.Gral.S.M",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "13:50",
+         "14:25",
+         "15:55",
+         "16:30",
+         "17:00",
+         "17:30",
+         "18:00",
+         "18:30",
+         "19:00",
+         "19:30",
+         "20:00",
+         "20:30",
+         "20:50",
+         "20:55",
+         "22:25",
+         "22:55",
+         "23:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "L.Gral.S.M",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "14:00",
+         "14:30",
+         "16:00",
+         "16:35",
+         "17:05",
+         "17:35",
+         "18:05",
+         "18:35",
+         "19:05",
+         "19:35",
+         "20:05",
+         "20:35",
+         "20:55",
+         "21:05",
+         "22:30",
+         "23:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "FRAILE PINTADO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "14:25",
+         "14:55",
+         "16:25",
+         "16:55",
+         "17:25",
+         "17:55",
+         "18:25",
+         "18:55",
+         "19:25",
+         "19:55",
+         "20:25",
+         "20:55",
+         "21:25",
+         "21:55",
+         "22:55",
+         "23:25",
+         "0:35"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| Modalidad | 1-Servicios de Lunes a Sabados",
+     "Modalidad | 2- Servicios de Lunes a Viernes.",
+     "Modalidad | 3- Servicios Dias Sabados.",
+     "EMPRESA T.A.SAN ISIDRO LABRADOR. SRL."
+    ],
+    "region": "otra"
+   },
+   {
+    "linea": "33",
+    "titulo": "",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "FRAILE PINTADO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "4:20",
+         "12:20",
+         "20:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "L.Gral.S.M",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:50",
+         "12:50",
+         "20:50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "L.Gral.S.M",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5:00",
+         "13:00",
+         "21:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "FRAILE PINTADO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "5:30",
+         "13:30",
+         "21:30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| Modalidad | 4- Servicio a Realizarse los Dias Domingos y Feriados.-"
+    ],
+    "region": "otra"
+   }
+  ],
+  "calidad_tiempos": 0.889
+ },
+ "transporte-fenix": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/transporte-fenix/",
+  "empresa": "transporte-fenix",
+  "modificado": "2024-10-01T18:37:25",
+  "lineas": [
+   {
+    "linea": "59",
+    "titulo": "HUMAHUACA - CIANZO Y VICEVERSA",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6.00",
+         "14.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ACCESO VALIAZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.15",
+         "14.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUCARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.20",
+         "14.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.30",
+         "15.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PALCA DE APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.45",
+         "15.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VARAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8.00",
+         "16.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUERTA DE ZENTA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8.15",
+         "16.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CIANZO",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8.30",
+         "16.30"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "CIANZO",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "5.30",
+         "16.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUERTA DE ZENTA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "5.45",
+         "16.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "VARAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.00",
+         "16.30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PALCA DE APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.15",
+         "16.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "APARZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6.30",
+         "17.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "PUCARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.40",
+         "18.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ACCESO VALIAZO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7.45",
+         "18.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8.00",
+         "18.30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1- SERVICIOS DE LUNES A VIERNES",
+     ","
+    ],
+    "region": "quebrada"
+   }
+  ],
+  "calidad_tiempos": 0.875
+ },
+ "transporte-iruya": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/transporte-iruya/",
+  "empresa": "transporte-iruya",
+  "modificado": "2024-10-01T18:36:53",
+  "lineas": [
+   {
+    "linea": "70",
+    "titulo": "HUMAHUACA - ABRA DE CONDOR Y Viceversa.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:30",
+         "8:30",
+         "10:30",
+         "16.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CHORRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:40",
+         "8:40",
+         "10:40",
+         "16.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HORNADITAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:50",
+         "8:50",
+         "10:50",
+         "16.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE RUTA 9/13",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:05",
+         "9:05",
+         "11:05",
+         "16.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ITURBE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:20",
+         "9:20",
+         "11:20",
+         "16.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CHAUPI RODEO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:45",
+         "11:45",
+         "17.15"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "CONDOR",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:55",
+         "11:55",
+         "17.25"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "ABRA DEL CONDOR",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:20",
+         "12:20",
+         "17.50"
+        ],
+        "notas": [
+         "***"
+        ]
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "ABRA DEL CONDOR",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:00",
+         "15:30",
+         "16:30"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "CONDOR",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:25",
+         "15:55",
+         "16:55"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "CHAUPI RODEO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:35",
+         "16:05",
+         "17:05"
+        ],
+        "notas": [
+         "***"
+        ]
+       },
+       {
+        "localidad": "ITURBE",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:00",
+         "16:30",
+         "17:30",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE RUTA 9/13",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:15",
+         "16:45",
+         "17:45",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HORNADITAS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:30",
+         "17:00",
+         "18:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CHORRILLOS",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:40",
+         "17:10",
+         "18:10",
+         "2:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "HUMAHUACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:50",
+         "17:20",
+         "18:20",
+         "4:48"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1.- Servicios Diarios.",
+     "2.- Servicio de Domingos a Viernes.",
+     "3.- Servicio de Lunes a Sabados.",
+     "4- Servicio de Lunes a Viernes Periodo lectivo.-"
+    ],
+    "region": "mixta:quebrada+valles"
+   }
+  ],
+  "calidad_tiempos": 0.879
+ },
+ "transporte-lopez": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/transporte-lopez/",
+  "empresa": "EMPRESA TRANSPORTE LOPEZ.",
+  "modificado": "2024-10-01T18:38:07",
+  "lineas": [
+   {
+    "linea": "80",
+    "titulo": "LA QUIACA - EL CONDOR Y VICEVERSA",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "LA QUIACA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12",
+         "7:12",
+         "1:12",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASTI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:12",
+         "13:12",
+         "7:12",
+         "6:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL CONDOR",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48",
+         "12:00",
+         "12:00"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "EL CONDOR",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:12",
+         "7:12",
+         "0:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CASTI",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "13:12",
+         "13:12",
+         "6:00",
+         "6:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "LA QUIACA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "4:48",
+         "4:48",
+         "12:00",
+         "12:00"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1- Servicios a realizarse dias Lunes",
+     "2- Servicios a realizarse dias Viernes"
+    ],
+    "region": "mixta:puna+valles"
+   }
+  ],
+  "calidad_tiempos": 0.167
+ },
+ "transporte-nahuel": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/transporte-nahuel/",
+  "empresa": "EMPRESA: TRANSPORTE NAHUEL SRL",
+  "modificado": "2024-10-01T18:38:47",
+  "lineas": [
+   {
+    "linea": "86",
+    "titulo": "San Salvador de Jujuy-San Pedro de Jujuy-Santa Clara-El Fuerte y Viceversa",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "12:00",
+         "12:00",
+         "---",
+         "20.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE PERICO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:00",
+         "6:00",
+         "---",
+         "20.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO DE JUJUY",
+        "operacion": "LLEGA / SALE",
+        "tiempos_crudos": [
+         "1:12",
+         "1:12",
+         "21.00",
+         "21.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RODEITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:36",
+         "9:36",
+         "21.25",
+         "21.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA CLARA",
+        "operacion": "LLEGA / SALE",
+        "tiempos_crudos": [
+         "3:36",
+         "3:36",
+         "22.00",
+         "22.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL FUERTE",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "---",
+         "7:12",
+         "23.15",
+         "23.40"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "EL FUERTE",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "06.30",
+         "---"
+        ],
+        "notas": [
+         "16",
+         "16"
+        ]
+       },
+       {
+        "localidad": "SANTA CLARA",
+        "operacion": "LLEGA / SALE",
+        "tiempos_crudos": [
+         "10:48",
+         "17.15",
+         "17.15",
+         "17.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RODEITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "17.50",
+         "17.50",
+         "17.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO DE JUJUY",
+        "operacion": "LLEGA / SALE",
+        "tiempos_crudos": [
+         "10:48",
+         "18.15",
+         "18.15",
+         "18.15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "CRUCE PERICO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:00",
+         "---",
+         "---",
+         "18.55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN SALVADOR DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "0:00",
+         "---",
+         "---",
+         "19.30"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1-Servicios a realizarse de Lunes a Miercoles",
+     "2-Servicios a realizarse de Lunes a Jueves",
+     "3 -Servicios a realizarse los días Doningos",
+     "4 -Servicios a realizarse Dde Lunes a Viernes",
+     "5-Servicios a realizarse los dias Jueves",
+     "6-Servicios a realizarse los dias Viernes"
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 0.579
+ },
+ "transporte-zoe": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/transporte-zoe/",
+  "empresa": "EMPRESA TRANSPORTE ZOE",
+  "modificado": "2024-10-01T18:39:24",
+  "lineas": [
+   {
+    "linea": "40",
+    "titulo": "ABRA PAMPA - MUÑAYOC Y Viceversa",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "13:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA DE QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MUÑAYOC",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "MUÑAYOC",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA DE QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "QUETA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "COCHINOCA",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ABRA PAMPA",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "10:48"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1-Servicios a Realizarse los Dias Miercoles.-"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.083
+ },
+ "tu-argentina": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/tu-argentina/",
+  "empresa": "EMPRESA TU. ARGENTINA SRL",
+  "modificado": "2024-10-01T18:40:00",
+  "lineas": [
+   {
+    "linea": "29",
+    "titulo": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "SAN PEDRO DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "7:00",
+         "11:45",
+         "19:00",
+         "19:00",
+         "19:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL MOLLAR",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:30",
+         "12:15",
+         "19:30",
+         "19:30",
+         "19:30"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL ACHERAL",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48",
+         "7:12",
+         "10:48",
+         "10:48",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN JUAN DE DIOS",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "3:36",
+         "0:00",
+         "3:36"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "SAN JUAN DE DIOS",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "08.15",
+         "0:00",
+         "3:36"
+        ],
+        "notas": [
+         "***",
+         "***"
+        ]
+       },
+       {
+        "localidad": "EL ACHERAL",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "10:48",
+         "7:12",
+         "10:48",
+         "10:48",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "EL MOLLAR",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "10:48",
+         "0:00",
+         "0:00",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "7:12",
+         "3:36",
+         "7:12",
+         "7:12",
+         "3:36"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1- Servicios de Lunes A Viernes en periodo escolar",
+     "2- Servicios a Realizarse Durante Periodo de Vaciones los dias lunes y viernes",
+     "3- Servicios a Realizarse Durante Periodo de Vaciones los dias miercoles",
+     "EMPRESA TU. ARGENTINA SRL"
+    ],
+    "region": "valles"
+   },
+   {
+    "linea": "29-B",
+    "titulo": "SAN PEDRO - SAN JUAN DE DIOS (X ARROYO COLORADO) Y VICEVERSA.",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "SAN PEDRO DE JUJUY",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "6:30",
+         "11:45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RODEITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "6:50",
+         "12:05"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA CLARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:10",
+         "12:25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ARROYO COLORADO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:20",
+         "12:35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN JUAN DE DIOS",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "8:00",
+         "13:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN JUAN DE DIOS",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "8:00",
+         "13:15"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "ARROYO COLORADO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:40",
+         "13:55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SANTA CLARA",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:45",
+         "14:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "RODEITO",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:05",
+         "14:20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "SAN PEDRO DE JUJUY",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "9:30",
+         "14:45"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- Servicios de Lunes a Viernes",
+     "2- Servicios Lunes,Miercoles y Viernes."
+    ],
+    "region": "valles"
+   }
+  ],
+  "calidad_tiempos": 0.5
+ },
+ "viento-del-norte": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/viento-del-norte/",
+  "empresa": "EMPRESA: VIENTOS DEL NORTE",
+  "modificado": "2024-10-01T18:20:50",
+  "lineas": [
+   {
+    "linea": "A",
+    "titulo": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA.",
+    "secciones": {
+     "salidas": {
+      "paradas": [
+       {
+        "localidad": "Jujuy",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "07.20",
+         "09.30",
+         "11.15",
+         "12.30",
+         "13.55",
+         "17.45",
+         "20.40",
+         "22.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Leon",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "07.55",
+         "10.05",
+         "11.40",
+         "13.05",
+         "14.30",
+         "18.20",
+         "21.15",
+         "22.45"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Barcena",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "08.05",
+         "10.15",
+         "11.50",
+         "13.15",
+         "14.40",
+         "18.30",
+         "21.25",
+         "22.55"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Volcan",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "08.10",
+         "10.20",
+         "11.55",
+         "13.20",
+         "14.45",
+         "18.35",
+         "21.30",
+         "23.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Tumbaya",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "08.20",
+         "10.30",
+         "12.05",
+         "13.30",
+         "14.55",
+         "18.40",
+         "21.40",
+         "23.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca-Pueblo",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "08.30",
+         "10.40",
+         "12.20",
+         "13.40",
+         "15.05",
+         "18.55",
+         "21.55",
+         "23.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca-Pueblo",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "08.35",
+         "10.45",
+         "12.40",
+         "13.45",
+         "15.10",
+         "19.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "La Cienaga",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "09.00",
+         "11.10",
+         "13.05",
+         "14.10",
+         "15.35",
+         "19.25",
+         "22.20",
+         "23.50"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "La Cienaga",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "09.00",
+         "11.10",
+         "13.05",
+         "16.10"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Puerta de potrero",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "16.35"
+        ],
+        "notas": []
+       }
+      ]
+     },
+     "regresos": {
+      "paradas": [
+       {
+        "localidad": "Puerta de potrero",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "16.35"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "La Cienaga",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "05.10",
+         "06.45",
+         "09.30",
+         "12.15",
+         "14.00",
+         "15.00",
+         "16.50",
+         "20.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca-pueblo",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "05.30",
+         "07.05",
+         "09.50",
+         "12.35",
+         "14.20",
+         "15.20",
+         "17.10",
+         "20.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Purmamarca-pueblo",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "05.35",
+         "07.10",
+         "09.55",
+         "12.40",
+         "14.25",
+         "15.25",
+         "17.15"
+        ],
+        "notas": [
+         "20"
+        ]
+       },
+       {
+        "localidad": "Tumbaya",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "12:00",
+         "07.25",
+         "10.05",
+         "12:00",
+         "14.35",
+         "15.35",
+         "7:12",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Volcan",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "0:00",
+         "07.35",
+         "10.15",
+         "0:00",
+         "14.45",
+         "15.45",
+         "9:36",
+         "10:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Barcena",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "1:12",
+         "07.40",
+         "10.20",
+         "1:12",
+         "14.50",
+         "15.50",
+         "10:48",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Leon",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36",
+         "07.50",
+         "10.30",
+         "3:36",
+         "15.00",
+         "16.00",
+         "13:12",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Jujuy",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00",
+         "08.25",
+         "11.05",
+         "12:00",
+         "15.45",
+         "16.35",
+         "7:12",
+         "8:24"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "| 1- SERVICIOS DIARIOS",
+     "1- 2 PROLONGACION DE LA CIENAGA A PUERTA DE LIPAN PERIODO LECTIVO",
+     "1- 3 PROLONGACION DE LA CIENAGA A PUERTA DE POTRERO PERIODO LECTIVO"
+    ],
+    "region": "mixta:puna+quebrada+valles"
+   }
+  ],
+  "calidad_tiempos": 0.855
+ },
+ "yasuvi-srl": {
+  "url": "https://terminaldeomnibusdejujuy.com.ar/yasuvi-srl/",
+  "empresa": "yasuvi-srl",
+  "modificado": "2024-10-01T18:20:07",
+  "lineas": [
+   {
+    "linea": "88",
+    "titulo": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa",
+    "secciones": {
+     "bloque1": {
+      "paradas": [
+       {
+        "localidad": "La Quiaca",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00",
+         "0:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Cruce Suripujio",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "9:36",
+         "9:36",
+         "9:36"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Inticancha",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "15.00",
+         "4:48"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Angosto",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12",
+         "15.10",
+         "7:12"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Saladillos",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "8:24",
+         "15.15",
+         "8:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Larcas",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00",
+         "15.30",
+         "12:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Larcas",
+        "operacion": "SALE",
+        "tiempos_crudos": [
+         "0:00",
+         "15.30",
+         "16.00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Saladillos",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "3:36",
+         "15.50",
+         "16.20"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Angosto",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "4:48",
+         "15.55",
+         "16.25"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Inticancha",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "7:12",
+         "0:00",
+         "0:00"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "Suripujio",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "12:00",
+         "7:12"
+        ],
+        "notas": [
+         "- - - - -"
+        ]
+       },
+       {
+        "localidad": "Cruce Suripujio",
+        "operacion": "PASA",
+        "tiempos_crudos": [
+         "2:24",
+         "4:48",
+         "2:24"
+        ],
+        "notas": []
+       },
+       {
+        "localidad": "La Quiaca",
+        "operacion": "LLEGA",
+        "tiempos_crudos": [
+         "12:00",
+         "0:00",
+         "12:00"
+        ],
+        "notas": []
+       }
+      ]
+     }
+    },
+    "observaciones": [
+     "1.- El servicio se realizara todos los Lunes",
+     "2.- El servicio se realizara todos los Viernes"
+    ],
+    "region": "puna"
+   }
+  ],
+  "calidad_tiempos": 0.263
+ }
+}

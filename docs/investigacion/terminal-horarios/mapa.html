@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JujuyGo — mapa de líneas (investigación)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="mapa-data.js"></script>
+<script src="mapa-arbus-data.js"></script>
+<style>
+  html, body { margin:0; height:100%; font-family: system-ui, sans-serif; }
+  #map { position:absolute; inset:0; }
+  #panel {
+    position:absolute; top:10px; left:10px; z-index:1000; width:300px;
+    background:rgba(255,255,255,.96); border-radius:10px; padding:12px 14px;
+    box-shadow:0 2px 10px rgba(0,0,0,.25); font-size:13px; max-height:calc(100vh - 40px); overflow:auto;
+  }
+  #panel h1 { font-size:15px; margin:0 0 2px; }
+  .sub { color:#666; font-size:11px; margin-bottom:8px; }
+  .reg label { display:flex; align-items:center; gap:6px; cursor:pointer; margin:4px 0; }
+  .sw { width:16px; height:4px; border-radius:2px; display:inline-block; }
+  #buscador { width:100%; box-sizing:border-box; padding:6px 8px; margin:6px 0 4px; border:1px solid #ccc; border-radius:6px; }
+  #lista { margin-top:8px; border-top:1px solid #eee; padding-top:6px; }
+  .item { padding:4px 2px; cursor:pointer; border-radius:4px; display:flex; gap:6px; align-items:baseline; }
+  .item:hover { background:#f2f2f2; }
+  .item small { color:#888; }
+  .leyenda { font-size:11px; color:#555; margin-top:8px; line-height:1.5; }
+  .leyenda .l { display:inline-block; width:24px; border-top:3px solid #555; vertical-align:middle; }
+  .leyenda .d { display:inline-block; width:24px; border-top:3px dashed #555; vertical-align:middle; }
+  .aviso { color:#a33; font-size:11px; margin-top:6px; }
+  .pop ul { margin:4px 0; padding-left:16px; }
+  .hor { font-size:11px; color:#444; white-space:pre-wrap; max-height:140px; overflow:auto; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="panel">
+  <h1>Líneas de colectivos — Jujuy</h1>
+  <div class="sub">Anexos del Terminal de Ómnibus + Nominatim + OSRM. Investigación, no autorizado.</div>
+  <div id="regiones"></div>
+  <input id="buscador" placeholder="Filtrar por empresa, línea o parada…">
+  <div class="leyenda">
+    <span class="l"></span> anexos: trazado por ruta (OSRM)<br>
+    <span class="l" style="border-color:#fff"></span><span class="l" style="border-color:#3b7fd0;margin-left:-22px"></span> arbus.ar: traza real del operador<br>
+    <span class="d"></span> tramo sin ruta: recta entre paradas
+  </div>
+  <div class="reg" style="margin-top:8px;border-top:1px solid #eee;padding-top:6px">
+    <label><input type="checkbox" id="src-anexos" checked> <b>Anexos del terminal</b> (estimado)</label><br>
+    <label><input type="checkbox" id="src-arbus" checked> <b>arbus.ar</b> (traza real)</label>
+  </div>
+  <div id="resumen" class="sub" style="margin-top:6px"></div>
+  <div id="lista"></div>
+  <div class="aviso">La traza sigue rutas reales, pero las paradas son el centro de cada localidad, no el poste exacto.</div>
+</div>
+<script>
+const D = window.MAPA_DATA;
+const map = L.map('map', { preferCanvas: true }).setView([-23.5, -65.5], 8);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
+
+const nombresRegion = { quebrada: 'Quebrada', yungas: 'Yungas', valles: 'Valles', puna: 'Puna', otra: 'Otra' };
+const regionesActivas = new Set(Object.keys(nombresRegion));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+function popup(l) {
+  const extra = [];
+  if (l.descartados.length) extra.push(`<b>Descartadas</b> (caían lejos de la ruta): ${l.descartados.map(esc).join(', ')}`);
+  if (l.sin_coordenada.length) extra.push(`<b>Sin coordenada:</b> ${l.sin_coordenada.map(esc).join(', ')}`);
+  const rectos = l.tramos.filter(t => t.recto).length;
+  return `<div class="pop"><b>${esc(l.empresa)}</b> — línea ${esc(l.linea)}<br>${esc(l.titulo)}<br>
+    <i>${esc(l.seccion)}</i> · ${l.puntos.length}/${l.paradas_total} paradas ubicadas · ${rectos} tramo(s) sin ruta
+    <ul>${l.puntos.map(p => `<li>${esc(p.nombre)}</li>`).join('')}</ul>${extra.join('<br>')}</div>`;
+}
+
+D.lineas.forEach((l, i) => {
+  l.id = i;
+  l.texto = `${l.empresa} ${l.linea} ${l.titulo} ${l.puntos.map(p => p.nombre).join(' ')}`.toLowerCase();
+  const g = L.featureGroup();
+  l.tramos.forEach(t => L.polyline(t.coords, {
+    color: l.color, weight: 3, opacity: .85, dashArray: t.recto ? '6 7' : null
+  }).addTo(g));
+  l.puntos.forEach(p => L.circleMarker([p.lat, p.lon], { radius: 3.5, color: l.color, weight: 1, fillOpacity: .9 })
+    .bindTooltip(esc(p.nombre)).addTo(g));
+  g.bindPopup(popup(l), { maxWidth: 320 });
+  l.capa = g;
+});
+
+const terminal = L.marker(D.terminal).addTo(map).bindPopup('<b>Terminal de Ómnibus SSJ</b>');
+
+// ---- arbus.ar: trazas reales ----
+const paleta = ['#3b7fd0','#e8734a','#2f9e5b','#8e44ad','#c0392b','#d4a017','#17a2b8','#6c757d'];
+const arbusGroup = L.layerGroup().addTo(map);
+const arbusItems = (window.ARBUS_DATA ? ARBUS_DATA.lineas : []).map((l, i) => {
+  const color = paleta[i % paleta.length];
+  const g = L.featureGroup();
+  if (l.traza.length > 1) L.polyline(l.traza, { color, weight: 5, opacity: .9 }).addTo(g);
+  l.waypoints.forEach((w, j) => {
+    const nombre = l.paradas[j] || ('Parada ' + (j + 1));
+    L.circleMarker(w, { radius: 6, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 1 })
+      .bindTooltip(esc(nombre), { permanent: false }).addTo(g);
+  });
+  g.bindPopup(`<div class="pop"><b>${esc(l.nombre)}</b><br><i>arbus.ar — traza real</i>
+    <ul>${l.paradas.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+    <b>Horarios</b><div class="hor">${esc(l.horarios)}</div></div>`, { maxWidth: 360 });
+  g.addTo(arbusGroup);
+  return { capa: g, texto: (l.nombre + ' ' + l.paradas.join(' ')).toLowerCase() };
+});
+const srcAnexos = document.getElementById('src-anexos');
+const srcArbus = document.getElementById('src-arbus');
+function renderFuentes() {
+  if (srcAnexos.checked) D.lineas.forEach(l => l.capa.addTo(map)); else D.lineas.forEach(l => l.capa.remove());
+  if (srcArbus.checked) arbusItems.forEach(a => a.capa.addTo(arbusGroup)); else arbusItems.forEach(a => a.capa.remove());
+}
+
+const cont = document.getElementById('regiones');
+Object.entries(nombresRegion).forEach(([k, n]) => {
+  const cant = D.lineas.filter(l => l.region === k).length;
+  if (!cant) return;
+  const color = (D.colores && D.colores[k]) || '#777';
+  cont.insertAdjacentHTML('beforeend',
+    `<div class="reg"><label><input type="checkbox" checked value="${k}"> <span class="sw" style="background:${color}"></span> ${n} <small>(${cant})</small></label></div>`);
+});
+cont.addEventListener('change', e => {
+  e.target.checked ? regionesActivas.add(e.target.value) : regionesActivas.delete(e.target.value);
+  render();
+});
+
+const buscador = document.getElementById('buscador');
+buscador.addEventListener('input', render);
+const lista = document.getElementById('lista');
+
+function render() {
+  const q = buscador.value.trim().toLowerCase();
+  renderFuentes();
+  const visibles = D.lineas.filter(l => regionesActivas.has(l.region) && (!q || l.texto.includes(q)));
+  visibles.forEach(l => l.capa.addTo(map));
+  D.lineas.forEach(l => { if (!visibles.includes(l)) l.capa.remove(); });
+  arbusItems.forEach(a => { if (q && !a.texto.includes(q)) a.capa.remove(); });
+  const tramos = visibles.flatMap(l => l.tramos);
+  document.getElementById('resumen').textContent =
+    `${visibles.length} trazas · ${tramos.filter(t => !t.recto).length}/${tramos.length} tramos por ruta`;
+  lista.innerHTML = visibles.map(l =>
+    `<div class="item" data-id="${l.id}"><span class="sw" style="background:${l.color}"></span>
+     <span><b>${esc(l.linea)}</b> ${esc(l.titulo || l.empresa)} <small>${esc(l.seccion)}</small></span></div>`).join('');
+}
+lista.addEventListener('click', e => {
+  const it = e.target.closest('.item');
+  if (!it) return;
+  const l = D.lineas[+it.dataset.id];
+  map.fitBounds(l.capa.getBounds(), { padding: [40, 40], paddingTopLeft: [340, 40] });
+  l.capa.openPopup(l.capa.getBounds().getCenter());
+});
+
+srcAnexos.addEventListener('change', render);
+srcArbus.addEventListener('change', render);
+render();
+const todo = L.featureGroup(D.lineas.map(l => l.capa).concat(arbusItems.map(a => a.capa)));
+if (todo.getLayers().length) map.fitBounds(todo.getBounds(), { paddingTopLeft: [330, 20] });
+</script>
+</body>
+</html>

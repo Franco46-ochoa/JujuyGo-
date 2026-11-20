@@ -1,5 +1,8 @@
 # Slice 038 — Yapas integradas en el timeline: "cierra porque lo dice el reloj"
 
+> **REEMPLAZADO por `045-yapas-inline.spec.md`** (Franco, 2026-11-15).
+> No lanzar este slice.
+
 **Depende de:** 037 (necesita el timeline por día para insertarse).
 
 **Fuente de verdad:** prototipo aprobado
