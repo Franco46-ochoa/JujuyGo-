@@ -17,7 +17,10 @@ import type * as L from 'leaflet';
 import { Lugar } from '../catalogo.types';
 import { computeClusters } from './yapa-mapa.clustering';
 import { escaparHtml, lugaresUbicables, ordenConexion } from './yapa-mapa.paradas';
-import { EstadoTiles, MapCluster, ParadaMapa, RutaMapaPunto } from './yapa-mapa.types';
+import { EstadoTiles, LineaMapa, MapCluster, ParadaMapa, RutaMapaPunto } from './yapa-mapa.types';
+
+/** Espera antes de reencuadrar por un cambio de filtros (evita saltos mientras se escribe). */
+const ENCUADRE_MS = 500;
 
 @Component({
   selector: 'yapa-mapa',
@@ -49,6 +52,10 @@ export class YapaMapaComponent implements AfterViewInit, OnDestroy {
   readonly popups = input(true);
   /** Reencuadra cada vez que cambia `lugares` (filtros de región o búsqueda). */
   readonly autoEncuadre = input(false);
+  /** Límite de la provincia [lat, lng]: oscurece lo de afuera y no deja salir del encuadre. */
+  readonly limite = input<readonly [number, number][] | null>(null);
+  /** Recorridos de colectivo urbano o tren con sus paradas. */
+  readonly lineas = input<LineaMapa[]>([]);
 
   // Outputs
   readonly lugarSelected = output<Lugar>();
@@ -61,6 +68,7 @@ export class YapaMapaComponent implements AfterViewInit, OnDestroy {
 
   private map?: L.Map;
   private markersLayer?: L.LayerGroup;
+  private lineasLayer?: L.LayerGroup;
   private routeLayer?: L.LayerGroup;
   private paradasLayer?: L.LayerGroup;
   private markersMap = new Map<string, L.Marker>();
@@ -109,11 +117,21 @@ export class YapaMapaComponent implements AfterViewInit, OnDestroy {
       this.renderParadas();
     });
 
-    effect(() => {
+    effect(onCleanup => {
       this.lugares();
       if (!this.autoEncuadre() || !this.map) return;
+      const id = setTimeout(() => {
+        if (!this.lugarSeleccionado() && !this.lineas().length) this.fitLugaresBounds();
+      }, ENCUADRE_MS);
+      onCleanup(() => clearTimeout(id));
+    });
+
+    effect(() => {
+      const lineas = this.lineas();
+      if (!this.map) return;
       untracked(() => {
-        if (!this.lugarSeleccionado()) this.fitLugaresBounds();
+        this.renderLineas();
+        if (lineas.length) this.fitLineasBounds();
       });
     });
   }
@@ -180,6 +198,8 @@ export class YapaMapaComponent implements AfterViewInit, OnDestroy {
       tiles.on('tileerror', () => this.marcarTiles(true));
       tiles.on('tileload', () => this.marcarTiles(false));
 
+      this.renderLimite();
+      this.lineasLayer = L.layerGroup().addTo(this.map);
       this.markersLayer = L.layerGroup().addTo(this.map);
       this.routeLayer = L.layerGroup().addTo(this.map);
       this.paradasLayer = L.layerGroup().addTo(this.map);
@@ -201,17 +221,97 @@ export class YapaMapaComponent implements AfterViewInit, OnDestroy {
       this.renderMarkers();
       this.renderRoute();
       this.renderParadas();
+      this.renderLineas();
 
       // Si hay un centro o lugar seleccionado inicial, enfocarlo
       const selected = this.lugarSeleccionado();
       if (selected) {
         this.focusLugar(selected);
+      } else if (this.lineas().length) {
+        this.fitLineasBounds();
       } else if (!this.fitRouteBounds() && !this.centro() && this.lugares().length > 1 && !this.modoMini()) {
         this.fitLugaresBounds();
       }
     } catch {
       // Fallback seguro en entornos sin soporte gráfico completo (ej. jsdom)
       this.clustersActivos.set(computeClusters(lugaresUbicables(this.lugares()), this.zoom()));
+    }
+  }
+
+  /**
+   * Fuera de la provincia queda un velo color papel y el encuadre no puede
+   * salirse de Jujuy (con un margen chico para no cortar los bordes).
+   */
+  private renderLimite(): void {
+    const limite = this.limite();
+    if (!this.map || !limite || limite.length < 3) return;
+    const L = this.requireLeaflet();
+    const mundo: [number, number][] = [[-89, -179], [-89, 179], [89, 179], [89, -179]];
+    L.polygon([mundo, [...limite]], {
+      stroke: false,
+      fillColor: '#F4EDE3',
+      fillOpacity: 0.86,
+      interactive: false,
+    }).addTo(this.map);
+    L.polyline([...limite, limite[0]], { color: '#B5492A', weight: 2, opacity: 0.7, dashArray: '6 6', interactive: false }).addTo(this.map);
+    const bordes = L.latLngBounds([...limite]);
+    this.map.setMaxBounds(bordes.pad(0.15));
+    const zoomMinimo = this.map.getBoundsZoom(bordes, false);
+    if (Number.isFinite(zoomMinimo)) this.map.setMinZoom(Math.max(6, zoomMinimo));
+    if (!this.lugarSeleccionado() && !this.centro()) this.map.fitBounds(bordes, { padding: [12, 12] });
+  }
+
+  private renderLineas(): void {
+    if (!this.map || !this.lineasLayer) return;
+    const L = this.requireLeaflet();
+    this.lineasLayer.clearLayers();
+    for (const linea of this.lineas()) {
+      const valida = (p: [number, number]) => Number.isFinite(p[0]) && Number.isFinite(p[1]);
+      for (const tramo of linea.tramos) {
+        const puntos = tramo.filter(valida);
+        if (puntos.length < 2) continue;
+        // Contorno blanco debajo para que la línea se lea sobre cualquier tile.
+        L.polyline(puntos, { color: '#fff', weight: linea.tipo === 'tren' ? 9 : 7, opacity: 0.9, interactive: false }).addTo(this.lineasLayer);
+        L.polyline(puntos, {
+          color: linea.color,
+          weight: linea.tipo === 'tren' ? 5 : 4,
+          opacity: 0.95,
+          interactive: false,
+        }).addTo(this.lineasLayer);
+      }
+      for (const parada of linea.paradas) {
+        if (!Number.isFinite(parada.lat) || !Number.isFinite(parada.lng)) continue;
+        const nombre = escaparHtml(parada.nombre);
+        const clase = `yapa-linea-parada yapa-linea-${linea.tipo}${parada.destacada ? ' yapa-linea-destacada' : ''}`;
+        const etiqueta = linea.tipo === 'tren' || parada.destacada ? `<span class="yapa-pin-label">${parada.destacada ? 'Bajate acá: ' : ''}${nombre}</span>` : '';
+        const icon = L.divIcon({
+          className: 'yapa-div-icon',
+          html: `<div class="${clase}" style="--linea:${escaparHtml(linea.color)}" title="${nombre}"><span class="yapa-linea-punto" aria-hidden="true"></span>${etiqueta}</div>`,
+          iconSize: [160, 24],
+          iconAnchor: [8, 12],
+        });
+        L.marker([parada.lat, parada.lng], {
+          icon,
+          keyboard: false,
+          title: `${linea.nombre}: ${parada.nombre}`,
+          zIndexOffset: parada.destacada ? 800 : linea.tipo === 'tren' ? 400 : 0,
+        }).addTo(this.lineasLayer);
+      }
+    }
+  }
+
+  private fitLineasBounds(): void {
+    if (!this.map) return;
+    const L = this.requireLeaflet();
+    const puntos = this.lineas().flatMap(l => [...l.tramos.flat(), ...l.paradas.map(p => [p.lat, p.lng] as [number, number])])
+      .filter(([lat, lng]) => Number.isFinite(lat) && Number.isFinite(lng));
+    const seleccionado = this.lugarSeleccionado();
+    if (seleccionado && lugaresUbicables([seleccionado]).length) puntos.push([seleccionado.lat, seleccionado.lng]);
+    if (puntos.length < 2) return;
+    try {
+      this.map.fitBounds(L.latLngBounds(puntos), { padding: [48, 48], maxZoom: 14 });
+    } catch {
+      // Encuadre imposible (tamaño cero en pruebas): se mantiene la vista.
     }
   }
 

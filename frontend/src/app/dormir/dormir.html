@@ -1,0 +1,117 @@
+<app-site-header variante="papel" />
+
+<main id="contenido">
+  <div class="contenedor-pagina cabecera">
+    <nav class="migas" aria-label="Estás en">
+      <ol>
+        <li><a routerLink="/">Inicio</a></li>
+        <li><span aria-current="page">Dormir</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  <section class="contenedor-pagina dormir" aria-labelledby="dormir-titulo">
+    <app-panel-foto class="dormir-panel" [foto]="foto" chip="Dormir" iconoChip="cama" [nivel]="1" titulo="Descansá en Jujuy" tituloId="dormir-titulo"
+      bajada="Alojamientos para hacer base en las localidades que querés recorrer. Consultá disponibilidad directamente con cada uno."
+      rotuloFoto="La foto muestra Purmamarca, una de las localidades; no es un alojamiento. ">
+      <form class="filtros" (submit)="buscar($event)" aria-label="Buscar alojamientos">
+        <label class="fila campo">
+          <app-icono nombre="lupa" [tamano]="20" />
+          <span class="solo-lector">Buscar por localidad</span>
+          <input type="search" list="localidades-dormir" autocomplete="off" placeholder="Buscar por localidad…"
+            [value]="textoLocalidad()" (input)="textoLocalidad.set($any($event.target).value)">
+          <datalist id="localidades-dormir">
+            @for (l of localidades(); track l) { <option [value]="l"></option> }
+          </datalist>
+        </label>
+        <label class="fila campo">
+          <app-icono nombre="cama" [tamano]="20" />
+          <span class="solo-lector">Tipo de hospedaje</span>
+          <select (change)="tipoElegido.set($any($event.target).value)">
+            <option value="" [selected]="!tipoElegido()">Tipo de hospedaje</option>
+            @for (t of tipos; track t.id) {
+              <option [value]="t.id" [selected]="tipoElegido() === t.id">{{ t.nombre }}</option>
+            }
+          </select>
+        </label>
+        <label class="fila campo deshabilitado">
+          <app-icono nombre="colectivo" [tamano]="20" />
+          <span class="solo-lector">Cercanía a parada</span>
+          <select disabled aria-describedby="motivo-cercania">
+            <option>Cercanía a parada</option>
+          </select>
+        </label>
+        <p id="motivo-cercania" class="motivo">«Cercanía a parada» se habilita cuando confirmemos la ubicación de los alojamientos.</p>
+        <button type="submit" class="pildora pildora-verde"><app-icono nombre="lupa" [tamano]="18" [trazo]="2" /> Buscar <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></button>
+      </form>
+    </app-panel-foto>
+
+    <div class="resultados" aria-labelledby="resultados-titulo">
+      <div class="resultados-cabecera">
+        <h2 id="resultados-titulo" class="serif" aria-live="polite">
+          @switch (estado()) {
+            @case ('cargando') { Cargando alojamientos… }
+            @case ('error') { Alojamientos }
+            @default { {{ resultados().length }} {{ resultados().length === 1 ? 'alojamiento' : 'alojamientos' }} }
+          }
+        </h2>
+        <div class="chips">
+          @if (region()) {
+            <button type="button" class="chip" (click)="quitarRegion()">En {{ nombreRegion() }} <app-icono nombre="cerrar" [tamano]="14" [trazo]="2.2" /><span class="solo-lector"> (quitar región)</span></button>
+          }
+          @if (localidad()) {
+            <button type="button" class="chip" (click)="quitarLocalidad()">{{ localidad() }} <app-icono nombre="cerrar" [tamano]="14" [trazo]="2.2" /><span class="solo-lector"> (quitar localidad)</span></button>
+          }
+          @if (hayFiltros()) {
+            <button type="button" class="limpiar" (click)="limpiar()"><app-icono nombre="actualizar" [tamano]="16" /> Limpiar filtros</button>
+          }
+        </div>
+      </div>
+
+      @if (filtroInvalido()) {
+        <div class="estado" role="alert">
+          <p>Ese filtro no existe.</p>
+          <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Ver todos los alojamientos</button>
+        </div>
+      } @else {
+        @switch (estado()) {
+          @case ('cargando') {
+            <ul class="grilla" aria-hidden="true">@for (i of [1, 2, 3, 4]; track i) { <li class="reserva"></li> }</ul>
+          }
+          @case ('error') {
+            <div class="estado" role="alert">
+              <p>No pudimos cargar los alojamientos. Revisá tu conexión.</p>
+              <button type="button" class="pildora pildora-contorno-tinta" (click)="cargar()">Reintentar</button>
+            </div>
+          }
+          @default {
+            @if (resultados().length) {
+              <ul class="grilla">
+                @for (h of resultados(); track h.slug; let i = $index) {
+                  <li [style.--i]="i"><app-hospedaje-card [hospedaje]="h" [tipo]="nombreTipo(h.tipo)" /></li>
+                }
+              </ul>
+            } @else {
+              <div class="estado">
+                <p>{{ hospedajes().length ? 'No hay alojamientos cargados con esos filtros.' : 'Todavía no hay alojamientos cargados.' }}</p>
+                @if (hospedajes().length) {
+                  <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Limpiar filtros</button>
+                }
+              </div>
+            }
+          }
+        }
+      }
+
+      <aside class="consejo">
+        <div>
+          <h2 class="serif">¿Dónde conviene hacer base?</h2>
+          <p>Elegí la localidad según los lugares que querés visitar. En Travesía ordenás tu viaje por días y revisás cómo conectar cada parada en colectivo.</p>
+        </div>
+        <a class="pildora pildora-oxido" routerLink="/travesia">Planificá tu viaje <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<app-site-footer />

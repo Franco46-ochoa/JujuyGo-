@@ -44,6 +44,7 @@ describe('TravesiaPage', () => {
           hora_llegada: '08:50',
           confianza: 'publicado',
           fuente: 'seed',
+          procedencia: 'dataset',
         }] : [],
         conflictos: validations === 1 ? [] : [{
           dia: 2,
@@ -102,11 +103,13 @@ describe('TravesiaPage', () => {
     await fixture.whenStable();
     fixture.detectChanges();
 
-    expect(fixture.nativeElement.querySelectorAll('.dia')).toHaveLength(2);
+    expect(fixture.nativeElement.querySelectorAll('.dia-boton')).toHaveLength(2);
     expect(validate).toHaveBeenCalledTimes(1);
-    const primerTramo = fixture.nativeElement.querySelector('.dia .tramo') as HTMLElement;
-    const primerEvento = fixture.nativeElement.querySelector('.dia .evento') as HTMLElement;
+    const primerTramo = fixture.nativeElement.querySelector('.dia-detalle .tramo') as HTMLElement;
+    const primerEvento = fixture.nativeElement.querySelector('.dia-detalle .evento') as HTMLElement;
     expect(primerTramo.compareDocumentPosition(primerEvento) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(primerTramo.querySelector('.badge-publicado')?.textContent).toContain('Salida publicada');
+    expect(primerTramo.querySelector('.badge-estimado')?.textContent).toContain('Llegada estimada');
 
     const mover = fixture.nativeElement.querySelector('.evento select') as HTMLSelectElement;
     mover.value = '1';
@@ -117,6 +120,57 @@ describe('TravesiaPage', () => {
 
     expect(validate).toHaveBeenCalledTimes(2);
     expect(fixture.nativeElement.textContent).toContain('Mové la visita a la mañana.');
+  });
+
+  it('muestra la cobertura pendiente con su cantidad sin dar por cerrado el día', async () => {
+    await TestBed.configureTestingModule({
+      imports: [TravesiaPage],
+      providers: [
+        provideRouter([]),
+        { provide: CatalogoService, useValue: { getLugares: () => of(lugares) } },
+        {
+          provide: TravesiaService,
+          useValue: {
+            validar: (plan: PlanTravesia) => of({
+              plan: { ...plan, dias: plan.dias.map(dia => ({ ...dia, validado: false })) },
+              validado: false,
+              tramos: [],
+              conflictos: [{
+                dia: 1,
+                tipo: 'cobertura-pendiente',
+                mensaje: 'Hay 3 salidas por conciliar o con cobertura pendiente.',
+                propuesta: 'Elegí una conexión confirmada.',
+              }],
+            }),
+            getContexto: () => of({ paradas: [], horarios: [], margenes: { base_minutos: 15, acceso_local_minutos: 30, accesos_locales: [] } }),
+            redactarYapas: () => of({ mensajes: [] }),
+            getProximos: () => of({ origen: {}, destino: {}, direccion: 'ida', servicios: [] }),
+          },
+        },
+      ],
+    }).compileComponents();
+
+    const fixture = TestBed.createComponent(TravesiaPage);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    const fechas = fixture.nativeElement.querySelectorAll('input[type="date"]') as NodeListOf<HTMLInputElement>;
+    fechas[0].value = '2026-11-17';
+    fechas[0].dispatchEvent(new Event('input', { bubbles: true }));
+    fechas[1].value = '2026-11-17';
+    fechas[1].dispatchEvent(new Event('input', { bubbles: true }));
+    fixture.detectChanges();
+    for (let paso = 0; paso < 3; paso++) {
+      (fixture.nativeElement.querySelector('.wizard .boton-principal') as HTMLButtonElement).click();
+      fixture.detectChanges();
+    }
+    (fixture.nativeElement.querySelector('.boton-sugerir') as HTMLButtonElement).click();
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(fixture.nativeElement.querySelector('.conflicto')?.textContent).toContain('3 salidas');
+    expect(fixture.nativeElement.textContent).not.toContain('Cierra con horarios publicados');
+    expect(fixture.nativeElement.querySelector('.estado-dia')?.textContent).toContain('Hay que ajustar');
   });
 
   it('shows at most two yapa suggestions per day, including those dismissed', async () => {
@@ -171,8 +225,10 @@ describe('TravesiaPage', () => {
     (fixture.nativeElement.querySelector('.wizard .boton-principal') as HTMLButtonElement).click();
     fixture.detectChanges();
 
-    (fixture.nativeElement.querySelector('.lugar-eleccion') as HTMLButtonElement).click();
+    // Mazo estilo Tinder: ♥ suma el primer lugar.
+    (fixture.nativeElement.querySelector('app-mazo-lugares .mazo-si') as HTMLButtonElement).click();
     fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.seleccion-contador')?.textContent).toContain('1 lugares elegidos');
     (fixture.nativeElement.querySelector('.acciones-lugares .boton-principal') as HTMLButtonElement).click();
     fixture.detectChanges();
     await fixture.whenStable();
@@ -284,9 +340,9 @@ describe('TravesiaPage', () => {
     (fixture.nativeElement.querySelector('.boton-sugerir') as HTMLButtonElement).click();
     fixture.detectChanges();
 
-    const guardar = fixture.nativeElement.querySelector('.guardar-travesia button') as HTMLButtonElement;
+    const guardar = fixture.nativeElement.querySelector('.itinerario-acciones button') as HTMLButtonElement;
     expect(guardar.disabled).toBe(true);
-    expect(guardar.textContent).toContain('Guardar tu plan no está disponible');
+    expect(guardar.textContent).toContain('Guardar no está disponible');
   });
 
   it('loads, saves, and deletes the signed-in traveler’s saved plans', async () => {
@@ -371,10 +427,10 @@ describe('TravesiaPage', () => {
     fixture.detectChanges();
 
     expect(validar).toHaveBeenCalledWith(planGuardado);
-    expect(fixture.nativeElement.querySelector('.dias')).toBeTruthy();
-    expect(fixture.nativeElement.querySelector('.guardar-travesia button')?.textContent).toContain('Guardar travesía');
+    expect(fixture.nativeElement.querySelector('.plan-v2')).toBeTruthy();
+    expect(fixture.nativeElement.querySelector('.itinerario-acciones button')?.textContent).toContain('Guardar itinerario');
 
-    (fixture.nativeElement.querySelector('.guardar-travesia button') as HTMLButtonElement).click();
+    (fixture.nativeElement.querySelector('.itinerario-acciones button') as HTMLButtonElement).click();
     await fixture.whenStable();
     fixture.detectChanges();
     expect(persistencia.guardar).toHaveBeenCalledWith('user-2', planGuardado, ['pucara']);

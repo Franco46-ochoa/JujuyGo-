@@ -1,58 +1,83 @@
 <app-site-header variante="papel" />
 
 <main id="contenido">
-  <app-page-hero
-    titulo="Descubrí Jujuy por sus regiones"
-    bajada="Cuatro regiones, cuatro formas de recorrer la provincia. Elegí una para ver qué lugares tiene y cómo se llega."
-    [foto]="region()?.foto ?? null"
-    [migas]="[{ etiqueta: 'Inicio', ruta: '/' }, { etiqueta: 'Zonas' }]"
-  />
+  <div class="contenedor-pagina cabecera">
+    <nav class="migas" aria-label="Estás en">
+      <ol>
+        <li><a routerLink="/">Inicio</a></li>
+        <li><span aria-current="page">Zonas</span></li>
+      </ol>
+    </nav>
+    <h1 class="serif">Descubrí Jujuy por <em>sus regiones</em></h1>
 
-  <nav class="selector" aria-label="Regiones">
-    <ul>
-      @for (r of regiones; track r.slug) {
-        <li>
-          <a
-            [routerLink]="['/zonas']"
-            [queryParams]="{ zona: r.slug }"
-            [attr.aria-current]="r.slug === slug() ? 'page' : null"
-          >{{ r.nombre }}</a>
-        </li>
-      }
-    </ul>
-  </nav>
+    <nav class="selector" aria-label="Regiones">
+      <ul>
+        @for (r of regiones; track r.slug) {
+          <li>
+            <a [routerLink]="['/zonas']" [queryParams]="{ zona: r.slug }" [attr.aria-current]="r.slug === slug() ? 'page' : null">
+              <span class="selector-foto" aria-hidden="true">
+                @if (r.foto; as foto) {
+                  <img [src]="foto.src" [attr.srcset]="foto.srcset || null" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+                }
+              </span>
+              <span class="selector-texto">
+                <span class="selector-nombre">{{ r.nombre }}</span>
+                <small>{{ r.lema }}</small>
+              </span>
+            </a>
+          </li>
+        }
+      </ul>
+    </nav>
+  </div>
 
   @if (desconocida()) {
-    <section class="contenedor aviso" role="alert">
+    <section class="contenedor-pagina aviso" role="alert">
       <h2 class="serif">No encontramos esa región</h2>
       <p>Jujuy tiene cuatro regiones: Quebrada, Valles, Yungas y Puna.</p>
-      <a class="boton" [routerLink]="['/zonas']">Ver la Quebrada de Humahuaca</a>
+      <a class="pildora pildora-verde" [routerLink]="['/zonas']">Ver la Quebrada</a>
     </section>
   } @else if (region(); as r) {
-    <section class="contenedor region" aria-labelledby="region-titulo">
-      <div class="region-texto">
-        <h2 id="region-titulo" class="serif">{{ r.nombre }}</h2>
-        @if (zona(); as z) {
-          <p class="region-descripcion">{{ z.descripcion }}</p>
-        } @else if (estadoZonas() === 'error') {
+    <section class="contenedor-pagina region" aria-labelledby="region-titulo">
+      <app-panel-foto class="region-panel" [foto]="r.foto" [chip]="r.nombre" [titulo]="r.nombre" tituloId="region-titulo"
+        [bajada]="zona()?.descripcion ?? ''">
+        @if (!zona() && estadoZonas() === 'error') {
           <p class="estado-inline">No pudimos cargar la descripción de la región.
             <button type="button" class="enlace" (click)="cargarZonas()">Reintentar</button></p>
         }
 
-        @if (localidades().length) {
-          <h3 class="subtitulo">Localidades</h3>
-          <ul class="localidades">
-            @for (localidad of localidades(); track localidad) {
-              <li><a [routerLink]="['/explorar']" [queryParams]="{ zona: r.slug, localidad }">{{ localidad }}</a></li>
-            }
-          </ul>
-        }
+        <ul class="datos">
+          <li>
+            <a class="fila" [routerLink]="['/como-llegar']">
+              <app-icono nombre="colectivo" [tamano]="22" />
+              <span><strong>Cómo llegar en colectivo</strong><small>desde San Salvador de Jujuy</small></span>
+              <app-icono class="fila-flecha" nombre="flecha" [tamano]="18" [trazo]="2" />
+            </a>
+          </li>
+          @if (localidades().length) {
+            <li>
+              <div class="fila">
+                <app-icono nombre="pin" [tamano]="22" />
+                <span>
+                  <strong>Localidades clave</strong>
+                  <small>
+                    @for (localidad of localidades(); track localidad; let ultima = $last) {
+                      <a [routerLink]="['/explorar']" [queryParams]="{ zona: r.slug, localidad }">{{ localidad }}</a>@if (!ultima) {, }
+                    }
+                  </small>
+                </span>
+              </div>
+            </li>
+          }
+        </ul>
 
         <div class="acciones">
-          <a class="boton" [routerLink]="['/mapas']" [queryParams]="{ zona: r.slug }">Ver la región en el mapa</a>
-          <a class="boton boton-secundario" [routerLink]="['/como-llegar']">Cómo llegar en colectivo</a>
+          <a class="pildora pildora-verde" [routerLink]="['/explorar']" [queryParams]="{ zona: r.slug }">
+            <app-icono nombre="mapa" [tamano]="18" [trazo]="2" /> Ver atractivos <app-icono nombre="flecha" [tamano]="18" [trazo]="2" />
+          </a>
+          <a class="enlace-mapa" [routerLink]="['/mapas']" [queryParams]="{ zona: r.slug }">Ver la región en el mapa</a>
         </div>
-      </div>
+      </app-panel-foto>
 
       <div class="region-lugares" aria-live="polite">
         @switch (estadoLugares()) {
@@ -62,15 +87,18 @@
           @case ('error') {
             <div class="estado" role="alert">
               <p>No pudimos cargar los lugares de esta región. Revisá tu conexión.</p>
-              <button type="button" class="boton" (click)="reintentarLugares()">Reintentar</button>
+              <button type="button" class="pildora pildora-contorno-tinta" (click)="reintentarLugares()">Reintentar</button>
             </div>
           }
           @default {
             @if (lugares().length) {
               <h3 class="solo-lector">Lugares de {{ r.nombre }}</h3>
               <ul class="grilla">
-                @for (lugar of lugares(); track lugar.slug) {
-                  <li><app-place-card [lugar]="lugar" /></li>
+                @for (lugar of lugares(); track lugar.slug; let i = $index) {
+                  <li [class.ancha]="esAncha(i)" [style.--i]="i">
+                    <app-lugar-foto-card [lugar]="lugar" [dato]="lugar.datos_json.localidad ?? ''" [ancha]="esAncha(i)"
+                      [sizes]="esAncha(i) ? '(max-width: 640px) 92vw, 520px' : '(max-width: 640px) 92vw, (max-width: 1100px) 45vw, 280px'" />
+                  </li>
                 }
               </ul>
             } @else {
@@ -84,7 +112,7 @@
       </div>
     </section>
 
-    <section class="contenedor guias" id="guias" aria-labelledby="guias-titulo">
+    <section class="contenedor-pagina guias" id="guias" aria-labelledby="guias-titulo">
       <h2 id="guias-titulo" class="serif">Guías en {{ r.nombre }}</h2>
       @switch (estadoGuias()) {
         @case ('cargando') {
@@ -93,7 +121,7 @@
         @case ('error') {
           <div class="estado" role="alert">
             <p>No pudimos consultar los registros de guías.</p>
-            <button type="button" class="boton" (click)="cargarGuias()">Reintentar</button>
+            <button type="button" class="pildora pildora-contorno-tinta" (click)="cargarGuias()">Reintentar</button>
           </div>
         }
         @default {
@@ -110,7 +138,10 @@
               }
             </ul>
           } @else {
-            <p class="estado">Todavía no hay guías registrados en esta región.</p>
+            <div class="estado">
+              <p>Todavía no hay guías registrados en esta región. No publicamos nombres sin una fuente confiable.</p>
+              <a href="https://turismo.jujuy.gob.ar/" target="_blank" rel="noopener noreferrer">Registro provincial de guías<span class="solo-lector"> (se abre en otra pestaña)</span></a>
+            </div>
           }
         }
       }

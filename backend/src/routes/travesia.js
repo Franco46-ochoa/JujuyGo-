@@ -9,6 +9,8 @@ const asyncHandler = handler => (req, res, next) => {
 
 function esPlanValido(plan) {
   return plan && Array.isArray(plan.dias) && plan.dias.length > 0
+    && (plan.termina_en === undefined
+      || typeof plan.termina_en === 'string' && plan.termina_en.trim().length > 0)
     && plan.dias.every(dia => dia && Array.isArray(dia.eventos)
       && (dia.hora_inicio === undefined || horaAMinutos(dia.hora_inicio) !== null)
       && (dia.hora_cierre === undefined || horaAMinutos(dia.hora_cierre) !== null)

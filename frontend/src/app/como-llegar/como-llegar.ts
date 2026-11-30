@@ -6,6 +6,7 @@ import { forkJoin } from 'rxjs';
 import { CatalogoService } from '../catalogo.service';
 import { Lugar } from '../catalogo.types';
 import { TransporteService } from '../transporte.service';
+import { clasesServicio, motivoPendiente } from '../transporte-presentacion';
 import {
   UrbanoColectivo,
   UrbanoDetalleLinea,
@@ -75,6 +76,8 @@ export class ComoLlegarPage {
   private readonly urbanoService = inject(UrbanoService);
   private readonly destroyRef = inject(DestroyRef);
   private solicitudUrbana = 0;
+  private origenSolicitado: string | null = null;
+  private opcionesCargadas = false;
 
   protected readonly lugares = signal<Lugar[]>([]);
   protected readonly paradas = signal<PuntoTransporte[]>([]);
@@ -88,6 +91,9 @@ export class ComoLlegarPage {
   protected readonly errorUbicacion = signal('');
   protected readonly errorOpciones = signal('');
   protected readonly solicitandoUbicacion = signal(false);
+  protected readonly verTodoElDia = signal(false);
+  protected readonly clasesServicio = clasesServicio;
+  protected readonly motivoPendiente = motivoPendiente;
   protected readonly redUrbana = signal<UrbanoRed | null>(null);
   protected readonly detalleUrbano = signal<UrbanoDetalleLinea | null>(null);
   protected readonly flotaUrbana = signal<UrbanoColectivo[]>([]);
@@ -130,6 +136,17 @@ export class ComoLlegarPage {
     const guia = this.guia();
     if (guia && !guia.mismo_punto) return guia.destino.nombre;
     return this.lugares().find(lugar => lugar.slug === this.destino())?.nombre ?? 'tu destino';
+  });
+
+  protected readonly serviciosVisibles = computed(() => {
+    const guia = this.guia();
+    if (!guia || guia.mismo_punto) return [];
+    const confirmados = guia.fuente?.ok === false
+      ? guia.servicios.filter(servicio => servicio.procedencia === 'manual-verificado')
+      : guia.servicios;
+    return this.verTodoElDia()
+      ? confirmados
+      : confirmados.filter(servicio => servicio.hora_salida >= this.horaActualJujuy());
   });
 
   protected readonly urbano = computed(() => {
@@ -226,11 +243,12 @@ export class ComoLlegarPage {
   }
 
   constructor() {
-    // Origen elegido en otra pantalla (Mapa). `mi-ubicacion` no viaja por URL:
-    // el GPS se pide solo acá, con acción explícita.
-    const origenUrl = this.route.snapshot?.queryParamMap.get('origen')?.trim();
-    if (origenUrl && origenUrl !== 'mi-ubicacion') this.origen.set(origenUrl);
-
+    if (this.route.queryParamMap) {
+      this.route.queryParamMap.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(params => {
+        this.origenSolicitado = params.get('origen');
+        this.aplicarOrigenSolicitado();
+      });
+    }
     this.route.paramMap.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(params => {
       const slug = params.get('slugLugar') ?? '';
       this.destinoFijado.set(Boolean(slug));
@@ -247,11 +265,28 @@ export class ComoLlegarPage {
       next: ({ lugares, paradas }) => {
         this.lugares.set(lugares);
         this.paradas.set(paradas);
+        this.opcionesCargadas = true;
+        this.aplicarOrigenSolicitado();
       },
       error: () => this.errorOpciones.set(
         'No pudimos cargar los lugares y paradas para elegir. Revisá tu conexión e intentá de nuevo.',
       ),
     });
+  }
+
+  private aplicarOrigenSolicitado(): void {
+    const solicitado = this.origenSolicitado;
+    if (!solicitado) return;
+    if (solicitado === 'mi-ubicacion') {
+      this.origenSolicitado = null;
+      this.usarMiUbicacion();
+      return;
+    }
+    if (!this.opcionesCargadas && !ORIGENES_BASE.some(origen => origen.slug === solicitado)) return;
+    const origen = this.origenes().some(opcion => opcion.slug === solicitado) ? solicitado : 'terminal-jjs';
+    if (this.origen() === origen) return;
+    this.origen.set(origen);
+    if (this.destino()) this.cargarRecorrido();
   }
 
   protected seleccionarOrigen(event: Event): void {
@@ -303,6 +338,7 @@ export class ComoLlegarPage {
     if (!this.destino()) return;
 
     this.cargando.set(true);
+    this.verTodoElDia.set(false);
     this.error.set('');
     this.guia.set(null);
     this.limpiarUrbano();
@@ -457,12 +493,13 @@ export class ComoLlegarPage {
       });
     }
 
-    const servicio = guia.servicios[0];
+    const servicio = this.serviciosVisibles()[0];
     if (servicio) {
       const paradaSalida = guia.paradaOrigen?.nombre ?? guia.origen.nombre;
+      const llegada = servicio.llegada?.hora ?? servicio.hora_llegada;
       pasos.push({
         titulo: `Tomá el colectivo en ${paradaSalida}`,
-        detalle: `${servicio.linea_nombre}: salida ${servicio.hora_salida}, llegada ${servicio.hora_llegada} (${servicio.duracion_estimada}).`,
+        detalle: `${servicio.empresa || servicio.linea_nombre || 'Colectivo RN9'}: salida ${servicio.hora_salida}${llegada ? `, llegada estimada ~${llegada}` : ''}.`,
         servicio,
       });
 
@@ -476,12 +513,16 @@ export class ComoLlegarPage {
       }
     } else if (guia.tiene_servicio_rn9) {
       pasos.push({
-        titulo: 'No hay horarios disponibles para este tramo',
-        detalle: 'La consulta no devolvió salidas para el recorrido elegido. Probá con otro origen.',
+        titulo: guia.servicios.length
+          ? 'No quedan salidas confirmadas para hoy'
+          : 'No hay un servicio confirmado para este tramo',
+        detalle: guia.pendientes?.length
+          ? 'Las salidas sin cobertura confirmada figuran aparte, con su motivo.'
+          : 'Probá con otro origen o revisá las salidas de todo el día.',
       });
     }
 
-    if (guia.traslado_final) {
+    if (guia.traslado_final && servicio) {
       pasos.push({
         titulo: guia.traslado_final.titulo,
         detalle: guia.traslado_final.descripcion,
@@ -500,13 +541,13 @@ export class ComoLlegarPage {
     return pasos;
   }
 
-  protected confianza(servicio: ServicioTransporte): string {
-    switch (servicio.confianza) {
-      case 'publicado': return 'Horario publicado';
-      case 'estimado': return 'Horario estimado';
-      case 'tiempo-real': return 'Tiempo real';
-      default: return servicio.confianza;
-    }
+  private horaActualJujuy(): string {
+    return new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'America/Argentina/Jujuy',
+      hour: '2-digit',
+      minute: '2-digit',
+      hourCycle: 'h23',
+    }).format(new Date());
   }
 
   protected etiquetaGrupo(grupo: OpcionOrigen): string {

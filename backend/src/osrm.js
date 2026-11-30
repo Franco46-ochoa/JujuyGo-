@@ -51,3 +51,35 @@ export async function obtenerGeometriaRuta(puntos, { fetchImpl = fetch, timeoutM
   guardarCache(key, geometria);
   return geometria;
 }
+
+const cacheDistancia = new Map();
+
+// Distancia por ruta (metros) entre puntos [[lat, lng], ...] en orden, según
+// OSRM. Es la longitud del camino, no del recorrido exacto del colectivo.
+// Devuelve null si el servicio no responde: nunca se reemplaza por una recta.
+export async function obtenerDistanciaRuta(puntos, { fetchImpl = fetch, timeoutMs = 5000 } = {}) {
+  if (!Array.isArray(puntos) || puntos.length < 2) return null;
+  const validos = puntos.filter(p => Array.isArray(p) && Number.isFinite(p[0]) && Number.isFinite(p[1]));
+  if (validos.length < 2) return null;
+
+  const key = cacheKey(validos);
+  if (cacheDistancia.has(key)) return cacheDistancia.get(key);
+
+  const coords = validos.map(([lat, lng]) => `${lng},${lat}`).join(';');
+  let metros = null;
+  try {
+    const resp = await fetchImpl(`${OSRM_BASE}/${coords}?overview=false`, { signal: AbortSignal.timeout(timeoutMs) });
+    if (resp.ok) {
+      const json = await resp.json();
+      const distancia = json?.routes?.[0]?.distance;
+      if (Number.isFinite(distancia) && distancia >= 0) metros = Math.round(distancia);
+    }
+  } catch {
+    metros = null;
+  }
+  if (metros !== null) {
+    if (cacheDistancia.size >= CACHE_MAX) cacheDistancia.delete(cacheDistancia.keys().next().value);
+    cacheDistancia.set(key, metros);
+  }
+  return metros;
+}

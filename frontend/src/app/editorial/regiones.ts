@@ -3,6 +3,8 @@ import { FotoEditorial, fotoDeActividad, fotoDeArchivo } from './fotos';
 export interface RegionEditorial {
   slug: string;
   nombre: string;
+  /** Una línea que dice qué tiene la región (para el selector de Zonas). */
+  lema: string;
   foto: FotoEditorial | null;
 }
 
@@ -11,10 +13,10 @@ export interface RegionEditorial {
  * ilustran la región; no se atribuyen a cada lugar que contiene.
  */
 export const REGIONES: readonly RegionEditorial[] = [
-  { slug: 'quebrada', nombre: 'Quebrada de Humahuaca', foto: fotoDeArchivo('purmamarca.jpg') },
-  { slug: 'valles', nombre: 'Valles', foto: fotoDeActividad('v02', 'Lagunas de Yala, en los Valles') },
-  { slug: 'yungas', nombre: 'Yungas', foto: fotoDeArchivo('calilegua.jpg') },
-  { slug: 'puna', nombre: 'Puna', foto: fotoDeActividad('p04', 'Laguna de los Pozuelos, en la Puna') },
+  { slug: 'quebrada', nombre: 'Quebrada', lema: 'Cerros de colores y pueblos', foto: fotoDeArchivo('purmamarca.jpg') },
+  { slug: 'valles', nombre: 'Valles', lema: 'Lagunas, verde y la capital', foto: fotoDeActividad('v02', 'Lagunas de Yala, en los Valles') },
+  { slug: 'yungas', nombre: 'Yungas', lema: 'Selva de montaña', foto: fotoDeArchivo('calilegua.jpg') },
+  { slug: 'puna', nombre: 'Puna', lema: 'Altiplano y salares', foto: fotoDeActividad('p04', 'Laguna de los Pozuelos, en la Puna') },
 ];
 
 export function regionEditorial(slug: string | null | undefined): RegionEditorial | undefined {

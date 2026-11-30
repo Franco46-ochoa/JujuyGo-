@@ -48,6 +48,26 @@
 .aviso-sin-servicio h2 { max-width: 780px; margin-top: 10px; font-size: clamp(24px, 3vw, 34px); font-weight: 400; line-height: 1.22; text-wrap: balance; }
 .aviso-sin-servicio > p:last-child { max-width: 720px; margin-top: 14px; font-size: 15px; line-height: 1.65; }
 
+.horarios-section { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--t14); }
+.horarios-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; }
+.horarios-heading h2 { margin-top: 8px; font: 400 clamp(30px, 4vw, 46px)/1.12 var(--serif); }
+.ver-todo-dia { min-height: 44px; padding: 8px 0; border: 0; background: transparent; color: var(--verde); font: 600 15px var(--sans); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.servicios-lista, .servicios-pendientes ol { max-width: 900px; margin: 24px 0 0; padding: 0; list-style: none; }
+.servicio-confirmado, .servicio-pendiente { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 24px; padding: 20px 0; border-top: 1px solid var(--t14); }
+.servicio-hora, .servicio-pendiente > strong { color: var(--verde); font: 500 26px/1.15 var(--serif); font-variant-numeric: tabular-nums; }
+.servicio-contenido, .servicio-pendiente > div { min-width: 0; overflow-wrap: anywhere; }
+.servicio-etiquetas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.servicio-contenido p, .servicio-pendiente p { margin-top: 4px; font-size: 15px; line-height: 1.5; }
+.servicio-contenido small, .servicio-pendiente small { display: block; margin-top: 8px; color: var(--t60); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.servicio-llegada { font-variant-numeric: tabular-nums; }
+.servicio-frecuencia { color: var(--t60); }
+.horarios-vacios { max-width: 68ch; margin-top: 20px; color: var(--t60); font-size: 15px; line-height: 1.6; }
+.servicios-pendientes { max-width: 900px; margin-top: 32px; border-top: 1px solid var(--t14); }
+.servicios-pendientes summary { display: list-item; min-height: 44px; padding: 12px 4px; color: var(--verde); font-size: 15px; font-weight: 600; line-height: 1.5; cursor: pointer; }
+.servicios-pendientes summary:focus-visible, .ver-todo-dia:focus-visible { outline: 2px solid var(--oxido); outline-offset: 3px; }
+.servicios-pendientes ol { margin-top: 4px; }
+.servicio-pendiente > strong { font-size: 23px; }
+
 .relato-section { padding-top: 56px; }
 .relato-heading h2, .mapa-heading h2 { margin-top: 8px; font: 400 clamp(30px, 4vw, 46px)/1.12 var(--serif); text-wrap: balance; }
 .relato-pasos { max-width: 900px; margin: 32px 0 0; padding: 0; list-style: none; }
@@ -57,6 +77,10 @@
 .paso-contenido > p:not(.dato-fuente) { max-width: 700px; margin-top: 8px; color: var(--t60); font-size: 15px; line-height: 1.65; }
 .dato-fuente { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; color: var(--verde); font-size: 14px; font-variant-numeric: tabular-nums; }
 .dato-fuente span + span::before { content: "·"; margin-right: 16px; color: var(--ocre); }
+.dato-fuente span.badge-servicio + span.badge-servicio::before { content: none; margin-right: 0; }
+.nota-acceso-local { max-width: 900px; margin-top: 24px; padding: 24px 0; border-top: 1px solid var(--t14); }
+.nota-acceso-local h3 { font: 500 23px/1.25 var(--serif); }
+.nota-acceso-local p { max-width: 68ch; margin-top: 8px; color: var(--t60); font-size: 15px; line-height: 1.6; }
 
 .urbano-section { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--t14); }
 .urbano-heading { max-width: 720px; }
@@ -127,6 +151,9 @@
   .boton-recorrido { width: 100%; }
   .aviso-sin-servicio { margin-top: 32px; padding: 24px 20px; }
   .relato-section { padding-top: 40px; }
+  .horarios-heading { align-items: start; flex-direction: column; }
+  .servicio-confirmado, .servicio-pendiente { grid-template-columns: 72px minmax(0, 1fr); gap: 12px; }
+  .servicio-hora, .servicio-pendiente > strong { font-size: 22px; }
   .relato-pasos { margin-top: 24px; }
   .relato-paso { grid-template-columns: 32px minmax(0, 1fr); gap: 12px; padding: 20px 0; }
   .paso-contenido h3 { font-size: 21px; }

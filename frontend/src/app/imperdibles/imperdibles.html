@@ -1,0 +1,114 @@
+<app-site-header variante="sobre-foto" />
+
+<main id="contenido">
+  <app-page-hero
+    titulo="Imperdibles de Jujuy"
+    bajada="Experiencias que no te podés perder, con su dato honesto: dónde están y cómo se llega."
+    [foto]="foto"
+    [migas]="[{ etiqueta: 'Inicio', ruta: '/' }, { etiqueta: 'Imperdibles' }]"
+  />
+
+  <div class="contenedor-pagina filtros">
+    <nav class="categorias" aria-label="Categorías">
+      <ul>
+        <li>
+          <a [routerLink]="[]" [queryParams]="{ categoria: null }" queryParamsHandling="merge"
+            [attr.aria-current]="!categoria() ? 'page' : null">Todos</a>
+        </li>
+        @for (c of categorias; track c.id) {
+          <li>
+            @if (c.motivoDeshabilitada) {
+              <span class="deshabilitada" [attr.aria-describedby]="'motivo-' + c.id">
+                <app-icono [nombre]="c.icono" [tamano]="18" /> {{ c.nombre }}
+              </span>
+              <span class="solo-lector" [id]="'motivo-' + c.id">{{ c.motivoDeshabilitada }}</span>
+            } @else {
+              <a [routerLink]="[]" [queryParams]="{ categoria: c.id }" queryParamsHandling="merge"
+                [attr.aria-current]="categoria() === c.id ? 'page' : null">
+                <app-icono [nombre]="c.icono" [tamano]="18" /> {{ c.nombre }}
+              </a>
+            }
+          </li>
+        }
+      </ul>
+    </nav>
+    <label class="region">
+      <span>Región</span>
+      <select (change)="elegirZona($event)">
+        <option value="" [selected]="!zona()">Todas</option>
+        @for (r of regiones; track r.slug) {
+          <option [value]="r.slug" [selected]="zona() === r.slug">{{ r.nombre }}</option>
+        }
+      </select>
+    </label>
+  </div>
+  <p class="contenedor-pagina nota-gastronomia">Gastronomía: todavía no hay fichas revisadas.</p>
+
+  @if (categoriaDesconocida() || zonaDesconocida()) {
+    <div class="contenedor-pagina estado" role="alert">
+      <p>Ese filtro no existe.</p>
+      <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Ver todos los imperdibles</button>
+    </div>
+  } @else {
+    @switch (estado()) {
+      @case ('cargando') {
+        <ul class="contenedor-pagina grilla" aria-hidden="true">
+          @for (i of [1, 2, 3, 4]; track i) { <li class="reserva"></li> }
+        </ul>
+      }
+      @case ('error') {
+        <div class="contenedor-pagina estado" role="alert">
+          <p>No pudimos cargar los imperdibles. Revisá tu conexión.</p>
+          <button type="button" class="pildora pildora-contorno-tinta" (click)="cargar()">Reintentar</button>
+        </div>
+      }
+      @default {
+        @if (destacado(); as d) {
+          <section class="contenedor-pagina destacado" aria-labelledby="destacado-titulo">
+            <div class="destacado-texto">
+              <p class="destacado-rotulo"><app-icono nombre="estrella" [tamano]="20" [trazo]="2" /> {{ textoDestacado.titulo }}</p>
+              <h2 id="destacado-titulo" class="serif">{{ d.lugar.nombre }}</h2>
+              <p>{{ textoDestacado.texto }}</p>
+              <a class="enlace-flecha" [routerLink]="['/lugares', d.lugar.slug]">Conocer el lugar <app-icono nombre="flecha" [tamano]="16" [trazo]="2" /></a>
+            </div>
+            @if (fotoDestacado(); as f) {
+              <img [src]="f.src" [attr.srcset]="f.srcset || null" sizes="(max-width: 900px) 92vw, 600px"
+                [width]="f.ancho" [height]="f.alto" [alt]="f.alt" loading="lazy" decoding="async">
+            }
+          </section>
+          <div class="contenedor-pagina"><app-credito-foto [foto]="fotoDestacado()" /></div>
+        }
+
+        <section class="contenedor-pagina" aria-labelledby="lista-titulo">
+          <h2 id="lista-titulo" class="solo-lector">Lugares seleccionados</h2>
+          <p class="cantidad" aria-live="polite">{{ visibles().length }} {{ visibles().length === 1 ? 'lugar' : 'lugares' }}</p>
+          @if (visibles().length) {
+            <ul class="grilla">
+              @for (i of visibles(); track i.lugar.slug) {
+                <li><app-imperdible-card [lugar]="i.lugar" /></li>
+              }
+            </ul>
+            <p class="nota">La duración es la del colectivo desde la Terminal de San Salvador de Jujuy, según la llegada estimada que publica la fuente de horarios. Confirmá horarios antes de viajar.</p>
+          } @else if (seleccion().length) {
+            <div class="estado">
+              <p>Ningún imperdible coincide con esos filtros.</p>
+              <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Limpiar filtros</button>
+            </div>
+          } @else {
+            <div class="estado">
+              <p>Todavía no hay una selección disponible.</p>
+              <a routerLink="/explorar">Ver todos los lugares</a>
+            </div>
+          }
+        </section>
+      }
+    }
+  }
+
+  <section class="contenedor-pagina a-travesia">
+    <p class="serif">¿Ya sabés qué querés ver?</p>
+    <a class="pildora pildora-oxido" routerLink="/travesia">Planificá tu viaje <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
+  </section>
+</main>
+
+<app-site-footer />

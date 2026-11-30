@@ -1,6 +1,7 @@
 <div
   class="yapa-mapa-container"
   [class.yapa-mapa-mini]="modoMini()"
+  [class.yapa-zoom-lejano]="currentZoom() < 10"
   [style.height]="altura()"
 >
   <div

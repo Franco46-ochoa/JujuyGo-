@@ -6,7 +6,7 @@ import { CatalogoService } from '../catalogo.service';
 import { Lugar, Zona } from '../catalogo.types';
 import { HospedajeService } from '../hospedaje.service';
 import { Guia } from '../hospedaje.types';
-import { ZonasPage } from './zonas';
+import { ZonasPage, esTarjetaAncha } from './zonas';
 
 const lugar = (slug: string, zona: string, localidad: string): Lugar => ({
   id: slug.length, nombre: `Lugar ${slug}`, slug, lat: -23.5, lng: -65.4, altitud_m: null,
@@ -44,6 +44,16 @@ async function abrir(url: string) {
 
 const texto = (harness: RouterTestingHarness) => harness.routeNativeElement!.textContent ?? '';
 
+describe('esTarjetaAncha', () => {
+  it('ensancha una de las dos últimas de cada grupo de cinco, solo si tiene foto propia', () => {
+    const conFoto = (slug: string) => ({ ...lugar(slug, 'quebrada', 'Tilcara'), foto: 'tilcara.jpg' });
+    const sinFoto = (slug: string) => lugar(slug, 'quebrada', 'Tilcara');
+    const lista = [sinFoto('a'), sinFoto('b'), sinFoto('c'), sinFoto('d'), { ...conFoto('pucara-de-tilcara') }];
+    expect(lista.map((_, i) => esTarjetaAncha(i, lista))).toEqual([false, false, false, false, true]);
+    expect(esTarjetaAncha(3, lista.slice(0, 4))).toBe(false);
+  });
+});
+
 describe('ZonasPage', () => {
   beforeEach(() => {
     getLugares = zona => of([lugar(`${zona}-a`, zona!, 'Tilcara'), lugar(`${zona}-b`, zona!, 'Tilcara')]);
@@ -53,16 +63,16 @@ describe('ZonasPage', () => {
   it('sin query muestra la Quebrada con sus lugares y localidades (Z01)', async () => {
     const harness = await abrir('/zonas');
     const el = harness.routeNativeElement!;
-    expect(el.querySelector('h1')?.textContent).toContain('Descubrí Jujuy por sus regiones');
-    expect(el.querySelector('.selector a[aria-current="page"]')?.textContent?.trim()).toBe('Quebrada de Humahuaca');
+    expect(el.querySelector('h1')?.textContent).toContain('sus regiones');
+    expect(el.querySelector('.selector a[aria-current="page"] .selector-nombre')?.textContent?.trim()).toBe('Quebrada');
     expect(texto(harness)).toContain('Pueblos y cerros de colores.');
-    expect(el.querySelectorAll('app-place-card').length).toBe(2);
-    expect(el.querySelectorAll('.localidades a').length).toBe(1);
+    expect(el.querySelectorAll('app-lugar-foto-card').length).toBe(2);
+    expect(el.querySelectorAll('.datos a[href*="localidad"]').length).toBe(1);
   });
 
   it('un enlace directo a Puna restaura la región y filtra guías por zona (Z02, Z11)', async () => {
     const harness = await abrir('/zonas?zona=puna');
-    expect(harness.routeNativeElement!.querySelector('.selector a[aria-current="page"]')?.textContent?.trim()).toBe('Puna');
+    expect(harness.routeNativeElement!.querySelector('.selector a[aria-current="page"] .selector-nombre')?.textContent?.trim()).toBe('Puna');
     expect(texto(harness)).toContain('Ana Quispe');
     expect(texto(harness)).toContain('Dato verificado');
     expect(texto(harness)).not.toContain('Sin zona');
@@ -98,17 +108,17 @@ describe('ZonasPage', () => {
     const harness = await abrir('/zonas?zona=puna');
     expect(texto(harness)).toContain('No pudimos cargar los lugares');
     falla = false;
-    (harness.routeNativeElement!.querySelector('.region-lugares .boton') as HTMLButtonElement).click();
+    (harness.routeNativeElement!.querySelector('.region-lugares button') as HTMLButtonElement).click();
     harness.detectChanges();
     expect(texto(harness)).toContain('Lugar puna-a');
-    expect(harness.routeNativeElement!.querySelector('.selector a[aria-current="page"]')?.textContent?.trim()).toBe('Puna');
+    expect(harness.routeNativeElement!.querySelector('.selector a[aria-current="page"] .selector-nombre')?.textContent?.trim()).toBe('Puna');
   });
 
   it('el error de guías no borra los lugares y no inventa perfiles (Z12)', async () => {
     getGuias = () => throwError(() => new Error('red'));
     const harness = await abrir('/zonas?zona=puna');
     expect(texto(harness)).toContain('No pudimos consultar los registros de guías');
-    expect(harness.routeNativeElement!.querySelectorAll('app-place-card').length).toBe(2);
+    expect(harness.routeNativeElement!.querySelectorAll('app-lugar-foto-card').length).toBe(2);
     expect(harness.routeNativeElement!.querySelector('#guias img')).toBeNull();
   });
 });

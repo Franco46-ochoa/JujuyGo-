@@ -21,12 +21,19 @@ export interface DiaTravesia {
   eventos: EventoTravesia[];
   validado?: boolean;
   conflictos?: string[];
+  /** Spec 046: día sin eventos. */
+  estado?: 'sin-plan';
+  /** Spec 046: hay un traslado local sin horario (p. ej. Hornocal). */
+  condicional?: boolean;
+  motivo_condicional?: string | null;
 }
 
 export interface PlanTravesia {
   llegada: Llegada;
   intereses: Interes[];
   dias: DiaTravesia[];
+  /** Spec 046: dónde termina el viaje si no es el origen del día 1. */
+  termina_en?: string;
 }
 
 export interface ConflictoTravesia {
@@ -83,10 +90,10 @@ export interface ServicioProximo {
   servicio_id: string;
   linea_nombre?: string;
   hora_salida: string;
-  hora_llegada: string;
+  hora_llegada: string | null;
   confianza: string;
   fuente: string;
-  duracion_minutos: number;
+  duracion_minutos: number | null;
   procedencia?: 'dataset' | 'manual-verificado' | 'seed-sin-conciliar';
   salida?: EstadoHorario;
   llegada?: EstadoHorario;
@@ -106,6 +113,7 @@ export interface RespuestaProximos {
   pendientes?: ServicioProximo[];
   excluidos?: { por_dia: number; por_urbano: number };
   fecha?: string;
+  fuente?: { ok: boolean; error?: string };
 }
 
 export interface ParadaTravesia {
@@ -149,4 +157,3 @@ export interface YapaTravesia {
   accion: 'agregar-al-dia';
   hora_sugerida?: string;
 }
-

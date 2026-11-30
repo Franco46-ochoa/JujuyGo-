@@ -6,6 +6,7 @@ import {
   UrbanoDetalleLinea,
   UrbanoFlota,
   UrbanoLineas,
+  UrbanoParadasCercanas,
   UrbanoRed,
 } from './urbano.types';
 
@@ -30,6 +31,12 @@ export class UrbanoService {
     return this.http.get<UrbanoDetalleLinea>(
       `${this.apiUrl}/urbano/linea/${encodeURIComponent(id)}`,
     );
+  }
+
+  getParadasCercanas(lat: number, lng: number, radioM = 3000): Observable<UrbanoParadasCercanas> {
+    return this.http.get<UrbanoParadasCercanas>(`${this.apiUrl}/urbano/paradas-cercanas`, {
+      params: { lat: String(lat), lng: String(lng), radio_m: String(radioM) },
+    });
   }
 
   getFlota(): Observable<UrbanoFlota> {

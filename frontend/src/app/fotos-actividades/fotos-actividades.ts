@@ -8,7 +8,7 @@ import { FOTOS_ACTIVIDADES, RegionFoto } from './fotos-actividades.data';
 })
 export class FotosActividadesComponent {
   protected readonly regiones: { slug: RegionFoto; nombre: string }[] = [
-    { slug: 'quebrada', nombre: 'Quebrada de Humahuaca' },
+    { slug: 'quebrada', nombre: 'Quebrada' },
     { slug: 'valles', nombre: 'Valles' },
     { slug: 'yungas', nombre: 'Yungas' },
     { slug: 'puna', nombre: 'Puna' },

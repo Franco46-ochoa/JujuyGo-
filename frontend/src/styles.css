@@ -9,6 +9,15 @@
   --verde: #2E4A3E;
   --verde-hover: #233a31;
   --verde-hover-accion: #3a5b4c;
+  /* Maqueta 2026-11: verde del logo (footer y botones), crema de tarjetas,
+     salvia del panel del mapa y durazno de la banda Dormir. */
+  --verde-logo: #1E342D;
+  --verde-logo-hover: #2A473D;
+  --oxido-hover: #9C3D22;
+  --crema: #FBF6EE;
+  --salvia: #CDD1BC;
+  --durazno: #F4D9C4;
+  --sombra-tarjeta: 0 10px 28px rgba(36, 22, 16, .10);
   --t60: rgba(36, 22, 16, 0.66);
   --t30: rgba(36, 22, 16, 0.32);
   --t14: rgba(36, 22, 16, 0.14);
@@ -35,7 +44,12 @@ body {
   color: var(--tinta);
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
+  /* Fraunces en tamaño óptico de texto: el corte display (auto en títulos
+     grandes) se veía con trazos finos y formas raras. Archivo ignora el eje. */
+  font-variation-settings: "opsz" 24;
 }
+
+h1, h2, h3, .serif { letter-spacing: -.01em; }
 
 small { font-size: max(var(--fs-min), 1em) !important; }
 .leaflet-container small { font-size: 12px !important; }
@@ -94,6 +108,68 @@ button, a[href], select, input, textarea, [role="button"], [role="tab"],
 
 .status-error a { color: var(--oxido); }
 
+.badge-servicio {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font: 600 14px/1.25 var(--sans);
+  white-space: normal;
+}
+.badge-publicado { background: #e2ebdc; color: #244536; }
+.badge-manual { background: #f7e6b9; color: #49300f; }
+.badge-estimado { background: #e4dacb; color: #3d2e21; }
+.badge-pendiente { background: #f5dfcb; color: #59240f; }
+.badge-sin-conciliar { background: #eee4c7; color: #453818; }
+
+/* Botones de la maqueta: píldoras con flecha. */
+.pildora {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  font: 600 15px/1.2 var(--sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+.pildora svg { flex: none; }
+.pildora-verde { background: var(--verde-logo); color: var(--papel); }
+.pildora-verde:hover { background: var(--verde-logo-hover); }
+.pildora-oxido { background: var(--oxido); color: #fff; }
+.pildora-oxido:hover { background: var(--oxido-hover); }
+.pildora-contorno { border-color: var(--oxido); background: transparent; color: var(--oxido); }
+.pildora-contorno:hover { background: var(--oxido); color: #fff; }
+.pildora-contorno-tinta { border-color: var(--tinta); background: transparent; color: var(--tinta); }
+.pildora-contorno-tinta:hover { background: var(--tinta); color: var(--papel); }
+.pildora-crema { background: var(--papel); color: var(--tinta); }
+.pildora-crema:hover { background: #fff; }
+.pildora:disabled, .pildora[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
+
+/* Tarjeta crema con sombra suave (filtros, itinerario, resumen). */
+.tarjeta-crema { border-radius: 14px; background: var(--crema); box-shadow: var(--sombra-tarjeta); }
+
+/* Ancho de contenido común a las páginas interiores. */
+.contenedor-pagina { width: min(100% - 10%, 1200px); margin-inline: auto; }
+
+/* Rótulo de sección de la maqueta: guion óxido + versalitas. */
+.rotulo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--oxido);
+  font: 700 13px/1 var(--sans);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.rotulo::before { content: ''; width: 22px; height: 3px; border-radius: 2px; background: currentColor; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .pildora { transition: none; }
 }

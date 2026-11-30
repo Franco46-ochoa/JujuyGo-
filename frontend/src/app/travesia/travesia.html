@@ -1,4 +1,4 @@
-<app-site-header variante="papel">
+<app-site-header variante="sobre-foto">
   <div acciones class="auth-controles">
     @if (auth.inicializado()) {
       @if (auth.sesion(); as usuario) {
@@ -16,6 +16,8 @@
     }
   </div>
 </app-site-header>
+
+<app-page-hero titulo="Planificá tu travesía" bajada="Armá tu itinerario por días y revisá cómo conectar cada parada en colectivo." [foto]="fotoHero" [migas]="[{ etiqueta: 'Inicio', ruta: '/' }, { etiqueta: 'Travesía' }]" />
 
 <main class="travesia-shell">
   @if (auth.error()) { <p class="form-error auth-error" role="alert">{{ auth.error() }}</p> }
@@ -135,10 +137,19 @@
         <section class="pregunta wizard-step" aria-labelledby="lugares-title">
           <div class="numero-pregunta">04 / 04</div>
           <h2 id="lugares-title">¿Qué querés <em>hacer?</em></h2>
-          <p>Marcá los lugares que querés incluir. Los ordenamos por la RN9 y no sumamos otros por tu cuenta.</p>
+          <p>Deslizá a la derecha (o tocá ♥) lo que te interesa y a la izquierda (✕) lo que no. Los ordenamos por la RN9 y no sumamos otros por tu cuenta.</p>
           @if (errorCatalogo()) { <p class="form-error" role="alert">{{ errorCatalogo() }}</p> }
           @if (errorContexto()) { <p class="aviso-transporte" role="status">{{ errorContexto() }}</p> }
           @if (!lugares().length && !errorCatalogo()) { <p class="status">No hay lugares disponibles para elegir.</p> }
+          @if (lugares().length) {
+            <div class="modo-seleccion" role="group" aria-label="Cómo elegir los lugares">
+              <button type="button" [attr.aria-pressed]="modoSeleccion() === 'mazo'" (click)="modoSeleccion.set('mazo')">De a uno</button>
+              <button type="button" [attr.aria-pressed]="modoSeleccion() === 'lista'" (click)="modoSeleccion.set('lista')">Ver todos en lista</button>
+            </div>
+          }
+          @if (modoSeleccion() === 'mazo' && lugares().length) {
+            <app-mazo-lugares [lugares]="lugaresParaMazo()" [elegidos]="lugaresElegidos()" [favoritos]="favoritos.lista()" (elegir)="marcarLugar($event)" />
+          } @else {
           <div class="lugares-por-zona">
             @for (grupo of gruposDeLugares(); track grupo.zona) {
               <section class="seleccion-zona" [attr.aria-label]="grupo.zona">
@@ -159,6 +170,7 @@
               </section>
             }
           </div>
+          }
           <p class="seleccion-contador" aria-live="polite">{{ lugaresElegidos().length }} lugares elegidos</p>
         </section>
       }
@@ -182,134 +194,219 @@
       </div>
     </section>
   } @else {
-    <section class="plan-shell" aria-labelledby="plan-title">
-      <div class="plan-heading">
-        <button class="volver-wizard" type="button" (click)="editarRespuestas()">← Cambiar respuestas</button>
-        <p class="kicker">Tu propuesta · {{ etiquetaLlegada(plan()!.llegada) }}</p>
-        <h1 id="plan-title">Días para <em>quedarte.</em></h1>
-        <p class="plan-intro">Un primer recorrido según tus fechas e intereses. Mové o quitá lugares; cada cambio vuelve a comprobar los horarios.</p>
-        @if (plan()!.llegada === 'avion') {
-          <p class="nota-acceso">La conexión desde el aeropuerto hasta la terminal no está incluida en los horarios RN9.</p>
-        }
-        <div class="guardar-travesia">
-          @if (auth.sesion()) {
-            <button class="boton-principal" type="button" (click)="guardarTravesia()" [disabled]="guardandoTravesia() || validando()">
-              {{ guardandoTravesia() ? 'Guardando…' : 'Guardar travesía' }}
-            </button>
-          } @else {
-            <button class="boton-principal" type="button" (click)="entrarConGoogle()" [disabled]="!auth.configurado || validando()">
-              {{ auth.configurado ? 'Iniciá sesión para guardar' : 'Guardar tu plan no está disponible' }}
-            </button>
-          }
-          @if (mensajeGuardado()) { <p class="guardado-mensaje" role="status">{{ mensajeGuardado() }}</p> }
-        </div>
-      </div>
-
-      @if (validando()) {
-        <p class="validando" role="status">Comprobando que el día cierre con los horarios publicados…</p>
-      }
+    <section class="plan-v2" aria-labelledby="plan-title">
+      <h2 id="plan-title" class="solo-lector">Tu travesía por días</h2>
+      @if (avisoPlan()) { <p class="aviso-plan" role="status">{{ avisoPlan() }}</p> }
+      @if (validando()) { <p class="validando" role="status">Comprobando que cada día cierre con los horarios publicados…</p> }
       @if (error()) { <p class="form-error" role="alert">{{ error() }}</p> }
       @if (errorTransporte()) { <p class="aviso-transporte" role="status">{{ errorTransporte() }}</p> }
 
-      @if (validacion(); as resultado) {
-        <div class="estado-plan" [class.estado-ok]="resultado.validado" [class.estado-atencion]="!resultado.validado" role="status">
-          <strong>{{ resultado.validado ? 'El plan cierra con los horarios cargados.' : 'Hay tramos para ajustar antes de salir.' }}</strong>
-          <span>{{ resultado.validado ? 'Revisá la fuente y el nivel de confianza de cada servicio.' : 'Cada aviso propone una alternativa concreta.' }}</span>
-        </div>
-      }
-
-      <ng-template #tramoVista let-tramo="tramo">
-        <div class="tramo" [class.tramo-regreso]="tramo.etiqueta === 'regreso'">
-          <span class="tramo-nodo" aria-hidden="true"></span>
-          <span>{{ tramo.etiqueta === 'regreso' ? 'Regreso' : 'RN9' }} · {{ tramo.hora_salida }} → {{ tramo.hora_llegada }}</span>
-          <small>{{ nombreParada(tramo.origen) || humanizar(tramo.origen) }} — {{ nombreParada(tramo.destino) || humanizar(tramo.destino) }} · {{ tramo.confianza }} · {{ tramo.fuente }}</small>
-          @if (transporteDelTramo(tramo); as proximos) {
-            @if (proximos.servicios.length) {
-              <small class="proximo-servicio">Próximo servicio: {{ proximos.servicios[0].hora_salida }} → {{ proximos.servicios[0].hora_llegada }}</small>
-            }
+      <div class="plan-columnas">
+        <!-- Configuración -->
+        <aside class="plan-config tarjeta-crema" aria-labelledby="config-titulo">
+          <h3 id="config-titulo" class="serif">Tu viaje</h3>
+          <dl>
+            <div><dt>Fechas</dt><dd>{{ fechaLegible(plan()!.dias[0].fecha) }} – {{ fechaLegible(plan()!.dias.at(-1)!.fecha) }}</dd></div>
+            <div><dt>Llegada</dt><dd>{{ etiquetaLlegada(plan()!.llegada) }}</dd></div>
+            <div><dt>Intereses</dt><dd>{{ plan()!.intereses.join(', ') }}</dd></div>
+          </dl>
+          @if (plan()!.llegada === 'avion') {
+            <p class="nota-acceso">La conexión desde el aeropuerto hasta la terminal no está incluida en los horarios RN9.</p>
           }
-        </div>
-      </ng-template>
+          <button class="pildora pildora-contorno-tinta" type="button" (click)="editarRespuestas()">Cambiar respuestas</button>
+          <button class="enlace-simple" type="button" (click)="nuevaTravesia()">Armar otra travesía</button>
+        </aside>
 
-      <div class="dias">
-        @for (dia of plan()!.dias; track dia.fecha; let diaIndex = $index) {
-          <section class="dia" [class.dia-activo]="diaIndex === 0" [attr.aria-labelledby]="'dia-' + diaIndex">
-            <header class="dia-cabecera">
-              <p class="dia-numero">Día {{ (diaIndex + 1).toString().padStart(2, '0') }}</p>
-              <h2 [id]="'dia-' + diaIndex">{{ fechaLegible(dia.fecha) }}</h2>
-              <span class="dia-estado">{{ conflictosDelDia(diaIndex + 1).length ? 'Revisar horarios' : 'En ruta' }}</span>
-            </header>
+        <!-- Itinerario -->
+        <section class="plan-itinerario tarjeta-crema" aria-labelledby="itinerario-titulo">
+          <header class="itinerario-cabecera">
+            <h3 id="itinerario-titulo" class="serif">Tu itinerario</h3>
+            <button class="pildora pildora-verde agregar-dia" type="button" (click)="sumarDia()">Agregar día <app-icono nombre="mas" [tamano]="16" [trazo]="2.2" /></button>
+          </header>
 
-            <div class="dia-cuerpo">
+          <ol class="linea-dias">
+            @for (dia of plan()!.dias; track dia.fecha; let i = $index) {
+              <li>
+                <button type="button" class="dia-boton" [attr.aria-pressed]="i === diaVisible()" (click)="seleccionarDia(i)">
+                  <span class="dia-punto" aria-hidden="true"></span>
+                  <span class="dia-titulo"><strong>Día {{ i + 1 }}</strong> · {{ dia.eventos[0] ? (dia.eventos[0].nombre || nombreLugar(dia.eventos[0].lugar)) : 'Sin visitas' }}</span>
+                  <span class="dia-resumen">
+                    <app-icono nombre="flecha" [tamano]="14" [trazo]="2" />
+                    {{ dia.eventos.length }} {{ dia.eventos.length === 1 ? 'visita' : 'visitas' }} · {{ fechaLegible(dia.fecha) }}
+                  </span>
+                  <span class="estado-dia" [attr.data-estado]="estados()[i]">{{ textoEstado[estados()[i]] }}</span>
+                </button>
+              </li>
+            }
+          </ol>
+
+          @if (plan()!.dias[diaVisible()]; as dia) {
+            <section class="dia-detalle" [attr.aria-labelledby]="'dia-' + diaVisible()">
+              <h4 [id]="'dia-' + diaVisible()" class="serif">Día {{ diaVisible() + 1 }} · {{ fechaLegible(dia.fecha) }}</h4>
+
               @if (yapaActual(); as sugerencia) {
-                @if (sugerencia.diaIndex === diaIndex) {
+                @if (sugerencia.diaIndex === diaVisible()) {
                   <aside class="yapa-card" aria-label="Yapa para este día">
-                    @if (!yapaExplicada()) {
-                      <p class="yapa-explica">La yapa es el extra que cierra tu día — sale de los horarios reales.</p>
-                    }
                     <p class="yapa-kicker">Tu yapa · {{ etiquetaYapa(sugerencia.yapa.tipo) }}</p>
                     <p class="yapa-mensaje">{{ sugerencia.yapa.mensaje }}</p>
                     <div class="yapa-acciones">
-                      <button class="boton-yapa-sumar" type="button" (click)="sumarYapa(diaIndex, sugerencia.yapa)">Sumar</button>
-                      <button class="boton-yapa-pasar" type="button" (click)="dejarYapa(sugerencia.yapa, diaIndex)">Dejar pasar</button>
+                      <button class="boton-yapa-sumar" type="button" (click)="sumarYapa(diaVisible(), sugerencia.yapa)">Sumar</button>
+                      <button class="boton-yapa-pasar" type="button" (click)="dejarYapa(sugerencia.yapa, diaVisible())">Dejar pasar</button>
                     </div>
                   </aside>
                 }
               }
-              @for (evento of dia.eventos; track evento.id; let eventoIndex = $index) {
-                @for (tramo of tramosDelEvento(diaIndex + 1, eventoIndex); track tramo.servicio_id + tramo.dia) {
+
+              @for (evento of dia.eventos; track evento.id; let eventoIndex = $index; let primero = $first; let ultimo = $last) {
+                @for (tramo of tramosDelEvento(diaVisible() + 1, eventoIndex); track tramo.servicio_id + tramo.dia) {
                   <ng-container [ngTemplateOutlet]="tramoVista" [ngTemplateOutletContext]="{ tramo: tramo }"></ng-container>
                 }
-                <article class="evento" [style.--evento-delay]="(eventoIndex * 90) + 'ms'">
+                <article class="evento">
+                  @if (fotoEvento(evento.lugar); as foto) {
+                    <img class="evento-foto" [src]="foto.src" [attr.srcset]="foto.srcset || null" sizes="72px" [alt]="foto.alt" loading="lazy" decoding="async">
+                  }
                   <span class="evento-hora">{{ evento.hora }}</span>
                   <div class="evento-detalle">
                     <a [routerLink]="['/lugares', evento.lugar]">{{ evento.nombre || nombreLugar(evento.lugar) }}</a>
                     <p>{{ lugares().find(lugar => lugar.slug === evento.lugar)?.datos_json?.localidad || 'Jujuy' }}</p>
                     @if (evento.acceso_local) { <p class="acceso-local">{{ evento.acceso_local }}</p> }
                   </div>
-                  <label class="mover-evento">
-                    <span class="solo-lector">Mover {{ evento.nombre || evento.lugar }} a otro día</span>
-                    <select [value]="diaIndex" (change)="moverEvento(diaIndex, eventoIndex, $event)">
-                      @for (opcion of plan()!.dias; track opcion.fecha; let opcionIndex = $index) {
-                        <option [value]="opcionIndex" [disabled]="opcionIndex === diaIndex">Mover al día {{ opcionIndex + 1 }}</option>
-                      }
-                    </select>
-                  </label>
-                  <button class="borrar-evento" type="button" (click)="borrarEvento(diaIndex, eventoIndex)" [attr.aria-label]="'Quitar ' + (evento.nombre || evento.lugar)">Quitar</button>
+                  <div class="evento-controles">
+                    <button type="button" class="control" [disabled]="primero" (click)="moverDentroDelDia(diaVisible(), eventoIndex, -1)">
+                      <app-icono nombre="arriba" [tamano]="16" [trazo]="2.2" /><span class="solo-lector">Subir {{ evento.nombre || evento.lugar }}</span>
+                    </button>
+                    <button type="button" class="control" [disabled]="ultimo" (click)="moverDentroDelDia(diaVisible(), eventoIndex, 1)">
+                      <app-icono nombre="abajo" [tamano]="16" [trazo]="2.2" /><span class="solo-lector">Bajar {{ evento.nombre || evento.lugar }}</span>
+                    </button>
+                    <label class="mover-evento">
+                      <span class="solo-lector">Mover {{ evento.nombre || evento.lugar }} a otro día</span>
+                      <select [value]="diaVisible()" (change)="moverEvento(diaVisible(), eventoIndex, $event)">
+                        @for (opcion of plan()!.dias; track opcion.fecha; let opcionIndex = $index) {
+                          <option [value]="opcionIndex" [disabled]="opcionIndex === diaVisible()">Día {{ opcionIndex + 1 }}</option>
+                        }
+                      </select>
+                    </label>
+                    <button class="borrar-evento" type="button" (click)="borrarEvento(diaVisible(), eventoIndex)" [attr.aria-label]="'Quitar ' + (evento.nombre || evento.lugar)">Quitar</button>
+                  </div>
                 </article>
               } @empty {
-                <p class="dia-vacio">Todavía no hay lugares en este día. Podés mover uno desde otra fecha.</p>
+                <p class="dia-vacio">Este día todavía no tiene visitas. Sumá un lugar abajo o <a routerLink="/explorar">buscalo en Explorar</a>.</p>
               }
 
-              @for (conflicto of conflictosDelDia(diaIndex + 1); track $index) {
-                <aside class="conflicto" role="alert">
+              @if (ultimoQuitado(); as quitado) {
+                <p class="deshacer" role="status">
+                  Quitaste {{ quitado.evento.nombre || nombreLugar(quitado.evento.lugar) }}.
+                  <button type="button" class="enlace-simple" (click)="deshacerQuitar()"><app-icono nombre="deshacer" [tamano]="15" /> Deshacer</button>
+                </p>
+              }
+
+              @for (conflicto of conflictosDelDia(diaVisible() + 1); track $index) {
+                <aside class="conflicto" role="alert" [attr.data-tipo]="conflicto.tipo">
                   <strong>{{ humanizar(conflicto.mensaje) }}</strong>
                   <p>{{ humanizar(conflicto.propuesta) }}</p>
                 </aside>
               }
+              @if (estados()[diaVisible()] === 'condicional') {
+                <aside class="conflicto conflicto-condicional" role="status">
+                  <strong>Este tramo necesita un traslado local.</strong>
+                  <p>Confirmá cómo volver antes de sumarlo al día: el plan no se da por cerrado sin ese dato.</p>
+                </aside>
+              }
 
-              @for (tramo of tramosDeRegreso(diaIndex + 1); track tramo.servicio_id + tramo.dia) {
+              @for (tramo of tramosDeRegreso(diaVisible() + 1); track tramo.servicio_id + tramo.dia) {
                 <ng-container [ngTemplateOutlet]="tramoVista" [ngTemplateOutletContext]="{ tramo: tramo }"></ng-container>
               }
+
               @if (lugaresDisponibles().length) {
                 <div class="agregar-lugar">
                   <label>
-                    <span>Sumar un lugar al día</span>
-                    <select [value]="lugarPendientePorDia()[diaIndex] || ''" (change)="actualizarLugarPendiente(diaIndex, $event)">
+                    <span>Sumar un lugar al día {{ diaVisible() + 1 }}</span>
+                    <select [value]="lugarPendientePorDia()[diaVisible()] || ''" (change)="actualizarLugarPendiente(diaVisible(), $event)">
                       <option value="">Elegí del catálogo</option>
                       @for (lugar of lugaresDisponibles(); track lugar.slug) {
                         <option [value]="lugar.slug">{{ lugar.nombre }} · {{ lugar.datos_json.localidad || lugar.zona }}</option>
                       }
                     </select>
                   </label>
-                  <button class="boton-secundario" type="button" [disabled]="!lugarPendientePorDia()[diaIndex]" (click)="agregarLugarAlDia(diaIndex)">Agregar</button>
+                  <button class="pildora pildora-contorno-tinta" type="button" [disabled]="!lugarPendientePorDia()[diaVisible()]" (click)="agregarLugarAlDia(diaVisible())">Agregar</button>
                 </div>
               }
-            </div>
-          </section>
-        }
+            </section>
+          }
+
+          <div class="itinerario-acciones">
+            @if (auth.sesion()) {
+              <button class="pildora pildora-oxido" type="button" (click)="guardarTravesia()" [disabled]="guardandoTravesia() || validando()">
+                {{ guardandoTravesia() ? 'Guardando…' : 'Guardar itinerario' }} <app-icono nombre="guardar" [tamano]="16" />
+              </button>
+            } @else {
+              <button class="pildora pildora-oxido" type="button" (click)="entrarConGoogle()" [disabled]="!auth.configurado || validando()">
+                {{ auth.configurado ? 'Entrá para guardar' : 'Guardar no está disponible' }} <app-icono nombre="guardar" [tamano]="16" />
+              </button>
+            }
+            <button class="pildora pildora-contorno" type="button" (click)="compartir()"><app-icono nombre="compartir" [tamano]="16" /> Compartir</button>
+          </div>
+          @if (mensajeGuardado()) { <p class="guardado-mensaje" role="status">{{ mensajeGuardado() }}</p> }
+          @if (mensajeCompartir()) { <p class="guardado-mensaje" role="status">{{ mensajeCompartir() }}</p> }
+        </section>
+
+        <!-- Resumen y mapa del día -->
+        <aside class="plan-resumen" aria-labelledby="resumen-titulo">
+          <div class="tarjeta-crema resumen">
+            <h3 id="resumen-titulo" class="serif">Resumen de tu viaje</h3>
+            <ul>
+              <li><app-icono nombre="reloj" [tamano]="30" [trazo]="1.5" /><span><small>Duración</small><strong>{{ plan()!.dias.length }} {{ plan()!.dias.length === 1 ? 'día' : 'días' }}</strong></span></li>
+              <li><app-icono nombre="montana" [tamano]="30" [trazo]="1.5" /><span><small>Recorrido</small>
+                <strong>
+                  @if (distancia()?.km !== null && distancia()?.km !== undefined) { ≈ {{ distancia()!.km }} km } @else { Sin medir }
+                </strong></span></li>
+              <li><app-icono nombre="colectivo" [tamano]="30" [trazo]="1.5" /><span><small>Transporte</small><strong>Colectivo</strong></span></li>
+              <li><app-icono nombre="pin" [tamano]="30" [trazo]="1.5" /><span><small>Destinos</small><strong>{{ cantidadDestinos() }}</strong></span></li>
+            </ul>
+            <p class="resumen-nota">
+              @if (distancia()?.km !== null && distancia()?.km !== undefined) {
+                Distancia por ruta entre tus destinos (OpenStreetMap/OSRM): es el camino, no el recorrido exacto del colectivo.
+              } @else {
+                La distancia se mide por ruta cuando hay al menos dos destinos ubicados.
+              }
+            </p>
+          </div>
+          <div class="mapa-dia">
+            <p class="mapa-dia-titulo">Mapa del día {{ diaVisible() + 1 }}</p>
+            @if (lugaresDelDia().length) {
+              <yapa-mapa [lugares]="lugaresDelDia()" [popups]="false" [autoEncuadre]="true" altura="260px" />
+            } @else {
+              <p class="nota">Sumá un lugar para verlo en el mapa.</p>
+            }
+          </div>
+        </aside>
       </div>
-      <button class="boton-principal nueva-travesia" type="button" (click)="nuevaTravesia()">Armar otra travesía</button>
+
+      <ng-template #tramoVista let-tramo="tramo">
+        <div class="tramo" [class.tramo-regreso]="tramo.etiqueta === 'regreso'">
+          <span class="tramo-nodo" aria-hidden="true"></span>
+          <span><app-icono nombre="colectivo" [tamano]="15" /> {{ tramo.etiqueta === 'regreso' ? 'Regreso' : 'Colectivo' }} · {{ tramo.hora_salida }} → ~{{ tramo.hora_llegada }}</span>
+          <div class="tramo-badges">
+            @if (clasesTramo(tramo).salida; as badge) {
+              <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+            }
+            @if (clasesTramo(tramo).llegada; as badge) {
+              <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+            }
+          </div>
+          <small>{{ nombreParada(tramo.origen) || humanizar(tramo.origen) }} — {{ nombreParada(tramo.destino) || humanizar(tramo.destino) }} · Fuente: {{ tramo.fuente }}</small>
+          @if (transporteDelTramo(tramo); as proximos) {
+            @if (proximos.servicios.length) {
+              <small class="proximo-servicio">
+                Próximo servicio: {{ proximos.servicios[0].hora_salida }}
+                @if (proximos.servicios[0].llegada?.hora; as llegada) { → ~{{ llegada }} · Llegada estimada }
+              </small>
+            }
+          }
+        </div>
+      </ng-template>
     </section>
   }
 </main>
+
+<app-site-footer />

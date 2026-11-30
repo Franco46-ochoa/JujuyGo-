@@ -2,6 +2,7 @@ import { Router } from 'express';
 import { query } from '../db.js';
 import { obtenerGeometriaRuta } from '../osrm.js';
 import { trazadoLinea } from '../transporte/trazado.js';
+import { distanciaPorRuta, leerPuntos } from '../transporte/distancia.js';
 import { fuente as fuenteDefecto } from '../transporte/fuente.js';
 import { resolverParadaLugar } from '../itinerario/validar.js';
 
@@ -91,6 +92,19 @@ router.get(['/transporte/trazado', '/trazado'], async (req, res) => {
       lng: r.lng !== null ? Number(r.lng) : null,
     }));
     res.json({ linea_id: lineaId, ...(await trazadoLinea(paradas)) });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// GET /api/transporte/distancia?puntos=lat,lng;lat,lng
+// Distancia por el camino (OSRM) entre puntos en orden, para el resumen de
+// Travesía. Sin respuesta de OSRM: `fuente: 'sin-datos'`, nunca una recta.
+router.get(['/transporte/distancia', '/distancia'], async (req, res) => {
+  const { puntos, error } = leerPuntos(req.query.puntos);
+  if (error) return res.status(400).json({ error });
+  try {
+    res.json(await distanciaPorRuta(puntos));
   } catch (err) {
     res.status(500).json({ error: err.message });
   }

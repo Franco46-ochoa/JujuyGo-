@@ -138,32 +138,61 @@ describe('SiteHeaderComponent', () => {
       const header = el.querySelector('app-site-header') as HTMLElement;
       expect(header).toBeTruthy();
       const marca = marcaDe(el);
-      expect(marca.textContent).toContain('JujuyGo');
       expect(marca.getAttribute('aria-label')).toBe('JujuyGo, inicio');
+      expect(marca.querySelector('img')?.getAttribute('src')).toBe('/editorial/logo-jujuygo.webp');
       expect(header.textContent).not.toMatch(/\byapa\b/i);
     }
-  });
+  }, 60_000);
 
-  it('tiene exactamente los seis ítems y el CTA, sin lupa, «Yapas» ni desplegables', async () => {
+  it('tiene las cinco secciones de la maqueta, la lupa a Explorar y el CTA, sin «Yapas» (H03)', async () => {
     const fixture = await crearHeader();
     const el = fixture.nativeElement as HTMLElement;
 
-    const etiquetas = Array.from(el.querySelectorAll('.nav-items a'))
+    const etiquetas = Array.from(el.querySelectorAll('.nav-items > li > .nav-enlace'))
       .map(a => a.textContent?.trim());
-    expect(etiquetas).toEqual(['Zonas', 'Mapa', 'Imperdibles', 'Dormir', 'Travesía', 'Cómo llegar']);
+    expect(etiquetas).toEqual(['Zonas', 'Mapa', 'Imperdibles', 'Dormir', 'Travesía']);
 
     const cta = el.querySelector('.nav-cta') as HTMLAnchorElement;
     expect(cta.textContent).toContain('Planificá tu viaje');
     expect(cta.getAttribute('href')).toBe('/travesia');
 
-    const botones = Array.from(el.querySelectorAll('button'));
-    expect(botones.length).toBe(1);
-    expect(botones[0].classList.contains('menu-boton')).toBe(true);
-
-    expect(el.querySelector('input[type="search"], .lupa')).toBeNull();
-    expect(el.textContent).not.toMatch(/buscar/i);
+    const lupa = el.querySelector('.nav-buscar') as HTMLAnchorElement;
+    expect(lupa.getAttribute('href')).toBe('/explorar');
+    expect(lupa.getAttribute('aria-label')).toBe('Buscar lugares');
     expect(el.textContent).not.toContain('Yapas');
-    expect(el.querySelector('[aria-haspopup]')).toBeNull();
+    expect(el.textContent).not.toContain('Cómo llegar');
+  });
+
+  it('los desplegables de Zonas, Imperdibles y Dormir abren con click, cierran con Escape y devuelven el foco', async () => {
+    const fixture = await crearHeader();
+    const el = fixture.nativeElement as HTMLElement;
+    document.body.appendChild(el);
+    try {
+      const disparadores = Array.from(el.querySelectorAll<HTMLButtonElement>('.desplegable > button'));
+      expect(disparadores.map(b => b.textContent?.trim())).toEqual(['Zonas', 'Imperdibles', 'Dormir']);
+      const zonas = disparadores[0];
+      expect(zonas.getAttribute('aria-expanded')).toBe('false');
+      expect((el.querySelector('#submenu-zonas') as HTMLElement).hidden).toBe(true);
+
+      zonas.click();
+      fixture.detectChanges();
+      expect(zonas.getAttribute('aria-expanded')).toBe('true');
+      const enlaces = Array.from(el.querySelectorAll<HTMLAnchorElement>('#submenu-zonas a'));
+      expect(enlaces[0].getAttribute('href')).toBe('/zonas');
+      expect(enlaces.map(a => a.getAttribute('href'))).toContain('/zonas?zona=puna');
+
+      enlaces[0].focus();
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+      fixture.detectChanges();
+      expect(zonas.getAttribute('aria-expanded')).toBe('false');
+      expect(document.activeElement).toBe(zonas);
+
+      const imperdibles = Array.from(el.querySelectorAll<HTMLAnchorElement>('#submenu-imperdibles a')).map(a => a.getAttribute('href'));
+      expect(imperdibles).toContain('/imperdibles?categoria=naturaleza');
+      expect(imperdibles).not.toContain('/imperdibles?categoria=gastronomia');
+    } finally {
+      el.remove();
+    }
   });
 
   it('abre el menú móvil, lo cierra con Escape devolviendo el foco y lo cierra al navegar', async () => {
@@ -180,7 +209,7 @@ describe('SiteHeaderComponent', () => {
       expect(boton.getAttribute('aria-expanded')).toBe('true');
       const panel = el.querySelector('#menu-movil') as HTMLElement;
       expect(panel).toBeTruthy();
-      expect(panel.querySelectorAll('.menu-items a').length).toBe(6);
+      expect(panel.querySelectorAll('.menu-items > li > a').length).toBe(6);
       expect(panel.querySelector('.menu-cta')).toBeTruthy();
       expect(document.body.style.overflow).toBe('hidden');
 
@@ -210,13 +239,13 @@ describe('SiteHeaderComponent', () => {
     const el = fixture.nativeElement as HTMLElement;
     document.body.appendChild(el);
     try {
-      const enlaceTravesia = Array.from(el.querySelectorAll('.nav-items a'))
+      const enlaceTravesia = Array.from(el.querySelectorAll('.nav-items > li > a'))
         .find(a => a.textContent?.trim() === 'Travesía') as HTMLAnchorElement;
       enlaceTravesia.click();
       await fixture.whenStable();
       fixture.detectChanges();
       expect(enlaceTravesia.getAttribute('aria-current')).toBe('page');
-      const conCurrent = el.querySelectorAll('.nav-items a[aria-current="page"]');
+      const conCurrent = el.querySelectorAll('.nav-items .nav-enlace[aria-current="page"]');
       expect(conCurrent.length).toBe(1);
     } finally {
       el.remove();
@@ -230,19 +259,17 @@ describe('SiteHeaderComponent', () => {
     }
   });
 
-  it('los ítems apuntan a rutas reales y los que son secciones del Home usan fragmentos', async () => {
+  it('cada submenú empieza con la pestaña completa y todas las rutas existen', async () => {
     const fixture = await crearHeader();
-    const hrefs = Array.from(
-      (fixture.nativeElement as HTMLElement).querySelectorAll<HTMLAnchorElement>('.nav-items a'),
-    ).map(a => a.getAttribute('href'));
-    expect(hrefs).toEqual([
-      '/zonas',
-      '/mapas',
-      '/#imperdibles',
-      '/#hospedajes',
-      '/travesia',
-      '/como-llegar',
-    ]);
+    const el = fixture.nativeElement as HTMLElement;
+    const primeros = ['zonas', 'imperdibles', 'dormir'].map(id => el.querySelector(`#submenu-${id} a`)?.getAttribute('href'));
+    expect(primeros).toEqual(['/zonas', '/imperdibles', '/dormir']);
+    const directos = Array.from(el.querySelectorAll<HTMLAnchorElement>('.nav-items > li > a')).map(a => a.getAttribute('href'));
+    expect(directos).toEqual(['/mapas', '/travesia']);
+    const rutas = routes.map(r => `/${r.path}`);
+    for (const href of [...primeros, ...directos, '/explorar']) {
+      expect(rutas, href!).toContain(href);
+    }
   });
 
   it('marca la sección activa aunque la URL tenga query', async () => {
@@ -250,7 +277,7 @@ describe('SiteHeaderComponent', () => {
     await TestBed.inject(Router).navigateByUrl('/zonas?zona=puna');
     fixture.detectChanges();
     const activos = Array.from(
-      (fixture.nativeElement as HTMLElement).querySelectorAll('.nav-items a[aria-current="page"]'),
+      (fixture.nativeElement as HTMLElement).querySelectorAll('.nav-items .nav-enlace[aria-current="page"]'),
     );
     expect(activos.map(a => a.textContent?.trim())).toEqual(['Zonas']);
   });

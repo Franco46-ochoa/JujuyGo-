@@ -1,0 +1,14 @@
+:host { display: block; }
+.texto { max-width: 780px; padding-block: 40px 64px; }
+section + section { margin-top: 36px; }
+h2 { font-size: 28px; font-weight: 600; }
+p, li { color: #3e2a20; font-size: 17px; line-height: 1.65; }
+p { margin-top: 12px; }
+ul { display: grid; gap: 10px; margin: 14px 0 0; padding-left: 20px; }
+.pildora { margin-top: 18px; }
+.nota { margin-top: 18px; color: var(--t60); font-size: 15px; }
+.nota a { color: var(--oxido); font-weight: 600; }
+.preguntas details { border-bottom: 1px solid var(--t14); }
+.preguntas summary { display: flex; min-height: 56px; align-items: center; padding: 12px 0; font: 600 19px/1.3 var(--serif); cursor: pointer; }
+.preguntas summary::marker { color: var(--oxido); }
+.preguntas details p { margin: 0 0 16px; }

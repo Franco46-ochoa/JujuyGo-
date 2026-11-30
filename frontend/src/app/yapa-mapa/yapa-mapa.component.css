@@ -362,3 +362,45 @@
   color: var(--verde) !important;
   touch-action: manipulation;
 }
+
+/* Paradas de líneas dibujadas (colectivo urbano y Tren Solar). */
+:host ::ng-deep .yapa-linea-parada {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+:host ::ng-deep .yapa-linea-punto {
+  width: 12px;
+  height: 12px;
+  flex: none;
+  border: 2.5px solid var(--linea, var(--verde));
+  border-radius: 50%;
+  background: #fff;
+}
+:host ::ng-deep .yapa-linea-tren .yapa-linea-punto {
+  width: 16px;
+  height: 16px;
+  border-width: 3px;
+  border-radius: 4px;
+}
+:host ::ng-deep .yapa-linea-parada .yapa-pin-label {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, .95);
+  color: var(--tinta);
+  font: 700 13px/1.3 var(--sans);
+  box-shadow: 0 2px 6px rgba(36, 22, 16, .18);
+}
+:host ::ng-deep .yapa-linea-destacada .yapa-linea-punto {
+  width: 18px;
+  height: 18px;
+  border-width: 4px;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, .8);
+}
+:host ::ng-deep .yapa-linea-destacada .yapa-pin-label {
+  background: var(--tinta);
+  color: #fff;
+}
+/* Con el mapa lejos, las estaciones del tren quedan como puntos (sin etiqueta). */
+.yapa-zoom-lejano ::ng-deep .yapa-linea-tren:not(.yapa-linea-destacada) .yapa-pin-label { display: none; }

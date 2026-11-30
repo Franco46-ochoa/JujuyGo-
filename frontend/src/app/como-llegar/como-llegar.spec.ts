@@ -1,9 +1,9 @@
 import { provideRouter } from '@angular/router';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { ActivatedRoute, convertToParamMap } from '@angular/router';
+import { ActivatedRoute, convertToParamMap, ParamMap } from '@angular/router';
 import { By } from '@angular/platform-browser';
-import { of, throwError } from 'rxjs';
-import { describe, expect, it, vi } from 'vitest';
+import { of, Subject, throwError } from 'rxjs';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CatalogoService } from '../catalogo.service';
 import { Lugar } from '../catalogo.types';
 import { TransporteService } from '../transporte.service';
@@ -89,6 +89,13 @@ const respuesta: RespuestaComoLlegar = {
     duracion_aproximada: '1h 50m',
     confianza: 'publicado',
     fuente: 'horario oficial',
+    procedencia: 'dataset',
+    salida: { hora: '07:20', estado: 'publicado' },
+    llegada: { hora: '09:10', estado: 'estimada' },
+    cobertura: 'confirmada',
+    empresa: 'Evelia',
+    tipo_servicio: 'Local',
+    frecuencia: { codigo: 1, texto: 'Todos los días' },
   }],
   paradas_tramo: [],
   polyline: [[-24.2128, -65.2891], [-23.741, -65.497], [-23.7448, -65.4995]],
@@ -231,6 +238,7 @@ const flota: UrbanoFlota = {
 describe('ComoLlegarPage', () => {
   let fixture: ComponentFixture<ComoLlegarPage>;
   let respuestaActual: RespuestaComoLlegar;
+  let queryParams: Subject<ParamMap>;
   let transporteApi: {
     getParadasRN9: ReturnType<typeof vi.fn>;
     getComoLlegar: ReturnType<typeof vi.fn>;
@@ -242,8 +250,15 @@ describe('ComoLlegarPage', () => {
     getFlota: ReturnType<typeof vi.fn>;
   };
 
+  afterEach(() => vi.useRealTimers());
+
   beforeEach(async () => {
+    // Las próximas salidas arrancan en la hora actual de Jujuy: el reloj fijo
+    // (06:00 en Jujuy) deja visibles las salidas de los fixtures.
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-11-17T09:00:00.000Z'));
     respuestaActual = respuesta;
+    queryParams = new Subject<ParamMap>();
     Object.defineProperty(navigator, 'geolocation', { configurable: true, value: undefined });
     transporteApi = {
       getParadasRN9: vi.fn(() => of([])),
@@ -261,7 +276,10 @@ describe('ComoLlegarPage', () => {
         provideRouter([]),
         {
           provide: ActivatedRoute,
-          useValue: { paramMap: of(convertToParamMap({ slugLugar: lugar.slug })) },
+          useValue: {
+            paramMap: of(convertToParamMap({ slugLugar: lugar.slug })),
+            queryParamMap: queryParams.asObservable(),
+          },
         },
         {
           provide: CatalogoService,
@@ -279,16 +297,201 @@ describe('ComoLlegarPage', () => {
   it('renderiza el relato con el horario, la fuente y el traslado desde el cruce', () => {
     fixture = TestBed.createComponent(ComoLlegarPage);
     fixture.detectChanges();
+    (fixture.nativeElement.querySelector('.ver-todo-dia') as HTMLButtonElement)?.click();
+    fixture.detectChanges();
     const texto = fixture.nativeElement.textContent as string;
 
     expect(texto).toContain(lugar.nombre);
     expect(texto).toContain('Tomá el colectivo en Terminal Jujuy');
     expect(texto).toContain('07:20');
-    expect(texto).toContain('Horario publicado');
+    expect(texto).toContain('Salida publicada');
+    expect(texto).toContain('Llegada estimada');
     expect(texto).toContain('Fuente: horario oficial');
     expect(texto).toContain('Purmamarca Cruce');
     expect(texto).toContain('3 km');
     expect(fixture.nativeElement.querySelector('yapa-mapa')).toBeTruthy();
+  });
+
+  it('separa dos salidas confirmadas de tres pendientes sin ocultar su procedencia', () => {
+    const confirmados = ['22:00', '23:00'].map((hora, i) => ({
+      ...respuesta.servicios[0],
+      servicio_id: `hq-${i}`,
+      hora_salida: hora,
+      salida: { hora, estado: 'publicado' as const },
+    }));
+    const pendientes = Array.from({ length: 3 }, (_, i) => ({
+      ...confirmados[0],
+      servicio_id: `rn9-${i}`,
+      procedencia: 'seed-sin-conciliar' as const,
+      salida: { hora: '08:00', estado: 'pendiente-verificacion' as const },
+      llegada: { hora: null, estado: null },
+      cobertura: 'pendiente' as const,
+      pendiente: { motivo: 'seed-sin-conciliar', pregunta: null },
+    }));
+    respuestaActual = { ...respuesta, servicios: confirmados, pendientes };
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+
+    expect(fixture.nativeElement.querySelectorAll('.servicio-confirmado')).toHaveLength(2);
+    const detalles = fixture.nativeElement.querySelector('.servicios-pendientes') as HTMLDetailsElement;
+    expect(detalles).toBeTruthy();
+    expect(detalles.open).toBe(false);
+    expect(detalles.textContent).toContain('3 servicios por conciliar o con cobertura pendiente');
+    expect(detalles.textContent).toContain('Sin conciliación con la fuente');
+    expect(detalles.textContent).not.toContain('Pendiente de verificación');
+  });
+
+  it('no confunde diez pendientes con una falta total de horarios', () => {
+    respuestaActual = {
+      ...respuesta,
+      servicios: [],
+      pendientes: Array.from({ length: 10 }, (_, i) => ({
+        ...respuesta.servicios[0],
+        servicio_id: `rn9-${i}`,
+        cobertura: 'pendiente' as const,
+        pendiente: { motivo: 'parada-intermedia', pregunta: 'Q3' },
+      })),
+    };
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+
+    const texto = fixture.nativeElement.textContent as string;
+    expect(texto).toContain('No hay un servicio confirmado para este tramo');
+    expect(texto).toContain('10 servicios por conciliar o con cobertura pendiente');
+    expect(texto).not.toContain('No encontramos horarios para este tramo');
+    expect(fixture.nativeElement.querySelectorAll('.servicio-pendiente')).toHaveLength(10);
+  });
+
+  it('muestra el acceso local como referencia, no como paso asegurado, cuando no hay colectivo confirmado', () => {
+    respuestaActual = {
+      ...respuesta,
+      servicios: [],
+      pendientes: [{
+        ...respuesta.servicios[0],
+        cobertura: 'pendiente',
+        pendiente: { motivo: 'parada-intermedia', pregunta: 'Q3' },
+      }],
+      traslado_final: {
+        titulo: 'Traslado de la parada al destino',
+        tipo: 'caminata-urbana',
+        distancia_km: null,
+        duracion_estimada: null,
+        descripcion: 'La distancia y el tiempo dependen de dónde bajes.',
+      },
+    };
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+
+    const pasos = fixture.nativeElement.querySelector('.relato-pasos') as HTMLElement;
+    const acceso = fixture.nativeElement.querySelector('.nota-acceso-local') as HTMLElement;
+    expect(pasos.textContent).not.toContain('Traslado de la parada al destino');
+    expect(acceso.textContent).toContain('Si confirmás una llegada a la parada');
+    expect(acceso.textContent).toContain('La distancia y el tiempo dependen de dónde bajes.');
+  });
+
+  it('advierte si la fuente falla y conserva un servicio manual', () => {
+    respuestaActual = {
+      ...respuesta,
+      fuente: { ok: false },
+      servicios: [{
+        ...respuesta.servicios[0],
+        procedencia: 'manual-verificado',
+        salida: { hora: '07:20', estado: 'manual-verificado' },
+      }],
+    };
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.textContent).toContain('La fuente de horarios no responde');
+    expect(fixture.nativeElement.textContent).toContain('Dato verificado');
+  });
+
+  it('preselecciona un origen válido y descarta un slug desconocido', () => {
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+    queryParams.next(convertToParamMap({ origen: 'aeropuerto-jujuy' }));
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#origen') as HTMLSelectElement).value).toBe('aeropuerto-jujuy');
+    queryParams.next(convertToParamMap({ origen: 'inexistente' }));
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#origen') as HTMLSelectElement).value).toBe('terminal-jjs');
+  });
+
+  it('el origen mi-ubicacion usa el mismo flujo GPS del botón', () => {
+    const getCurrentPosition = vi.fn((success: PositionCallback) =>
+      success({ coords: { latitude: -24.2128, longitude: -65.2891, accuracy: 20 } } as GeolocationPosition));
+    Object.defineProperty(navigator, 'geolocation', {
+      configurable: true,
+      value: { getCurrentPosition },
+    });
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+    queryParams.next(convertToParamMap({ origen: 'mi-ubicacion' }));
+    fixture.detectChanges();
+
+    expect(getCurrentPosition).toHaveBeenCalledOnce();
+    expect(transporteApi.getComoLlegar).toHaveBeenLastCalledWith('mi-ubicacion', lugar.slug, {
+      lat: -24.2128,
+      lng: -65.2891,
+      precision: 20,
+    });
+  });
+
+  it('por defecto muestra próximas salidas y permite ver todo el día', () => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-11-17T13:00:00.000Z'));
+    try {
+      respuestaActual = {
+        ...respuesta,
+        servicios: [
+          respuesta.servicios[0],
+          {
+            ...respuesta.servicios[0],
+            servicio_id: 'hq-2',
+            hora_salida: '12:00',
+            salida: { hora: '12:00', estado: 'publicado' },
+          },
+        ],
+      };
+      fixture = TestBed.createComponent(ComoLlegarPage);
+      fixture.detectChanges();
+
+      expect(fixture.nativeElement.querySelectorAll('.servicio-confirmado')).toHaveLength(1);
+      expect(fixture.nativeElement.querySelector('.servicio-confirmado').textContent).toContain('12:00');
+      (fixture.nativeElement.querySelector('.ver-todo-dia') as HTMLButtonElement).click();
+      fixture.detectChanges();
+      expect(fixture.nativeElement.querySelectorAll('.servicio-confirmado')).toHaveLength(2);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it('no muestra distancia ni duración cuando la parada del pueblo no tiene medición', () => {
+    respuestaActual = {
+      ...respuesta,
+      paradaDestino: {
+        ...respuesta.paradaDestino!,
+        nombre: 'Purmamarca Pueblo',
+        slug: 'purmamarca-pueblo',
+        tipo: 'parada',
+      },
+      traslado_final: {
+        titulo: 'Traslado de la parada al destino',
+        tipo: 'caminata-urbana',
+        distancia_km: null,
+        duracion_estimada: null,
+        descripcion: 'La distancia y el tiempo dependen de dónde bajes.',
+      },
+    };
+
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+    const acceso = [...fixture.nativeElement.querySelectorAll('.dato-fuente')]
+      .find((element: Element) => element.textContent?.includes('Acceso local')) as HTMLElement;
+
+    expect(acceso).toBeTruthy();
+    expect(acceso.textContent).not.toContain('km');
+    expect(acceso.textContent).not.toContain('Estimado:');
+    expect(fixture.nativeElement.textContent).toContain('La distancia y el tiempo dependen de dónde bajes.');
   });
 
   it('explica el destino sin servicio directo y conserva la alternativa de la API', () => {

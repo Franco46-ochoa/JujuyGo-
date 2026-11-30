@@ -225,6 +225,122 @@ describe('motor de validación de travesía', () => {
   });
 });
 
+describe('cierre del plan', () => {
+  test('el último día exige regreso al origen si no se declara dónde termina el viaje', () => {
+    const plan = {
+      dias: [{
+        origen: 'terminal-jjs',
+        cierre: 'tilcara',
+        eventos: [{ lugar: 'tilcara', hora: '08:00', duracion_minutos: 120 }],
+      }],
+    };
+    const serviciosEntre = (origen, destino, fecha) => destino === 'terminal-jjs'
+      ? { servicios: [], pendientes: [] }
+      : serviciosDesdeHorarios(horarios)(origen, destino, fecha);
+    const sinRegreso = validarItinerario(plan, { lugares, serviciosEntre });
+
+    assert.equal(sinRegreso.validado, false);
+    assert.ok(sinRegreso.conflictos.some(conflicto => conflicto.tipo === 'sin-regreso'));
+
+    const terminaEnDestino = validarItinerario(
+      { ...plan, termina_en: 'tilcara' },
+      { lugares, serviciosEntre },
+    );
+    assert.equal(terminaEnDestino.validado, true);
+    assert.ok(!terminaEnDestino.conflictos.some(conflicto => conflicto.tipo === 'sin-regreso'));
+  });
+
+  test('un día vacío no valida el plan', () => {
+    const resultado = validarItinerario({
+      dias: [{ origen: 'terminal-jjs', cierre: 'terminal-jjs', eventos: [] }],
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
+
+    assert.equal(resultado.validado, false);
+    assert.equal(resultado.plan.dias[0].estado, 'sin-plan');
+    assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'dia-vacio'));
+  });
+
+  test('un acceso local sin horario deja el día condicional', () => {
+    const resultado = validarItinerario({
+      dias: [{
+        origen: 'terminal-jjs',
+        cierre: 'terminal-jjs',
+        eventos: [{ lugar: 'serrania-del-hornocal', hora: '08:45', duracion_minutos: 60 }],
+      }],
+    }, { lugares, serviciosEntre: serviciosDesdeHorarios(horarios) });
+
+    assert.equal(resultado.plan.dias[0].condicional, true);
+    assert.equal(resultado.plan.dias[0].validado, false);
+    assert.equal(resultado.validado, false);
+  });
+
+  test('un evento superpuesto no altera la parada de salida del siguiente tramo', () => {
+    const consultas = [];
+    const serviciosEntre = serviciosDesdeHorarios(horarios);
+    const resultado = validarItinerario({
+      dias: [{
+        origen: 'terminal-jjs',
+        cierre: 'terminal-jjs',
+        eventos: [
+          { lugar: 'tilcara', hora: '08:00', duracion_minutos: 120 },
+          { lugar: 'purmamarca', hora: '09:00', duracion_minutos: 30 },
+          { lugar: 'tilcara', hora: '11:15', duracion_minutos: 60 },
+        ],
+      }],
+    }, {
+      lugares,
+      serviciosEntre: (origen, destino, fecha) => {
+        consultas.push([origen, destino]);
+        return serviciosEntre(origen, destino, fecha);
+      },
+    });
+
+    assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'eventos-superpuestos'));
+    assert.ok(!consultas.some(([origen, destino]) => origen === 'purmamarca-pueblo' && destino === 'tilcara'));
+  });
+
+  test('si la fuente falla, no confunde ausencia de datos con ausencia de transporte', () => {
+    const resultado = validarItinerario({
+      dias: [{
+        origen: 'terminal-jjs',
+        cierre: 'terminal-jjs',
+        eventos: [{ lugar: 'tilcara', hora: '08:00', duracion_minutos: 120 }],
+      }],
+    }, { lugares, serviciosEntre: () => ({ servicios: [], pendientes: [], fuente: { ok: false } }) });
+
+    assert.equal(resultado.validado, false);
+    assert.ok(resultado.conflictos.some(conflicto => conflicto.tipo === 'fuente-no-disponible'));
+  });
+
+  test('un servicio manual sigue resolviendo el tramo aunque la fuente publicada falle', () => {
+    const resultado = validarItinerario({
+      termina_en: 'tilcara',
+      dias: [{
+        origen: 'terminal-jjs',
+        cierre: 'tilcara',
+        eventos: [{ lugar: 'tilcara', hora: '08:00', duracion_minutos: 120 }],
+      }],
+    }, {
+      lugares,
+      serviciosEntre: () => ({
+        servicios: [{
+          id: 'man-ida',
+          procedencia: 'manual-verificado',
+          salida: { hora: '05:30', estado: 'manual-verificado' },
+          llegada: { hora: '07:05', estado: 'estimada' },
+          confianza: 'manual-verificado',
+          fuente: 'Registro manual',
+        }],
+        pendientes: [],
+        fuente: { ok: false },
+      }),
+    });
+
+    assert.equal(resultado.validado, true);
+    assert.equal(resultado.tramos[0].procedencia, 'manual-verificado');
+  });
+});
+
 describe('margen de traslado entre colectivo y visita', () => {
   test('exige 15 minutos base antes de una visita en Purmamarca Pueblo', () => {
     const tarde = validarItinerario({

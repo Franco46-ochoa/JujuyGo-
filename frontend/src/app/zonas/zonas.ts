@@ -6,11 +6,25 @@ import { CatalogoService } from '../catalogo.service';
 import { Lugar, Zona } from '../catalogo.types';
 import { HospedajeService } from '../hospedaje.service';
 import { Guia } from '../hospedaje.types';
+import { fotoDeLugar } from '../editorial/fotos';
 import { REGIONES, regionEditorial } from '../editorial/regiones';
 import { SiteFooterComponent } from '../site-footer/site-footer';
 import { SiteHeaderComponent } from '../site-header/site-header';
-import { PageHeroComponent } from '../ui/page-hero';
-import { PlaceCardComponent } from '../ui/place-card';
+import { IconoComponent } from '../ui/icono';
+import { LugarFotoCardComponent } from '../ui/lugar-foto-card';
+import { PanelFotoComponent } from '../ui/panel-foto';
+
+/**
+ * Mosaico de la maqueta: en cada grupo de cinco, una de las dos últimas
+ * tarjetas va ancha (3 + 2). Solo con foto propia: una ilustración a doble
+ * ancho queda vacía.
+ */
+export function esTarjetaAncha(indice: number, lugares: readonly Lugar[]): boolean {
+  if (lugares.length <= 4) return false;
+  const inicio = Math.floor(indice / 5) * 5;
+  const elegida = [inicio + 3, inicio + 4].find(i => lugares[i] && fotoDeLugar(lugares[i]));
+  return elegida === indice;
+}
 
 const ZONA_INICIAL = 'quebrada';
 
@@ -18,7 +32,7 @@ type Estado = 'cargando' | 'listo' | 'error';
 
 @Component({
   selector: 'app-zonas',
-  imports: [RouterLink, SiteHeaderComponent, SiteFooterComponent, PageHeroComponent, PlaceCardComponent],
+  imports: [RouterLink, SiteHeaderComponent, SiteFooterComponent, PanelFotoComponent, LugarFotoCardComponent, IconoComponent],
   templateUrl: './zonas.html',
   styleUrl: './zonas.css',
 })
@@ -99,6 +113,10 @@ export class ZonasPage {
       },
       error: () => this.estadoGuias.set('error'),
     });
+  }
+
+  protected esAncha(indice: number): boolean {
+    return esTarjetaAncha(indice, this.lugares());
   }
 
   protected reintentarLugares(): void {

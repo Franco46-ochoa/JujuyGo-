@@ -37,6 +37,26 @@ export interface ParadaSinUbicacion {
 
 export type EstadoTiles = 'disponible' | 'error';
 
+/** Parada de una línea dibujada (colectivo urbano o tren). */
+export interface ParadaLinea {
+  nombre: string;
+  lat: number;
+  lng: number;
+  /** Parada sugerida para bajar (la más cercana al lugar elegido). */
+  destacada?: boolean;
+}
+
+/** Recorrido completo de una línea con su fuente, para dibujar sobre el mapa. */
+export interface LineaMapa {
+  id: string;
+  nombre: string;
+  color: string;
+  tipo: 'urbano' | 'tren';
+  /** Tramos [lat, lng]; una línea puede tener ida y vuelta. */
+  tramos: [number, number][][];
+  paradas: ParadaLinea[];
+}
+
 export interface RutaMapaPunto {
   nombre: string;
   tipo: string;

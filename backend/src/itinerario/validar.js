@@ -49,7 +49,9 @@ function buscarServicio(serviciosEntre, origenSlug, destinoSlug, fecha, desde, h
   if (salidaMinima === null || llegadaMaxima === null) return { estado: 'sin-horario' };
 
   const resultado = serviciosEntre(origenSlug, destinoSlug, fecha) || {};
-  const confirmados = resultado.servicios ?? [];
+  const confirmados = resultado.fuente?.ok === false
+    ? (resultado.servicios ?? []).filter(servicio => servicio.procedencia === 'manual-verificado')
+    : resultado.servicios ?? [];
   const pendientes = resultado.pendientes ?? [];
 
   const disponibles = confirmados
@@ -81,6 +83,7 @@ function buscarServicio(serviciosEntre, origenSlug, destinoSlug, fecha, desde, h
 
   if (confirmados.length) return { estado: 'no-llega-a-tiempo' };
   if (pendientes.length) return { estado: 'cobertura-pendiente', pendientes: pendientes.length };
+  if (resultado.fuente?.ok === false) return { estado: 'fuente-no-disponible' };
   return { estado: 'sin-transporte' };
 }
 
@@ -101,7 +104,7 @@ function validarTramo({
   etiqueta,
   eventoIndice,
 }) {
-  if (origen === destino) return;
+  if (origen === destino) return true;
 
   const resultado = buscarServicio(serviciosEntre, origen, destino, fecha, desde, hasta);
   if (resultado.estado === 'encontrado') {
@@ -113,7 +116,7 @@ function validarTramo({
       ...(eventoIndice === undefined ? {} : { evento_indice: eventoIndice }),
       ...resultado.servicio,
     });
-    return;
+    return true;
   }
 
   const esRegreso = etiqueta === 'regreso';
@@ -128,6 +131,10 @@ function validarTramo({
     tipo = 'tramo-sin-transporte';
     mensaje = `No hay un servicio RN9 cargado entre ${origen} y ${destino}.`;
     propuesta = 'Elegí un destino sobre la RN9 o coordiná un traslado local por fuera del colectivo.';
+  } else if (resultado.estado === 'fuente-no-disponible') {
+    tipo = 'fuente-no-disponible';
+    mensaje = 'La fuente de horarios no está disponible para comprobar este tramo.';
+    propuesta = 'Consultá una salida manual verificada o volvé a intentar cuando responda la fuente.';
   } else {
     tipo = esRegreso ? 'regreso-no-llega-a-tiempo' : 'no-llega-a-tiempo';
     mensaje = `No hay un servicio que llegue de ${origen} a ${destino} antes de las ${hasta}.`;
@@ -143,17 +150,30 @@ function validarTramo({
     propuesta,
     tramo: { origen, destino, desde, hasta, etiqueta },
   }));
+  return false;
 }
 
 export function validarItinerario(plan, { lugares, serviciosEntre }) {
   const lugaresPorSlug = new Map(lugares.map(lugar => [lugar.slug, lugar]));
   const conflictos = [];
   const tramos = [];
+  const destinoFinal = plan.termina_en ?? plan.dias[0]?.origen ?? 'terminal-jjs';
   const dias = plan.dias.map((dia, indice) => {
     const numeroDia = indice + 1;
     const fecha = dia.fecha;
     let paradaActual = dia.origen ?? 'terminal-jjs';
     let horaDisponible = dia.hora_inicio ?? '05:30';
+    let condicional = false;
+    let motivoCondicional = null;
+
+    if (dia.eventos.length === 0) {
+      conflictos.push(crearConflicto({
+        dia: numeroDia,
+        tipo: 'dia-vacio',
+        mensaje: 'Este día todavía no tiene visitas planificadas.',
+        propuesta: 'Agregá una visita para comprobar el recorrido.',
+      }));
+    }
 
     const eventos = dia.eventos.map((evento, eventoIndice) => {
       const lugar = lugaresPorSlug.get(evento.lugar);
@@ -187,6 +207,10 @@ export function validarItinerario(plan, { lugares, serviciosEntre }) {
 
       const conflictoInicial = conflictos.length;
       const margen = margenDeLugar(lugar, parada);
+      if (parada.accesoLocal) {
+        condicional = true;
+        motivoCondicional = parada.accesoLocal;
+      }
       if (horaEvento === null) {
         conflictos.push(crearConflicto({
           dia: numeroDia,
@@ -194,29 +218,27 @@ export function validarItinerario(plan, { lugares, serviciosEntre }) {
           mensaje: `La hora de ${lugar.nombre} no es válida.`,
           propuesta: 'Ingresá una hora entre 00:00 y 23:59.',
         }));
+      } else if (horaEvento < horaAMinutos(horaDisponible)) {
+        conflictos.push(crearConflicto({
+          dia: numeroDia,
+          tipo: 'eventos-superpuestos',
+          mensaje: `${lugar.nombre} empieza antes de que termine el evento anterior.`,
+          propuesta: 'Mové esta visita más tarde o reordená los eventos del día.',
+        }));
       } else {
-        if (horaEvento < horaAMinutos(horaDisponible)) {
-          conflictos.push(crearConflicto({
-            dia: numeroDia,
-            tipo: 'eventos-superpuestos',
-            mensaje: `${lugar.nombre} empieza antes de que termine el evento anterior.`,
-            propuesta: 'Mové esta visita más tarde o reordená los eventos del día.',
-          }));
-        } else {
-          validarTramo({
-            dia: numeroDia,
-            fecha,
-            origen: paradaActual,
-            destino: parada.slug,
-            desde: horaDisponible,
-            hasta: horaDesdeMinutos(Math.max(0, horaEvento - margen)),
-            serviciosEntre,
-            conflictos,
-            tramos,
-            etiqueta: 'visita',
-            eventoIndice,
-          });
-        }
+        validarTramo({
+          dia: numeroDia,
+          fecha,
+          origen: paradaActual,
+          destino: parada.slug,
+          desde: horaDisponible,
+          hasta: horaDesdeMinutos(Math.max(0, horaEvento - margen)),
+          serviciosEntre,
+          conflictos,
+          tramos,
+          etiqueta: 'visita',
+          eventoIndice,
+        });
         paradaActual = parada.slug;
         const duracion = Number.isInteger(evento.duracion_minutos) && evento.duracion_minutos >= 0
           ? evento.duracion_minutos
@@ -246,14 +268,12 @@ export function validarItinerario(plan, { lugares, serviciosEntre }) {
       };
     });
 
-    const ultimoEvento = eventos.at(-1);
-    const ultimoLugar = ultimoEvento ? lugaresPorSlug.get(ultimoEvento.lugar) : null;
-    const ultimaParada = ultimoLugar ? resolverParadaLugar(ultimoLugar)?.slug : null;
-    const fin = dia.cierre ?? dia.origen ?? 'terminal-jjs';
+    const ultimaParada = eventos.length ? paradaActual : null;
+    const fin = indice === plan.dias.length - 1 ? destinoFinal : dia.cierre ?? dia.origen ?? 'terminal-jjs';
     const horaRegreso = horaDisponible;
 
     if (ultimaParada) {
-      validarTramo({
+      const regresoResuelto = validarTramo({
         dia: numeroDia,
         fecha,
         origen: ultimaParada,
@@ -265,20 +285,30 @@ export function validarItinerario(plan, { lugares, serviciosEntre }) {
         tramos,
         etiqueta: 'regreso',
       });
+      if (indice === plan.dias.length - 1 && ultimaParada !== fin && !regresoResuelto) {
+        conflictos.push(crearConflicto({
+          dia: numeroDia,
+          tipo: 'sin-regreso',
+          mensaje: `El último día no tiene regreso a ${fin}.`,
+          propuesta: 'Agregá el regreso o indicá dónde termina tu viaje.',
+        }));
+      }
     }
 
     const conflictosDia = conflictos.filter(conflicto => conflicto.dia === numeroDia);
     return {
       ...dia,
       eventos,
-      validado: conflictosDia.length === 0,
+      ...(dia.eventos.length === 0 ? { estado: 'sin-plan' } : {}),
+      ...(condicional ? { condicional: true, motivo_condicional: motivoCondicional } : {}),
+      validado: conflictosDia.length === 0 && !condicional,
       ...(conflictosDia.length ? { conflictos: conflictosDia.map(conflicto => conflicto.tipo) } : {}),
     };
   });
 
   return {
     plan: { ...plan, dias },
-    validado: conflictos.length === 0,
+    validado: dias.every(dia => dia.validado),
     tramos,
     conflictos,
   };

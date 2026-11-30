@@ -7,6 +7,31 @@ export const routes: Routes = [
     title: 'Descubrí Jujuy sin auto — JujuyGo',
   },
   {
+    path: 'explorar',
+    loadComponent: () => import('./explorar/explorar').then(m => m.ExplorarPage),
+    title: 'Explorar lugares — JujuyGo',
+  },
+  {
+    path: 'imperdibles',
+    loadComponent: () => import('./imperdibles/imperdibles').then(m => m.ImperdiblesPage),
+    title: 'Imperdibles de Jujuy — JujuyGo',
+  },
+  {
+    path: 'dormir',
+    loadComponent: () => import('./dormir/dormir').then(m => m.DormirPage),
+    title: 'Dónde dormir en Jujuy — JujuyGo',
+  },
+  {
+    path: 'sobre',
+    loadComponent: () => import('./institucional/sobre').then(m => m.SobrePage),
+    title: 'Sobre JujuyGo — JujuyGo',
+  },
+  {
+    path: 'preguntas-frecuentes',
+    loadComponent: () => import('./institucional/preguntas').then(m => m.PreguntasPage),
+    title: 'Preguntas frecuentes — JujuyGo',
+  },
+  {
     path: 'zonas',
     loadComponent: () => import('./zonas/zonas').then(m => m.ZonasPage),
     title: 'Zonas de Jujuy — JujuyGo',

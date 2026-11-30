@@ -1,236 +1,164 @@
-import { Component, ElementRef, inject, signal, viewChild } from '@angular/core';
-import { RouterLink } from '@angular/router';
-import { DecimalPipe } from '@angular/common';
-import { forkJoin } from 'rxjs';
+import { NgTemplateOutlet } from '@angular/common';
+import { Component, DestroyRef, ElementRef, afterNextRender, computed, inject, signal, viewChild } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { Router, RouterLink } from '@angular/router';
 import { CatalogoService } from '../catalogo.service';
-import { Lugar, Zona } from '../catalogo.types';
+import { Lugar } from '../catalogo.types';
 import { HospedajeService } from '../hospedaje.service';
-import { Guia, Hospedaje } from '../hospedaje.types';
-import { TravesiaService } from '../travesia/travesia.service';
-import { RespuestaProximos } from '../travesia/travesia.types';
-import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
+import { Hospedaje } from '../hospedaje.types';
+import { COLLAGE_HOME, DESTACADOS_HOME, DestacadoHome, HEROES, enlaceDestino } from '../editorial/editorial.data';
+import { normalizar } from '../editorial/regiones';
+import { SiteFooterComponent } from '../site-footer/site-footer';
 import { SiteHeaderComponent } from '../site-header/site-header';
-import { fotoSrc, fotoSrcset } from '../foto';
-import { FotosActividadesComponent } from '../fotos-actividades/fotos-actividades';
-import { FOTO_HERO } from '../fotos-actividades/fotos-actividades.data';
+import { CreditoFotoComponent } from '../ui/credito-foto';
+import { IconoComponent, NombreIcono } from '../ui/icono';
+import { RegionsCollageComponent } from '../ui/regions-collage';
+import { CONTORNO_JUJUY, CONTORNO_VIEWBOX, PINES_JUJUY } from './contorno-jujuy';
+
+type Estado = 'cargando' | 'listo' | 'error';
+
+interface Acceso {
+  titulo: string;
+  bajada: string;
+  ruta: string;
+  icono: NombreIcono;
+}
+
+export interface DestacadoResuelto extends DestacadoHome {
+  ruta: string[];
+  query: Record<string, string>;
+}
+
+/** Un destino editorial solo se muestra si corresponde a una entidad real del catálogo. */
+export function resolverDestacados(destacados: readonly DestacadoHome[], lugares: readonly Lugar[]): DestacadoResuelto[] {
+  const slugs = new Set(lugares.map(l => l.slug));
+  const localidades = new Set(lugares.map(l => normalizar(l.datos_json.localidad)).filter(Boolean));
+  const zonas = new Set(lugares.map(l => l.zona_slug));
+  return destacados
+    .filter(d => {
+      switch (d.destino.tipo) {
+        case 'lugar': return slugs.has(d.destino.slug);
+        case 'localidad': return localidades.has(normalizar(d.destino.nombre));
+        case 'zona': return zonas.has(d.destino.slug);
+      }
+    })
+    .map(d => ({ ...d, ...enlaceDestino(d.destino) }));
+}
+
+export interface BaseDormir {
+  localidad: string;
+  cantidad: number;
+}
+
+export function basesDeHospedajes(lista: readonly Hospedaje[], maximo = 3): BaseDormir[] {
+  const conteo = new Map<string, number>();
+  for (const h of lista) {
+    const localidad = h.localidad?.trim();
+    if (localidad) conteo.set(localidad, (conteo.get(localidad) ?? 0) + 1);
+  }
+  return [...conteo]
+    .map(([localidad, cantidad]) => ({ localidad, cantidad }))
+    .sort((a, b) => b.cantidad - a.cantidad || a.localidad.localeCompare(b.localidad, 'es'))
+    .slice(0, maximo);
+}
 
 @Component({
-  imports: [DecimalPipe, RouterLink, SiteHeaderComponent, YapaMapaComponent, FotosActividadesComponent],
+  imports: [NgTemplateOutlet, RouterLink, SiteHeaderComponent, SiteFooterComponent, IconoComponent, RegionsCollageComponent, CreditoFotoComponent],
   selector: 'app-home',
   templateUrl: './home.html',
   styleUrl: './home.css',
-  host: {
-    '(document:keydown.escape)': 'cerrarZona()',
-  },
 })
 export class HomePage {
-  protected readonly fotoHero = FOTO_HERO;
   private readonly catalogo = inject(CatalogoService);
-  private readonly hospedajeService = inject(HospedajeService);
-  private readonly travesiaService = inject(TravesiaService);
+  private readonly hospedajes = inject(HospedajeService);
+  private readonly router = inject(Router);
+  private readonly destroyRef = inject(DestroyRef);
+  private readonly pista = viewChild<ElementRef<HTMLElement>>('pista');
+  private readonly campoBusqueda = viewChild<ElementRef<HTMLInputElement>>('campoBusqueda');
 
-  protected readonly zonas = signal<Zona[]>([]);
+  protected readonly fotoHero = HEROES.home;
+  protected readonly fotoDormir = HEROES.dormir;
+  protected readonly collage = COLLAGE_HOME;
+  protected readonly contorno = CONTORNO_JUJUY;
+  protected readonly contornoViewBox = CONTORNO_VIEWBOX;
+  protected readonly pines = PINES_JUJUY;
+  protected readonly nombresPines = PINES_JUJUY.map(p => p.etiqueta).join(', ');
+
+  protected readonly accesos: readonly Acceso[] = [
+    { titulo: 'Zonas', bajada: 'Explorá las regiones', ruta: '/zonas', icono: 'pin' },
+    { titulo: 'Mapa', bajada: 'Encontrá tu ruta', ruta: '/mapas', icono: 'mapa' },
+    { titulo: 'Imperdibles', bajada: 'Lo mejor de Jujuy', ruta: '/imperdibles', icono: 'estrella' },
+    { titulo: 'Dormir', bajada: 'Alojamiento con identidad', ruta: '/dormir', icono: 'cama' },
+    { titulo: 'Travesía', bajada: 'Armá tu recorrido', ruta: '/travesia', icono: 'ruta' },
+  ];
+
+  protected readonly busqueda = signal('');
+  protected readonly errorBusqueda = signal('');
   protected readonly lugares = signal<Lugar[]>([]);
-  protected readonly hospedajes = signal<Hospedaje[]>([]);
-  protected readonly guias = signal<Guia[]>([]);
-  protected readonly proximos = signal<RespuestaProximos | null>(null);
-  protected readonly lugarSeleccionado = signal<Lugar | null>(null);
-  protected readonly zonaAbierta = signal<Zona | null>(null);
-  private readonly zonaPanelEl = viewChild<ElementRef<HTMLElement>>('zonaPanel');
-  private zonaTrigger: HTMLElement | null = null;
-  private seleccionVinoDeHover = false;
-  protected readonly loading = signal(true);
-  protected readonly errorMessage = signal('');
-  protected readonly hospedajesLoading = signal(true);
-  protected readonly hospedajesError = signal('');
-  protected readonly guiasLoading = signal(true);
-  protected readonly guiasError = signal('');
-  protected readonly transporteLoading = signal(true);
-  protected readonly transporteError = signal('');
+  protected readonly estadoCatalogo = signal<Estado>('cargando');
+  protected readonly destacados = computed(() => resolverDestacados(DESTACADOS_HOME, this.lugares()));
+  /** La cinta de imperdibles avanza sola; se frena con el mouse encima, con foco o fuera de pantalla. */
+  protected readonly carruselVisible = signal(false);
+  /** Queda en `true` la primera vez que el carrusel entra en pantalla (entrada de tarjetas). */
+  protected readonly carruselRevelado = signal(false);
+  private readonly movimientoReducido = signal(false);
+  protected readonly cintaMovil = computed(() => !this.movimientoReducido() && this.destacados().length > 1);
+  private readonly carrusel = viewChild<ElementRef<HTMLElement>>('carrusel');
+
+  /** Localidades con alojamientos cargados (dato real de la base), las que más tienen primero. */
+  protected readonly basesDormir = signal<BaseDormir[]>([]);
 
   constructor() {
     this.cargarCatalogo();
-    this.cargarDatosEditoriales();
+    this.cargarBasesDormir();
+    afterNextRender(() => {
+      this.movimientoReducido.set(Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches));
+      const carrusel = this.carrusel()?.nativeElement;
+      if (carrusel && typeof IntersectionObserver !== 'undefined') {
+        const observador = new IntersectionObserver(([entrada]) => {
+          this.carruselVisible.set(entrada.isIntersecting);
+          if (entrada.isIntersecting) this.carruselRevelado.set(true);
+        }, { threshold: 0.35 });
+        observador.observe(carrusel);
+        this.destroyRef.onDestroy(() => observador.disconnect());
+      } else {
+        this.carruselVisible.set(true);
+        this.carruselRevelado.set(true);
+      }
+    });
+  }
+
+  private cargarBasesDormir(): void {
+    this.hospedajes.getHospedajes().pipe(takeUntilDestroyed(this.destroyRef)).subscribe({
+      next: lista => this.basesDormir.set(basesDeHospedajes(lista)),
+      error: () => this.basesDormir.set([]),
+    });
   }
 
   protected cargarCatalogo(): void {
-    this.loading.set(true);
-    this.errorMessage.set('');
-    forkJoin({
-      zonas: this.catalogo.getZonas(),
-      lugares: this.catalogo.getLugares(),
-    }).subscribe({
-      next: ({ zonas, lugares }) => {
-        this.zonas.set(zonas);
+    this.estadoCatalogo.set('cargando');
+    this.catalogo.getLugares().pipe(takeUntilDestroyed(this.destroyRef)).subscribe({
+      next: lugares => {
         this.lugares.set(lugares);
-        this.loading.set(false);
+        this.estadoCatalogo.set('listo');
       },
-      error: () => {
-        this.errorMessage.set('No pudimos cargar el catálogo. Revisá tu conexión e intentá de nuevo.');
-        this.loading.set(false);
-      },
+      error: () => this.estadoCatalogo.set('error'),
     });
   }
 
-  protected cargarHospedajes(): void {
-    this.hospedajesLoading.set(true);
-    this.hospedajesError.set('');
-    this.hospedajeService.getHospedajes('quebrada').subscribe({
-      next: hospedajes => {
-        this.hospedajes.set(hospedajes);
-        this.hospedajesLoading.set(false);
-      },
-      error: () => {
-        this.hospedajesError.set('No pudimos cargar los hospedajes. Revisá tu conexión e intentá de nuevo.');
-        this.hospedajesLoading.set(false);
-      },
-    });
+  protected escribir(evento: Event): void {
+    this.busqueda.set((evento.target as HTMLInputElement).value);
+    if (this.errorBusqueda()) this.errorBusqueda.set('');
   }
 
-  protected cargarGuias(): void {
-    this.guiasLoading.set(true);
-    this.guiasError.set('');
-    this.hospedajeService.getGuias().subscribe({
-      next: guias => {
-        this.guias.set(guias);
-        this.guiasLoading.set(false);
-      },
-      error: () => {
-        this.guiasError.set('No pudimos consultar los registros de guías. Revisá tu conexión e intentá de nuevo.');
-        this.guiasLoading.set(false);
-      },
-    });
-  }
-
-  protected cargarTransporte(): void {
-    this.transporteLoading.set(true);
-    this.transporteError.set('');
-    this.travesiaService.getProximos('terminal-jjs', 'tilcara', this.horaActualJujuy()).subscribe({
-      next: proximos => {
-        this.proximos.set(proximos);
-        this.transporteLoading.set(false);
-      },
-      error: () => {
-        this.transporteError.set('No pudimos cargar los próximos servicios publicados. Revisá tu conexión e intentá de nuevo.');
-        this.transporteLoading.set(false);
-      },
-    });
-  }
-
-  protected etiquetaHospedaje(tipo: Hospedaje['tipo']): string {
-    return {
-      hotel: 'Hotel',
-      hosteria: 'Hostería',
-      posada: 'Posada',
-      refugio: 'Refugio',
-      camping: 'Camping',
-    }[tipo];
-  }
-
-  protected iniciales(nombre: string): string {
-    return nombre.split(/\s+/).slice(0, 2).map(parte => parte[0]).join('');
-  }
-
-  /**
-   * Devuelve la URL de la foto del lugar.
-   * Si `foto` es NULL, usa una imagen representativa de la zona (nunca la foto de otra zona).
-   * El parámetro zona_slug es opcional: sin él, el fallback es el placeholder de Quebrada.
-   */
-  protected fotoUrl(foto: string | null | undefined, zona_slug?: string): string {
-    return fotoSrc(foto, zona_slug);
-  }
-
-  protected fotoSrcset(foto: string | null | undefined, zona_slug?: string): string {
-    return fotoSrcset(foto, zona_slug);
-  }
-
-  // Ancho pintado de las tarjetas de zona (zone-collage 1.618fr/1fr en .section
-  // de máx. 1280px con padding 5%; 1fr 1fr a ≤900px; 1fr a ≤620px).
-  protected readonly sizesZonaGrande =
-    '(max-width: 620px) 90vw, (max-width: 900px) 45vw, (max-width: 1440px) 55vw, 776px';
-  protected readonly sizesZonaChica =
-    '(max-width: 620px) 90vw, (max-width: 900px) 45vw, (max-width: 1440px) 34vw, 480px';
-
-  /**
-   * Sincronización Mapa -> Lista: al cliquear un pin o seleccionarlo en el mapa
-   */
-  protected onLugarSelectedDelMapa(lugar: Lugar): void {
-    this.lugarSeleccionado.set(lugar);
-
-    if (typeof document !== 'undefined') {
-      const el = document.getElementById(`lugar-item-${lugar.slug}`);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
+  protected buscar(evento: Event): void {
+    evento.preventDefault();
+    const texto = this.busqueda().trim();
+    if (!texto) {
+      this.errorBusqueda.set('Escribí un lugar o una localidad');
+      this.campoBusqueda()?.nativeElement.focus();
+      return;
     }
-  }
-
-  /**
-   * Sincronización Lista -> Mapa: al pasar el cursor sobre un ítem de la lista
-   */
-  protected onHoverLugar(lugar: Lugar | null): void {
-    this.seleccionVinoDeHover = lugar !== null;
-    this.lugarSeleccionado.set(lugar);
-  }
-
-  protected onLeaveLugarCard(): void {
-    if (!this.seleccionVinoDeHover) return;
-    this.seleccionVinoDeHover = false;
-    this.lugarSeleccionado.set(null);
-  }
-
-  /**
-   * Sincronización Lista -> Mapa: al cliquear un ítem de la lista
-   */
-  protected onClickLugarItem(lugar: Lugar): void {
-    this.seleccionVinoDeHover = false;
-    this.lugarSeleccionado.set(lugar);
-  }
-
-  protected onTeclaLugarItem(lugar: Lugar, event: Event): void {
-    const key = (event as KeyboardEvent).key;
-    if (key !== 'Enter' && key !== ' ') return;
-    event.preventDefault();
-    this.onClickLugarItem(lugar);
-  }
-
-  /**
-   * Abre el panel de zona en la misma página (sobre-ventana editorial).
-   */
-  protected abrirZona(zona: Zona, trigger?: EventTarget | null): void {
-    this.zonaTrigger = (trigger as HTMLElement | null)
-      ?? (document.activeElement as HTMLElement | null);
-    this.zonaAbierta.set(zona);
-    setTimeout(() => {
-      const panel = this.zonaPanelEl()?.nativeElement;
-      panel?.querySelector<HTMLElement>('.zona-panel-titulo h2')?.focus();
-    });
-  }
-
-  protected cerrarZona(): void {
-    const trigger = this.zonaTrigger;
-    this.zonaAbierta.set(null);
-    this.zonaTrigger = null;
-    trigger?.focus();
-  }
-
-  protected lugaresDeZona(zona: Zona | null): Lugar[] {
-    if (!zona) return [];
-    return this.lugares().filter(lugar => lugar.zona_slug === zona.slug);
-  }
-
-  private cargarDatosEditoriales(): void {
-    this.cargarHospedajes();
-    this.cargarGuias();
-    this.cargarTransporte();
-  }
-
-  private horaActualJujuy(): string {
-    return new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'America/Argentina/Jujuy',
-      hour: '2-digit',
-      minute: '2-digit',
-      hourCycle: 'h23',
-    }).format(new Date());
+    void this.router.navigate(['/explorar'], { queryParams: { q: texto } });
   }
 }

@@ -92,10 +92,92 @@
         </aside>
       }
 
-      @if (guia.servicios.length === 0 && guia.tiene_servicio_rn9) {
+      @if (guia.fuente?.ok === false) {
         <p class="aviso-recorrido" role="status">
-          No encontramos horarios para este tramo. Probá otro origen o consultá opciones locales.
+          La fuente de horarios no responde; mostramos solo datos verificados manualmente y pendientes.
         </p>
+      }
+
+      @if (guia.tiene_servicio_rn9) {
+        <section class="horarios-section" aria-labelledby="horarios-titulo">
+          <div class="horarios-heading">
+            <div>
+              <p class="kicker">Para organizarte</p>
+              <h2 id="horarios-titulo" class="serif">Salidas del tramo</h2>
+            </div>
+            @if (guia.servicios.length && !verTodoElDia()) {
+              <button class="ver-todo-dia" type="button" (click)="verTodoElDia.set(true)">Ver todo el día</button>
+            }
+          </div>
+          @if (serviciosVisibles().length) {
+            <ol class="servicios-lista">
+              @for (servicio of serviciosVisibles(); track servicio.servicio_id) {
+                <li class="servicio-confirmado">
+                  <strong class="servicio-hora">{{ servicio.hora_salida }}</strong>
+                  <div class="servicio-contenido">
+                    <div class="servicio-etiquetas">
+                      @if (clasesServicio(servicio).salida; as badge) {
+                        <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+                      }
+                      @if (clasesServicio(servicio).llegada; as badge) {
+                        <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+                      }
+                    </div>
+                    <p>
+                      {{ servicio.empresa || servicio.linea_nombre || 'Colectivo RN9' }}
+                      @if (servicio.tipo_servicio) { <span>· {{ servicio.tipo_servicio }}</span> }
+                    </p>
+                    @if (servicio.llegada?.hora; as llegada) {
+                      <p class="servicio-llegada">Llegada aprox. ~{{ llegada }}</p>
+                    }
+                    @if (servicio.frecuencia?.texto; as frecuencia) {
+                      <p class="servicio-frecuencia">{{ frecuencia }}</p>
+                    }
+                    <small>Fuente: {{ servicio.fuente }}</small>
+                  </div>
+                </li>
+              }
+            </ol>
+          } @else {
+            <p class="horarios-vacios" role="status">
+              {{ guia.servicios.length
+                ? 'No quedan salidas confirmadas para hoy. Podés ver las de todo el día.'
+                : (guia.pendientes?.length
+                  ? 'No hay un servicio confirmado para este tramo. Revisá las opciones por conciliar más abajo.'
+                  : 'No hay servicios confirmados para este tramo. Probá con otro origen.') }}
+            </p>
+          }
+        </section>
+      }
+
+      @if (guia.pendientes?.length) {
+        <details class="servicios-pendientes">
+          <summary>
+            {{ guia.pendientes?.length }}
+            {{ guia.pendientes?.length === 1 ? 'servicio' : 'servicios' }} por conciliar o con cobertura pendiente
+          </summary>
+          <ol>
+            @for (servicio of guia.pendientes ?? []; track servicio.servicio_id) {
+              <li class="servicio-pendiente" [attr.data-pregunta]="servicio.pendiente?.pregunta">
+                <strong>{{ servicio.salida?.hora || servicio.hora_salida }}</strong>
+                <div>
+                  <div class="servicio-etiquetas">
+                    @if (clasesServicio(servicio).salida; as badge) {
+                      <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+                    }
+                    @if (clasesServicio(servicio).pendiente; as badge) {
+                      <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+                    }
+                  </div>
+                  @if (servicio.empresa) { <p>{{ servicio.empresa }}</p> }
+                  @if (servicio.destino_final) { <p>Destino informado: {{ servicio.destino_final }}</p> }
+                  <p>{{ motivoPendiente(servicio.pendiente, servicio.destino_final) }}</p>
+                  <small>Fuente: {{ servicio.fuente }}</small>
+                </div>
+              </li>
+            }
+          </ol>
+        </details>
       }
 
       @if (pasosRelato(guia).length > 0) {
@@ -113,7 +195,12 @@
                   <p>{{ paso.detalle }}</p>
                   @if (paso.servicio; as servicio) {
                     <p class="dato-fuente">
-                      <span>{{ confianza(servicio) }}</span>
+                      @if (clasesServicio(servicio).salida; as badge) {
+                        <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+                      }
+                      @if (clasesServicio(servicio).llegada; as badge) {
+                        <span [class]="'badge-servicio ' + badge.clase">{{ badge.texto }}</span>
+                      }
                       <span>Fuente: {{ servicio.fuente }}</span>
                     </p>
                   }
@@ -133,6 +220,13 @@
             }
           </ol>
         </section>
+      }
+
+      @if (!serviciosVisibles().length && guia.traslado_final) {
+        <aside class="nota-acceso-local" role="note">
+          <h3 class="serif">Si confirmás una llegada a la parada</h3>
+          <p>{{ guia.traslado_final.descripcion }}</p>
+        </aside>
       }
 
       @if (urbano(); as urbanoData) {

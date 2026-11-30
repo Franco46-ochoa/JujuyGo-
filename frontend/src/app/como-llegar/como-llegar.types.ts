@@ -36,7 +36,7 @@ export interface PendienteInfo {
 
 export interface FrecuenciaServicio {
   codigo: number;
-  texto: string;
+  texto: string | null;
 }
 
 export interface ServicioTransporte {
@@ -44,11 +44,11 @@ export interface ServicioTransporte {
   linea_id: string;
   linea_nombre: string;
   hora_salida: string;
-  hora_llegada: string;
-  hora_estimada_llegada: string;
-  duracion_minutos: number;
-  duracion_estimada: string;
-  duracion_aproximada: string;
+  hora_llegada: string | null;
+  hora_estimada_llegada: string | null;
+  duracion_minutos: number | null;
+  duracion_estimada: string | null;
+  duracion_aproximada: string | null;
   confianza: 'publicado' | 'estimado' | 'tiempo-real' | string;
   fuente: string;
   frecuencia_dias?: string;
@@ -66,8 +66,8 @@ export interface ServicioTransporte {
 export interface TrasladoLocal {
   titulo: string;
   tipo: string;
-  distancia_km: number;
-  duracion_estimada: string;
+  distancia_km: number | null;
+  duracion_estimada: string | null;
   descripcion: string;
 }
 
@@ -87,6 +87,7 @@ interface RespuestaTrayecto {
   pendientes?: ServicioTransporte[];
   excluidos?: { por_dia: number; por_urbano: number };
   fecha?: string | null;
+  fuente?: { ok: boolean; error?: string };
   paradas_tramo: PuntoTransporte[];
   polyline: [number, number][];
   puntos: PuntoTransporte[];

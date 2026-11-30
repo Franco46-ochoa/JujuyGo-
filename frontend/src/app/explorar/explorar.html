@@ -1,0 +1,107 @@
+<app-site-header variante="sobre-foto" />
+
+<main id="contenido">
+  <app-page-hero
+    titulo="¿Qué te gustaría"
+    tituloSegundaLinea="conocer?"
+    bajada="Buscá un lugar o una localidad, compará y llevalo al mapa o a tu travesía."
+    [foto]="foto"
+    [migas]="[{ etiqueta: 'Inicio', ruta: '/' }, { etiqueta: 'Explorar' }]"
+  />
+
+  <form class="contenedor-pagina filtros tarjeta-crema" role="search" (submit)="enviar($event)">
+    <div class="campo campo-texto">
+      <label for="buscar">Lugar o localidad</label>
+      <span class="con-icono">
+        <app-icono nombre="lupa" [tamano]="18" />
+        <input id="buscar" type="search" autocomplete="off" placeholder="Ej.: Tilcara, salinas" [value]="busqueda()" (input)="escribir($event)">
+      </span>
+    </div>
+    <div class="campo">
+      <label for="zona">Región</label>
+      <select id="zona" (change)="elegirZona($event)">
+        <option value="" [selected]="!zona()">Todas las regiones</option>
+        @for (r of regiones; track r.slug) {
+          <option [value]="r.slug" [selected]="zona() === r.slug">{{ r.nombre }}</option>
+        }
+      </select>
+    </div>
+    <div class="campo">
+      <label for="localidad">Localidad</label>
+      <select id="localidad" (change)="elegirLocalidad($event)">
+        <option value="" [selected]="!localidad()">Todas las localidades</option>
+        @for (l of localidades(); track l) {
+          <option [value]="l" [selected]="l.toLowerCase() === localidad().toLowerCase()">{{ l }}</option>
+        }
+      </select>
+    </div>
+    <button type="submit" class="pildora pildora-verde"><app-icono nombre="lupa" [tamano]="18" [trazo]="2" /> Buscar</button>
+  </form>
+
+  <section class="contenedor-pagina resultados" aria-labelledby="resultados-titulo">
+    <div class="resultados-cabecera">
+      <h2 id="resultados-titulo" class="serif" aria-live="polite">
+        @switch (estado()) {
+          @case ('cargando') { Cargando lugares… }
+          @case ('error') { Lugares }
+          @default { {{ resultados().length }} {{ resultados().length === 1 ? 'lugar' : 'lugares' }} }
+        }
+      </h2>
+      @if (hayFiltros()) {
+        <button type="button" class="limpiar" (click)="limpiar()"><app-icono nombre="actualizar" [tamano]="16" /> Limpiar filtros</button>
+      }
+    </div>
+
+    @if (zonaDesconocida()) {
+      <div class="estado" role="alert">
+        <p>Esa región no existe. Jujuy tiene Quebrada, Valles, Yungas y Puna.</p>
+        <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Restablecer filtros</button>
+      </div>
+    } @else if (localidadDesconocida()) {
+      <div class="estado" role="alert">
+        <p>No hay lugares cargados en «{{ localidad() }}»{{ zona() ? ' dentro de esa región' : '' }}.</p>
+        <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Restablecer filtros</button>
+      </div>
+    } @else {
+      @switch (estado()) {
+        @case ('cargando') {
+          <ul class="grilla" aria-hidden="true">
+            @for (i of [1, 2, 3]; track i) { <li class="reserva"></li> }
+          </ul>
+        }
+        @case ('error') {
+          <div class="estado" role="alert">
+            <p>No pudimos cargar los lugares. Revisá tu conexión.</p>
+            <button type="button" class="pildora pildora-contorno-tinta" (click)="cargar()">Reintentar</button>
+          </div>
+        }
+        @default {
+          @if (resultados().length) {
+            <ul class="grilla">
+              @for (lugar of resultados(); track lugar.slug) {
+                <li><app-lugar-foto-card [lugar]="lugar" [dato]="(lugar.datos_json.localidad || lugar.zona) + ' · ' + lugar.zona" [conAcciones]="true" /></li>
+              }
+            </ul>
+          } @else {
+            <div class="estado">
+              <p>{{ lugares().length ? 'Ningún lugar coincide con la búsqueda.' : 'Todavía no hay lugares cargados.' }}</p>
+              @if (lugares().length) {
+                <button type="button" class="pildora pildora-contorno-tinta" (click)="limpiar()">Limpiar filtros</button>
+              } @else {
+                <button type="button" class="pildora pildora-contorno-tinta" (click)="cargar()">Reintentar</button>
+              }
+            </div>
+          }
+        }
+      }
+    }
+
+    <p class="a-travesia">¿Ya elegiste? <a routerLink="/travesia">Planificá tu viaje por días</a>.</p>
+  </section>
+
+  <section class="contenedor-pagina galeria" id="fotos" aria-label="Jujuy en imágenes">
+    <app-fotos-actividades />
+  </section>
+</main>
+
+<app-site-footer />

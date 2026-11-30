@@ -3,6 +3,7 @@
 .tramo > span:nth-child(2) { display: block; color: var(--verde); font: italic 16px/1.4 var(--serif); font-variant-numeric: tabular-nums; }
 .tramo small { display: block; margin-top: 4px; color: rgba(244, 237, 227, .66); font-size: 14px; line-height: 1.45; }
 .tramo .proximo-servicio { color: var(--verde); }
+.tramo-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .dia-activo .tramo > span:nth-child(2), .dia-activo .tramo .proximo-servicio { color: var(--papel); }
 .dia:not(.dia-activo) .tramo { color: var(--verde); border-color: var(--t30); }
 .dia:not(.dia-activo) .tramo small { color: var(--t60); }
@@ -65,3 +66,8 @@
   .tramo { margin-left: 12px; padding-left: 26px; }
   .conflicto { margin-left: 0; }
 }
+
+/* Elegir lugares: mazo de a uno (por defecto) o lista completa. */
+.modo-seleccion { display: inline-flex; gap: 4px; margin: 4px 0 22px; padding: 4px; border-radius: 999px; background: var(--arena); }
+.modo-seleccion button { min-height: 40px; padding: 6px 16px; border: 0; border-radius: 999px; background: transparent; color: var(--tinta); font: 600 14px var(--sans); cursor: pointer; }
+.modo-seleccion button[aria-pressed="true"] { background: #fff; box-shadow: 0 2px 8px rgba(36, 22, 16, .12); }

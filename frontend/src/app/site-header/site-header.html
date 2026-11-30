@@ -7,24 +7,39 @@
   aria-label="Navegación principal"
 >
   <a class="marca" routerLink="/" aria-label="JujuyGo, inicio" (click)="cerrarMenu()">
-    <svg class="marca-cerros" viewBox="0 0 140 112" aria-hidden="true" focusable="false">
-      <polygon class="cerro cerro-lejos" points="8,96 44,22 80,96" />
-      <polygon class="cerro cerro-medio" points="40,96 76,34 112,96" />
-      <polygon class="cerro cerro-cerca" points="68,96 100,56 132,96" />
-      <circle class="cerro-sol" cx="110" cy="26" r="10" />
-    </svg>
-    <span class="marca-texto">JujuyGo</span>
+    <span class="marca-fondo" aria-hidden="true"></span>
+    <img class="marca-logo" src="/editorial/logo-jujuygo.webp" width="640" height="275" alt="">
   </a>
 
   <ul class="nav-items">
-    @for (item of items; track item.etiqueta) {
-      <li>
-        <a [routerLink]="item.ruta" [fragment]="item.fragmento" [attr.aria-current]="ariaActual(item)">{{ item.etiqueta }}</a>
+    @for (item of items; track item.id) {
+      <li [class.desplegable]="item.sub" (pointerenter)="item.sub && abrirConHover(item.id, $event)"
+        (pointerleave)="item.sub && cerrarConHover(item.id, $event)" (focusout)="item.sub && alSalirFoco(item.id, $event)">
+        @if (item.sub; as sub) {
+          <button type="button" class="nav-enlace" [id]="'disparador-' + item.id"
+            [attr.aria-expanded]="submenu() === item.id" [attr.aria-controls]="'submenu-' + item.id"
+            [attr.aria-current]="ariaActual(item)" (click)="alternarSubmenu(item.id)">
+            {{ item.etiqueta }} <app-icono nombre="chevron" [tamano]="14" [trazo]="2.2" />
+          </button>
+          <ul class="submenu" [id]="'submenu-' + item.id" [hidden]="submenu() !== item.id">
+            @for (s of sub; track s.etiqueta; let primero = $first) {
+              <li>
+                <a [routerLink]="item.ruta" [queryParams]="s.query ?? null" [class.submenu-todos]="primero">{{ s.etiqueta }}</a>
+              </li>
+            }
+          </ul>
+        } @else {
+          <a class="nav-enlace" [routerLink]="item.ruta" [attr.aria-current]="ariaActual(item)">{{ item.etiqueta }}</a>
+        }
       </li>
     }
   </ul>
 
-  <a class="nav-cta" routerLink="/travesia">Planificá tu viaje <span aria-hidden="true">→</span></a>
+  <a class="nav-buscar" routerLink="/explorar" [attr.aria-current]="ariaBuscar()" aria-label="Buscar lugares">
+    <app-icono nombre="lupa" [tamano]="22" [trazo]="2" />
+  </a>
+
+  <a class="nav-cta pildora pildora-oxido" routerLink="/travesia">Planificá tu viaje <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
 
   <div class="acciones"><ng-content select="[acciones]"></ng-content></div>
 
@@ -41,11 +56,19 @@
 @if (menuAbierto()) {
   <div class="menu-panel" id="menu-movil">
     <ul class="menu-items">
-      @for (item of items; track item.etiqueta) {
+      @for (item of items; track item.id) {
         <li>
-          <a [routerLink]="item.ruta" [fragment]="item.fragmento" [attr.aria-current]="ariaActual(item)" (click)="cerrarMenu()">{{ item.etiqueta }}</a>
+          <a [routerLink]="item.ruta" [attr.aria-current]="ariaActual(item)" (click)="cerrarMenu()">{{ item.etiqueta }}</a>
+          @if (item.sub; as sub) {
+            <ul class="menu-sub">
+              @for (s of sub.slice(1); track s.etiqueta) {
+                <li><a [routerLink]="item.ruta" [queryParams]="s.query ?? null" (click)="cerrarMenu()">{{ s.etiqueta }}</a></li>
+              }
+            </ul>
+          }
         </li>
       }
+      <li><a routerLink="/explorar" (click)="cerrarMenu()">Buscar lugares</a></li>
     </ul>
     <a class="menu-cta" routerLink="/travesia" (click)="cerrarMenu()">Planificá tu viaje <span aria-hidden="true">→</span></a>
   </div>

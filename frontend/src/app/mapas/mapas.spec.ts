@@ -5,8 +5,11 @@ import { Observable, of, throwError } from 'rxjs';
 import { CatalogoService } from '../catalogo.service';
 import { Lugar } from '../catalogo.types';
 import { PuntoTransporte } from '../como-llegar/como-llegar.types';
-import { TrazadoLinea, TransporteService } from '../transporte.service';
+import { TrazadoLinea, TransporteService, TrenSolar } from '../transporte.service';
+import { UrbanoService } from '../urbano.service';
+import { UrbanoLinea, UrbanoParadaCercana, UrbanoParadasCercanas } from '../urbano.types';
 import { MapasPage, leerCapas } from './mapas';
+import { coincideBusqueda, lineasCercanas, sugerencias } from './transporte-mapa';
 
 const lugar = (slug: string, zona: string, localidad: string, lat: number | null = -23.5): Lugar => ({
   id: slug.length, nombre: slug.replace(/-/g, ' '), slug, lat: lat as number, lng: lat === null ? null as unknown as number : -65.4,
@@ -27,6 +30,16 @@ const paradas: PuntoTransporte[] = [
   { slug: 'purmamarca-pueblo', nombre: 'Purmamarca Pueblo', tipo: 'parada', lat: null, lng: null, orden_en_linea: 4 },
 ];
 
+const tren: TrenSolar = {
+  fuente_trazado: 'OSM', fuente_estaciones: 'trensolar.com.ar', nota: '',
+  estaciones: [{ nombre: 'Tilcara', lat: -23.5728, lng: -65.3985 }, { nombre: 'Maimará', lat: -23.6281, lng: -65.4087 }],
+  trazado: [[-23.63, -65.41], [-23.57, -65.40]],
+};
+const lineasUrbanas: UrbanoLinea[] = [{ id: '35', name: 'Linea 35', operator: 'Santa Ana', color: '#fde047' }];
+const paradaCercana = (linea_id: string, name: string, distancia_m: number): UrbanoParadaCercana =>
+  ({ id: `${linea_id}-${name}`, name, lat: -24.12, lng: -65.45, linea_id, distancia_m });
+
+let getCercanas: () => Observable<UrbanoParadasCercanas>;
 let getLugares: () => Observable<Lugar[]>;
 let getParadas: () => Observable<PuntoTransporte[]>;
 let getTrazado: () => Observable<TrazadoLinea>;
@@ -36,7 +49,18 @@ async function abrir(url: string) {
     providers: [
       provideRouter([{ path: 'mapas', component: MapasPage }, { path: '**', children: [] }]),
       { provide: CatalogoService, useValue: { getLugares: () => getLugares() } },
-      { provide: TransporteService, useValue: { getParadasRN9: () => getParadas(), getTrazado: () => getTrazado() } },
+      {
+        provide: TransporteService,
+        useValue: { getParadasRN9: () => getParadas(), getTrazado: () => getTrazado(), getTrenSolar: () => of(tren) },
+      },
+      {
+        provide: UrbanoService,
+        useValue: {
+          getLineas: () => of({ lines: lineasUrbanas, fuente: 'colejuy', actualizado_en: '' }),
+          getParadasCercanas: () => getCercanas(),
+          getLinea: () => of({ line: lineasUrbanas[0], paths: [{ direction: 'ida', coordinates: [[-65.45, -24.12], [-65.40, -24.15]] }], stops: [], fuente: 'colejuy', actualizado_en: '' }),
+        },
+      },
     ],
   });
   const harness = await RouterTestingHarness.create();
@@ -57,20 +81,92 @@ describe('leerCapas', () => {
   });
 });
 
+describe('transporte-mapa', () => {
+  it('coincide por palabras sin tildes y sugiere localidades y lugares', () => {
+    expect(coincideBusqueda('Lagunas de Yala Yala', 'laguna de yala')).toBe(true);
+    expect(coincideBusqueda('Pucará de Tilcara', 'PUCARA')).toBe(true);
+    expect(coincideBusqueda('Salinas Grandes', 'tilcara')).toBe(false);
+    const s = sugerencias(lugares, 'tilc');
+    expect(s.map(x => x.tipo)).toEqual(['localidad', 'lugar']);
+  });
+
+  it('lineasCercanas se queda con la parada más cercana por línea y descarta las aproximadas', () => {
+    const r = lineasCercanas([
+      paradaCercana('35', 'Nogales 3', 2700),
+      paradaCercana('35', 'Los Nogales', 1876),
+      paradaCercana('servicio-humahuaca', 'Parada aproximada', 100),
+    ], lineasUrbanas);
+    expect(r).toHaveLength(1);
+    expect(r[0]).toMatchObject({ id: '35', nombre: 'Linea 35', operador: 'Santa Ana', distanciaM: 1876 });
+    expect(r[0].parada.nombre).toBe('Los Nogales');
+  });
+});
+
 describe('MapasPage', () => {
   beforeEach(() => {
     getLugares = () => of(lugares);
     getParadas = () => of(paradas);
     getTrazado = () => of({ linea_id: 'rn9', fuente: 'recto', puntos: [] });
+    getCercanas = () => of({ paradas: [], fuente: 'colejuy', actualizado_en: '' });
   });
 
-  it('muestra el mapa en el primer viewport, sin formulario Desde/Hasta (M09, M13)', async () => {
+  it('escribir filtra la lista sin navegar y sugiere el lugar aunque falte una letra (laguna → lagunas)', async () => {
+    const harness = await abrir('/mapas');
+    const router = TestBed.inject(Router);
+    const navegar = vi.spyOn(router, 'navigate');
+    const campo = harness.routeNativeElement!.querySelector('#buscar-lugar') as HTMLInputElement;
+    campo.value = 'pintor';
+    campo.dispatchEvent(new Event('input'));
+    harness.detectChanges();
+    expect(filas(harness)).toEqual(['paleta del pintor']);
+    expect(navegar).not.toHaveBeenCalled();
+    expect(harness.routeNativeElement!.querySelector('#sugerencias-lugar li')?.textContent).toContain('paleta del pintor');
+  });
+
+  it('la ficha muestra la línea urbana con parada cercana y el Tren Solar cuando hay estación cerca', async () => {
+    getCercanas = () => of({ paradas: [paradaCercana('35', 'Los Nogales', 1876)], fuente: 'colejuy', actualizado_en: '' });
+    getLugares = () => of([{ ...lugar('pucara-de-tilcara', 'quebrada', 'Tilcara'), lat: -23.5895, lng: -65.4024 }]);
+    const harness = await abrir('/mapas?lugar=pucara-de-tilcara');
+    await harness.fixture.whenStable();
+    harness.detectChanges();
+    const texto = harness.routeNativeElement!.querySelector('.acercarse')?.textContent ?? '';
+    expect(texto).toContain('Linea 35');
+    expect(texto).toContain('Los Nogales');
+    expect(texto).toContain('1,9 km');
+    expect(texto).toContain('Tren Solar');
+    expect(texto).toContain('Estación Tilcara');
+  });
+
+  it('sigue la maqueta: hero, tarjeta de filtros con Desde/Hasta y mapa con leyenda', async () => {
     const harness = await abrir('/mapas');
     const el = harness.routeNativeElement!;
-    expect(el.querySelector('h1')?.textContent).toContain('Explorá Jujuy en el mapa');
+    expect(el.querySelector('h1')?.textContent).toContain('en el mapa');
+    expect(el.querySelector('.filtros-titulo')?.textContent).toContain('Filtros');
+    expect(el.querySelector('#origen')).toBeTruthy();
+    expect(el.querySelector('#destino')).toBeTruthy();
     expect(el.querySelector('yapa-mapa')).toBeTruthy();
-    expect(el.querySelector('#origen')).toBeNull();
+    expect(el.querySelector('.leyenda')?.textContent).toContain('Lugares turísticos');
     expect(filas(harness).length).toBe(4);
+  });
+
+  it('Buscar en el mapa sin destino avisa junto al campo; con destino lo enfoca y conserva el origen', async () => {
+    const harness = await abrir('/mapas');
+    const el = harness.routeNativeElement!;
+    const form = el.querySelector('form.filtros') as HTMLFormElement;
+    form.dispatchEvent(new Event('submit', { cancelable: true }));
+    harness.detectChanges();
+    expect(el.querySelector('#error-mapa')?.textContent).toContain('Elegí a qué lugar querés llegar');
+
+    const destino = el.querySelector('#destino') as HTMLSelectElement;
+    destino.value = 'salinas-grandes';
+    destino.dispatchEvent(new Event('change'));
+    form.dispatchEvent(new Event('submit', { cancelable: true }));
+    await harness.fixture.whenStable();
+    harness.detectChanges();
+    const url = TestBed.inject(Router).url;
+    expect(url).toContain('lugar=salinas-grandes');
+    expect(url).toContain('origen=terminal-jjs');
+    expect(el.querySelector('.ficha h2')?.textContent).toContain('salinas grandes');
   });
 
   it('q y zona se intersectan sin distinguir tildes; lugares sin coordenadas quedan en la lista (M02, M03)', async () => {
@@ -97,23 +193,23 @@ describe('MapasPage', () => {
     expect(ficha.textContent).toContain('Bernard Gagnon');
 
     TestBed.resetTestingModule();
-    const otra = await abrir('/mapas?lugar=paleta-del-pintor');
-    // La base le asigna la foto del Cerro de los Siete Colores: no se muestra como si fuera la Paleta.
+    const otra = await abrir('/mapas?lugar=salinas-grandes');
+    // El dato le asigna la foto del Cerro de los Siete Colores: no se muestra como si fuera Salinas Grandes.
     expect(otra.routeNativeElement!.querySelector('.ficha img')).toBeNull();
+
+    TestBed.resetTestingModule();
+    const paleta = await abrir('/mapas?lugar=paleta-del-pintor');
+    // Aunque la base le asigne la foto de zona, la Paleta del Pintor tiene foto propia.
+    expect(paleta.routeNativeElement!.querySelector('.ficha img')?.getAttribute('src')).toBe('/img/paleta-del-pintor.jpg');
   });
 
-  it('Cómo llegar abre el formulario precargado y navega con origen y destino (M09)', async () => {
+  it('la ficha precarga «Hasta» y enlaza Cómo llegar con el origen elegido (M09)', async () => {
     const harness = await abrir('/mapas?lugar=salinas-grandes');
-    const router = TestBed.inject(Router);
-    const navegar = vi.spyOn(router, 'navigate').mockResolvedValue(true);
-    const boton = Array.from(harness.routeNativeElement!.querySelectorAll<HTMLButtonElement>('.ficha button'))
-      .find(b => b.textContent?.includes('Cómo llegar'))!;
-    boton.click();
-    harness.detectChanges();
-    expect((harness.routeNativeElement!.querySelector('#destino') as HTMLSelectElement).value).toBe('salinas-grandes');
-    (harness.routeNativeElement!.querySelector('form.como-llegar') as HTMLFormElement)
-      .dispatchEvent(new Event('submit', { cancelable: true }));
-    expect(navegar).toHaveBeenCalledWith(['/como-llegar', 'salinas-grandes'], { queryParams: { origen: 'terminal-jjs' } });
+    const el = harness.routeNativeElement!;
+    expect((el.querySelector('#destino') as HTMLSelectElement).value).toBe('salinas-grandes');
+    const enlace = Array.from(el.querySelectorAll<HTMLAnchorElement>('.ficha a'))
+      .find(a => a.textContent?.includes('Cómo llegar'))!;
+    expect(enlace.getAttribute('href')).toBe('/como-llegar/salinas-grandes?origen=terminal-jjs');
   });
 
   it('un lugar fuera del filtro ofrece quitar el filtro en vez de seleccionar un pin oculto (M11)', async () => {
@@ -131,7 +227,7 @@ describe('MapasPage', () => {
 
   it('lista las paradas sin ubicación y deshabilita la conexión sin orden completo (M05)', async () => {
     const harness = await abrir('/mapas');
-    expect(harness.routeNativeElement!.textContent).toContain('Sin ubicación confirmada: Purmamarca Pueblo.');
+    expect(harness.routeNativeElement!.textContent).toContain('Paradas sin ubicación confirmada: Purmamarca Pueblo.');
     const conexion = Array.from(harness.routeNativeElement!.querySelectorAll<HTMLInputElement>('.capa input'))[2];
     expect(conexion.disabled).toBe(true);
   });
@@ -142,8 +238,8 @@ describe('MapasPage', () => {
     const conexion = Array.from(harness.routeNativeElement!.querySelectorAll<HTMLInputElement>('.capa input'))[2];
     expect(conexion.disabled).toBe(false);
     expect(conexion.checked).toBe(true);
-    expect(harness.routeNativeElement!.textContent).toContain('Línea por el camino que une las paradas');
-    expect(harness.routeNativeElement!.textContent).toContain('Ruta entre paradas');
+    expect(harness.routeNativeElement!.textContent).toContain('RN9 por el camino entre paradas');
+    expect(harness.routeNativeElement!.querySelector('.leyenda')?.textContent).toContain('Rutas principales');
   });
 
   it('normaliza el alias capa sin perder los demás filtros (M08)', async () => {

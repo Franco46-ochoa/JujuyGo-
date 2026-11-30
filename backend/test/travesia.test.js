@@ -144,6 +144,22 @@ describe('POST /api/travesia/validar', () => {
     assert.equal(response.status, 400);
     assert.match(response.body.error, /lugar y hora/);
   });
+
+  test('rechaza termina_en vacío o no textual', async () => {
+    for (const termina_en of ['', 42]) {
+      const response = await request(crearAppDePrueba())
+        .post('/api/travesia/validar')
+        .send({
+          termina_en,
+          dias: [{
+            origen: 'terminal-jjs',
+            eventos: [{ lugar: 'tilcara', hora: '08:00', duracion_minutos: 120 }],
+          }],
+        });
+
+      assert.equal(response.status, 400);
+    }
+  });
 });
 
 describe('GET /api/travesia/contexto', () => {

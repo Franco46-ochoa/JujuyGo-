@@ -17,6 +17,8 @@ export interface UrbanoLinea {
   name?: string;
   number?: string | number;
   company?: string;
+  operator?: string | null;
+  color?: string;
   stops?: UrbanoParada[];
 }
 
@@ -36,6 +38,17 @@ export interface UrbanoGeometria {
 export interface UrbanoDetalleLinea extends UrbanoMetadata {
   line: UrbanoLinea;
   paths: UrbanoGeometria[];
+  stops?: UrbanoParada[];
+}
+
+export interface UrbanoParadaCercana extends UrbanoParada {
+  linea_id: string;
+  linea?: string;
+  distancia_m: number;
+}
+
+export interface UrbanoParadasCercanas extends UrbanoMetadata {
+  paradas: UrbanoParadaCercana[];
 }
 
 export interface UrbanoColectivo {

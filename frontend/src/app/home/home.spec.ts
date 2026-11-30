@@ -1,240 +1,134 @@
-import { provideRouter } from '@angular/router';
 import { TestBed } from '@angular/core/testing';
-import { of } from 'rxjs';
+import { Router, provideRouter } from '@angular/router';
+import { of, throwError } from 'rxjs';
+import { vi } from 'vitest';
 import { CatalogoService } from '../catalogo.service';
-import { Lugar, Zona } from '../catalogo.types';
-import { HospedajeService } from '../hospedaje.service';
-import { TravesiaService } from '../travesia/travesia.service';
-import { HomePage } from './home';
+import { Lugar } from '../catalogo.types';
+import { DestacadoHome } from '../editorial/editorial.data';
+import { TransporteService } from '../transporte.service';
+import { Hospedaje } from '../hospedaje.types';
+import { HomePage, basesDeHospedajes, resolverDestacados } from './home';
 
-const zonas: Zona[] = ['quebrada', 'puna', 'yungas', 'valles'].map((slug, index) => ({
-  id: index + 1,
-  nombre: slug,
-  slug,
-  descripcion: `Descripción de ${slug}`,
-  orden: index + 1,
-  lugar_destacado: {
-    nombre: `Lugar de ${slug}`,
-    slug: `lugar-${slug}`,
-    altitud_m: 2000 + index,
-    foto: 'purmamarca.jpg',
-    como_llegar: 'Consultá los horarios vigentes.',
-  },
-}));
+function lugar(slug: string, localidad: string, zona_slug = 'quebrada'): Lugar {
+  return {
+    id: slug.length, nombre: slug, slug, lat: -23.7, lng: -65.4, altitud_m: 2300,
+    descripcion: 'Descripción.', como_llegar: 'Acceso.', mejor_epoca: 'Todo el año.',
+    foto: 'purmamarca.jpg', zona: 'Quebrada', zona_slug, datos_json: { localidad },
+  };
+}
 
-const lugares: Lugar[] = [{
-  id: 1,
-  nombre: 'Cerro de prueba',
-  slug: 'cerro-de-prueba',
-  lat: -23.7,
-  lng: -65.4,
-  altitud_m: 2324,
-  descripcion: 'Descripción breve.',
-  como_llegar: 'Desde el pueblo.',
-  mejor_epoca: 'Todo el año.',
-  foto: 'purmamarca.jpg',
-  zona: 'Quebrada',
-  zona_slug: 'quebrada',
-  datos_json: { localidad: 'Purmamarca' },
-}];
+const catalogo: Lugar[] = [
+  lugar('salinas-grandes', 'Salinas Grandes', 'puna'),
+  lugar('pucara-de-tilcara', 'Tilcara'),
+  lugar('cerro-siete-colores', 'Purmamarca'),
+  lugar('parque-nacional-calilegua', 'Libertador General San Martín', 'yungas'),
+];
 
-const hospedajes = [{
-  id: 1,
-  nombre: 'Hotel de prueba',
-  slug: 'hotel-de-prueba',
-  tipo: 'hotel' as const,
-  localidad: 'Tilcara',
-  zona_slug: 'quebrada',
-  descripcion: null,
-  contacto_url: null,
-  fuente: 'por verificar',
-  verificado: false,
-}];
+async function crear(getLugares: () => unknown = () => of(catalogo)) {
+  const transporte = { getComoLlegar: vi.fn(), getParadasRN9: vi.fn(), getTrazado: vi.fn() };
+  await TestBed.configureTestingModule({
+    imports: [HomePage],
+    providers: [
+      provideRouter([]),
+      { provide: CatalogoService, useValue: { getLugares, getZonas: () => of([]) } },
+      { provide: TransporteService, useValue: transporte },
+    ],
+  }).compileComponents();
+  const fixture = TestBed.createComponent(HomePage);
+  fixture.detectChanges();
+  await fixture.whenStable();
+  fixture.detectChanges();
+  return { fixture, el: fixture.nativeElement as HTMLElement, transporte };
+}
+
+describe('resolverDestacados', () => {
+  const destacados: DestacadoHome[] = [
+    { id: 'a', titulo: 'Salinas', bajada: '', destino: { tipo: 'lugar', slug: 'salinas-grandes' }, foto: null },
+    { id: 'b', titulo: 'Tilcara', bajada: '', destino: { tipo: 'localidad', nombre: 'Tilcara', zonaSlug: 'quebrada' }, foto: null },
+    { id: 'c', titulo: 'La Quebrada', bajada: '', destino: { tipo: 'zona', slug: 'quebrada' }, foto: null },
+    { id: 'd', titulo: 'Inexistente', bajada: '', destino: { tipo: 'lugar', slug: 'no-existe' }, foto: null },
+  ];
+
+  it('lugar, localidad y región abren destinos distintos; un destino ausente se omite (H09)', () => {
+    const r = resolverDestacados(destacados, catalogo);
+    expect(r.map(d => d.id)).toEqual(['a', 'b', 'c']);
+    expect(r[0]).toMatchObject({ ruta: ['/lugares', 'salinas-grandes'], query: {} });
+    expect(r[1]).toMatchObject({ ruta: ['/explorar'], query: { localidad: 'Tilcara', zona: 'quebrada' } });
+    expect(r[2]).toMatchObject({ ruta: ['/zonas'], query: { zona: 'quebrada' } });
+  });
+});
+
+describe('basesDeHospedajes', () => {
+  it('cuenta alojamientos reales por localidad, de más a menos, hasta tres', () => {
+    const h = (localidad: string) => ({ localidad } as Hospedaje);
+    expect(basesDeHospedajes([h('Tilcara'), h('Purmamarca'), h('Tilcara'), h('Huacalera'), h('Yala'), h(' ')])).toEqual([
+      { localidad: 'Tilcara', cantidad: 2 },
+      { localidad: 'Huacalera', cantidad: 1 },
+      { localidad: 'Purmamarca', cantidad: 1 },
+    ]);
+  });
+});
 
 describe('HomePage', () => {
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [HomePage],
-      providers: [
-        provideRouter([]),
-        {
-          provide: CatalogoService,
-          useValue: {
-            getZonas: () => of(zonas),
-            getLugares: () => of(lugares),
-          },
-        },
-        {
-          provide: HospedajeService,
-          useValue: {
-            getHospedajes: () => of(hospedajes),
-            getGuias: () => of([]),
-          },
-        },
-        {
-          provide: TravesiaService,
-          useValue: {
-            getProximos: () => of({
-              origen: { slug: 'terminal-jjs', nombre: 'Terminal' },
-              destino: { slug: 'tilcara', nombre: 'Tilcara' },
-              direccion: 'ida',
-              servicios: [{
-                servicio_id: 'servicio-1',
-                linea_nombre: 'RN9',
-                hora_salida: '08:00',
-                hora_llegada: '09:35',
-                confianza: 'publicado',
-                fuente: 'horario de prueba',
-                duracion_minutos: 95,
-              }],
-            }),
-          },
-        },
-      ],
-    }).compileComponents();
+  it('muestra el hero de la maqueta, el buscador y los cinco accesos con rutas reales (H01, H03)', async () => {
+    const { el } = await crear();
+    expect(el.querySelector('h1')?.textContent).toContain('Revista para soñar');
+    expect(el.querySelector('label[for="buscar-home"]')?.textContent).toContain('¿Qué querés descubrir?');
+    const accesos = [...el.querySelectorAll<HTMLAnchorElement>('.accesos a')].map(a => a.getAttribute('href'));
+    expect(accesos).toEqual(['/zonas', '/mapas', '/imperdibles', '/dormir', '/travesia']);
+    expect(el.querySelector('app-site-header')).toBeTruthy();
   });
 
-  it('renders the four catalog zones and links to a real featured place', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    fixture.detectChanges();
-    const cards = fixture.nativeElement.querySelectorAll('.zone-card') as NodeListOf<HTMLButtonElement>;
+  it('el buscador navega a /explorar?q= con el texto recortado y valida vacío sin navegar (H02)', async () => {
+    const { fixture, el } = await crear();
+    const router = TestBed.inject(Router);
+    const navegar = vi.spyOn(router, 'navigate').mockResolvedValue(true);
+    const input = el.querySelector<HTMLInputElement>('#buscar-home')!;
+    const form = el.querySelector<HTMLFormElement>('form.buscador')!;
 
-    expect(cards.length).toBe(4);
-    expect(cards[0].textContent).toContain('quebrada');
-    expect(cards[0].textContent).toContain('Consultá los horarios vigentes.');
-    expect(cards[0].getAttribute('aria-haspopup')).toBe('dialog');
+    form.dispatchEvent(new Event('submit'));
+    fixture.detectChanges();
+    expect(navegar).not.toHaveBeenCalled();
+    expect(el.querySelector('#error-busqueda')?.textContent).toContain('Escribí un lugar o una localidad');
+    expect(input.getAttribute('aria-invalid')).toBe('true');
+
+    input.value = '  Purmámarca ';
+    input.dispatchEvent(new Event('input'));
+    form.dispatchEvent(new Event('submit'));
+    expect(navegar).toHaveBeenCalledWith(['/explorar'], { queryParams: { q: 'Purmámarca' } });
   });
 
-  it('integra la ruta del hero y la sección de fotos con sus créditos', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    const root: HTMLElement = fixture.nativeElement;
-    const hero = root.querySelector<HTMLImageElement>('img.hero-image')!;
-    expect(hero.getAttribute('src')).toContain('h01-rn52-cuesta-de-lipan');
-    expect(hero.getAttribute('fetchpriority')).toBe('high');
-    expect(root.querySelector('.hero-credit')?.textContent).toContain('Bernard Gagnon');
-    expect(root.querySelector<HTMLAnchorElement>('.hero-image-link')?.href)
-      .toBe(root.querySelector<HTMLAnchorElement>('.hero-credit a')?.href);
-    expect(root.querySelector('#fotos app-fotos-actividades')).toBeTruthy();
+  it('no monta el mapa Leaflet ni consulta transporte al entrar (H04)', async () => {
+    const { el, transporte } = await crear();
+    expect(el.querySelector('yapa-mapa')).toBeNull();
+    expect(transporte.getComoLlegar).not.toHaveBeenCalled();
+    expect(transporte.getParadasRN9).not.toHaveBeenCalled();
+    expect(el.querySelector('#origen, #destino')).toBeNull();
+    expect(el.textContent).not.toContain('Próximos servicios');
   });
 
-  it('opens the zone panel in place when a zone card is clicked', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    fixture.detectChanges();
-
-    const card = fixture.nativeElement.querySelector('.zone-card') as HTMLButtonElement;
-    card.click();
-    fixture.detectChanges();
-
-    const panel = fixture.nativeElement.querySelector('.zona-panel') as HTMLElement;
-    expect(panel).toBeTruthy();
-    expect(panel.getAttribute('role')).toBe('dialog');
-    expect(panel.textContent).toContain('quebrada');
-    expect(panel.textContent).toContain('Cerro de prueba');
-
-    const cerrar = panel.querySelector('.zona-cerrar') as HTMLButtonElement;
-    cerrar.click();
-    fixture.detectChanges();
-    expect(fixture.nativeElement.querySelector('.zona-panel')).toBeNull();
+  it('el carrusel solo muestra destinos que existen en el catálogo (H08, H09)', async () => {
+    const { el } = await crear();
+    const titulos = [...el.querySelectorAll('.destacado strong')].map(s => s.textContent?.trim());
+    expect(titulos).toContain('Salinas Grandes');
+    expect(titulos).toContain('Tilcara');
+    expect(titulos).not.toContain('Lagunas de Yala');
+    expect(el.querySelector('a.ver-todos')?.getAttribute('href')).toBe('/imperdibles');
   });
 
-  it('renders a place detail link in the highlights list', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    fixture.detectChanges();
-
-    const link = fixture.nativeElement.querySelector('.place-row') as HTMLAnchorElement;
-    expect(link.getAttribute('href')).toBe('/lugares/cerro-de-prueba');
-    expect(link.textContent).toContain('Cerro de prueba');
+  it('un error de catálogo conserva buscador y accesos y ofrece reintentar (H10)', async () => {
+    const { el } = await crear(() => throwError(() => new Error('caído')));
+    expect(el.querySelector('.carrusel [role="alert"]')?.textContent).toContain('No pudimos cargar los lugares destacados');
+    expect(el.querySelector('#buscar-home')).toBeTruthy();
+    expect(el.querySelectorAll('.accesos a').length).toBe(5);
   });
 
-  it('renders the interactive map section with the catalog places and syncs cross-selection', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    fixture.detectChanges();
-
-    const mapSection = fixture.nativeElement.querySelector('#mapa');
-    expect(mapSection).toBeTruthy();
-    expect(mapSection.textContent).toContain('El mapa de nuestras cuatro regiones');
-
-    const mapa = fixture.nativeElement.querySelector('yapa-mapa');
-    expect(mapa).toBeTruthy();
-
-    const placeCard = fixture.nativeElement.querySelector('.map-place-card') as HTMLElement;
-    expect(placeCard).toBeTruthy();
-    expect(placeCard.textContent).toContain('Cerro de prueba');
-
-    // Hover sincroniza selección Lista -> Mapa
-    placeCard.dispatchEvent(new MouseEvent('mouseenter'));
-    fixture.detectChanges();
-    expect(placeCard.classList.contains('active')).toBe(true);
-
-    const imperdibleRow = fixture.nativeElement.querySelector('.place-row') as HTMLElement;
-    expect(imperdibleRow.classList.contains('place-row-active')).toBe(true);
-  });
-
-  it('renders editorial moments and keeps lodging, guide and transit data honest', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    fixture.detectChanges();
-
-    expect(fixture.nativeElement.textContent).toContain('Un viaje en cuatro movimientos');
-    expect(fixture.nativeElement.textContent).toContain('Un viaje no es una sucesión de visitas, es la historia que se cuenta después.');
-    expect(fixture.nativeElement.textContent).toContain('Hotel de prueba');
-    expect(fixture.nativeElement.textContent).toContain('Pendiente de verificar · Fuente: por verificar');
-    expect(fixture.nativeElement.textContent).toContain('No mostramos nombres sin una fuente confiable.');
-    expect(fixture.nativeElement.querySelector('.guides-empty a')?.getAttribute('href')).toBe('https://turismo.jujuy.gob.ar/');
-    expect(fixture.nativeElement.textContent).toContain('08:00');
-    expect(fixture.nativeElement.textContent).toContain('horario de prueba');
-  });
-
-  it('shows the real catalog count dynamically in the map section intro', async () => {
-    const fixture = TestBed.createComponent(HomePage);
-    fixture.detectChanges();
-    await fixture.whenStable();
-    fixture.detectChanges();
-
-    const mapIntro = fixture.nativeElement.querySelector('#mapa .section-intro') as HTMLElement;
-    expect(mapIntro).toBeTruthy();
-    // The count must reflect lugares().length from the catalog API (not a hardcoded number)
-    expect(mapIntro.textContent).toContain('1');
-    expect(mapIntro.textContent).not.toContain('17');
-  });
-
-  it('fotoUrl returns zone-coherent fallback for NULL photos, never a photo from another zone', () => {
-    const fixture = TestBed.createComponent(HomePage);
-    const component = fixture.componentInstance as unknown as {
-      fotoUrl: (foto: string | null | undefined, zona_slug?: string) => string;
-    };
-    fixture.detectChanges();
-
-    // With a valid photo, returns that photo's URL
-    expect(component.fotoUrl('purmamarca.jpg', 'quebrada')).toBe('/img/purmamarca.jpg');
-
-    // NULL + zona quebrada → quebrada image (purmamarca.jpg)
-    expect(component.fotoUrl(null, 'quebrada')).toBe('/img/purmamarca.jpg');
-
-    // NULL + zona puna → puna image, NOT purmamarca (Quebrada)
-    const punaFallback = component.fotoUrl(null, 'puna');
-    expect(punaFallback).toBe('/img/puna.jpg');
-    expect(punaFallback).not.toBe('/img/purmamarca.jpg');
-
-    // NULL + zona yungas → yungas image, NOT purmamarca (Quebrada)
-    const yungasFallback = component.fotoUrl(null, 'yungas');
-    expect(yungasFallback).toBe('/img/calilegua.jpg');
-    expect(yungasFallback).not.toBe('/img/purmamarca.jpg');
-
-    // NULL + zona valles → valles image, NOT purmamarca (Quebrada)
-    const vallesFallback = component.fotoUrl(null, 'valles');
-    expect(vallesFallback).toBe('/img/salsaju.jpg');
-    expect(vallesFallback).not.toBe('/img/purmamarca.jpg');
+  it('las anclas históricas llevan a los nuevos destinos (H11)', async () => {
+    const { el } = await crear();
+    for (const id of ['zonas', 'mapa', 'imperdibles', 'hospedajes', 'fotos', 'guias']) {
+      expect(el.querySelector(`#${id}`), id).toBeTruthy();
+    }
+    expect(el.querySelector('#fotos a')?.getAttribute('href')).toBe('/explorar#fotos');
+    expect(el.querySelector('#guias a')?.getAttribute('href')).toBe('/zonas#guias');
   });
 });

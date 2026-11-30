@@ -1,7 +1,7 @@
 import { DOCUMENT, DecimalPipe, NgTemplateOutlet } from '@angular/common';
-import { Component, DestroyRef, Injector, afterNextRender, effect, inject, signal } from '@angular/core';
+import { Component, DestroyRef, Injector, afterNextRender, computed, effect, inject, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { forkJoin } from 'rxjs';
 import { AuthService } from '../auth.service';
 import { CatalogoService } from '../catalogo.service';
@@ -24,7 +24,21 @@ import { TravesiaService } from './travesia.service';
 import { generarYapas } from './travesia.yapas';
 import { TravesiaGuardada, TravesiasGuardadasService } from './travesias-guardadas.service';
 import { SiteHeaderComponent } from '../site-header/site-header';
+import { clasesServicio } from '../transporte-presentacion';
 import { fotoSrc, fotoSrcset } from '../foto';
+import { HEROES } from '../editorial/editorial.data';
+import { fotoDeLugar } from '../editorial/fotos';
+import { SiteFooterComponent } from '../site-footer/site-footer';
+import { DistanciaRuta, TransporteService } from '../transporte.service';
+import { IconoComponent } from '../ui/icono';
+import { PageHeroComponent } from '../ui/page-hero';
+import { YapaMapaComponent } from '../yapa-mapa/yapa-mapa.component';
+import { FavoritosService } from '../favoritos.service';
+import { DecisionLugar, MazoLugaresComponent } from './mazo-lugares';
+import {
+  EstadoDia, EventoQuitado, TEXTO_ESTADO, agregarDia, agregarLugar, borrarPendiente, estadoDia, guardarPendiente,
+  leerPendiente, moverEnDia, puntosDelPlan, quitarEvento, reponerEvento, textoCompartir,
+} from './travesia.v2';
 
 const ETIQUETA_YAPA: Record<TipoYapa, string> = {
   localidad: 'Para seguir explorando',
@@ -34,10 +48,10 @@ const ETIQUETA_YAPA: Record<TipoYapa, string> = {
 };
 
 @Component({
-  imports: [DecimalPipe, NgTemplateOutlet, RouterLink, SiteHeaderComponent],
+  imports: [DecimalPipe, NgTemplateOutlet, RouterLink, SiteHeaderComponent, SiteFooterComponent, PageHeroComponent, IconoComponent, YapaMapaComponent, MazoLugaresComponent],
   selector: 'app-travesia',
   templateUrl: './travesia.html',
-  styleUrls: ['./travesia.css', './travesia-plan.css', './travesia-motion.css', './travesia-auth.css'],
+  styleUrls: ['./travesia.css', './travesia-plan.css', './travesia-motion.css', './travesia-auth.css', './travesia-v2.css'],
 })
 export class TravesiaPage {
   protected readonly auth = inject(AuthService);
@@ -47,6 +61,18 @@ export class TravesiaPage {
   private readonly destroyRef = inject(DestroyRef);
   private readonly injector = inject(Injector);
   private readonly documento = inject(DOCUMENT);
+  private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
+  private readonly transporteApi = inject(TransporteService);
+
+  protected readonly fotoHero = HEROES.travesia;
+  protected readonly textoEstado = TEXTO_ESTADO;
+  protected readonly diaActivo = signal(0);
+  protected readonly ultimoQuitado = signal<EventoQuitado | null>(null);
+  protected readonly avisoPlan = signal('');
+  protected readonly distancia = signal<DistanciaRuta | null>(null);
+  protected readonly mensajeCompartir = signal('');
+  private agregarConsumido = false;
 
   protected readonly lugares = signal<Lugar[]>([]);
   protected readonly contexto = signal<ContextoTravesia | null>(null);
@@ -66,6 +92,8 @@ export class TravesiaPage {
   protected readonly errorFechaInicio = signal('');
   protected readonly errorFechaFin = signal('');
   protected readonly lugaresElegidos = signal<string[]>([]);
+  protected readonly modoSeleccion = signal<'mazo' | 'lista'>('mazo');
+  protected readonly favoritos = inject(FavoritosService);
   protected readonly descartadas = signal<string[]>([]);
   protected readonly yapasMostradas = signal<Record<string, number>>({});
   private readonly yapaMensajes = signal<Record<string, string>>({});
@@ -80,6 +108,25 @@ export class TravesiaPage {
   protected readonly mensajeGuardado = signal('');
   protected readonly borradoPendiente = signal<string | null>(null);
   private validacionId = 0;
+
+  protected readonly estados = computed<EstadoDia[]>(() =>
+    (this.plan()?.dias ?? []).map((dia, i) => estadoDia(dia, i + 1, this.validacion(), this.validando())));
+  protected readonly diaVisible = computed(() => {
+    const dias = this.plan()?.dias ?? [];
+    return Math.min(this.diaActivo(), Math.max(dias.length - 1, 0));
+  });
+  protected readonly lugaresDelDia = computed(() => {
+    const dia = this.plan()?.dias[this.diaVisible()];
+    if (!dia) return [];
+    return dia.eventos.map(e => this.lugares().find(l => l.slug === e.lugar)).filter((l): l is Lugar => Boolean(l));
+  });
+  /** Favoritos (corazón en Zonas y Explorar) primero; después el catálogo por zona. */
+  protected readonly lugaresParaMazo = computed(() => {
+    const favoritos = new Set(this.favoritos.lista());
+    return [...this.lugares()].sort((a, b) => Number(favoritos.has(b.slug)) - Number(favoritos.has(a.slug)));
+  });
+  protected readonly cantidadDestinos = computed(() =>
+    new Set(this.plan()?.dias.flatMap(d => d.eventos.map(e => e.lugar)) ?? []).size);
   private cargaTravesiasId = 0;
 
   constructor() {
@@ -99,6 +146,8 @@ export class TravesiaPage {
       next: lugares => {
         this.lugares.set(lugares);
         this.cargando.set(false);
+        this.restaurarPendiente();
+        this.consumirAgregar();
       },
       error: () => {
         this.errorCatalogo.set('No pudimos cargar los lugares para armar tu travesía. Revisá tu conexión e intentá de nuevo.');
@@ -180,6 +229,7 @@ export class TravesiaPage {
         : 'No pudimos armar un plan con ese rango de fechas. Revisalo para continuar.');
       return;
     }
+    this.avisoPlan.set('');
     this.plan.set(propuesta);
     this.validar(propuesta);
   }
@@ -188,6 +238,13 @@ export class TravesiaPage {
     this.lugaresElegidos.update(actuales => actuales.includes(lugar.slug)
       ? actuales.filter(slug => slug !== lugar.slug)
       : [...actuales, lugar.slug]);
+    this.error.set('');
+  }
+
+  protected marcarLugar({ slug, elegido }: DecisionLugar): void {
+    this.lugaresElegidos.update(actuales => elegido
+      ? (actuales.includes(slug) ? actuales : [...actuales, slug])
+      : actuales.filter(s => s !== slug));
     this.error.set('');
   }
 
@@ -390,19 +447,140 @@ export class TravesiaPage {
     const [evento] = dias[diaOrigen].eventos.splice(indiceEvento, 1);
     dias[diaDestino].eventos.push(evento);
     dias[diaDestino].eventos.sort((a, b) => a.hora.localeCompare(b.hora));
-    const actualizado = { ...actual, dias };
-    this.plan.set(actualizado);
-    this.validar(actualizado);
+    // La vista sigue al evento: el día destino queda activo (timeline y mapa).
+    this.diaActivo.set(diaDestino);
+    this.aplicarEdicion({ ...actual, dias });
   }
 
   protected borrarEvento(diaIndice: number, eventoIndice: number): void {
     const actual = this.plan();
     if (!actual) return;
-    const dias = actual.dias.map(dia => ({ ...dia, eventos: [...dia.eventos] }));
-    dias[diaIndice].eventos.splice(eventoIndice, 1);
-    const actualizado = { ...actual, dias };
-    this.plan.set(actualizado);
-    this.validar(actualizado);
+    const resultado = quitarEvento(actual, diaIndice, eventoIndice);
+    if (!resultado) return;
+    this.ultimoQuitado.set(resultado.quitado);
+    this.aplicarEdicion(resultado.plan);
+  }
+
+  /** Deshacer la última eliminación: vuelve al mismo día y posición. */
+  protected deshacerQuitar(): void {
+    const actual = this.plan();
+    const quitado = this.ultimoQuitado();
+    if (!actual || !quitado) return;
+    this.ultimoQuitado.set(null);
+    this.diaActivo.set(quitado.diaIndex);
+    this.aplicarEdicion(reponerEvento(actual, quitado));
+  }
+
+  protected moverDentroDelDia(diaIndex: number, eventoIndex: number, direccion: -1 | 1): void {
+    const actual = this.plan();
+    if (!actual) return;
+    const nuevo = moverEnDia(actual, diaIndex, eventoIndex, direccion);
+    if (nuevo !== actual) this.aplicarEdicion(nuevo);
+  }
+
+  protected sumarDia(): void {
+    const actual = this.plan();
+    if (!actual) return;
+    const nuevo = agregarDia(actual);
+    this.fechaFin.set(nuevo.dias.at(-1)?.fecha ?? this.fechaFin());
+    this.diaActivo.set(nuevo.dias.length - 1);
+    this.aplicarEdicion(nuevo);
+  }
+
+  protected seleccionarDia(indice: number): void {
+    this.diaActivo.set(indice);
+  }
+
+  /** Comparte el itinerario como texto (sin enlace público). */
+  protected async compartir(): Promise<void> {
+    const plan = this.plan();
+    if (!plan) return;
+    const texto = textoCompartir(plan, slug => this.nombreLugar(slug));
+    try {
+      if (typeof navigator.share === 'function') {
+        await navigator.share({ title: 'Mi travesía por Jujuy', text: texto });
+        this.mensajeCompartir.set('Itinerario compartido.');
+      } else {
+        await navigator.clipboard.writeText(texto);
+        this.mensajeCompartir.set('Copiamos el itinerario: pegalo donde quieras.');
+      }
+    } catch (error) {
+      if ((error as DOMException)?.name === 'AbortError') return;
+      this.mensajeCompartir.set('No pudimos compartir desde este navegador.');
+    }
+  }
+
+  protected fotoEvento(slug: string) {
+    const lugar = this.lugares().find(l => l.slug === slug);
+    return lugar ? fotoDeLugar(lugar) : null;
+  }
+
+  /** Toda edición invalida la validación vigente y vuelve a comprobar (spec 055 T04). */
+  private aplicarEdicion(plan: PlanTravesia): void {
+    this.mensajeGuardado.set('');
+    this.mensajeCompartir.set('');
+    this.plan.set(plan);
+    this.validar(plan);
+  }
+
+  /** Intención `?agregar=slug` desde otra pantalla: se consume una sola vez. */
+  private consumirAgregar(): void {
+    if (this.agregarConsumido) return;
+    const slug = this.route.snapshot?.queryParamMap.get('agregar')?.trim();
+    if (!slug) return;
+    this.agregarConsumido = true;
+    void this.router.navigate([], { relativeTo: this.route, queryParams: { agregar: null }, queryParamsHandling: 'merge', replaceUrl: true });
+    const lugar = this.lugares().find(l => l.slug === slug);
+    if (!lugar) {
+      this.avisoPlan.set('No encontramos ese lugar en el catálogo.');
+      return;
+    }
+    const actual = this.plan();
+    if (actual) {
+      const { plan, duplicado } = agregarLugar(actual, this.diaVisible(), lugar);
+      if (duplicado) {
+        this.avisoPlan.set(`${lugar.nombre} ya está en el día ${this.diaVisible() + 1}. Podés moverlo o sumarlo a otro día.`);
+        return;
+      }
+      this.avisoPlan.set(`Sumamos ${lugar.nombre} al día ${this.diaVisible() + 1}.`);
+      this.aplicarEdicion(plan);
+      return;
+    }
+    if (!this.lugaresElegidos().includes(lugar.slug)) this.lugaresElegidos.update(l => [...l, lugar.slug]);
+    this.avisoPlan.set(`Sumamos ${lugar.nombre} a tu selección. Elegí las fechas para armar el plan.`);
+  }
+
+  private almacen(): Storage | null {
+    try { return this.documento.defaultView?.sessionStorage ?? null; } catch { return null; }
+  }
+
+  private restaurarPendiente(): void {
+    const borrador = leerPendiente(this.almacen());
+    if (!borrador) return;
+    borrarPendiente(this.almacen());
+    this.fechaInicio.set(borrador.fechaInicio);
+    this.fechaFin.set(borrador.fechaFin);
+    this.llegada.set(borrador.llegada);
+    this.intereses.set(borrador.intereses);
+    this.lugaresElegidos.set(borrador.lugaresElegidos);
+    if (borrador.plan) {
+      this.paso.set(4);
+      this.plan.set(borrador.plan);
+      this.validar(borrador.plan);
+      this.avisoPlan.set('Recuperamos el plan que estabas armando.');
+    }
+  }
+
+  /** Antes del redirect a Google se conserva el borrador (spec 055 T11). */
+  private conservarAntesDeEntrar(): boolean {
+    return guardarPendiente(this.almacen(), {
+      plan: this.plan(),
+      lugaresElegidos: this.lugaresElegidos(),
+      fechaInicio: this.fechaInicio(),
+      fechaFin: this.fechaFin(),
+      llegada: this.llegada(),
+      intereses: this.intereses(),
+    });
   }
 
   protected editarRespuestas(): void {
@@ -425,6 +603,10 @@ export class TravesiaPage {
   }
 
   protected async entrarConGoogle(): Promise<void> {
+    if (this.plan() && !this.conservarAntesDeEntrar()) {
+      this.errorTravesias.set('Tu navegador no permite guardar el borrador antes de entrar: si seguís, el plan se pierde. Compartilo o copialo primero.');
+      return;
+    }
     await this.auth.entrarConGoogle();
   }
 
@@ -433,9 +615,10 @@ export class TravesiaPage {
     const usuario = this.auth.sesion();
     if (!plan) return;
     if (!usuario) {
-      if (this.auth.configurado) await this.auth.entrarConGoogle();
+      if (this.auth.configurado) await this.entrarConGoogle();
       return;
     }
+    if (this.guardandoTravesia()) return;
 
     this.guardandoTravesia.set(true);
     this.errorTravesias.set('');
@@ -537,6 +720,20 @@ export class TravesiaPage {
     return this.transporte()[this.claveTramo(tramo)] ?? null;
   }
 
+  protected clasesTramo(tramo: TramoTravesia): ReturnType<typeof clasesServicio> {
+    return clasesServicio({
+      procedencia: tramo.procedencia,
+      salida: {
+        hora: tramo.hora_salida,
+        estado: tramo.procedencia === 'dataset'
+          ? 'publicado'
+          : tramo.procedencia === 'manual-verificado' ? 'manual-verificado' : null,
+      },
+      llegada: { hora: tramo.hora_llegada, estado: 'estimada' },
+      cobertura: 'confirmada',
+    });
+  }
+
   protected etiquetaLlegada(value: Llegada): string {
     return { avion: 'Avión', terminal: 'Terminal', auto: 'Auto propio' }[value];
   }
@@ -564,6 +761,7 @@ export class TravesiaPage {
         this.plan.set(resultado.plan);
         this.validando.set(false);
         this.cargarTransporte(resultado.tramos, validacionId);
+        this.medirRecorrido(resultado.plan, validacionId);
       },
       error: () => {
         if (validacionId !== this.validacionId) return;
@@ -595,6 +793,19 @@ export class TravesiaPage {
         if (validacionId !== this.validacionId) return;
         this.errorTransporte.set('No pudimos cargar el detalle de los próximos colectivos; los conflictos y horarios publicados siguen visibles.');
       },
+    });
+  }
+
+  /** Kilómetros por ruta (OSRM) entre los destinos; sin respuesta no se muestran. */
+  private medirRecorrido(plan: PlanTravesia, validacionId: number): void {
+    const puntos = puntosDelPlan(plan, this.lugares());
+    if (puntos.length < 2) {
+      this.distancia.set(null);
+      return;
+    }
+    this.transporteApi.getDistancia(puntos).pipe(takeUntilDestroyed(this.destroyRef)).subscribe({
+      next: distancia => { if (validacionId === this.validacionId) this.distancia.set(distancia); },
+      error: () => { if (validacionId === this.validacionId) this.distancia.set(null); },
     });
   }
 

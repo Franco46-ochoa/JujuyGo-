@@ -1,382 +1,212 @@
+﻿<app-site-header variante="sobre-foto" />
+
 <header class="hero">
-  <a class="hero-image-link" [href]="fotoHero.fuente" aria-label="Ver fuente original de la foto de la RN52 y Cuesta de Lipán">
-    <img class="hero-image" [src]="fotoHero.src" [srcset]="fotoHero.srcset"
-      sizes="100vw" [width]="fotoHero.ancho" [height]="fotoHero.alto"
-      [alt]="fotoHero.nombre" fetchpriority="high" decoding="async">
-  </a>
-  <div class="hero-veil" aria-hidden="true"></div>
-  <app-site-header variante="sobre-foto" />
-  <div class="hero-content">
-    <p class="eyebrow">Tu yapa para recorrer Jujuy</p>
-    <h1>Descubrí Jujuy.<br><em>El norte que te queda</em></h1>
-    <p class="hero-copy">Los lugares que se sueñan, los colectivos que sí pasan y el día que cierra. Todo se arma sobre horarios reales.</p>
-    <a class="hero-cta" routerLink="/travesia">Armá tu travesía <span aria-hidden="true">→</span></a>
+  @if (fotoHero; as foto) {
+    <img class="hero-foto" [src]="foto.src" [srcset]="foto.srcset" sizes="100vw"
+      [width]="foto.ancho" [height]="foto.alto" [alt]="foto.alt" fetchpriority="high" decoding="async">
+  }
+  <div class="hero-velo" aria-hidden="true"></div>
+  <div class="hero-contenido">
+    <p class="hero-eyebrow">Jujuy · Argentina</p>
+    <h1 class="serif">Revista para soñar,<br>instrumento para moverse.</h1>
+    <p class="hero-bajada">Elegí qué lugares querés conocer. Te ayudamos a consultar cómo llegar y a ordenar tu viaje por días.</p>
+    <form class="buscador" role="search" (submit)="buscar($event)" novalidate>
+      <label class="solo-lector" for="buscar-home">¿Qué querés descubrir?</label>
+      <app-icono class="buscador-lupa" nombre="lupa" [tamano]="20" />
+      <input #campoBusqueda id="buscar-home" type="search" autocomplete="off" placeholder="¿Qué querés descubrir?"
+        [value]="busqueda()" (input)="escribir($event)"
+        [attr.aria-invalid]="errorBusqueda() ? 'true' : null"
+        [attr.aria-describedby]="errorBusqueda() ? 'error-busqueda' : null">
+      <button type="submit" class="buscador-boton" aria-label="Buscar">
+        <app-icono nombre="lupa" [tamano]="20" [trazo]="2.2" />
+      </button>
+    </form>
+    @if (errorBusqueda()) {
+      <p id="error-busqueda" class="buscador-error" role="alert">{{ errorBusqueda() }}</p>
+    }
   </div>
-  <div class="hero-caption">
-    <span>RN52</span><span class="caption-rule" aria-hidden="true"></span>
-    <span>Cuesta de Lipán</span>
-  </div>
+  <svg class="hero-cerros" viewBox="0 0 300 70" aria-hidden="true" focusable="false">
+    <path d="M0 66 C30 58 52 30 82 28 C104 26 112 46 132 44 C156 42 170 8 198 6 C224 4 240 34 262 44 C278 52 290 50 300 48" />
+  </svg>
+  <svg class="hero-borde" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 34V16l26 3 34-7 48 6 30-4 52 8 40-9 46 7 28-3 60 6 36-8 54 7 32-5 44 4 58-6 30 7 48-4 40 5 62-8 36 6 50-3 44 5 34-7 56 6 30-4 52 7 40-6 46 5 38-4 54 6 36-5 42 3V34Z" />
+  </svg>
 </header>
-<p class="hero-credit">
-  <span>Foto: {{ fotoHero.autor }}</span>
-  <a [href]="fotoHero.fuente">Fuente: Wikimedia Commons</a>
-  <a [href]="fotoHero.licenciaUrl">{{ fotoHero.licencia }}</a>
-</p>
+<div class="hero-credito"><app-credito-foto [foto]="fotoHero" /></div>
 
-<main>
-  <section class="section" id="zonas" aria-labelledby="zones-title">
-    <div class="section-heading">
-      <div>
-        <p class="kicker">Las cuatro regiones</p>
-        <h2 id="zones-title">Cada zona es <em>otro país</em></h2>
-      </div>
-      <p class="section-intro">Del altiplano a la selva. Elegí la que te llama; cada lugar cuenta cómo llegar.</p>
-    </div>
-
-    @if (loading()) {
-      <p class="status" role="status">Cargando las zonas de Jujuy…</p>
-    } @else if (errorMessage()) {
-      <div class="status status-error" role="alert">
-        <p>{{ errorMessage() }}</p>
-        <button type="button" (click)="cargarCatalogo()">Reintentar</button>
-      </div>
-    } @else {
-      <div class="zone-collage">
-        @for (zona of zonas(); track zona.slug; let index = $index) {
-          <button
-            type="button"
-            class="zone-card"
-            [class.zone-card-large]="index === 0"
-            (click)="abrirZona(zona, $event.currentTarget)"
-            [attr.aria-label]="'Explorar ' + zona.nombre"
-            [attr.aria-haspopup]="'dialog'"
-          >
-            <img
-              [src]="fotoUrl(zona.lugar_destacado?.foto, zona.slug)"
-              [srcset]="fotoSrcset(zona.lugar_destacado?.foto, zona.slug)"
-              [attr.sizes]="index === 0 ? sizesZonaGrande : sizesZonaChica"
-              [alt]="zona.lugar_destacado?.nombre || zona.nombre"
-              [attr.loading]="index === 0 ? 'eager' : 'lazy'"
-              decoding="async"
-            >
-            <span class="zone-content">
-              <span class="zone-name">{{ zona.nombre }}</span>
-              <span class="zone-description">{{ zona.descripcion }}</span>
-              @if (zona.lugar_destacado; as lugar) {
-                <span class="zone-facts">
-                  @if (lugar.altitud_m) { <span>{{ lugar.altitud_m | number }} m</span> }
-                  <span>{{ lugar.nombre }}</span>
-                </span>
-                <span class="zone-arrival">{{ lugar.como_llegar }}</span>
-              }
-            </span>
-            <span class="zone-arrow" aria-hidden="true">↗</span>
-          </button>
-        } @empty {
-          <p class="status">Todavía no hay zonas para mostrar.</p>
-        }
-      </div>
-    }
-  </section>
-
-  <section class="section" id="fotos" aria-labelledby="fotos-title">
-    <app-fotos-actividades />
-  </section>
-
-  <section class="section movements" aria-labelledby="movements-title">
-    <div class="section-heading">
-      <div>
-        <p class="kicker">Cómo funciona</p>
-        <h2 id="movements-title">Un viaje en <em>cuatro movimientos</em></h2>
-      </div>
-      <p class="section-intro">Ni folleto ni trámite: la historia completa, de la idea a la parada.</p>
-    </div>
-    <div class="movement-list">
-      <article class="movement">
-        <span class="movement-number">i.</span>
-        <h3>Imaginá</h3>
-        <p>Las cuatro regiones en capítulos: qué se ve, cuándo ir, qué no te podés perder.</p>
-      </article>
-      <article class="movement">
-        <span class="movement-number">ii.</span>
-        <h3>Armalo</h3>
-        <p>Elegí fechas; el plan se arma solo sobre los horarios reales del colectivo.</p>
-      </article>
-      <article class="movement">
-        <span class="movement-number">iii.</span>
-        <h3>Vivilo</h3>
-        <p>La guía en la parada: qué línea, a qué hora, dónde bajar, cuánto falta.</p>
-      </article>
-      <article class="movement">
-        <span class="movement-number">iv.</span>
-        <h3>Acordate</h3>
-        <p>Tu travesía guardada, compartible, con lo que viviste de verdad.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section map-section" id="mapa" aria-labelledby="map-title">
-    <div class="section-heading">
-      <div>
-        <p class="kicker">Territorio vivo</p>
-        <h2 id="map-title">El mapa de <em>nuestras cuatro regiones</em></h2>
-      </div>
-      <p class="section-intro">
-        Pueblos, salares, quebradas y selva. Los {{ lugares().length }} atractivos del catálogo georreferenciados con distancias y altitudes.
-      </p>
-    </div>
-
-    @if (!loading() && !errorMessage()) {
-      <div class="map-interactive-layout">
-        <!-- Componente de mapa Leaflet / OSM estilizado Yapa -->
-        <div class="map-container-wrap">
-          <yapa-mapa
-            [lugares]="lugares()"
-            [lugarSeleccionado]="lugarSeleccionado()"
-            (lugarSelected)="onLugarSelectedDelMapa($event)"
-            altura="540px"
-          ></yapa-mapa>
-        </div>
-
-        <!-- Directorio interactivo sincronizado con el mapa -->
-        <div class="map-places-sidebar" aria-label="Directorio territorial sincronizado">
-          <div class="map-places-header">
-            <span class="map-places-count">
-              <strong>{{ lugares().length }}</strong> lugares georreferenciados
-            </span>
-            <small class="map-hint">Pasá el cursor o tocá para ubicar</small>
-          </div>
-          <div class="map-places-list" role="list">
-            @for (lugar of lugares(); track lugar.slug) {
-              <div
-                class="map-place-card"
-                [id]="'lugar-item-' + lugar.slug"
-                [class.active]="lugarSeleccionado()?.slug === lugar.slug"
-                (mouseenter)="onHoverLugar(lugar)"
-                (mouseleave)="onLeaveLugarCard()"
-                (focusout)="onLeaveLugarCard()"
-                (click)="onClickLugarItem(lugar)"
-                (keydown.enter)="onTeclaLugarItem(lugar, $event)"
-                (keydown.space)="onTeclaLugarItem(lugar, $event)"
-                tabindex="0"
-                role="listitem"
-                [attr.aria-label]="lugar.nombre + ', ' + lugar.zona"
-              >
-                <div class="map-card-info">
-                  <span class="map-card-kicker">{{ lugar.zona }} · {{ lugar.datos_json.localidad || 'Jujuy' }}</span>
-                  <strong class="map-card-title">{{ lugar.nombre }}</strong>
-                  @if (lugar.altitud_m) {
-                    <span class="map-card-alt">{{ lugar.altitud_m | number }} msnm</span>
-                  }
-                </div>
-                <a
-                  class="map-card-link"
-                  [routerLink]="['/lugares', lugar.slug]"
-                  [attr.aria-label]="'Ver detalle de ' + lugar.nombre"
-                  (click)="$event.stopPropagation()"
-                >
-                  Detalle →
-                </a>
-              </div>
-            }
-          </div>
-        </div>
-      </div>
-    }
-  </section>
-
-  <section class="section highlights" id="imperdibles" aria-labelledby="highlights-title">
-    <div class="section-heading">
-      <div>
-        <p class="kicker">Imperdibles</p>
-        <h2 id="highlights-title">Los lugares que <em>se cuentan</em></h2>
-      </div>
-      <p class="section-intro">Con su dato honesto: cuánto toma, cómo se llega y cuándo conviene.</p>
-    </div>
-    @if (!loading() && !errorMessage()) {
-      <div class="place-list">
-        @for (lugar of lugares().slice(0, 6); track lugar.slug; let index = $index) {
-          <a
-            class="place-row"
-            [class.place-row-active]="lugarSeleccionado()?.slug === lugar.slug"
-            (mouseenter)="onHoverLugar(lugar)"
-            [routerLink]="['/lugares', lugar.slug]"
-          >
-            <span class="place-number">{{ index + 1 | number:'2.0-0' }}</span>
-            <img class="place-thumb" [src]="fotoUrl(lugar.foto, lugar.zona_slug)" [srcset]="fotoSrcset(lugar.foto, lugar.zona_slug)" sizes="96px" [alt]="lugar.nombre" loading="lazy" decoding="async">
-            <span class="place-title">
-              <strong>{{ lugar.nombre }}</strong>
-              <small>{{ lugar.zona }} · {{ lugar.datos_json.localidad || 'Jujuy' }}</small>
-            </span>
-            <span class="place-description">{{ lugar.descripcion }}</span>
-            <span class="place-meta">
-              <strong>{{ lugar.altitud_m ? (lugar.altitud_m | number) + ' m' : '—' }}</strong>
-              <span>{{ lugar.mejor_epoca }}</span>
-            </span>
-            <span class="place-arrow" aria-hidden="true">→</span>
+<main id="contenido">
+  <nav class="accesos" aria-label="Secciones de JujuyGo">
+    <ul>
+      @for (a of accesos; track a.ruta) {
+        <li>
+          <a [routerLink]="a.ruta">
+            <app-icono [nombre]="a.icono" [tamano]="30" [trazo]="1.7" />
+            <span><strong>{{ a.titulo }}</strong><small>{{ a.bajada }}</small></span>
           </a>
-        } @empty {
-          <p class="status">Todavía no hay lugares para mostrar.</p>
-        }
+        </li>
+      }
+    </ul>
+  </nav>
+
+  <div class="banda-partida">
+    <section class="regiones" id="zonas" aria-labelledby="regiones-titulo">
+      <div class="regiones-texto">
+        <p class="rotulo">Regiones</p>
+        <h2 id="regiones-titulo" class="serif">Un territorio,<br>mil colores</h2>
+        <p>Desde la Quebrada hasta la Puna, pasando por los Valles y las Yungas: cuatro regiones con paisajes, pueblos y caminos distintos.</p>
+        <a class="pildora pildora-contorno" routerLink="/zonas">Conocé las zonas <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
       </div>
-    }
-  </section>
+      <app-regions-collage class="regiones-collage" [fotos]="collage" />
+    </section>
 
-  <figure class="photo-quote">
-    <img src="/img/puna.jpg" srcset="/img/puna-640.webp 640w, /img/puna-1280.webp 1280w, /img/puna-1920.webp 1920w" sizes="100vw" alt="Paisaje de altura en la Puna jujeña" loading="lazy" decoding="async">
-    <div class="photo-quote-veil" aria-hidden="true"></div>
-    <blockquote>“Un viaje no es una sucesión de visitas, es la historia que se cuenta después.”</blockquote>
-    <figcaption>Jujuy · una historia que sigue cuando volvés</figcaption>
-  </figure>
+    <section class="mapa-ilustrado" id="mapa" aria-labelledby="mapa-titulo">
+      <div class="mapa-texto">
+        <h2 id="mapa-titulo" class="serif">Explorá el mapa</h2>
+        <p>Encontrá los lugares de Jujuy, las paradas de colectivo y cómo llegar a cada uno.</p>
+        <a class="pildora pildora-verde" routerLink="/mapas">Abrir mapa <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
+      </div>
+      <figure class="mapa-dibujo">
+        <svg [attr.viewBox]="contornoViewBox" role="img" [attr.aria-label]="'Contorno de la provincia de Jujuy con ' + nombresPines">
+          <path class="contorno" [attr.d]="contorno" />
+          @for (p of pines; track p.slug; let i = $index) {
+            <g [attr.class]="'pin pin-' + p.region" [attr.transform]="'translate(' + p.x + ' ' + p.y + ')'" [style.--i]="i">
+              @if (p.region === 'capital') {
+                <rect x="-15" y="-15" width="30" height="30" rx="4" transform="rotate(45)" />
+              } @else {
+                <circle class="pin-halo" r="26" />
+                <circle class="pin-punto" r="14" />
+              }
+              <text [attr.x]="p.lado === 'der' ? 30 : -30" [attr.y]="p.lado === 'izq-abajo' ? 56 : 14" [attr.text-anchor]="p.lado === 'der' ? 'start' : 'end'">{{ p.etiqueta }}</text>
+            </g>
+          }
+        </svg>
+        <ul class="mapa-leyenda" aria-hidden="true">
+          <li><span class="muestra muestra-quebrada"></span>Quebrada</li>
+          <li><span class="muestra muestra-puna"></span>Puna</li>
+          <li><span class="muestra muestra-valles"></span>Valles</li>
+          <li><span class="muestra muestra-yungas"></span>Yungas</li>
+          <li><span class="muestra muestra-capital"></span>Capital</li>
+        </ul>
+        <figcaption>Ubicaciones reales del catálogo · Contorno: © OpenStreetMap</figcaption>
+      </figure>
+    </section>
+  </div>
 
-  <section class="section stays" id="hospedajes" aria-labelledby="stays-title">
-    <div class="section-heading">
+  <section class="imperdibles" id="imperdibles" aria-labelledby="imperdibles-titulo">
+    <div class="imperdibles-cabecera">
       <div>
-        <p class="kicker">Dónde dormir</p>
-        <h2 id="stays-title">Tu <em>base</em> en la Quebrada</h2>
+        <p class="rotulo">Imperdibles</p>
+        <h2 id="imperdibles-titulo" class="serif">Experiencias<br><em>que no te podés perder</em></h2>
       </div>
-      <p class="section-intro">Una base en la Quebrada para salir a recorrer. Consultá disponibilidad directamente con cada alojamiento.</p>
+      <a class="ver-todos" routerLink="/imperdibles">Ver todos los imperdibles <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
     </div>
-    @if (hospedajesLoading()) {
-      <p class="status" role="status">Cargando hospedajes…</p>
-    } @else if (hospedajesError()) {
-      <div class="status status-error" role="alert">
-        <p>{{ hospedajesError() }}</p>
-        <button type="button" (click)="cargarHospedajes()">Reintentar</button>
-      </div>
-    } @else {
-      <div class="stay-list">
-        @for (hospedaje of hospedajes(); track hospedaje.slug) {
-          <article class="stay">
-            <span class="stay-mark" aria-hidden="true">{{ iniciales(hospedaje.nombre) }}</span>
-            <div class="stay-info">
-              <p class="stay-location">{{ hospedaje.localidad }} · {{ etiquetaHospedaje(hospedaje.tipo) }}</p>
-              <h3>{{ hospedaje.nombre }}</h3>
-              @if (hospedaje.descripcion) { <p class="stay-description">{{ hospedaje.descripcion }}</p> }
-              <span class="stay-availability">Consultá disponibilidad</span>
-              <small class="data-source">{{ hospedaje.verificado ? 'Dato verificado' : 'Pendiente de verificar' }} · Fuente: {{ hospedaje.fuente }}</small>
-            </div>
-          </article>
-        } @empty {
-          <p class="status">Todavía no hay hospedajes cargados para esta zona.</p>
-        }
-      </div>
-    }
-  </section>
 
-  <section class="section guides" id="guias" aria-labelledby="guides-title">
-    <div class="section-heading">
-      <div>
-        <p class="kicker">Guías registrados</p>
-        <h2 id="guides-title">Los que conocen <em>el cerro</em></h2>
-      </div>
-      <p class="section-intro">Guías registrados por zona y especialidad. Cada dato conserva su fuente y estado de verificación.</p>
-    </div>
-    @if (guiasLoading()) {
-      <p class="status" role="status">Consultando registros de guías…</p>
-    } @else if (guiasError()) {
-      <div class="status status-error" role="alert">
-        <p>{{ guiasError() }}</p>
-        <button type="button" (click)="cargarGuias()">Reintentar</button>
-      </div>
-    } @else if (guias().length) {
-      <div class="guide-list">
-        @for (guia of guias(); track guia.id) {
-          <article class="guide">
-            <span class="guide-mark" aria-hidden="true">{{ iniciales(guia.nombre) }}</span>
-            <div>
-              <h3>{{ guia.nombre }}</h3>
-              <p>{{ guia.especialidad || 'Especialidad no informada' }}</p>
-              <small class="data-source">{{ guia.verificado ? 'Dato verificado' : 'Pendiente de verificar' }} · Fuente: {{ guia.fuente }}</small>
-            </div>
-          </article>
+    <div class="carrusel" #carrusel [class.visible]="carruselRevelado()" [class.en-pantalla]="carruselVisible()">
+      @switch (estadoCatalogo()) {
+        @case ('cargando') {
+          <p class="estado" role="status">Cargando lugares…</p>
         }
-      </div>
-    } @else {
-      <div class="guides-empty">
-        <p>No mostramos nombres sin una fuente confiable. Consultá el registro provincial para encontrar guías habilitados.</p>
-        <a href="https://turismo.jujuy.gob.ar/" target="_blank" rel="noopener noreferrer">Registro Provincial de Guías <span aria-hidden="true">↗</span></a>
-      </div>
-    }
-  </section>
-
-  <section class="transport-band" aria-labelledby="transport-title">
-    <div class="transport-inner">
-      <div class="transport-copy">
-        <p class="kicker">Por eso funciona</p>
-        <h2 id="transport-title">El plan que respeta <em>el reloj del colectivo</em></h2>
-        <p>Cada tramo se apoya en horarios publicados. Si el día no cierra, te avisamos antes de salir.</p>
-        <a routerLink="/travesia">Armá tu travesía <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="transport-schedule">
-        <h3>Próximos servicios · Terminal a Tilcara</h3>
-        @if (transporteLoading()) {
-          <p role="status">Consultando horarios publicados…</p>
-        } @else if (transporteError()) {
-          <div class="transport-error" role="alert">
-            <p>{{ transporteError() }}</p>
-            <button type="button" (click)="cargarTransporte()">Reintentar</button>
+        @case ('error') {
+          <div class="estado" role="alert">
+            <p>No pudimos cargar los lugares destacados.</p>
+            <button type="button" class="pildora pildora-contorno-tinta" (click)="cargarCatalogo()">Reintentar</button>
+            <a routerLink="/explorar">Ir a Explorar</a>
           </div>
-        } @else if (proximos()?.servicios?.length) {
-          <ol>
-            @for (servicio of proximos()!.servicios.slice(0, 3); track servicio.servicio_id + servicio.hora_salida) {
-              <li>
-                <strong>{{ servicio.hora_salida }}</strong>
-                <span>{{ servicio.linea_nombre }} · llegada {{ servicio.hora_llegada }}</span>
-                <small>{{ servicio.confianza }} · {{ servicio.fuente }}</small>
-              </li>
-            }
-          </ol>
-          <small class="schedule-note">Fuente y confianza corresponden al horario publicado; consultá vigencia antes de viajar.</small>
-        } @else {
-          <p>No hay más salidas publicadas para hoy en este tramo. Confirmá los horarios antes de viajar.</p>
         }
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- Panel de zona: se abre en la misma página, sin navegar -->
-@if (zonaAbierta(); as zona) {
-  <div class="zona-backdrop" (click)="cerrarZona()" aria-hidden="true"></div>
-  <aside class="zona-panel" #zonaPanel role="dialog" aria-modal="true" [attr.aria-labelledby]="'panel-zona-' + zona.slug">
-    <button type="button" class="zona-cerrar" (click)="cerrarZona()" aria-label="Cerrar panel">×</button>
-
-    <div class="zona-panel-hero">
-      <img [src]="fotoUrl(zona.lugar_destacado?.foto, zona.slug)" [srcset]="fotoSrcset(zona.lugar_destacado?.foto, zona.slug)" sizes="(max-width: 560px) 100vw, 560px" [alt]="zona.lugar_destacado?.nombre || zona.nombre" loading="lazy" decoding="async">
-      <div class="zona-panel-veil" aria-hidden="true"></div>
-      <div class="zona-panel-titulo">
-        <p class="kicker">Región · {{ lugaresDeZona(zona).length }} lugares</p>
-        <h2 [id]="'panel-zona-' + zona.slug" tabindex="-1">{{ zona.nombre }}</h2>
-        <p>{{ zona.descripcion }}</p>
-      </div>
-    </div>
-
-    <div class="zona-panel-lista">
-      <p class="zona-lista-titulo">Qué ver en {{ zona.nombre }}</p>
-      @for (lugar of lugaresDeZona(zona); track lugar.slug) {
-        <a class="zona-lugar" [routerLink]="['/lugares', lugar.slug]" (click)="cerrarZona()">
-          <img class="zona-lugar-foto" [src]="fotoUrl(lugar.foto, lugar.zona_slug)" [srcset]="fotoSrcset(lugar.foto, lugar.zona_slug)" sizes="88px" [alt]="lugar.nombre" loading="lazy" decoding="async">
-          <span class="zona-lugar-info">
-            <strong>{{ lugar.nombre }}</strong>
-            <small>{{ lugar.datos_json.localidad || 'Jujuy' }}@if (lugar.altitud_m) { · {{ lugar.altitud_m | number }} msnm }</small>
-          </span>
-          <span class="zona-lugar-arrow" aria-hidden="true">→</span>
-        </a>
-      } @empty {
-        <p class="status">Todavía no hay lugares cargados en esta región.</p>
+        @default {
+          @if (destacados().length) {
+            <div class="cinta" [class.cinta-movil]="cintaMovil()" [style.--n]="destacados().length">
+              <ul class="pista" aria-label="Lugares destacados">
+                @for (d of destacados(); track d.id; let i = $index) {
+                  <li [style.--i]="i">
+                    <ng-container *ngTemplateOutlet="tarjeta; context: { $implicit: d }" />
+                  </li>
+                }
+                @if (cintaMovil()) {
+                  @for (d of destacados(); track d.id) {
+                    <li class="copia" aria-hidden="true" inert>
+                      <ng-container *ngTemplateOutlet="tarjeta; context: { $implicit: d }" />
+                    </li>
+                  }
+                }
+              </ul>
+            </div>
+            <ng-template #tarjeta let-d>
+              <a class="destacado" [routerLink]="d.ruta" [queryParams]="d.query">
+                @if (d.foto; as foto) {
+                  <img [src]="foto.src" [attr.srcset]="foto.srcset || null" sizes="(max-width: 640px) 78vw, 300px"
+                    [width]="foto.ancho" [height]="foto.alto" [alt]="foto.alt" loading="lazy" decoding="async">
+                }
+                <span class="destacado-texto">
+                  <strong class="serif">{{ d.titulo }}</strong>
+                  <small><app-icono nombre="pin" [tamano]="15" [trazo]="2" /> {{ d.bajada }}</small>
+                </span>
+              </a>
+              <app-credito-foto [foto]="d.foto" />
+            </ng-template>
+          } @else {
+            <div class="estado">
+              <p>Todavía no hay destacados para mostrar.</p>
+              <a routerLink="/explorar">Ver todos los lugares</a>
+            </div>
+          }
+        }
       }
     </div>
-  </aside>
-}
+  </section>
 
-<footer class="site-footer">
-  <div class="footer-top">
-    <a class="footer-brand" routerLink="/">JujuyGo<span></span></a>
-    <p>El extra que te regala Jujuy: lugares que se sueñan, colectivos que sí pasan, días que cierran.</p>
+  <div class="banda-final">
+    <section class="dormir" id="hospedajes" aria-labelledby="dormir-titulo">
+      <div class="dormir-texto">
+        <p class="rotulo">Dormir</p>
+        <h2 id="dormir-titulo" class="serif">Descansá en Jujuy</h2>
+        <p>Elegí dónde hacer base según lo que querés recorrer y consultá cada alojamiento directamente.</p>
+        @if (basesDormir().length) {
+          <ul class="bases" aria-label="Localidades con alojamientos cargados">
+            @for (b of basesDormir(); track b.localidad) {
+              <li>
+                <a [routerLink]="['/dormir']" [queryParams]="{ localidad: b.localidad }">
+                  <app-icono nombre="pin" [tamano]="16" [trazo]="2" />
+                  <span>{{ b.localidad }}</span>
+                  <small>{{ b.cantidad }} {{ b.cantidad === 1 ? 'alojamiento' : 'alojamientos' }}</small>
+                  <app-icono class="bases-flecha" nombre="flecha" [tamano]="16" [trazo]="2" />
+                </a>
+              </li>
+            }
+          </ul>
+        }
+        <a class="pildora pildora-contorno-tinta" routerLink="/dormir">Ver todos los alojamientos <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
+      </div>
+      @if (fotoDormir; as foto) {
+        <figure class="dormir-postal">
+          <div class="postal-marco">
+            <img [src]="foto.src" [attr.srcset]="foto.srcset || null" sizes="(max-width: 900px) 70vw, 22vw"
+              [width]="foto.ancho" [height]="foto.alto" alt="Purmamarca, una de las localidades donde hacer base" loading="lazy" decoding="async">
+            <span class="postal-sello" aria-hidden="true">
+              <app-icono nombre="cama" [tamano]="22" [trazo]="1.8" />
+              <span>Hacé base</span>
+            </span>
+          </div>
+          <figcaption>Purmamarca (la localidad, no un alojamiento)<app-credito-foto [foto]="fotoDormir" /></figcaption>
+        </figure>
+      }
+    </section>
+
+    <section class="travesia" aria-labelledby="travesia-titulo">
+      <div class="travesia-texto">
+        <p class="travesia-rotulo">Armá tu travesía</p>
+        <h2 id="travesia-titulo" class="serif">Planificá tu viaje<br>paso a paso</h2>
+        <p>Elegí tus destinos, ordenalos por días y revisá cómo conectar cada parada en colectivo.</p>
+        <a class="pildora pildora-crema" routerLink="/travesia">Planificá tu viaje <app-icono nombre="flecha" [tamano]="18" [trazo]="2" /></a>
+      </div>
+      <img class="travesia-ilustracion" src="/editorial/ilustracion-combi.webp" width="900" height="410" alt="" loading="lazy" decoding="async">
+    </section>
   </div>
-  <div class="footer-bottom">
-    <span>Jujuy, Argentina</span>
-    <span>Quebrada de Humahuaca · UNESCO 2003</span>
-  </div>
-</footer>
+
+  <p class="trasladados">
+    <span id="fotos">La galería de fotos está en <a routerLink="/explorar" fragment="fotos">Explorar</a></span>
+    <span id="guias">y los guías de cada región, en <a routerLink="/zonas" fragment="guias">Zonas</a>.</span>
+  </p>
+</main>
+
+<app-site-footer />
