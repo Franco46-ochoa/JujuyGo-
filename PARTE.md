@@ -169,6 +169,19 @@ Auditoría read-only primero (`docs/auditoria-codigo-muerto.md`), después Franc
 - Verificación post-limpieza: backend 71/71, frontend 106/106 (18 archivos), build de producción OK.
 - **Commiteado** el 2026-11-20 como `71a850f` junto al rediseño (`f3ec028`) y la documentación (`c7d450e`).
 
+## Rediseño completo según maquetas (2026-11-20, sin commit)
+
+Pedido de Franco: todas las pestañas «tal cual la maqueta» (`Downloads/Maquetas web de JujuyGo.png` y `JujuyGo_ Revista para soñar.png`), logo y combi entregados. Decisiones suyas: **datos reales** donde la maqueta inventa, **Travesía v2 completa**, **header con desplegables sin «Yapas»**, celular solo responsive (la versión «app» queda para después).
+
+- **Assets**: `docs/maquetas-2026-11/preparar-assets.py` → `public/editorial/` (logo transparente, logo claro para el footer, combi sin fondo). Contorno ilustrado de Jujuy desde el límite real de OSM (`contorno-jujuy.py`, © OpenStreetMap) con pines en coordenadas del catálogo.
+- **Comunes**: tokens/píldoras en `styles.css`; `ui/icono`, `ui/page-hero` (neblina crema + borde rasgado), `ui/lugar-foto-card`, `ui/regions-collage` (7 s/700 ms, pausa, foco, viewport, reduced motion); `editorial/editorial.data.ts` (curaduría, categorías, heroes); header con desplegables Zonas/Imperdibles/Dormir + lupa a `/explorar`; footer verde con «Sobre JujuyGo», «Contacto» (avisos en GitHub) y «Preguntas frecuentes». Preload global del hero viejo eliminado.
+- **Pantallas**: Home R5, Explorar (nuevo), Zonas, Mapa (filtros + Desde/Hasta + mapa en tarjeta), Imperdibles (nuevo, duración real), Dormir (nuevo), Sobre y Preguntas frecuentes (nuevas), Travesía v2.
+- **Datos reales en lugar de los inventados**: Imperdibles muestra «Cómo llegar» y la duración del colectivo desde la Terminal según la llegada estimada del dataset (`acceso.ts`, p. ej. Pucará ~1 h 50 min). Travesía muestra km por ruta con OSRM (nuevo `GET /api/transporte/distancia`, `transporte/distancia.js`; sin respuesta → «Sin medir»). Dormir: tipo, localidad, fuente y verificación; **sin estrellas ni reseñas** (no hay datos), «Contacto no disponible» mientras no haya URL, cercanía deshabilitada con motivo.
+- **040 y 046 integrados** desde las ramas de preparación: badges/helper de procedencia y Cómo llegar honesto (tests con reloj fijo); validador con `sin-regreso`, `dia-vacio`, `condicional`, `fuente-no-disponible` y superpuestos.
+- **Travesía v2** (`travesia.v2.ts`): días con estado (confirmado/condicional/conflicto/sin regreso/sin visitas), día activo con timeline + mapa del día, subir/bajar, mover de día, quitar con deshacer, agregar día, `?agregar=slug` consumido una vez, borrador en `sessionStorage` antes de Google, guardar sin doble envío, compartir como texto (sin enlace público), resumen con duración/km/transporte/destinos.
+- **Verificación**: frontend 155/155, backend 121/121, `npm run build` OK, sin overflow horizontal a 390 px en las 9 rutas; capturas en `docs/maquetas-2026-11/capturas/`.
+- **Pendiente**: fotos de alojamientos y reseñas reales (no hay fuente); cuentas de redes sociales y un mail de contacto (el footer no muestra íconos sin cuentas reales); foto de habitación para la banda Dormir (se usa Purmamarca rotulada); versión móvil tipo app; equipo/testimonios (sin contenido autorizado); revisión visual de Franco y commit.
+
 ## Cierre de slices y limpieza de worktrees (2026-11-20)
 
 - **039-fuente-horarios mergeado** (`f1a7811`): capa `transporte/fuente.js` con procedencia, integridad del dataset por hash, `/api/hq/salidas` con un solo sentido, `/transporte/fuente` y `/proximos` con cobertura honesta (pendientes con motivo, nunca inventados). Conflictos resueltos conservando el trazado OSRM local (`/transporte/trazado`) y sin `salidas()`/`tarifaGenerica` en `hq.js`.
