@@ -1,6 +1,6 @@
 # Parte — JujuyGo
 
-Fecha: 2026-11-20 · master: `f2c7a3e` (rediseño + limpieza + preview commiteados; **slices 039 y 042 mergeados**) · producción: `75300bb` (**sin push**: lo desplegado es anterior a estos merges) · slices 040, 041, 043–055 sin lanzar; 036 descartado
+Fecha: 2026-11-30 · master: `ad1727a` (**rediseño integral deployado**: Home/Zonas/Dormir/Mapa/Travesía, páginas Explorar/Imperdibles/institucional, 27 lugares todos con foto, Valles ampliada a 13, zona «Quebrada») · producción: `ad1727a` (**push hecho 2026-11-30**: migración 005 aplicada en Supabase prod — 4 zonas, 27 lugares, 0 duplicados) · slices 040, 041, 043–055 sin lanzar; 036 descartado
 
 Marca: **JujuyGo**. "Yapa(s)" = solo el sistema de recomendaciones; los identificadores `yapa*`, `TipoYapa`, `/api/yapa/*` no se renombran.
 
