@@ -20,6 +20,10 @@ export function clasesServicio(servicio: ServicioPresentable): {
     salida = { texto: 'Sin conciliación con la fuente', clase: 'badge-sin-conciliar' };
   } else if (servicio.procedencia === 'manual-verificado') {
     salida = { texto: 'Dato verificado', clase: 'badge-manual' };
+  } else if (servicio.procedencia === 'terminal') {
+    salida = servicio.salida?.estado === 'publicado'
+      ? { texto: 'Publicado por el terminal', clase: 'badge-publicado' }
+      : { texto: 'Horario estimado', clase: 'badge-estimado' };
   } else if (servicio.procedencia === 'dataset' && servicio.salida?.estado === 'publicado') {
     salida = { texto: 'Salida publicada', clase: 'badge-publicado' };
   }
@@ -49,6 +53,10 @@ export function motivoPendiente(pendiente: PendienteInfo | null | undefined, des
       return 'Sentido del servicio sin confirmar';
     case 'seed-sin-conciliar':
       return 'Sin conciliación con la fuente';
+    case 'dias-no-verificados':
+      return 'La fuente no informa los días de circulación de este servicio';
+    case 'horario-no-disponible':
+      return 'La fuente no publica horario para esta parada';
     default:
       return 'Falta confirmar la cobertura de esta parada';
   }

@@ -146,7 +146,7 @@ describe('Transporte y horarios RN9 (Slice 04 + 039)', () => {
   });
 
   describe('Cálculo de próximos servicios (dataset autorizado)', () => {
-    test('GET /api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17 devuelve 6 confirmados con procedencia', async () => {
+    test('GET /api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17 devuelve 23 confirmados con procedencia', async () => {
       const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17');
       assert.equal(res.status, 200);
 
@@ -156,7 +156,7 @@ describe('Transporte y horarios RN9 (Slice 04 + 039)', () => {
       assert.equal(res.body.fecha, '2026-11-17');
 
       const { servicios, pendientes } = res.body;
-      assert.equal(servicios.length, 6);
+      assert.equal(servicios.length, 23);
       assert.ok(servicios.some(s => s.id === 'hq-0023'));
 
       for (const serv of servicios) {
@@ -183,6 +183,22 @@ describe('Transporte y horarios RN9 (Slice 04 + 039)', () => {
       const h16 = pendientes.find(s => s.id === 'hq-0016');
       assert.ok(h16);
       assert.equal(h16.pendiente.motivo, 'parada-intermedia');
+    });
+
+    test('GET /api/transporte/proximos con paradas del terminal (spec 056)', async () => {
+      const res = await request(app).get(
+        '/api/transporte/proximos?origen=term-libertador-general-san-martin&destino=term-san-salvador-de-jujuy&fecha=2026-12-07'
+      );
+      assert.equal(res.status, 200);
+      assert.equal(res.body.origen.slug, 'term-libertador-general-san-martin');
+      assert.equal(res.body.destino.slug, 'term-san-salvador-de-jujuy');
+      assert.ok(res.body.servicios.length > 0);
+      const balut = res.body.servicios.find(s => s.id === 'term-balut-0-1');
+      assert.ok(balut);
+      assert.equal(balut.procedencia, 'terminal');
+      assert.equal(balut.hora_salida, '11:00');
+      assert.equal(balut.hora_llegada, '12:00');
+      assert.ok(balut.fuente.includes('Terminal'));
     });
 
     test('GET /api/transporte/proximos dirección vuelta (Humahuaca -> SS.Jujuy)', async () => {
@@ -248,10 +264,10 @@ describe('Transporte y horarios RN9 (Slice 04 + 039)', () => {
       assert.equal(s0530.llegada.hora, null);
     });
 
-    test('SSJ→Purmamarca Pueblo no tiene ningún servicio confirmado (los 10 son pendientes)', async () => {
+    test('SSJ→Purmamarca Pueblo: 17 confirmados por paradas intermedias; los 10 destino-final siguen pendientes', async () => {
       const res = await request(app).get('/api/transporte/proximos?origen=terminal-jjs&destino=purmamarca-pueblo&fecha=2026-11-17');
       assert.equal(res.status, 200);
-      assert.equal(res.body.servicios.length, 0);
+      assert.equal(res.body.servicios.length, 17);
       const conMotivo = res.body.pendientes.filter(s =>
         s.procedencia === 'dataset' && ['destino-final-distinto', 'destino-final-ambiguo'].includes(s.pendiente?.motivo));
       assert.equal(conMotivo.length, 10);

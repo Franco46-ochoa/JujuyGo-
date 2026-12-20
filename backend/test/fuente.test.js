@@ -120,9 +120,9 @@ describe('reglas R1–R9', () => {
     }
   });
 
-  test('R3 SSJ→Tilcara martes: 6 confirmados, hq-0023 incluido; hq-0016 pendiente parada-intermedia', () => {
+  test('R3 SSJ→Tilcara martes: 23 confirmados, hq-0023 incluido; hq-0016 pendiente parada-intermedia', () => {
     const r = fuente.servicios({ origen: 'terminal-jjs', destino: 'tilcara', fecha: MARTES, limite: null });
-    assert.equal(r.servicios.length, 6);
+    assert.equal(r.servicios.length, 23);
     const h23 = servicio(r, 'hq-0023');
     assert.ok(h23);
     assert.equal(h23.procedencia, 'dataset');
@@ -179,19 +179,18 @@ describe('reglas R1–R9', () => {
     assert.equal(h23.frecuencia.texto, 'Lunes a viernes (no feriados)');
   });
 
-  test('R5/R3 Tilcara→Pueblo martes: 0 confirmados; hq-0595 pendiente parada-intermedia Q3', () => {
+  test('R5/R3 Tilcara→Pueblo martes: 19 confirmados; hq-0595 confirmado por parada intermedia', () => {
     const r = fuente.servicios({ origen: 'tilcara', destino: 'purmamarca-pueblo', fecha: MARTES, limite: null });
-    assert.equal(r.servicios.length, 0);
-    const h595 = pendiente(r, 'hq-0595');
+    assert.equal(r.servicios.length, 19);
+    const h595 = servicio(r, 'hq-0595');
     assert.ok(h595);
-    assert.equal(h595.pendiente.motivo, 'parada-intermedia');
-    assert.equal(h595.pendiente.pregunta, 'Q3');
+    assert.equal(h595.cobertura, 'confirmada');
     assert.ok(r.pendientes.length > 1, 'los demás registros 21→10 del día también quedan pendientes');
   });
 
-  test('R5 SSJ→Pueblo: 0 confirmados; los 10 registros 10→19 pendientes con su motivo', () => {
+  test('R5 SSJ→Pueblo: 17 confirmados por paradas intermedias; los 10 registros 10→19 pendientes con su motivo', () => {
     const r = fuente.servicios({ origen: 'terminal-jjs', destino: 'purmamarca-pueblo', fecha: MARTES, limite: null });
-    assert.equal(r.servicios.length, 0);
+    assert.equal(r.servicios.length, 17);
     const conRef = r.pendientes.filter(s =>
       s.procedencia === 'dataset' &&
       ['destino-final-distinto', 'destino-final-ambiguo'].includes(s.pendiente?.motivo));
@@ -291,7 +290,7 @@ describe('reglas R1–R9', () => {
 });
 
 describe('piloto 17–19/11/2026 (spec §4)', () => {
-  test('el día Tilcara→Pueblo nunca queda validado: el plan no cierra', async () => {
+  test('el día Tilcara→Pueblo valida con cobertura confirmada (spec 056); el plan falla solo por día vacío', async () => {
     const pool = {
       async query(sql) {
         if (sql.includes('FROM lugar')) {
@@ -332,20 +331,22 @@ describe('piloto 17–19/11/2026 (spec §4)', () => {
       });
 
     assert.equal(response.status, 200);
-    assert.equal(response.body.validado, false);
+    assert.equal(response.body.validado, false); // el día 3 queda vacío
     const dia2 = response.body.plan.dias[1];
-    assert.equal(dia2.validado, false);
+    assert.equal(dia2.validado, true);
     const conflictoDia2 = response.body.conflictos.filter(c => c.dia === 2);
-    assert.ok(conflictoDia2.some(c => c.tipo === 'cobertura-pendiente'),
-      `día 2 sin cobertura-pendiente: ${JSON.stringify(conflictoDia2)}`);
+    assert.equal(conflictoDia2.length, 0,
+      `día 2 sin conflictos: ${JSON.stringify(conflictoDia2)}`);
+    assert.ok(response.body.conflictos.some(c => c.dia === 3 && c.tipo === 'dia-vacio'));
   });
 });
 
 describe('manual → validador (spec §tests 10)', () => {
   test('una entrada manual-verificado resuelve un tramo Tilcara→Pueblo en /travesia/validar', async () => {
-    // El validador exige hora_llegada no nula: la entrada manual del fixture
-    // base no la trae, así que el test usa la misma entrada con llegada.
-    const manualesConLlegada = MANUALES_CON_ENTRADA.map(m => ({ ...m, llegada: '10:30' }));
+    // El validador elige la salida confirmada más tardía que llega a tiempo.
+    // Con la cobertura del terminal (spec 056) el dataset ya confirma el
+    // tramo, así que el manual necesita un horario competitivo para ganar.
+    const manualesConLlegada = MANUALES_CON_ENTRADA.map(m => ({ ...m, hora: '11:20', llegada: '11:40' }));
     const fuenteManual = createFuente({ manuales: manualesConLlegada });
     const pool = {
       async query(sql) {

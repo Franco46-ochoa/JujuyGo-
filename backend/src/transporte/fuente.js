@@ -14,6 +14,7 @@ import { PARADAS_RN9 } from '../seed.js';
 import { MANUALES } from './manuales.js';
 import { SEED_SIN_CONCILIAR } from './conciliacion-seed.js';
 import { PARADAS_INTERMEDIAS_CONFIRMADAS } from './cobertura.js';
+import { fuenteTerminal } from './terminal.js';
 
 export const FUENTE_DATASET = 'Horarios Quebrada (horario-quebrada.netlify.app)';
 export const FUENTE_SEED = 'Seed RN9 (pendiente de conciliación)';
@@ -383,10 +384,31 @@ export function createFuente({
   function servicios({ origen, destino, fecha, desde, limite = 20 } = {}) {
     const A = resolverRef(origen);
     const B = resolverRef(destino);
-    if (!A || !B) {
+    // Spec 056: resolución en dos espacios. Ambos en RN9/dataset -> dataset;
+    // ambos resolubles en terminal -> fuente terminal; mixto -> sin servicio.
+    const A_term = fuenteTerminal.resolver(origen);
+    const B_term = fuenteTerminal.resolver(destino);
+    if ((!A && !A_term) || (!B && !B_term)) {
       return {
-        error: !A ? `origen no encontrado: ${origen}` : `destino no encontrado: ${destino}`,
+        error: !A && !A_term ? `origen no encontrado: ${origen}` : `destino no encontrado: ${destino}`,
         servicios: [], pendientes: [], excluidos: { por_dia: 0, por_urbano: 0 },
+      };
+    }
+    if (!A || !B) {
+      if (A_term && B_term) {
+        const r = fuenteTerminal.servicios({ origen, destino, fecha, desde, limite });
+        return {
+          ...r,
+          fuente: { ok: fuenteTerminal.ok, terminal: true, ...(fuenteTerminal.error ? { error: fuenteTerminal.error } : {}) },
+        };
+      }
+      // Mixto RN9-only ↔ terminal-only: no hay servicio directo publicado.
+      return {
+        origen: A ?? A_term, destino: B ?? B_term,
+        servicios: [], pendientes: [],
+        excluidos: { por_dia: 0, por_urbano: 0 },
+        nota: 'sin-servicio-directo',
+        fuente: { ok, ...(error ? { error } : {}) },
       };
     }
     if (A.id === B.id) {
@@ -552,11 +574,16 @@ export function createFuente({
       registros: ok ? dataset.horarios.length : 0,
       manuales: manualesOk.length,
       seed_sin_conciliar: semilla.length,
+      terminal: fuenteTerminal.estado(),
       ...(error ? { error } : {}),
     };
   }
 
-  return { ok, error, servicios, paradas, horariosContexto, estado };
+  return {
+    ok, error, servicios, paradas, horariosContexto, estado,
+    paradasTerminal: () => fuenteTerminal.paradas(),
+    resolverTerminal: ref => fuenteTerminal.resolver(ref),
+  };
 }
 
 const manifestPath = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'horario-quebrada.manifest.json');

@@ -39,9 +39,9 @@ test('duracionEstimadaMinutos urbano y generico', () => {
 
 describe('/api/hq/salidas (spec 039: un solo sentido, con procedencia)', () => {
   test('SSJ→Tilcara martes devuelve solo servicios confirmados ordenados', async () => {
-    const res = await request(app).get('/api/hq/salidas?origen=sansalvadordejujuy&destino=tilcara&fecha=2026-11-17');
+    const res = await request(app).get('/api/hq/salidas?origen=sansalvadordejujuy&destino=tilcara&fecha=2026-11-17&limite=100');
     assert.equal(res.status, 200);
-    assert.equal(res.body.total, 6);
+    assert.equal(res.body.total, 23);
     const min = res.body.servicios.map(s => s.salida_minutos);
     assert.deepEqual(min, [...min].sort((a, b) => a - b));
     for (const s of res.body.servicios) {

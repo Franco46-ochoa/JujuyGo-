@@ -52,7 +52,7 @@ export interface ServicioTransporte {
   confianza: 'publicado' | 'estimado' | 'tiempo-real' | string;
   fuente: string;
   frecuencia_dias?: string;
-  procedencia?: 'dataset' | 'manual-verificado' | 'seed-sin-conciliar';
+  procedencia?: 'dataset' | 'manual-verificado' | 'seed-sin-conciliar' | 'terminal';
   salida?: EstadoHorario;
   llegada?: EstadoHorario;
   cobertura?: 'confirmada' | 'pendiente';

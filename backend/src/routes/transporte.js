@@ -125,8 +125,23 @@ router.get(['/transporte/proximos', '/proximos'], async (req, res) => {
       return res.status(400).json({ error: 'El origen y el destino no pueden ser la misma parada' });
     }
 
-    const pOrigen = fuente.paradas().find(p => p.slug === origen);
-    const pDestino = fuente.paradas().find(p => p.slug === destino);
+    // RN9 primero; si no está, espacio del terminal (spec 056).
+    let pOrigen = fuente.paradas().find(p => p.slug === origen);
+    let pDestino = fuente.paradas().find(p => p.slug === destino);
+    let paradaTerminalOrigen = null;
+    let paradaTerminalDestino = null;
+    if (!pOrigen) {
+      paradaTerminalOrigen = fuente.resolverTerminal(origen);
+      if (paradaTerminalOrigen) {
+        pOrigen = { slug: paradaTerminalOrigen.slug, nombre: paradaTerminalOrigen.nombre, tipo: 'parada-terminal', lat: paradaTerminalOrigen.lat, lng: paradaTerminalOrigen.lng };
+      }
+    }
+    if (!pDestino) {
+      paradaTerminalDestino = fuente.resolverTerminal(destino);
+      if (paradaTerminalDestino) {
+        pDestino = { slug: paradaTerminalDestino.slug, nombre: paradaTerminalDestino.nombre, tipo: 'parada-terminal', lat: paradaTerminalDestino.lat, lng: paradaTerminalDestino.lng };
+      }
+    }
 
     if (!pOrigen) {
       return res.status(404).json({ error: `Parada de origen no encontrada: ${origen}` });
@@ -135,7 +150,10 @@ router.get(['/transporte/proximos', '/proximos'], async (req, res) => {
       return res.status(404).json({ error: `Parada de destino no encontrada: ${destino}` });
     }
 
-    const direccion = pOrigen.orden_en_linea < pDestino.orden_en_linea ? 'ida' : 'vuelta';
+    const esTerminal = paradaTerminalOrigen || paradaTerminalDestino;
+    const direccion = esTerminal
+      ? null
+      : pOrigen.orden_en_linea < pDestino.orden_en_linea ? 'ida' : 'vuelta';
     const resultado = fuente.servicios({ origen, destino, fecha, desde: hora, limite: null });
 
     res.json({
@@ -199,6 +217,18 @@ const BASE_ORIGINS = {
     }
   }
 };
+
+// Spec 056: localidad del catálogo -> parada del terminal (solo
+// correspondencias verificadas contra los extractos; sin fuzzy matching).
+const TERMINAL_PARADAS_POR_LOCALIDAD = new Map([
+  ['libertador general san martin', 'term-libertador-general-san-martin'],
+  ['caimancito', 'term-caimancito'],
+  ['san francisco', 'term-san-francisco'],
+  ['rinconada', 'term-rinconada'],
+  ['el carmen', 'term-el-carmen'],
+  ['san antonio', 'term-san-antonio'],
+  ['palpala', 'term-palpala'],
+]);
 
 const LUGAR_PARADA_MAPPING = {
   'cerro-siete-colores': {
@@ -417,6 +447,19 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
         };
         paradaOrigenSlug = p.slug;
       } else {
+        // Parada del terminal (spec 056): origen interior directo.
+        const paradaOrigenTerm = fuente.resolverTerminal?.(origenParam) ?? null;
+        if (paradaOrigenTerm) {
+          entidadOrigen = {
+            slug: paradaOrigenTerm.slug,
+            nombre: paradaOrigenTerm.nombre,
+            tipo: 'parada-terminal',
+            lat: paradaOrigenTerm.lat,
+            lng: paradaOrigenTerm.lng,
+            parada_slug: paradaOrigenTerm.slug
+          };
+          paradaOrigenSlug = paradaOrigenTerm.slug;
+        } else {
         // Buscar en tabla lugar
         const { rows: lugaresOrig } = await query('SELECT * FROM lugar WHERE slug = $1', [origenParam]);
         if (lugaresOrig.length > 0) {
@@ -441,6 +484,7 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
               };
             }
           }
+        }
         }
       }
     }
@@ -479,12 +523,18 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
       };
 
       const mapping = LUGAR_PARADA_MAPPING[l.slug];
+      const localidadKey = (l.datos_json?.localidad || '')
+        .trim().toLocaleLowerCase('es')
+        .normalize('NFD').replace(/[̀-ͯ]/g, '');
+      const paradaTerminal = TERMINAL_PARADAS_POR_LOCALIDAD.get(localidadKey) ?? null;
       if (mapping) {
-        if (mapping.tiene_servicio_rn9 === false) {
+        if (mapping.tiene_servicio_rn9 === false && !paradaTerminal) {
           tieneServicioRN9 = false;
           motivoSinServicio = mapping.motivo;
           alternativaHonesta = mapping.alternativa_honesta;
           paradaDestinoSlug = mapping.parada_conexion || null;
+        } else if (mapping.tiene_servicio_rn9 === false && paradaTerminal) {
+          paradaDestinoSlug = paradaTerminal;
         } else {
           paradaDestinoSlug = mapping.parada_slug;
           trasladoFinal = mapping.traslado_final
@@ -497,6 +547,8 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
         const paradaLoc = resolverParadaLugar(l);
         if (paradaLoc) {
           paradaDestinoSlug = paradaLoc.slug;
+        } else if (paradaTerminal) {
+          paradaDestinoSlug = paradaTerminal;
         } else {
           tieneServicioRN9 = false;
           motivoSinServicio = 'Destino fuera del corredor troncal de la RN9.';
@@ -533,21 +585,26 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
     const fecha = req.query.fecha;
 
     if (paradaOrigenSlug && paradaDestinoSlug && paradaOrigenSlug !== paradaDestinoSlug) {
-      const listaParadas = fuente.paradas();
+      const listaParadas = [...fuente.paradas(), ...(fuente.paradasTerminal?.() ?? [])];
       paradaOrigen = listaParadas.find(p => p.slug === paradaOrigenSlug) ?? null;
       paradaDestino = listaParadas.find(p => p.slug === paradaDestinoSlug) ?? null;
 
       if (paradaOrigen && paradaDestino) {
-        direccion = paradaOrigen.orden_en_linea < paradaDestino.orden_en_linea ? 'ida' : 'vuelta';
+        const ordenables = paradaOrigen.orden_en_linea != null && paradaDestino.orden_en_linea != null;
+        direccion = ordenables
+          ? (paradaOrigen.orden_en_linea < paradaDestino.orden_en_linea ? 'ida' : 'vuelta')
+          : null;
 
         // Paradas intermedias del tramo RN9 en orden de recorrido
-        const minOrden = Math.min(paradaOrigen.orden_en_linea, paradaDestino.orden_en_linea);
-        const maxOrden = Math.max(paradaOrigen.orden_en_linea, paradaDestino.orden_en_linea);
-        paradasTramo = listaParadas
-          .filter(p => p.orden_en_linea >= minOrden && p.orden_en_linea <= maxOrden)
-          .sort((a, b) => direccion === 'ida'
-            ? a.orden_en_linea - b.orden_en_linea
-            : b.orden_en_linea - a.orden_en_linea);
+        const minOrden = Math.min(paradaOrigen.orden_en_linea ?? 0, paradaDestino.orden_en_linea ?? 0);
+        const maxOrden = Math.max(paradaOrigen.orden_en_linea ?? 0, paradaDestino.orden_en_linea ?? 0);
+        paradasTramo = ordenables
+          ? listaParadas
+            .filter(p => p.orden_en_linea >= minOrden && p.orden_en_linea <= maxOrden)
+            .sort((a, b) => direccion === 'ida'
+              ? a.orden_en_linea - b.orden_en_linea
+              : b.orden_en_linea - a.orden_en_linea)
+          : [];
 
         resultadoFuente = fuente.servicios({
           origen: paradaOrigenSlug,
@@ -563,7 +620,7 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
 
     // Armar Polyline para el mapa
     const polyline = [];
-    if (entidadOrigen.lat !== null && entidadOrigen.lng !== null) {
+    if (entidadOrigen.lat != null && entidadOrigen.lng != null) {
       polyline.push([entidadOrigen.lat, entidadOrigen.lng]);
     }
 
@@ -577,7 +634,7 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
       }
     }
 
-    if (entidadDestino.lat !== null && entidadDestino.lng !== null) {
+    if (entidadDestino.lat != null && entidadDestino.lng != null) {
       const last = polyline[polyline.length - 1];
       if (!last || Math.abs(last[0] - entidadDestino.lat) > 0.0001 || Math.abs(last[1] - entidadDestino.lng) > 0.0001) {
         polyline.push([entidadDestino.lat, entidadDestino.lng]);
@@ -594,7 +651,11 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
       detalle: 'Punto de partida'
     });
 
-    if (paradaDestino && paradaDestino.slug !== entidadDestino.slug) {
+    // Las paradas RN9 se emiten aunque tengan coords pendientes; las del
+    // terminal sin coordenada (37 casos) no generan pin.
+    const paradaSinCoords = paradaDestino?.tipo === 'parada-terminal'
+      && (paradaDestino.lat == null || paradaDestino.lng == null);
+    if (paradaDestino && paradaDestino.slug !== entidadDestino.slug && !paradaSinCoords) {
       puntos.push({
         nombre: paradaDestino.nombre,
         tipo: paradaDestino.tipo === 'cruce' ? 'cruce' : 'parada',

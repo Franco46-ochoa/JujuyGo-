@@ -80,9 +80,14 @@ describe('API Cómo Llegar (Slice 06 + 039)', () => {
     assert.equal(res.body.traslado_final.distancia_km, 0.7);
     assert.match(res.body.traslado_final.descripcion, /dentro del pueblo/);
 
-    // SSJ→Pueblo no tiene ningún servicio confirmado: llegan como pendientes
-    // con su motivo, y ninguna llegada se declara publicada.
-    assert.deepEqual(res.body.servicios, []);
+    // SSJ→Pueblo: los servicios que el terminal confirma en paradas
+    // intermedias llegan confirmados; el resto queda pendiente con motivo.
+    assert.ok(res.body.servicios.length > 0, 'Debe listar servicios confirmados');
+    for (const s of res.body.servicios) {
+      assert.equal(s.cobertura, 'confirmada');
+      assert.equal(s.pendiente, null);
+      assert.ok(s.fuente && s.fuente.length > 0, 'Cada servicio debe tener fuente declarada');
+    }
     assert.ok(res.body.pendientes.length > 0, 'Debe listar servicios pendientes de verificación');
     for (const s of res.body.pendientes) {
       assert.ok(s.hora_salida);
@@ -120,11 +125,14 @@ describe('API Cómo Llegar (Slice 06 + 039)', () => {
     assert.match(res.body.alternativa_honesta, /Cuesta de Lipán|Purmamarca/i);
   });
 
-  test('GET /api/transporte/como-llegar a Yungas (Parque Calilegua) advierte corredor RN34', async () => {
+  test('GET /api/transporte/como-llegar a Yungas (Parque Calilegua) resuelve por la fuente terminal', async () => {
     const res = await request(app).get('/api/transporte/como-llegar?origen=terminal-jjs&destino=parque-nacional-calilegua');
     assert.equal(res.status, 200);
-    assert.equal(res.body.tiene_servicio_rn9, false);
-    assert.match(res.body.alternativa_honesta, /RN34|Libertador General San Martín/i);
+    assert.equal(res.body.tiene_servicio_rn9, true);
+    assert.equal(res.body.paradaDestino.slug, 'term-libertador-general-san-martin');
+    assert.ok(res.body.servicios.length > 0, 'Debe listar servicios del terminal');
+    assert.ok(res.body.servicios.every(s => s.procedencia === 'terminal'));
+    assert.ok(res.body.servicios.every(s => s.fuente.includes('Terminal')));
   });
 
   test('GET /api/transporte/como-llegar con mismo origen y destino', async () => {
