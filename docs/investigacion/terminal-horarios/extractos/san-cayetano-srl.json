@@ -1,0 +1,112 @@
+{
+ "empresa": "EMPRESA SAN CAYETANO SRL.",
+ "pagina": "https://terminaldeomnibusdejujuy.com.ar/san-cayetano-srl/",
+ "extraido": "2026-11-30",
+ "lineas": [
+  {
+   "titulo": "LINEA N° 9 D.",
+   "ruta_declarada": "S.S. DE JUJUY - MAQ VERON Y VICEVERSA.",
+   "sentido": "S.S. DE JUJUY hacia MAQ. VERON",
+   "bloque": null,
+   "dias": "Diarios",
+   "observaciones": "ANEXO I. 1-SERVICIOS DIARIOS.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.S. DE JUJUY",
+       "rol": "sale",
+       "hora": "22:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "LOS ALISOS",
+       "rol": "pasa",
+       "hora": "22:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "EL CARMEN",
+       "rol": "pasa",
+       "hora": "22:40"
+      },
+      {
+       "orden": 4,
+       "localidad": "MONTERRICO",
+       "rol": "pasa",
+       "hora": "23:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "OVEJERIA",
+       "rol": "pasa",
+       "hora": "23:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "MAQ. VERON",
+       "rol": "llega",
+       "hora": "23:20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA N° 9 D.",
+   "ruta_declarada": "S.S. DE JUJUY - MAQ VERON Y VICEVERSA.",
+   "sentido": "MAQ VERON hacia S.S. DE JUJUY",
+   "bloque": null,
+   "dias": "Diarios",
+   "observaciones": "1-SERVICIOS DIARIOS.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "MAQ VERON",
+       "rol": "sale",
+       "hora": "23:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "OVEJERIA",
+       "rol": "pasa",
+       "hora": "23:30"
+      },
+      {
+       "orden": 3,
+       "localidad": "MONTERRICO",
+       "rol": "pasa",
+       "hora": "23:40"
+      },
+      {
+       "orden": 4,
+       "localidad": "EL CARMEN",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "LOS ALISOS",
+       "rol": "pasa",
+       "hora": "00:20"
+      },
+      {
+       "orden": 6,
+       "localidad": "S.S DE JUJUY",
+       "rol": "llega",
+       "hora": "00:35"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notas": "La tabla no rotula los bloques como SALIDAS/REGRESO; el sentido de cada uno se infirio por el orden de las paradas. El encabezado del primer bloque dice '1 ... ANEXO I' (1 servicio rotulado '1', nota ANEXO I). Las horas 00:00/00:20/00:35 del regreso cruzan medianoche (fuente '0:00','0:20','0:35')."
+}

@@ -1,0 +1,113 @@
+{
+  "empresa": "EMPRESA “ANDES BUS”",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/andes-bus/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LÍNEA Nº 23.",
+      "ruta_declarada": "San Salvador de Jujuy – Susques.",
+      "sentido": "SAN SALVADOR DE JUJUY hacia SUSQUES",
+      "bloque": "SALIDAS",
+      "dias": "Servicio 1: Sabados; Servicio 4: sin día indicado en las observaciones",
+      "observaciones": "1.- Servicios a realizarse los Dias Sabados / 2.- Servicio a Realizarse los dias Miercoles y Viernes / 3.- Servicio a realizarse los dias Domingos",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "SAN SALVADOR DE JUJUY", "rol": "sale", "hora": "13:00" },
+            { "orden": 2, "localidad": "Purmamarca (Pueblo)", "rol": "llega", "hora": "14:00" },
+            { "orden": 3, "localidad": "Purmamarca (Pueblo)", "rol": "sale", "hora": "14:10" },
+            { "orden": 4, "localidad": "LIPAN", "rol": "pasa", "hora": "15:00" },
+            { "orden": 5, "localidad": "POTRERRILLOS", "rol": "pasa", "hora": "15:30" },
+            { "orden": 6, "localidad": "AGUAS BLANCAS", "rol": "pasa", "hora": "16:00" },
+            { "orden": 7, "localidad": "CRUCE COLORADOS", "rol": "pasa", "hora": "16:15" },
+            { "orden": 8, "localidad": "CRUCE RUTA NAC. 40", "rol": "pasa", "hora": "16:35" },
+            { "orden": 9, "localidad": "SANTUARIO TRES POZOS", "rol": "pasa", "hora": "17:00" },
+            { "orden": 10, "localidad": "CRUCE ABDON CASTRO TOLAY", "rol": "pasa", "hora": "17:10" },
+            { "orden": 11, "localidad": "SUSQUES", "rol": "llega", "hora": "18:00" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "4",
+          "recorrido": [
+            { "orden": 1, "localidad": "SAN SALVADOR DE JUJUY", "rol": "sale", "hora": "00:00" },
+            { "orden": 2, "localidad": "Purmamarca (Pueblo)", "rol": "llega", "hora": "13:00" },
+            { "orden": 3, "localidad": "Purmamarca (Pueblo)", "rol": "sale", "hora": null },
+            { "orden": 4, "localidad": "LIPAN", "rol": "pasa", "hora": "07:12" },
+            { "orden": 5, "localidad": "POTRERRILLOS", "rol": "pasa", "hora": "14:00" },
+            { "orden": 6, "localidad": "AGUAS BLANCAS", "rol": "pasa", "hora": "14:35" },
+            { "orden": 7, "localidad": "CRUCE COLORADOS", "rol": "pasa", "hora": "10:48" },
+            { "orden": 8, "localidad": "CRUCE RUTA NAC. 40", "rol": "pasa", "hora": "00:00" },
+            { "orden": 9, "localidad": "SANTUARIO TRES POZOS", "rol": "pasa", "hora": "03:36" },
+            { "orden": 10, "localidad": "CRUCE ABDON CASTRO TOLAY", "rol": "pasa", "hora": "08:24" },
+            { "orden": 11, "localidad": "SUSQUES", "rol": "llega", "hora": "03:36" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LÍNEA Nº 23.",
+      "ruta_declarada": "San Salvador de Jujuy – Susques.",
+      "sentido": "SUSQUES hacia SAN SALVADOR DE JUJUY",
+      "bloque": "REGRESOS",
+      "dias": "Servicio 2: Miercoles y Viernes; Servicio 3: Domingos; Servicio 4: sin día indicado en las observaciones",
+      "observaciones": "1.- Servicios a realizarse los Dias Sabados / 2.- Servicio a Realizarse los dias Miercoles y Viernes / 3.- Servicio a realizarse los dias Domingos",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "SUSQUES", "rol": "sale", "hora": "13:00" },
+            { "orden": 2, "localidad": "CRUCE ABDON CASTRO TOLAY", "rol": "pasa", "hora": "13:45" },
+            { "orden": 3, "localidad": "SANTUARIO TRES POZOS", "rol": "pasa", "hora": "14:00" },
+            { "orden": 4, "localidad": "CRUCE RUTA NAC. 40", "rol": "pasa", "hora": "14:15" },
+            { "orden": 5, "localidad": "CRUCE COLORADOS", "rol": "pasa", "hora": "14:40" },
+            { "orden": 6, "localidad": "AGUAS BLANCAS", "rol": "pasa", "hora": "15:00" },
+            { "orden": 7, "localidad": "POTRERRILLOS", "rol": "pasa", "hora": "15:15" },
+            { "orden": 8, "localidad": "LIPAN", "rol": "pasa", "hora": "15:40" },
+            { "orden": 9, "localidad": "Purmamarca (Pueblo)", "rol": "llega", "hora": "16:15" },
+            { "orden": 10, "localidad": "Purmamarca (Pueblo)", "rol": "sale", "hora": "16:20" },
+            { "orden": 11, "localidad": "SAN SALVADOR DE JUJUY", "rol": "llega", "hora": "17:30" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "3",
+          "recorrido": [
+            { "orden": 1, "localidad": "SUSQUES", "rol": "sale", "hora": "16:00" },
+            { "orden": 2, "localidad": "CRUCE ABDON CASTRO TOLAY", "rol": "pasa", "hora": "16:45" },
+            { "orden": 3, "localidad": "SANTUARIO TRES POZOS", "rol": "pasa", "hora": "17:00" },
+            { "orden": 4, "localidad": "CRUCE RUTA NAC. 40", "rol": "pasa", "hora": "17:15" },
+            { "orden": 5, "localidad": "CRUCE COLORADOS", "rol": "pasa", "hora": "17:40" },
+            { "orden": 6, "localidad": "AGUAS BLANCAS", "rol": "pasa", "hora": "18:00" },
+            { "orden": 7, "localidad": "POTRERRILLOS", "rol": "pasa", "hora": "18:15" },
+            { "orden": 8, "localidad": "LIPAN", "rol": "pasa", "hora": "18:40" },
+            { "orden": 9, "localidad": "Purmamarca (Pueblo)", "rol": "llega", "hora": "19:15" },
+            { "orden": 10, "localidad": "Purmamarca (Pueblo)", "rol": "sale", "hora": "19:20" },
+            { "orden": 11, "localidad": "SAN SALVADOR DE JUJUY", "rol": "llega", "hora": "20:30" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "4",
+          "recorrido": [
+            { "orden": 1, "localidad": "SUSQUES", "rol": "sale", "hora": "10:48" },
+            { "orden": 2, "localidad": "CRUCE ABDON CASTRO TOLAY", "rol": "pasa", "hora": "06:00" },
+            { "orden": 3, "localidad": "SANTUARIO TRES POZOS", "rol": "pasa", "hora": "10:48" },
+            { "orden": 4, "localidad": "CRUCE RUTA NAC. 40", "rol": "pasa", "hora": "00:00" },
+            { "orden": 5, "localidad": "CRUCE COLORADOS", "rol": "pasa", "hora": "03:36" },
+            { "orden": 6, "localidad": "AGUAS BLANCAS", "rol": "pasa", "hora": null },
+            { "orden": 7, "localidad": "POTRERRILLOS", "rol": "pasa", "hora": null },
+            { "orden": 8, "localidad": "LIPAN", "rol": "pasa", "hora": "00:00" },
+            { "orden": 9, "localidad": "Purmamarca (Pueblo)", "rol": "llega", "hora": "10:48" },
+            { "orden": 10, "localidad": "Purmamarca (Pueblo)", "rol": "sale", "hora": null },
+            { "orden": 11, "localidad": "SAN SALVADOR DE JUJUY", "rol": "llega", "hora": "10:48" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Tabla única (tablepress-8) con dos bloques bajo 'LÍNEA Nº 23.' y marca 'ANEXO I'. Las columnas de horas son números de servicio: SALIDAS tiene servicios 1 y 4; REGRESOS tiene 2, 3 y 4. Las OBSERVACIONES asignan días por número de servicio (1=Sábados, 2=Miércoles y Viernes, 3=Domingos); el servicio 4 aparece en ambos bloques pero NO tiene día asignado en las observaciones. La columna del servicio 4 contiene muchas horas sospechosas/de relleno (00:00, 03:36, 06:00, 07:12, 08:24, 10:48, 14:35) que se transcribieron literal: probablemente datos corruptos del HTML de origen (mismo patrón de basura que otros anexos, ver README 'Tiempos corruptos'). '- - - - - -' y celdas vacías → null. '0:00' → '00:00' (posible placeholder de origen). Horas con punto ('13.00', '14.00', '14.35') normalizadas a HH:MM. Trayecto: Jujuy–Susques por Purmamarca, Lipán, Potrerillos, Aguas Blancas, Crucé Colorados, Crucé Ruta Nac. 40, Santuario Tres Pozos y Cruce Abdón Castro Tolay (corredor hacia la Puna). Coincide parcialmente con llegadas-terminal.csv: ANDES BUS llega desde Susques 17:30 (Mié/Vie) y 20:30 (Domingos) — calza con regresos servicios 2 y 3."
+}

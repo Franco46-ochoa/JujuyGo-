@@ -1,0 +1,11 @@
+# Grupo LITORAL-PUNA-URBANAS
+
+| empresa | página | líneas | servicios | cobertura detectada | notas |
+|---|---|---|---|---|---|
+| EMPRESA SAN CAYETANO SRL. | san-cayetano-srl | 2 | 2 | S.S. de Jujuy ↔ Maq. Verón (Los Alisos, El Carmen, Monterrico, Ovejería) — Linea 9 D, diaria | Sin rótulo SALIDAS/REGRESO; sentido inferido. Regreso cruza medianoche (00:00/00:20/00:35). |
+| TRANSPORTE SAN JOSE S.A. | san-jose-s-a-3a | 2 | 10 | Quebrada: Tilcara ↔ Purmamarca pueblo (Maimará) — Linea 3-A variante, diaria | Datos corrompidos PDF→HTML (horas múltiplos de 1:12). 5 columnas por bloque todas rotuladas '1'. |
+| EMPRESA "TRAVIL" SAS | travil_sas | 2 | 8 | Puna: S.S. de Jujuy ↔ Susques (Purmamarca, Lipán, Potrerillo, Aguas Blancas, Cruce Colorados, Empalme Rta 72 ex 40, Santuario Tres Pozos, Cruce Abdon Castro Tolay) — Linea 23 | Regreso rotulado 'REGERESOS:'; columnas 5, 6, '5-7', 8; servicio 8 con horas corruptas. Días por servicio en observaciones. |
+| EMPRESA "PANAMERICANO DE JUJUY S. A." | panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54 | 2 | 2 | Puna: Abra Pampa ↔ Liviara vía Rinconada (Cara Cara, Río Cincel, Escuela Cienego Grande, Empalme Morros, Esc. Santo Domingo) — Linea 65-A, Lunes y Viernes período lectivo | La URL lista muchas líneas pero la tabla solo contiene 65-A. Horas mayormente corruptas (múltiplos de 1:12). |
+| TRANSPORTE SAN JOSE S.A. | san-jose-s-a-linea-15-60 | 8 | 64 | Valles/Valle San Francisco: S.S. de Jujuy ↔ San Pedro de Jujuy vía Palpala, Centro Forestal, Carahunco, La Mendieta — Linea 60. Anexo I L-V lectivo, II sábados, III dom/feriados. + bloques mini Jujuy↔C. Forestal | Tabla transpuesta (fila=servicio). 'col' = orden de fila. Regreso ANEXO I fila 1 corrupta. |
+| EMPRESA (sin nombre en la página) | linea-60-jujuy-la-mendieta | 8 | 64 | S.S. de Jujuy ↔ La Mendieta vía Palpala, Centro Forestal, Carahunco — Linea 60, mismos anexos/días. + bloques mini Jujuy↔C. Forestal | Tabla transpuesta. Empresa no identificada en la fuente. Regreso ANEXO I fila 1 corrupta. |
+| COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA. | pal-bus | 6 | 361 | Palpala ↔ Jujuy por RN 66 (Anexo I L-V, II sábados, III dom/feriados) + variante 10 Hectareas ↔ Calle Iguazu (L-Sáb) — Linea 10 A | Tabla transpuesta, 3 tiempos por servicio, 2 servicios por fila. Datos muy corruptos. Anexos I y II repetidos en la fuente. |

@@ -1,0 +1,148 @@
+{
+ "empresa": "EMPRESA \"PANAMERICANO DE JUJUY S. A.\"",
+ "pagina": "https://terminaldeomnibusdejujuy.com.ar/panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54/",
+ "extraido": "2026-11-30",
+ "lineas": [
+  {
+   "titulo": "LINEA 65 - A",
+   "ruta_declarada": "Abra Pampa - Rinconada - Liviara y Viceversa.",
+   "sentido": "Abra Pampa hacia Liviara (via Rinconada)",
+   "bloque": "SALIDAS:",
+   "dias": "Lunes y Viernes, periodo lectivo",
+   "observaciones": "ANEXO I. Observaciones: 1,- Servicios a Realizarse los Dias Lunes y Viernes Periodo Lectivo.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "Abra Pampa",
+       "rol": "sale",
+       "hora": "08:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "Cara Cara",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "Rio Cincel",
+       "rol": "pasa",
+       "hora": "07:12"
+      },
+      {
+       "orden": 4,
+       "localidad": "Escuela Cienego Grande",
+       "rol": "pasa",
+       "hora": "12:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "Rinconada",
+       "rol": "llega",
+       "hora": "04:48"
+      },
+      {
+       "orden": 6,
+       "localidad": "Rinconada",
+       "rol": "pasa",
+       "hora": "07:12"
+      },
+      {
+       "orden": 7,
+       "localidad": "Empalme Morros",
+       "rol": "pasa",
+       "hora": "12:00"
+      },
+      {
+       "orden": 8,
+       "localidad": "Esc. Santo Domingo",
+       "rol": "pasa",
+       "hora": "07:12"
+      },
+      {
+       "orden": 9,
+       "localidad": "Liviara",
+       "rol": "pasa",
+       "hora": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA 65 - A",
+   "ruta_declarada": "Abra Pampa - Rinconada - Liviara y Viceversa.",
+   "sentido": "Liviara hacia Abra Pampa (via Rinconada)",
+   "bloque": "Regreso",
+   "dias": "Lunes y Viernes, periodo lectivo",
+   "observaciones": "ANEXO I. Observaciones: 1,- Servicios a Realizarse los Dias Lunes y Viernes Periodo Lectivo.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "Liviara",
+       "rol": "pasa",
+       "hora": "01:12"
+      },
+      {
+       "orden": 2,
+       "localidad": "Esc. Santo Domingo",
+       "rol": "pasa",
+       "hora": "08:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "Empalme Morros",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 4,
+       "localidad": "Rinconada",
+       "rol": "llega",
+       "hora": "08:24"
+      },
+      {
+       "orden": 5,
+       "localidad": "Rinconada",
+       "rol": "pasa",
+       "hora": "10:48"
+      },
+      {
+       "orden": 6,
+       "localidad": "Escuela Cienego Grande",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 7,
+       "localidad": "Rio Cincel",
+       "rol": "pasa",
+       "hora": "08:24"
+      },
+      {
+       "orden": 8,
+       "localidad": "Cara Cara",
+       "rol": "pasa",
+       "hora": "01:12"
+      },
+      {
+       "orden": 9,
+       "localidad": "Abra Pampa",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notas": "Aunque la URL lista muchas lineas (2B, 65, 24, 43, 3, 2, 2A, 34, 34A, 32, 2C y 54), la pagina solo contiene la tabla de LINEA 65 - A. La mayoria de las horas son multiplos de 1:12 (07:12, 12:00, 04:48, 03:36, 08:24, 10:48, 01:12, 02:24, 09:36): datos corrompidos PDF->HTML, transcritos literales. Solo '8:30' de SALIDAS parece hora real. '0:00' aparece seguido y puede ser placeholder. 'Rinconada' figura dos veces en cada bloque (Llega y Pasa) y la ultima parada de SALIDAS ('Liviara') es 'Pasa', no 'Llega'; todo literal."
+}

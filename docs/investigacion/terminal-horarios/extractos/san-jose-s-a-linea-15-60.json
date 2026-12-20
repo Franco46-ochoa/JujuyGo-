@@ -1,0 +1,2740 @@
+{
+ "empresa": "TRANSPORTE SAN JOSE S.A.",
+ "pagina": "https://terminaldeomnibusdejujuy.com.ar/san-jose-s-a-linea-15-60/",
+ "extraido": "2026-11-30",
+ "lineas": [
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "S.S. DE JUJUY hacia SAN PEDRO DE JUJUY (via LA MENDIETA)",
+   "bloque": "SALIDAS:",
+   "dias": "Lunes a Viernes, periodo lectivo",
+   "observaciones": "1- Servicio a realizarse de Lunes A Viernes. Periodo Lectivo.,",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "04:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "05:10"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "05:20"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "05:35"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "06:00"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "06:15"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "06:50"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "07:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "07:15"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "07:30"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "07:55"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "08:25"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "08:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "08:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "08:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "09:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "09:50"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "10:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "10:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "10:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "11:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "11:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "11:50"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "12:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "13:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "13:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "13:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "13:50"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "14:05"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "15:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "15:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "15:35"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "15:50"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "16:30"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "17:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "17:50"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "18:00"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "18:15"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "18:40"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "18:55"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "19:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "19:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "20:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "20:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "20:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "21:00"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S. S. DE JUJUY",
+       "rol": "sale",
+       "hora": "21:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "21:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "22:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "22:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "22:50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "SAN PEDRO DE JUJUY hacia S.S. DE JUJUY (via LA MENDIETA)",
+   "bloque": "REGRESO:",
+   "dias": "Lunes a Viernes, periodo lectivo",
+   "observaciones": "1- Servicio a realizarse de Lunes A Viernes. Periodo Lectivo.,",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "09:36"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "12:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "06:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "06:50"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "07:15"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "07:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "07:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "07:50"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "08:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "09:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "09:25"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "09:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "10:00"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "10:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "10:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "11:00"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "11:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "11:20"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "11:35"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "12:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "12:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "12:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "13:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "13:25"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "15:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "15:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "16:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "16:25"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "16:40"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "16:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "17:10"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "17:45"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "17:55"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "18:10"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "19:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "19:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "20:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "20:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "20:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "20:50"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "21:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "22:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "22:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "22:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "22:45"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "23:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "23:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "23:40"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "23:50"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "24:00"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "00:15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "S.S. DE JUJUY hacia SAN PEDRO DE JUJUY (via LA MENDIETA)",
+   "bloque": "SALIDAS:",
+   "dias": "Sabados",
+   "observaciones": "Servicios a realizarse los dias Sabados.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "05:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "05:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "05:25"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "05:40"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "06:05"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "06:20"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "07:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "07:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "07:30"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "07:45"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "08:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "08:25"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "08:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "08:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "08:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "09:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "09:50"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "10:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "10:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "10:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "11:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "11:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "11:50"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "11:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "11:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "11:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "12:05"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "12:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "12:45"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "12:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "13:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "13:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "13:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "13:50"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "14:05"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "13:50"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "14:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "14:15"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "14:30"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "14:55"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "15:10"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "15:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "15:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "15:35"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "15:50"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "16:30"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "17:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "17:45"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "18:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "18:25"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "18:40"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "18:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "18:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "18:45"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "19:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "19:25"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "19:40"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "19:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "19:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "20:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "20:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "20:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "21:00"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "21:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "21:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "22:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "22:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "22:50"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "22:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "23:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "23:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "23:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "23:50"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "00:05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "SAN PEDRO DE JUJUY hacia S.S. DE JUJUY (via LA MENDIETA)",
+   "bloque": "REGRESO:",
+   "dias": "Sabados",
+   "observaciones": "Servicios a realizarse los dias Sabados.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "05:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "05:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "06:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "06:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "06:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "06:50"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "06:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "06:50"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "07:15"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "07:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "07:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "07:50"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "08:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "09:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "09:25"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "09:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "10:00"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "10:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "10:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "11:00"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "11:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "11:20"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "11:35"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "12:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "12:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "12:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "13:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "13:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "13:25"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "13:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "13:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "13:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "14:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "14:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "14:25"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "14:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "14:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "15:00"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "15:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "15:20"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "15:35"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "15:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "15:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "16:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "16:25"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "16:40"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "16:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "17:10"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "17:45"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "17:55"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "18:10"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "19:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "19:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "19:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "20:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "20:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "20:25"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "20:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "20:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "21:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "21:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "21:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "21:45"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "21:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "22:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "22:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "22:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "22:45"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "23:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "23:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "23:40"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "23:50"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "24:00"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "00:15"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "00:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "00:30"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "00:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "01:05"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "01:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "S.S. DE JUJUY hacia SAN PEDRO DE JUJUY (via LA MENDIETA)",
+   "bloque": "SALIDAS:",
+   "dias": "Domingos y feriados",
+   "observaciones": "Servicios a Realizarse los Dias Domingos y Feriados.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "05:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "05:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "05:25"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "05:40"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "06:05"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "06:20"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "08:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "08:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "08:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "09:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "09:50"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "10:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "10:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "10:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "11:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "11:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "11:50"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "12:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "13:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "13:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "13:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "13:50"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "14:05"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "15:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "15:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "15:35"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "15:50"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "16:30"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "17:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "17:45"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "18:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "18:25"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "18:40"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "19:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "19:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "20:05"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "20:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "20:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "21:00"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.. SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "21:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "21:55"
+      },
+      {
+       "orden": 4,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "22:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "22:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "llega",
+       "hora": "22:50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "SAN PEDRO DE JUJUY hacia S.S. DE JUJUY (via LA MENDIETA)",
+   "bloque": "REGRESO:",
+   "dias": "Domingos y feriados",
+   "observaciones": "Servicios a Realizarse los Dias Domingos y Feriados.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "06:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "06:50"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "07:15"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "07:25"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "07:35"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "07:50"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "10:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "10:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "11:00"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "11:10"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "11:20"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "11:35"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "12:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "12:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "12:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "13:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "13:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "13:25"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "15:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "15:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "15:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "16:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "16:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "16:30"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "16:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "17:10"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "17:45"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "17:55"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "18:10"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "19:10"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "19:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "19:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "20:00"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "20:10"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "20:25"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "21:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "22:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "22:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "22:30"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "22:45"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN PEDRO DE JUJUY",
+       "rol": "sale",
+       "hora": "23:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "LA MENDIETA",
+       "rol": "pasa",
+       "hora": "23:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "CARAHUNCO",
+       "rol": "pasa",
+       "hora": "23:40"
+      },
+      {
+       "orden": 4,
+       "localidad": "CENTRO FORESTAL",
+       "rol": "pasa",
+       "hora": "23:50"
+      },
+      {
+       "orden": 5,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "24:00"
+      },
+      {
+       "orden": 6,
+       "localidad": "S. SALVADOR JUJUY",
+       "rol": "llega",
+       "hora": "00:15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "S.S. DE JUJUY hacia C. FORESTAL",
+   "bloque": "SALIDA:",
+   "dias": "Lunes a Viernes, periodo lectivo",
+   "observaciones": "Servicios a Realizarse de Lunes a Viernes en Periodo Lectivo.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "S.S DE JUJUY",
+       "rol": "sale",
+       "hora": "12:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "01:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "C. FORESTAL",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 60",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-",
+   "sentido": "C. FORESTAL hacia S.S. DE JUJUY",
+   "bloque": "LLEGADA:",
+   "dias": "Lunes a Viernes, periodo lectivo",
+   "observaciones": "Servicios a Realizarse de Lunes a Viernes en Periodo Lectivo.",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "C. FORESTAL",
+       "rol": "sale",
+       "hora": "16:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "PALPALA",
+       "rol": "pasa",
+       "hora": "16:30"
+      },
+      {
+       "orden": 3,
+       "localidad": "S.S. DE JUJUY",
+       "rol": "llega",
+       "hora": "16:45"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notas": "TABLA TRANSUESTA: cada fila de datos es UN servicio y las columnas son las paradas (S.S. DE JUJUY -> PALPALA -> CENTRO FORESTAL -> CARAHUNCO -> LA MENDIETA -> SAN PEDRO DE JUJUY en SALIDAS; orden inverso en REGRESO). La columna '1' entre la primera parada y PALPALA es el numero de servicio (etiqueta); solo ANEXO I lo completa ('1'), el resto va vacio. 'col' numera los servicios del bloque en orden de fila. La primera fila de REGRESO ANEXO I tiene horas corrompidas (00:00, 03:36, 09:36, 12:00, 00:00, 04:48 = multiplos de 1:12). Hay '****'->null y horas que cruzan medianoche (24:00, 00:15) copiadas literales. Al final hay dos bloques pequenos SALIDA:/LLEGADA: (solo Jujuy <-> C. FORESTAL) en orientacion normal con 1 servicio cada uno."
+}

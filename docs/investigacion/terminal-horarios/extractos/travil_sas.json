@@ -1,0 +1,556 @@
+{
+ "empresa": "EMPRESA \"TRAVIL\" SAS",
+ "pagina": "https://terminaldeomnibusdejujuy.com.ar/travil_sas/",
+ "extraido": "2026-11-30",
+ "lineas": [
+  {
+   "titulo": "LINEA Nº 23",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - SUSQUES",
+   "sentido": "SAN SALVADOR DE JUJUY hacia SUSQUES",
+   "bloque": "SALIDAS:",
+   "dias": "Servicio 1: Lunes/Miercoles/Viernes; 2: Sabados; 3: Jueves; 4: Domingos",
+   "observaciones": "ANEXO I 1 - Servicio a realizarse los dias Lunes, Miercoles y Viernes | 2 - Servcio a realizarse los dias Sabados | 3 - Servicio a realizarse los dias Jueves | 4 - Serivico a realizarse los dias Domingos | 5 - Servicio a realizarse los dias Lunes | 6 - Servicios a realizarse los dias Jueves y Viernes | 7 - Servicio a realizarse los dias Martes | 8 - Servicio a realizarse los dias Viernes",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "1",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "14:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "15:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "15:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "POTRERRILLO",
+       "rol": "pasa",
+       "hora": "16:05"
+      },
+      {
+       "orden": 5,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "16:20"
+      },
+      {
+       "orden": 7,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "16:40"
+      },
+      {
+       "orden": 8,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "16:50"
+      },
+      {
+       "orden": 9,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "17:20"
+      },
+      {
+       "orden": 10,
+       "localidad": "SUSQUES",
+       "rol": "llega",
+       "hora": "18:15"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": "2",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "15:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "16:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "16:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "POTRERRILLO",
+       "rol": "pasa",
+       "hora": "17:05"
+      },
+      {
+       "orden": 5,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "17:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "17:20"
+      },
+      {
+       "orden": 7,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "17:40"
+      },
+      {
+       "orden": 8,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "17:50"
+      },
+      {
+       "orden": 9,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "18:20"
+      },
+      {
+       "orden": 10,
+       "localidad": "SUSQUES",
+       "rol": "llega",
+       "hora": "19:15"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": "3",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "17:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "18:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "18:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "POTRERRILLO",
+       "rol": "pasa",
+       "hora": "19:05"
+      },
+      {
+       "orden": 5,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "19:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "19:20"
+      },
+      {
+       "orden": 7,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "19:40"
+      },
+      {
+       "orden": 8,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "19:50"
+      },
+      {
+       "orden": 9,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "20:20"
+      },
+      {
+       "orden": 10,
+       "localidad": "SUSQUES",
+       "rol": "llega",
+       "hora": "21:15"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": "4",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "sale",
+       "hora": "22:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "23:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "23:50"
+      },
+      {
+       "orden": 4,
+       "localidad": "POTRERRILLO",
+       "rol": "pasa",
+       "hora": "00:05"
+      },
+      {
+       "orden": 5,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "00:15"
+      },
+      {
+       "orden": 6,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "00:20"
+      },
+      {
+       "orden": 7,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "00:40"
+      },
+      {
+       "orden": 8,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "00:50"
+      },
+      {
+       "orden": 9,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "01:20"
+      },
+      {
+       "orden": 10,
+       "localidad": "SUSQUES",
+       "rol": "llega",
+       "hora": "02:15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA Nº 23",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - SUSQUES",
+   "sentido": "SUSQUES hacia SAN SALVADOR DE JUJUY",
+   "bloque": "REGERESOS:",
+   "dias": "Servicio 5: Lunes; 6: Jueves y Viernes; columna '5-7' (ver nota); 8: Viernes",
+   "observaciones": "1 - Servicio a realizarse los dias Lunes, Miercoles y Viernes | 2 - Servcio a realizarse los dias Sabados | 3 - Servicio a realizarse los dias Jueves | 4 - Serivico a realizarse los dias Domingos | 5 - Servicio a realizarse los dias Lunes | 6 - Servicios a realizarse los dias Jueves y Viernes | 7 - Servicio a realizarse los dias Martes | 8 - Servicio a realizarse los dias Viernes",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": "5",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SUSQUES",
+       "rol": "sale",
+       "hora": "02:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "02:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "03:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "03:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "03:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "03:50"
+      },
+      {
+       "orden": 7,
+       "localidad": "POTRERRILLOS",
+       "rol": "pasa",
+       "hora": "04:05"
+      },
+      {
+       "orden": 8,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "04:20"
+      },
+      {
+       "orden": 9,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "05:00"
+      },
+      {
+       "orden": 10,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "llega",
+       "hora": "06:10"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": "6",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SUSQUES",
+       "rol": "sale",
+       "hora": "04:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "04:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "05:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "05:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "05:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "05:50"
+      },
+      {
+       "orden": 7,
+       "localidad": "POTRERRILLOS",
+       "rol": "pasa",
+       "hora": "06:05"
+      },
+      {
+       "orden": 8,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "06:20"
+      },
+      {
+       "orden": 9,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "07:00"
+      },
+      {
+       "orden": 10,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "llega",
+       "hora": "08:10"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": "5-7",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SUSQUES",
+       "rol": "sale",
+       "hora": "13:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "13:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "14:10"
+      },
+      {
+       "orden": 4,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "14:20"
+      },
+      {
+       "orden": 5,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "14:45"
+      },
+      {
+       "orden": 6,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "14:50"
+      },
+      {
+       "orden": 7,
+       "localidad": "POTRERRILLOS",
+       "rol": "pasa",
+       "hora": "15:05"
+      },
+      {
+       "orden": 8,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "15:20"
+      },
+      {
+       "orden": 9,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "16:00"
+      },
+      {
+       "orden": 10,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "llega",
+       "hora": "17:10"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": "8",
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "SUSQUES",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CRUCE ABDON CASTRO TOLAY",
+       "rol": "pasa",
+       "hora": "09:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "SANTUARIO TRES POZOS",
+       "rol": "pasa",
+       "hora": "02:24"
+      },
+      {
+       "orden": 4,
+       "localidad": "EMPALME RUTA 72 (EX 40)",
+       "rol": "pasa",
+       "hora": "04:48"
+      },
+      {
+       "orden": 5,
+       "localidad": "CRUCE COLORADOS",
+       "rol": "pasa",
+       "hora": "10:48"
+      },
+      {
+       "orden": 6,
+       "localidad": "AGUAS BLANCAS",
+       "rol": "pasa",
+       "hora": "12:00"
+      },
+      {
+       "orden": 7,
+       "localidad": "POTRERRILLOS",
+       "rol": "pasa",
+       "hora": "01:12"
+      },
+      {
+       "orden": 8,
+       "localidad": "LIPAN",
+       "rol": "pasa",
+       "hora": "04:48"
+      },
+      {
+       "orden": 9,
+       "localidad": "PURMAMARCA - PUEBLO",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 10,
+       "localidad": "SAN SALVADOR DE JUJUY",
+       "rol": "llega",
+       "hora": "02:24"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notas": "El bloque de regreso esta rotulado 'REGERESOS:' (error de la fuente, copiado literal). Columnas de regreso rotuladas 5, 6, '5-7' y 8: la etiqueta '5-7' es ambigua (probablemente agrupa los servicios 5 a 7) y se copio literal. La columna del servicio 8 muestra horas corrompidas (multiplos de 1:12: 09:36, 02:24, 04:48, 10:48, 12:00, 01:12...) ademas de salida 00:00; se transcribieron literales. En REGRESOS la parada figura 'POTRERRILLOS' (plural) y en SALIDAS 'POTRERRILLO'. Typos de la fuente en observaciones: 'Servcio', 'Serivico'. Las observaciones mapean numero de servicio -> dias."
+}

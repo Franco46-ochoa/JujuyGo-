@@ -1,0 +1,1036 @@
+{
+  "empresa": "VIENTOS DEL NORTE",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/viento-del-norte/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA Nª 4 A (experimental)",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA.",
+      "sentido": "San Salvador de Jujuy hacia Purmamarca / La Cienaga / Puerta de Potrero (sentido norte, RN9/Quebrada)",
+      "bloque": "SALIDAS",
+      "dias": "Diario",
+      "observaciones": "1- SERVICIOS DIARIOS | 1- 2 PROLONGACION DE LA CIENAGA A PUERTA DE LIPAN PERIODO LECTIVO | 1- 3 PROLONGACION DE LA CIENAGA A PUERTA DE POTRERO PERIODO LECTIVO",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1 . 2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "07:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "07:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "08:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "08:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "08:20"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "08:30"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": "08:35"
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "09:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": "09:00"
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1 . 2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "09:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "10:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "10:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "10:20"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "10:30"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "10:40"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": "10:45"
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "11:10"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": "11:10"
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1 . 2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "11:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "11:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "11:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "11:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "12:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "12:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": "12:40"
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "13:05"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": "13:05"
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "12:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "13:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "13:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "13:20"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "13:30"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "13:40"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": "13:45"
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "14:10"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1 . 3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "13:55"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "14:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "14:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "14:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "14:55"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "15:05"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": "15:10"
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "15:35"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": "16:10"
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": "16:35"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "17:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "18:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "18:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "18:35"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "18:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "18:55"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": "19:00"
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "19:25"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "20:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "21:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "21:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "21:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "21:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "21:55"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "22:20"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 8,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Jujuy",
+              "rol": "sale",
+              "hora": "22:10"
+            },
+            {
+              "orden": 2,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "22:45"
+            },
+            {
+              "orden": 3,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "22:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "23:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "llega",
+              "hora": "23:10"
+            },
+            {
+              "orden": 6,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "llega",
+              "hora": "23:25"
+            },
+            {
+              "orden": 7,
+              "localidad": "Purmamarca-Pueblo",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "La Cienaga",
+              "rol": "llega",
+              "hora": "23:50"
+            },
+            {
+              "orden": 9,
+              "localidad": "La Cienaga",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 10,
+              "localidad": "Puerta de potrero",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nª 4 A (experimental)",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA.",
+      "sentido": "Purmamarca / La Cienaga / Puerta de Potrero hacia San Salvador de Jujuy",
+      "bloque": "REGRESO",
+      "dias": "Diario",
+      "observaciones": "1- SERVICIOS DIARIOS | 1- 2 PROLONGACION DE LA CIENAGA A PUERTA DE LIPAN PERIODO LECTIVO | 1- 3 PROLONGACION DE LA CIENAGA A PUERTA DE POTRERO PERIODO LECTIVO",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "05:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "05:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "05:35"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "06:45"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "07:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "07:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "07:25"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "07:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "07:40"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "07:50"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "08:25"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "09:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "09:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "09:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "10:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "10:15"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "10:20"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "10:30"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "11:05"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1 . 2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "12:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "12:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "12:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1 . 2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "14:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "14:20"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "14:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "14:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "14:45"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "14:50"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "15:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "15:45"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1 . 2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "15:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "15:20"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "15:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "15:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "15:45"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "15:50"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "16:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "16:35"
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1 . 3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": "16:35"
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "16:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "17:10"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "17:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "07:12"
+            }
+          ]
+        },
+        {
+          "col": 8,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Puerta de potrero",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "La Cienaga",
+              "rol": "pasa",
+              "hora": "20:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "llega",
+              "hora": "20:20"
+            },
+            {
+              "orden": 4,
+              "localidad": "Purmamarca-pueblo",
+              "rol": "sale",
+              "hora": "20:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "sale",
+              "hora": "08:24"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 7,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "12:00"
+            },
+            {
+              "orden": 8,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "Jujuy",
+              "rol": "llega",
+              "hora": "08:24"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La tabla fuente contiene muchos horarios 'raros' (1:12, 3:36, 7:12, 10:48, 12:00, 0:00) consecutivos a valores normales; se copiaron literales (muchos parecen placeholders o datos de carga erroneos del sitio). '0:00' se normalizo a '00:00' pero puede ser placeholder. En REGRESO hay horas sueltas '20' y '12:00' repetidas que tambien parecen dudosas. Las etiquetas de columna ('1 . 2', '1 . 3') refieren a las observaciones de prolongacion (periodo lectivo); el prefijo '1-' en las obs 2 y 3 parece typo de '2-' y '3-'. Empresa figura como 'VIENTOS DEL NORTE' (plural) en la tabla; el indice del sitio la lista como 'VIENTO DEL NORTE'. Se quitaron puntos finales de localidades ('Tumbaya.' etc. no aplica aqui)."
+}

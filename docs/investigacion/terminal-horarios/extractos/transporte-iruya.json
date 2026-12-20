@@ -1,0 +1,140 @@
+{
+  "empresa": "T IRUYA S.A.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/transporte-iruya/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 70 - ANEXO I",
+      "ruta_declarada": "HUMAHUACA - ABRA DE CONDOR Y Viceversa.",
+      "sentido": "HUMAHUACA hacia ABRA DE CONDOR (vía Iturbe, Chaupí Rodeo)",
+      "bloque": "SALIDAS",
+      "dias": null,
+      "observaciones": "1.- Servicios Diarios. 2.- Servicio de Domingos a Viernes. 3.- Servicio de Lunes a Sabados. 4- Servicio de Lunes a Viernes Periodo lectivo.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "4",
+          "recorrido": [
+            { "orden": 1, "localidad": "HUMAHUACA", "rol": "llega", "hora": "07:30" },
+            { "orden": 2, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "07:40" },
+            { "orden": 3, "localidad": "HORNADITAS", "rol": "pasa", "hora": "07:50" },
+            { "orden": 4, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "08:05" },
+            { "orden": 5, "localidad": "ITURBE", "rol": "pasa", "hora": "08:20" },
+            { "orden": 6, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": null },
+            { "orden": 7, "localidad": "CONDOR", "rol": "pasa", "hora": null },
+            { "orden": 8, "localidad": "ABRA DEL CONDOR", "rol": "llega", "hora": null }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "HUMAHUACA", "rol": "llega", "hora": "08:30" },
+            { "orden": 2, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "08:40" },
+            { "orden": 3, "localidad": "HORNADITAS", "rol": "pasa", "hora": "08:50" },
+            { "orden": 4, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "09:05" },
+            { "orden": 5, "localidad": "ITURBE", "rol": "pasa", "hora": "09:20" },
+            { "orden": 6, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": "09:45" },
+            { "orden": 7, "localidad": "CONDOR", "rol": "pasa", "hora": "09:55" },
+            { "orden": 8, "localidad": "ABRA DEL CONDOR", "rol": "llega", "hora": "10:20" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "HUMAHUACA", "rol": "llega", "hora": "10:30" },
+            { "orden": 2, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "10:40" },
+            { "orden": 3, "localidad": "HORNADITAS", "rol": "pasa", "hora": "10:50" },
+            { "orden": 4, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "11:05" },
+            { "orden": 5, "localidad": "ITURBE", "rol": "pasa", "hora": "11:20" },
+            { "orden": 6, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": "11:45" },
+            { "orden": 7, "localidad": "CONDOR", "rol": "pasa", "hora": "11:55" },
+            { "orden": 8, "localidad": "ABRA DEL CONDOR", "rol": "llega", "hora": "12:20" }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "HUMAHUACA", "rol": "llega", "hora": "16:00" },
+            { "orden": 2, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "16:10" },
+            { "orden": 3, "localidad": "HORNADITAS", "rol": "pasa", "hora": "16:20" },
+            { "orden": 4, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "16:35" },
+            { "orden": 5, "localidad": "ITURBE", "rol": "pasa", "hora": "16:50" },
+            { "orden": 6, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": "17:15" },
+            { "orden": 7, "localidad": "CONDOR", "rol": "pasa", "hora": "17:25" },
+            { "orden": 8, "localidad": "ABRA DEL CONDOR", "rol": "llega", "hora": "17:50" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 70 - ANEXO I",
+      "ruta_declarada": "HUMAHUACA - ABRA DE CONDOR Y Viceversa.",
+      "sentido": "ABRA DE CONDOR hacia HUMAHUACA (vía Condor, Iturbe)",
+      "bloque": "REGRESOS",
+      "dias": null,
+      "observaciones": "1.- Servicios Diarios. 2.- Servicio de Domingos a Viernes. 3.- Servicio de Lunes a Sabados. 4- Servicio de Lunes a Viernes Periodo lectivo.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "3",
+          "recorrido": [
+            { "orden": 1, "localidad": "ABRA DEL CONDOR", "rol": "sale", "hora": "07:00" },
+            { "orden": 2, "localidad": "CONDOR", "rol": "pasa", "hora": "07:25" },
+            { "orden": 3, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": "07:35" },
+            { "orden": 4, "localidad": "ITURBE", "rol": "pasa", "hora": "08:00" },
+            { "orden": 5, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "08:15" },
+            { "orden": 6, "localidad": "HORNADITAS", "rol": "pasa", "hora": "08:30" },
+            { "orden": 7, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "08:40" },
+            { "orden": 8, "localidad": "HUMAHUACA", "rol": "llega", "hora": "08:50" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "ABRA DEL CONDOR", "rol": "sale", "hora": "15:30" },
+            { "orden": 2, "localidad": "CONDOR", "rol": "pasa", "hora": "15:55" },
+            { "orden": 3, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": "16:05" },
+            { "orden": 4, "localidad": "ITURBE", "rol": "pasa", "hora": "16:30" },
+            { "orden": 5, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "16:45" },
+            { "orden": 6, "localidad": "HORNADITAS", "rol": "pasa", "hora": "17:00" },
+            { "orden": 7, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "17:10" },
+            { "orden": 8, "localidad": "HUMAHUACA", "rol": "llega", "hora": "17:20" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "ABRA DEL CONDOR", "rol": "sale", "hora": "16:30" },
+            { "orden": 2, "localidad": "CONDOR", "rol": "pasa", "hora": "16:55" },
+            { "orden": 3, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": "17:05" },
+            { "orden": 4, "localidad": "ITURBE", "rol": "pasa", "hora": "17:30" },
+            { "orden": 5, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "17:45" },
+            { "orden": 6, "localidad": "HORNADITAS", "rol": "pasa", "hora": "18:00" },
+            { "orden": 7, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "18:10" },
+            { "orden": 8, "localidad": "HUMAHUACA", "rol": "llega", "hora": "18:20" }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "4",
+          "recorrido": [
+            { "orden": 1, "localidad": "ABRA DEL CONDOR", "rol": "sale", "hora": null },
+            { "orden": 2, "localidad": "CONDOR", "rol": "pasa", "hora": null },
+            { "orden": 3, "localidad": "CHAUPI RODEO", "rol": "pasa", "hora": null },
+            { "orden": 4, "localidad": "ITURBE", "rol": "pasa", "hora": "07:12" },
+            { "orden": 5, "localidad": "CRUCE RUTA 9/13", "rol": "pasa", "hora": "10:48" },
+            { "orden": 6, "localidad": "HORNADITAS", "rol": "pasa", "hora": "00:00" },
+            { "orden": 7, "localidad": "CHORRILLOS", "rol": "pasa", "hora": "02:24" },
+            { "orden": 8, "localidad": "HUMAHUACA", "rol": "llega", "hora": "04:48" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Las etiquetas de columna son los números de las observaciones de días: 1=Diario, 2=Domingos a Viernes, 3=Lunes a Sábados, 4=Lunes a Viernes periodo lectivo. En SALIDAS las etiquetas son 4,1,1,2 (dos servicios 'Diario'); en REGRESOS 3,1,1,4. Ojo: en SALIDAS la primera parada figura 'HUMAHUACA Llega' (el servicio aparentemente llega desde otro origen antes de seguir a Abra del Condor); se copió literal. Los '***' se pasaron a null. Calidad de horas dudosa: el servicio REGRESOS col.4 (etiqueta '4') tiene tiempos no monótonos (07:12→10:48→00:00→02:24→04:48) y varios '***'; el servicio col.1 (etiqueta '3') hace Abra del Condor 07:00→Humahuaca 08:50 (~1h50 para un tramo serrano largo), tiempos posiblemente erróneos en origen. Formatos '16.00' normalizados. Cobertura: Quebrada de Humahuaca → Iruya (norte, NO es Yungas)."
+}

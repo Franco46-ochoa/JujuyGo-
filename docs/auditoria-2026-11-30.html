@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Auditoría JujuyGo / Yapa — 2026-11-30</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #241610;
+    font-size: 9.5pt;
+    line-height: 1.45;
+    margin: 0;
+  }
+  h1 { font-size: 20pt; margin: 0 0 2mm; color: #1E342D; }
+  h2 { font-size: 12.5pt; color: #1E342D; border-bottom: 2px solid #B5492A; padding-bottom: 1.5mm; margin: 7mm 0 3mm; }
+  h3 { font-size: 10.5pt; margin: 4mm 0 1.5mm; color: #B5492A; }
+  .sub { color: #5a4a3f; font-size: 9pt; margin-bottom: 6mm; }
+  .meta { background: #F4EDE3; border-left: 4px solid #2E4A3E; padding: 3mm 4mm; margin: 4mm 0 6mm; font-size: 9pt; }
+  .meta b { color: #1E342D; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 8.3pt; }
+  th { background: #2E4A3E; color: #F4EDE3; text-align: left; padding: 1.6mm 2mm; font-size: 8pt; text-transform: uppercase; letter-spacing: .04em; }
+  td { border-bottom: .5pt solid #d8cbb8; padding: 1.8mm 2mm; vertical-align: top; }
+  tr:nth-child(even) td { background: #FBF6EE; }
+  .sev { display: inline-block; padding: .4mm 2mm; border-radius: 8pt; font-size: 7.3pt; font-weight: 700; white-space: nowrap; }
+  .s-crit { background: #B5492A; color: #fff; }
+  .s-alto { background: #D5851F; color: #241610; }
+  .s-medio { background: #D2B477; color: #241610; }
+  .s-bajo { background: #EDE2D0; color: #241610; border: .5pt solid #b9a888; }
+  .ok { color: #2E4A3E; font-weight: 700; }
+  ul, ol { margin: 1.5mm 0 3mm 5mm; padding: 0; }
+  li { margin-bottom: 1.2mm; }
+  code { font-family: Consolas, monospace; font-size: 8pt; background: #EFE6D6; padding: 0 .8mm; border-radius: 2pt; }
+  .ev { color: #6b5a4c; font-size: 7.8pt; }
+  .pagebreak { page-break-before: always; }
+  .resumen p { margin: 0 0 2.5mm; }
+  .top5 li { margin-bottom: 2mm; }
+  .nota { font-size: 8pt; color: #7a6a5c; border-top: .5pt dashed #c9b898; margin-top: 6mm; padding-top: 2mm; }
+</style>
+</head>
+<body>
+
+<h1>Auditoría integral — JujuyGo / Yapa</h1>
+<div class="sub">Producto: web de planificación turística de Jujuy (itinerario por días, mapa con recorridos, guías, hoteles, IA en segundo plano).<br>
+Producción: <b>jujuygo-web.vercel.app</b> + <b>jujuy-go.vercel.app/api</b> · Repo: github.com/Franco46-ochoa/JujuyGo- · Fecha: 30 de noviembre de 2026</div>
+
+<div class="meta">
+<b>Alcance y método:</b> se auditó el código del repo <b>y</b> la app desplegada. Verificado ejecutando: todas las páginas principales con Playwright, endpoints de la API en vivo, pruebas de RLS contra Supabase con la anon key, CORS con origen hostil, Google OAuth (redirect), Lighthouse mobile y desktop, performance trace (LCP/CLS/TTFB), overflow a 360/768 px, npm audit en ambos paquetes, escaneo de secretos en repo e historial git, contraste calculado de la paleta. Tests del repo corridos: <b>backend 121/121, frontend 166/166</b>. Repo limpio en <code>07bbe14</code>, que es lo deployado.<br>
+<b>Regla aplicada:</b> solo análisis. No se modificó, commiteó ni refactorizó nada.
+</div>
+
+<h2>1. Resumen ejecutivo</h2>
+<div class="resumen">
+<p>La app está <b>sana técnicamente</b>: código ordenado, tests verdes, seguridad correcta (RLS verificado en vivo, CORS bloqueado, sin secretos filtrados, npm audit limpio), Lighthouse A11y/BP 100 y LCP 1,15 s.</p>
+<p><b>El problema no es técnico, es de datos y de promesa</b>: el corazón del producto —"itinerarios sobre horarios reales"— hoy solo tiene horarios confirmados para ~5 ciudades (Terminal, Tilcara, Humahuaca, Abra Pampa, La Quiaca). Para Purmamarca, Maimará, Yala y 8 lugares más no hay ni un servicio confirmado, y 13 de 27 lugares no tienen parada asociada en absoluto.</p>
+<p>La IA declarada en el pitch <b>no está activa en producción</b> (sin <code>GEMINI_API_KEY</code>). Y hay decisiones tomadas que no existen: modo oscuro, Open Graph para compartir, y el nombre "Yapa" (la app dice JujuyGo en todos lados).</p>
+<p><b>Veredicto:</b> presentable como producto en estado beta honesto; riesgoso como "completo y funcional" si el jurado prueba Purmamarca, Maimará o Yala.</p>
+</div>
+
+<h2>2. Tabla de hallazgos</h2>
+<table>
+<thead><tr><th style="width:6%">ID</th><th style="width:11%">Área</th><th>Hallazgo</th><th style="width:9%">Severidad</th><th style="width:34%">Evidencia</th><th style="width:7%">Esfuerzo</th></tr></thead>
+<tbody>
+<tr><td><b>F1</b></td><td>Funcionalidad</td><td><b>Cobertura de horarios casi nula para destinos top.</b> <code>/transporte/proximos?origen=terminal-jjs&amp;destino=purmamarca-pueblo</code> → 0 confirmados, 79 pendientes. Igual para maimara, huacalera, uquia, volcan. En UI: "No hay un servicio confirmado para este tramo" en <code>/como-llegar/cerro-siete-colores</code>. Causa: <code>PARADAS_INTERMEDIAS_CONFIRMADAS = []</code> y <code>MANUALES = []</code> vacíos; solo servicios que TERMINAN en la ciudad destino se confirman.</td><td><span class="sev s-crit">CRÍTICO</span></td><td class="ev">Ejecutado en prod · <code>fuente.js:259-286</code>, <code>cobertura.js:6</code></td><td>L</td></tr>
+<tr><td><b>F2</b></td><td>Funcionalidad</td><td><b>13 de 27 lugares sin parada RN9</b> → Travesía los marca <code>tramo-sin-transporte</code> y Cómo llegar dice "fuera del corredor". Incluye Yala, El Carmen, San Antonio, Palpalá, Reyes (Valles no urbano) + Pozuelos, Salinas, Calilegua, Caimancito, San Francisco. <code>PARADAS_POR_LOCALIDAD</code> solo mapea 12 localidades; <code>LUGAR_PARADA_MAPPING</code> hardcodea 10 slugs. Verificado: plan Purmamarca→Maimará→Humahuaca da <code>validado:false</code> con 3 conflictos.</td><td><span class="sev s-crit">CRÍTICO</span></td><td class="ev">Ejecutado: POST /api/travesia/validar + conteo sobre /api/lugares · <code>validar.js:3-16</code>, <code>transporte.js:203-289</code></td><td>M-L</td></tr>
+<tr><td><b>F3</b></td><td>Funcionalidad</td><td><b>Línea 35 (Santa Ana) a Yala existe en datos pero no en el producto.</b> El dataset tiene 48 servicios urbanos SSJ→Yala pero <code>fuente.servicios()</code> los excluye como <code>urbano</code>; el router urbano de /como-llegar solo aplica dentro del bbox de SSJ. Resultado: <code>/como-llegar/lagunas-de-yala</code> → "SIN SERVICIO DIRECTO POR RN9" sin mencionar que la 35 llega a Los Nogales.</td><td><span class="sev s-alto">ALTO</span></td><td class="ev">Ejecutado en prod (página + API) · <code>fuente.js:413-416</code>, <code>como-llegar.ts:51</code></td><td>M</td></tr>
+<tr><td><b>F4</b></td><td>IA</td><td><b>La IA del pitch no corre en producción.</b> <code>POST /api/yapa/redactar</code> devuelve <code>fuente:"reglas"</code> — <code>GEMINI_API_KEY</code> no está seteada en Vercel (o la llamada falla; indistinguible desde afuera). La capa llm.js está bien hecha (timeout 3s, caché, fallback, key solo backend) pero está inerte. Si el jurado pregunta "¿dónde está la IA?", la respuesta honesta es "apagada".</td><td><span class="sev s-alto">ALTO</span></td><td class="ev">Ejecutado: respuesta real del endpoint · <code>llm.js</code>, <code>yapa-llm.js</code></td><td>S</td></tr>
+<tr><td><b>F5</b></td><td>Datos</td><td><b>Hoteles y guías son placeholders.</b> 6 hospedajes con <code>fuente:'por verificar'</code>, <code>verificado:false</code>, <code>descripcion:null</code>, <code>contacto_url:null</code>. La UI lo declara honestamente, pero la sección "Dormir" tiene 6 nombres sin foto, precio ni contacto. Los nombres parecen reales (Las Terrazas, La Comarca…) — listar nombres es de bajo riesgo legal, pero sin verificar pueden estar desactualizados.</td><td><span class="sev s-alto">ALTO</span></td><td class="ev">Ejecutado: GET /api/hospedajes · <code>migrations/003-hospedaje.sql</code></td><td>M</td></tr>
+<tr><td><b>F6</b></td><td>SEO</td><td><b>robots.txt y sitemap.xml no existen</b> — el rewrite SPA los devuelve como HTML (verificado: ambos devuelven el index). Lighthouse SEO 92 por eso. No hay canonical, OG ni Twitter Cards → <b>compartir por WhatsApp muestra solo la URL pelada</b>. Títulos de ruta genéricos ("Lugar — JujuyGo" para los 27 lugares). SPA 100% client-side: bots y previews no ven contenido.</td><td><span class="sev s-medio">MEDIO-ALTO</span></td><td class="ev">Ejecutado: curl + Lighthouse mobile/desktop · <code>index.html</code>, <code>vercel.json</code></td><td>S-M</td></tr>
+<tr><td><b>F7</b></td><td>UX/a11y</td><td><b>Modo oscuro no existe.</b> Era decisión tomada ("minimalismo con modo claro/oscuro"). Cero prefers-color-scheme, cero toggle. Paleta implementada (#2E4A3E/#B5492A/#D2B477) además <b>no coincide</b> con la acordada (#87A96B/#5A3E2B/#D5851F) — puede ser iteración posterior, pero conviene confirmar cuál es la oficial.</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Leído + grep exhaustivo · <code>styles.css</code></td><td>M</td></tr>
+<tr><td><b>F8</b></td><td>UX/a11y</td><td><b>Contraste insuficiente en --ocre (#D2B477) sobre papel: 1.72:1</b> (WCAG AA pide 4.5:1). Se usa como color de texto en .travesia-rotulo (home.css:346), .yapa-kicker (travesia-plan.css:15), .evento-hora (travesia.css:66), .opcion.elegida .opcion-numero (travesia.css:30). Lighthouse da 100 porque no audita bien variables CSS, pero visualmente son etiquetas doradas difícilmente legibles. Resto de pares OK (tinta/papel 15:1, oxido/papel 4.57).</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Calculado + CSS</td><td>S</td></tr>
+<tr><td><b>F9</b></td><td>Arquitectura</td><td><b>Dependencias externas en producción sin SLA:</b> colejuy.vercel.app (54 líneas urbanas + <b>GPS en tiempo real de unidades</b> — verificado /api/urbano/flota devuelve posiciones) y router.project-osrm.org (geometrías de ruta, server demo público con usage policy). Si colejuy cae → /api/urbano/* da 502 y la capa urbana del mapa muere; si OSRM rate-limita → los trazados caen a polyline recto (degradación honesta, bien manejada).</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Ejecutado: endpoints en vivo · <code>colejuy.js</code>, <code>osrm.js</code></td><td>M</td></tr>
+<tr><td><b>F10</b></td><td>Seguridad</td><td><code>ssl:{rejectUnauthorized:false}</code> en la conexión a Supabase — desactiva validación de certificado TLS a la base de datos. Funciona, pero es MITM-able en teoría; Supabase soporta rejectUnauthorized:true con el pooler.</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Leído <code>backend/src/index.js:22</code></td><td>S</td></tr>
+<tr><td><b>F11</b></td><td>Seguridad</td><td>CORS_ORIGIN en prod está bien (verificado: origen ajeno recibe Allow-Origin: jujuygo-web.vercel.app, el browser bloquea). Pero falta header <code>Vary: Origin</code> — riesgo bajo de cache poisoning en edge. Y /api/yapa/redactar no tiene rate limit: si se setea la key de Gemini, cualquiera puede quemar cuota (hay caché por input y máx 6 ítems, mitiga parcial).</td><td><span class="sev s-bajo">BAJO-MEDIO</span></td><td class="ev">Ejecutado: preflight con origen hostil · <code>index.js:34-44</code></td><td>S</td></tr>
+<tr><td><b>F12</b></td><td>Datos</td><td><b>El modelo de horarios es direccional por ciudad-origen:</b> solo existen servicios que parten de cada ciudad en el dataset (Maimará, Huacalera, Uquía, Volcán tienen 0 salidas propias → imposible validar legs que pasan por ahí). Además el seed DB (tabla horario) tiene horarios <b>estimados por deltas</b> hardcodeados pero <b>ninguna ruta los lee</b> — tabla muerta con datos inventados.</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Leído + dataset inspeccionado · <code>seed.js:195-206</code></td><td>S (documentar) / L (modelo)</td></tr>
+<tr><td><b>F13</b></td><td>Marca</td><td><b>Nombre inconsistente:</b> app = "JujuyGo" en todas partes; pitch deployado (yapa-pitch.vercel.app, verificado 200) y guion de demo = "Yapa". Si presentan "Yapa", la app no lo dice en ningún lado visible (solo "Tu yapa" dentro de Travesía). Definir marca única antes de la demo.</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Ejecutado + leídos pitch/ · <code>pitch/index.html:6</code></td><td>S</td></tr>
+<tr><td><b>F14</b></td><td>Datos</td><td><b>Dataset de horarios con ~3 semanas de antigüedad</b> (generado_en: 2026-11-10), mantenido a mano por tercero. Los seed_sin_conciliar (18 servicios) se muestran como "pendientes" — honesto, pero si el titular cambió horarios desde entonces, lo publicado puede estar viejo. No hay mecanismo de actualización (dataset estático embebido en el bundle del backend).</td><td><span class="sev s-medio">MEDIO</span></td><td class="ev">Ejecutado: /api/transporte/fuente · <code>data/horario-quebrada.js</code></td><td>M</td></tr>
+<tr><td><b>F15</b></td><td>Infra</td><td><b>Serverless + pg Pool por instancia</b> (api/index.js crea app por lambda, max:2). Con picos puede abrir muchas conexiones al pooler de Supabase. waitlist/eventos de Supabase existen pero <b>el frontend nunca las llama</b> (infra muerta para métricas de tracción).</td><td><span class="sev s-bajo">BAJO</span></td><td class="ev">Leído · <code>api/index.js</code>, <code>index.js:18-23</code></td><td>S-M</td></tr>
+<tr><td><b>F16</b></td><td>Rendimiento</td><td>Bundle JS total ~1,2 MB en chunks lazy (main 289KB) — bien. Pero public/img pesa <b>58 MB</b> en el deploy de Vercel. Sin OG image, hero sin prioridad explícita (LCP 1,15s igual sale bien).</td><td><span class="sev s-bajo">BAJO</span></td><td class="ev">Ejecutado + du · <code>dist/frontend/browser</code></td><td>S</td></tr>
+<tr><td><b>F17</b></td><td>Funcionalidad</td><td><b>Favoritos solo en localStorage</b> — no viajan con la cuenta aunque haya login Google. Si el jurado prueba "guardar" espera sync; hoy solo las travesías completas se guardan en Supabase.</td><td><span class="sev s-bajo">BAJO</span></td><td class="ev">Leído <code>favoritos.service.ts</code></td><td>M</td></tr>
+<tr><td><b>F18</b></td><td>Funcionalidad</td><td>mapas dice "0 lugares en el mapa" en contexto de como-llegar aunque el polyline tiene 1444 puntos — el contador cuenta lugares del catálogo, no puntos del recorrido; puede leerse como bug.</td><td><span class="sev s-bajo">BAJO</span></td><td class="ev">Ejecutado en UI</td><td>S</td></tr>
+</tbody>
+</table>
+
+<h2>3. Lo que está bien (verificado ejecutando)</h2>
+<ul>
+<li><b>Seguridad:</b> RLS probado en vivo — anon key no lee travesias/waitlist/eventos (devuelven <code>[]</code>). Google OAuth redirige correctamente a Google y vuelve a /travesia. CORS prod bloquea orígenes ajenos. Sin secretos en repo ni historial git. <code>npm audit</code> = 0 vulns en dependencias de producción de ambos paquetes. La anon key de Supabase en el frontend es pública por diseño.</li>
+<li><b>Datos honestos:</b> el sistema de procedencias (dataset / manual-verificado / seed-sin-conciliar) y el "nunca inferir cobertura" es de lo mejor del codebase — prefiere mostrar "pendiente" antes que mentir. Cada horario muestra su fuente.</li>
+<li><b>Lighthouse:</b> Accessibility 100, Best Practices 100 (mobile y desktop).</li>
+<li><b>Performance trace móvil (390px):</b> <b>LCP 1.153 ms · CLS 0.00 · TTFB 59 ms</b>.</li>
+<li><b>UX responsive:</b> sin overflow horizontal a 360 y 768 px en las páginas probadas. Fotos con srcset/WebP, créditos con autor+licencia+link en cada imagen.</li>
+<li><b>Arquitectura:</b> lazy loading por ruta, signals, tests reales de dominio (validación de itinerario, fuente de horarios, ruteo urbano con transbordos).</li>
+</ul>
+
+<h2>4. Top 5 — qué arreglar primero</h2>
+<ol class="top5">
+<li><b>F1+F2 (datos de transporte):</b> conseguir del titular de horario-quebrada la confirmación de paradas intermedias (Q3/Q5/Q6 pendientes) y cargar <code>PARADAS_INTERMEDIAS_CONFIRMADAS</code> + entradas <code>MANUALES</code>. Es lo que convierte "79 pendientes" en horarios usables para Purmamarca/Maimará — los destinos que el jurado va a pedir. Alternativa si no hay respuesta: integrar la capa urbana ya disponible (Línea 35→Yala/Nogales, líneas a Terminal) en cómo-llegar y travesía.</li>
+<li><b>F4 (IA):</b> setear <code>GEMINI_API_KEY</code> en Vercel — minutos, enciende la feature que el pitch promete. Si no, sacar la IA de la narrativa.</li>
+<li><b>F6 (SEO/compartir):</b> OG + Twitter Card con imagen, robots.txt y sitemap.xml reales, canonical. Es lo que hace que el link de WhatsApp se vea bien — en una hackathon el compartir ES el canal.</li>
+<li><b>F13+F7 (marca y modo oscuro):</b> decidir si el producto es "Yapa" o "JujuyGo" y reflejarlo en la app; implementar el modo oscuro decidido o bajar la expectativa del pitch.</li>
+<li><b>F8+F5 (contraste ocre + Dormir):</b> oscurecer el ocre de texto (o usarlo solo decorativo) y completar/verificar los 6 hospedajes — una sección "Dormir" con "por verificar" en todo se nota.</li>
+</ol>
+
+<h2>5. No pude verificar (sin suposiciones)</h2>
+<ul>
+<li><b>Variables de entorno en Vercel</b> (GEMINI_API_KEY, DATABASE_URL, SUPABASE_*, CORS_ORIGIN): sin acceso al dashboard. Inferí: DB funciona (datos live), Supabase auth funciona (redirect OAuth OK), CORS_ORIGIN está seteado (probado), GEMINI parece ausente (respuesta reglas — también podría ser que la llamada a Google falle).</li>
+<li><b>Login Google completo</b> (end-to-end con credenciales reales): solo verifiqué que el redirect a Google funciona.</li>
+<li><b>Logs/errores de Vercel y límites del plan Hobby</b> compartido "Salua".</li>
+<li><b>Si horario-quebrada.netlify.app sigue autorizando</b> el uso de sus datos hoy (la autorización fue "expresa" pero no tengo el documento).</li>
+<li><b>Términos/propiedad de colejuy.vercel.app</b> (parece proyecto del mismo equipo, pero no lo confirmé).</li>
+<li><b>Core Web Vitals de campo</b> (sin datos CrUX; solo lab). INP no medido.</li>
+<li><b>Estado real de las tablas guia/hospedaje</b> más allá del seed (solo consulté hospedajes; guías no las conté).</li>
+<li><b>Lighthouse performance score</b> (el tool de chrome-devtools lo excluye; usé performance trace para LCP/CLS/TTFB).</li>
+</ul>
+
+<div class="nota">
+Auditoría de solo lectura — no se modificó, commiteó ni refactorizó nada. Generado el 30/11/2026 sobre el commit <code>07bbe14</code> deployado en producción.
+</div>
+
+</body>
+</html>

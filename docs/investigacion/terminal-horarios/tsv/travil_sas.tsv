@@ -1,0 +1,46 @@
+	EMPRESA "TRAVIL" SAS								
+									
+	LINEA Nº 23								
+									
+	SAN SALVADOR DE JUJUY - SUSQUES								
+									
+									
+	SALIDAS:					ANEXO I			
+									
+	LOCALIDADES		1	2	3	4			
+	SAN SALVADOR DE JUJUY	Sale	14:00	15:00	17:00	22:00			
+	PURMAMARCA - PUEBLO	Pasa	15:20	16:20	18:20	23:20			
+	LIPAN	Pasa	15:50	16:50	18:50	23:50			
+	POTRERRILLO	Pasa	16:05	17:05	19:05	0:05			
+	AGUAS BLANCAS	Pasa	16:15	17:15	19:15	0:15			
+	CRUCE COLORADOS	Pasa	16:20	17:20	19:20	0:20			
+	EMPALME RUTA 72 (EX 40)	Pasa	16:40	17.40	19:40	0:40			
+	SANTUARIO TRES POZOS	Pasa	16:50	17:50	19:50	0:50			
+	CRUCE ABDON CASTRO TOLAY	Pasa	17:20	18:20	20:20	1:20			
+	SUSQUES	Llega	18:15	19.15	21:15	2:15			
+									
+									
+	REGERESOS:								
+									
+	LOCALIDADES		5	6	5-7	8			
+	SUSQUES	Sale	2:00	4:00	13:00	0:00			
+	CRUCE ABDON CASTRO TOLAY	Pasa	2:40	4:40	13:40	9:36			
+	SANTUARIO TRES POZOS	Pasa	3:10	5:10	14:10	2:24			
+	EMPALME RUTA 72 (EX 40)	Pasa	3:20	5:20	14:20	4:48			
+	CRUCE COLORADOS	Pasa	3:45	5:45	14:45	10:48			
+	AGUAS BLANCAS	Pasa	3:50	5:50	14:50	12:00			
+	POTRERRILLOS	Pasa	4:05	6:05	15:05	1:12			
+	LIPAN	Pasa	4:20	6:20	15:20	4:48			
+	PURMAMARCA - PUEBLO	Pasa	5:00	7:00	16:00	0:00			
+	SAN SALVADOR DE JUJUY	Llega	6:10	8:10	17:10	2:24			
+									
+									
+	OBSERVACIONES:								
+	1 - Servicio a realizarse los dias Lunes, Miercoles y Viernes								
+	2 - Servcio a realizarse los dias Sabados								
+	3 - Servicio a realizarse los dias Jueves								
+	4 - Serivico a realizarse los dias Domingos								
+	5 - Servicio a realizarse los dias Lunes								
+	6 - Servicios a realizarse los dias Jueves y Viernes								
+	7 - Servicio a realizarse los dias Martes								
+	8 - Servicio a realizarse los dias Viernes								

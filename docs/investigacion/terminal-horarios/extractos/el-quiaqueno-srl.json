@@ -1,0 +1,268 @@
+{
+  "empresa": "EL QUIAQUEÑO SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/el-quiaqueno-srl/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": null,
+      "ruta_declarada": "S.S.DE JUJUY - EL TALAR y Viceversa.",
+      "sentido": "EL TALAR hacia S.S. de Jujuy (vía Vinalito, Caimancito, Calilegua, Lib. Gral San Martín, San Pedro)",
+      "bloque": "SALIDAS",
+      "dias": "Diario",
+      "observaciones": "(1 ) Servicios Diarios.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL TALAR",
+              "rol": "sale",
+              "hora": "08:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "VINALITO",
+              "rol": "llega",
+              "hora": "09:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": "09:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "10:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "llega",
+              "hora": "10:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "sale",
+              "hora": "10:45"
+            },
+            {
+              "orden": 7,
+              "localidad": "SAN PEDRO",
+              "rol": "llega",
+              "hora": "11:25"
+            },
+            {
+              "orden": 8,
+              "localidad": "SAN PEDRO",
+              "rol": "sale",
+              "hora": "11:30"
+            },
+            {
+              "orden": 9,
+              "localidad": "S.S.DE JUJUY",
+              "rol": "llega",
+              "hora": "12:30"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL TALAR",
+              "rol": "sale",
+              "hora": "19:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "VINALITO",
+              "rol": "llega",
+              "hora": "20:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": "20:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "21:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "llega",
+              "hora": "21:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "sale",
+              "hora": "21:45"
+            },
+            {
+              "orden": 7,
+              "localidad": "SAN PEDRO",
+              "rol": "llega",
+              "hora": "22:35"
+            },
+            {
+              "orden": 8,
+              "localidad": "SAN PEDRO",
+              "rol": "sale",
+              "hora": "22:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "S.S.DE JUJUY",
+              "rol": "llega",
+              "hora": "23:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": null,
+      "ruta_declarada": "S.S.DE JUJUY - EL TALAR y Viceversa.",
+      "sentido": "S.S. de Jujuy hacia EL TALAR",
+      "bloque": "REGRESOS",
+      "dias": "Diario",
+      "observaciones": "(1 ) Servicios Diarios.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S.DE JUJUY",
+              "rol": "sale",
+              "hora": "04:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN PEDRO",
+              "rol": "llega",
+              "hora": "05:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "SAN PEDRO",
+              "rol": "sale",
+              "hora": "05:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "llega",
+              "hora": "06:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "sale",
+              "hora": "06:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "06:50"
+            },
+            {
+              "orden": 7,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": "07:20"
+            },
+            {
+              "orden": 8,
+              "localidad": "VINALITO",
+              "rol": "llega",
+              "hora": "08:05"
+            },
+            {
+              "orden": 9,
+              "localidad": "EL TALAR",
+              "rol": "llega",
+              "hora": "08:35"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S.DE JUJUY",
+              "rol": "sale",
+              "hora": "14:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN PEDRO",
+              "rol": "llega",
+              "hora": "15:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "SAN PEDRO",
+              "rol": "sale",
+              "hora": "15:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "llega",
+              "hora": "16:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "LIB. GRAL SAN MARTIN",
+              "rol": "sale",
+              "hora": "16:20"
+            },
+            {
+              "orden": 6,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "16:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": "17:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "VINALITO",
+              "rol": "llega",
+              "hora": "17:50"
+            },
+            {
+              "orden": 9,
+              "localidad": "EL TALAR",
+              "rol": "llega",
+              "hora": "18:20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Sin título 'LINEA N°': la tabla abre directo con la ruta 'S.S.DE JUJUY - EL TALAR y Viceversa.'. Bloques 'SALIDAS' (El Talar -> Jujuy) y 'REGRESOS' (Jujuy -> El Talar). Formato de hora original '08.40' normalizado a '08:40'."
+}

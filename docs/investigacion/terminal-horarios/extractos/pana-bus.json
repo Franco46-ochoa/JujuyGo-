@@ -1,0 +1,148 @@
+{
+  "empresa": "PUNA BUS SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/pana-bus/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LÍNEA Nº 39 - A (X RINCONADA) — ANEXO I",
+      "ruta_declarada": "ABRA PAMPA- RINCONADA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA",
+      "sentido": "ABRA PAMPA hacia CUSI CUSI",
+      "bloque": "SALIDAS",
+      "dias": "Martes y Jueves",
+      "observaciones": "Servicios a realizarse los días MARTES Y JUEVES",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "ABRA PAMPA",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CARA CARA",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "CIENAGA",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 4,
+              "localidad": "RINCONADA",
+              "rol": "llega",
+              "hora": "08:24"
+            },
+            {
+              "orden": 5,
+              "localidad": "RINCONADA",
+              "rol": "sale",
+              "hora": "10:48"
+            },
+            {
+              "orden": 6,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 7,
+              "localidad": "LIVIARA",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 8,
+              "localidad": "LOMA BLANCA",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 9,
+              "localidad": "CUSI CUSI",
+              "rol": "llega",
+              "hora": "01:12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LÍNEA Nº 39 - A (X RINCONADA) — ANEXO I",
+      "ruta_declarada": "ABRA PAMPA- RINCONADA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA",
+      "sentido": "CUSI CUSI hacia ABRA PAMPA",
+      "bloque": "REGRESOS",
+      "dias": "Martes y Jueves",
+      "observaciones": "Servicios a realizarse los días MARTES Y JUEVES",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "CUSI CUSI",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOMA BLANCA",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "LIVIARA",
+              "rol": "pasa",
+              "hora": "12:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "RINCONADA",
+              "rol": "llega",
+              "hora": "16:50"
+            },
+            {
+              "orden": 6,
+              "localidad": "RINCONADA",
+              "rol": "sale",
+              "hora": "17:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "CIENAGA",
+              "rol": "pasa",
+              "hora": "17:15"
+            },
+            {
+              "orden": 8,
+              "localidad": "CARA CARA",
+              "rol": "pasa",
+              "hora": "18:05"
+            },
+            {
+              "orden": 9,
+              "localidad": "ABRA PAMPA",
+              "rol": "llega",
+              "hora": "18:35"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Un solo servicio por bloque (etiqueta \"1\"). La ruta declarada incluye OROSMAYO y escribe \"SANTO DOMINGOS\"/\"CUSIS CUSI\" pero las paradas figuran como SANTO DOMINGO y CUSI CUSI (sin parada para OROSMAYO). Hay 0:00 (posible placeholder) y horas con punto (16.50 etc.) normalizadas. La tabla tiene una celda suelta \".\" fuera del area de datos. Ojo: el nombre de la empresa en la tabla es \"PUNA BUS SRL.\" (el slug es pana-bus)."
+}

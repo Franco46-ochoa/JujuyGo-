@@ -1,0 +1,118 @@
+{
+  "empresa": "EMPRESA 23 DE AGOSTO",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/23-de-agosto/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 36",
+      "ruta_declarada": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa.",
+      "sentido": "LIB. GRAL SAN MARTIN hacia VALLE GRANDE y VALLE COLORADO",
+      "bloque": "SALIDAS",
+      "dias": "Servicio 1: Martes, Miercoles, Viernes y Domingos; Servicio 2: Miercoles y Viernes; Servicio 3: Viernes y Domingos",
+      "observaciones": "1- Servicios a realizarse los dias Martes, Miercoles, Viernes y Domingos. / 2- Servicio a realizarse los dias Miercoles y Viernes. / 3- Servicios a realizarse los dias Viernes y Domingos.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "LIB GRAL SAN MARTIN", "rol": "sale", "hora": "08:30" },
+            { "orden": 2, "localidad": "JORDAN", "rol": "pasa", "hora": "09:40" },
+            { "orden": 3, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "10:15" },
+            { "orden": 4, "localidad": "PEÑA ALTA", "rol": "pasa", "hora": null },
+            { "orden": 5, "localidad": "HUACANQUI", "rol": "pasa", "hora": "00:00" },
+            { "orden": 6, "localidad": "PAMPICHELA", "rol": "llega", "hora": null },
+            { "orden": 7, "localidad": "YERBA BUENA", "rol": "pasa", "hora": "12:45" },
+            { "orden": 8, "localidad": "VALLE GRANDE", "rol": "llega / pasa", "hora": "13:15" },
+            { "orden": 9, "localidad": "VALLE COLORADO", "rol": "llega", "hora": null }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "LIB GRAL SAN MARTIN", "rol": "sale", "hora": "08:30" },
+            { "orden": 2, "localidad": "JORDAN", "rol": "pasa", "hora": "09:40" },
+            { "orden": 3, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "10:15" },
+            { "orden": 4, "localidad": "PEÑA ALTA", "rol": "pasa", "hora": null },
+            { "orden": 5, "localidad": "HUACANQUI", "rol": "pasa", "hora": "00:00" },
+            { "orden": 6, "localidad": "PAMPICHELA", "rol": "llega", "hora": null },
+            { "orden": 7, "localidad": "YERBA BUENA", "rol": "pasa", "hora": "10:48" },
+            { "orden": 8, "localidad": "VALLE GRANDE", "rol": "llega / pasa", "hora": "03:36" },
+            { "orden": 9, "localidad": "VALLE COLORADO", "rol": "llega", "hora": "10:48" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "3",
+          "recorrido": [
+            { "orden": 1, "localidad": "LIB GRAL SAN MARTIN", "rol": "sale", "hora": "08:15" },
+            { "orden": 2, "localidad": "JORDAN", "rol": "pasa", "hora": "10:00" },
+            { "orden": 3, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "11:00" },
+            { "orden": 4, "localidad": "PEÑA ALTA", "rol": "pasa", "hora": "12:00" },
+            { "orden": 5, "localidad": "HUACANQUI", "rol": "pasa", "hora": null },
+            { "orden": 6, "localidad": "PAMPICHELA", "rol": "llega", "hora": "13:30" },
+            { "orden": 7, "localidad": "YERBA BUENA", "rol": "pasa", "hora": null },
+            { "orden": 8, "localidad": "VALLE GRANDE", "rol": "llega / pasa", "hora": null },
+            { "orden": 9, "localidad": "VALLE COLORADO", "rol": "llega", "hora": null }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 36",
+      "ruta_declarada": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa.",
+      "sentido": "regreso hacia LIB. GRAL SAN MARTIN (desde Valle Colorado/Valle Grande; el servicio 3 arranca en PAMPICHELA)",
+      "bloque": "REGRESOS",
+      "dias": "Servicio 1: Martes, Miercoles, Viernes y Domingos; Servicio 2: Miercoles y Viernes; Servicio 3: Viernes y Domingos",
+      "observaciones": "1- Servicios a realizarse los dias Martes, Miercoles, Viernes y Domingos. / 2- Servicio a realizarse los dias Miercoles y Viernes. / 3- Servicios a realizarse los dias Viernes y Domingos.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "VALLE COLORADO", "rol": "sale", "hora": null },
+            { "orden": 2, "localidad": "VALLE GRANDE", "rol": "pasa", "hora": "15:00" },
+            { "orden": 3, "localidad": "YERBA BUENA", "rol": "pasa", "hora": "15:30" },
+            { "orden": 4, "localidad": "PAMPICHELA", "rol": "sale", "hora": null },
+            { "orden": 5, "localidad": "HUACANQUI", "rol": "pasa", "hora": "04:48" },
+            { "orden": 6, "localidad": "PEÑA ALTA", "rol": "pasa", "hora": null },
+            { "orden": 7, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "00:00" },
+            { "orden": 8, "localidad": "JORDAN", "rol": "pasa", "hora": "07:12" },
+            { "orden": 9, "localidad": "LIB. GRAL SAN MARTIN", "rol": "llega", "hora": "19:15" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "VALLE COLORADO", "rol": "sale", "hora": "14:30" },
+            { "orden": 2, "localidad": "VALLE GRANDE", "rol": "pasa", "hora": "15:00" },
+            { "orden": 3, "localidad": "YERBA BUENA", "rol": "pasa", "hora": "15:30" },
+            { "orden": 4, "localidad": "PAMPICHELA", "rol": "sale", "hora": null },
+            { "orden": 5, "localidad": "HUACANQUI", "rol": "pasa", "hora": "04:48" },
+            { "orden": 6, "localidad": "PEÑA ALTA", "rol": "pasa", "hora": null },
+            { "orden": 7, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "00:00" },
+            { "orden": 8, "localidad": "JORDAN", "rol": "pasa", "hora": "17:30" },
+            { "orden": 9, "localidad": "LIB. GRAL SAN MARTIN", "rol": "llega", "hora": "03:36" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "3",
+          "recorrido": [
+            { "orden": 1, "localidad": "VALLE COLORADO", "rol": "sale", "hora": null },
+            { "orden": 2, "localidad": "VALLE GRANDE", "rol": "pasa", "hora": null },
+            { "orden": 3, "localidad": "YERBA BUENA", "rol": "pasa", "hora": null },
+            { "orden": 4, "localidad": "PAMPICHELA", "rol": "sale", "hora": "14:00" },
+            { "orden": 5, "localidad": "HUACANQUI", "rol": "pasa", "hora": null },
+            { "orden": 6, "localidad": "PEÑA ALTA", "rol": "pasa", "hora": "15:30" },
+            { "orden": 7, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "16:30" },
+            { "orden": 8, "localidad": "JORDAN", "rol": "pasa", "hora": "17:30" },
+            { "orden": 9, "localidad": "LIB. GRAL SAN MARTIN", "rol": "llega", "hora": "18:30" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La página se titula '23 DE AGOSTO' (nombre de fecha) y la tabla se autodenomina 'EMPRESA 23 DE AGOSTO' — podría tratarse de una empresa con ese nombre o de un aviso/horario especial por feriado; se transcribió el contenido real (LINEA N° 36 completa con SALIDAS y REGRESOS). La tabla lleva marca 'ANEXO I' en el encabezado de SALIDAS. Servicios 1, 2 y 3 en ambos bloques; las OBSERVACIONES asignan días por número de servicio y se asumió la misma numeración para SALIDAS y REGRESOS. Valores '***' → null; '0:00' → '00:00' (posible placeholder); horas dudosas del origen transcritas literal: '3:36', '4:48', '7:12', '10:48', '13.30'→'13:30', '17.30'→'17:30' (patrón de basura ya documentado en el README del sitio). VALLE GRANDE tiene rol compuesto 'Llega / Pasa' → 'llega / pasa'. En REGRESOS, el servicio 1 no tiene hora de salida en VALLE COLORADO (*** → null; primera parada con hora: VALLE GRANDE 15:00) y le faltan horas en PAMPICHELA y PEÑA ALTA (***); el servicio 3 arranca en PAMPICHELA (VALLE COLORADO, VALLE GRANDE y YERBA BUENA en ***). En SALIDAS servicio 3, VALLE GRANDE y VALLE COLORADO figuran *** (el servicio 3 solo llega con hora hasta PAMPICHELA 13:30). Trayecto Yungas: Libertador Gral. San Martín–Valle Grande–Valle Colorado por Jordan, San Francisco, Peña Alta, Huacanqui, Pampichela y Yerba Buena."
+}

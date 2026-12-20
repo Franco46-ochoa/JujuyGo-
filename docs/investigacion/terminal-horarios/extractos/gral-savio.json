@@ -1,0 +1,1080 @@
+{
+  "empresa": "EMPRESA GRAL SAVIO SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/gral-savio/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 25",
+      "ruta_declarada": "PERICO- MONTERRICO- OVEJERIA- M.VERON-P BLANCA- Y VICEVERSA.",
+      "sentido": "Perico hacia P. Blanca (vía Santo Domingo, Monterrico, Ovejeria, M. Veron)",
+      "bloque": null,
+      "dias": "Mixto por columna (etiqueta: 1=Diario, 2=Lun-Vie en período escolar)",
+      "observaciones": "1- SERVICIOS DIARIOS. 2- SERVICIOS A REALIZARSE DE LUNES A VIERNES DURANTE PERIODO ESCOLAR",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 4,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 5,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "P. BLANCA.",
+              "rol": "llega",
+              "hora": "07:12"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "10:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "10:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "10:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "10:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "10:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "P. BLANCA.",
+              "rol": "llega",
+              "hora": "11:00"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "12:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "12:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "12:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "12:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "P. BLANCA.",
+              "rol": "llega",
+              "hora": "13:05"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "15:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "15:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "15:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "15:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "15:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "P. BLANCA.",
+              "rol": "llega",
+              "hora": "16:00"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "18:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "18:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "18:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "18:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "19:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "P. BLANCA.",
+              "rol": "llega",
+              "hora": "19:30"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "21:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "21:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "21:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "21:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "22:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "P. BLANCA.",
+              "rol": "llega",
+              "hora": "22:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 25",
+      "ruta_declarada": "PERICO- MONTERRICO- OVEJERIA- M.VERON-P BLANCA- Y VICEVERSA.",
+      "sentido": "P. Blanca hacia Perico",
+      "bloque": null,
+      "dias": "Mixto por columna (etiqueta: 1=Diario, 2=Lun-Vie en período escolar)",
+      "observaciones": "1- SERVICIOS DIARIOS. 2- SERVICIOS A REALIZARSE DE LUNES A VIERNES DURANTE PERIODO ESCOLAR",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "P. BLANCA.",
+              "rol": "sale",
+              "hora": "09:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "09:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "09:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "09:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "09:55"
+            },
+            {
+              "orden": 6,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "10:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "P. BLANCA.",
+              "rol": "sale",
+              "hora": "11:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "11:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "11:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "11:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "11:55"
+            },
+            {
+              "orden": 6,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "P. BLANCA.",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "07:12"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "P. BLANCA.",
+              "rol": "sale",
+              "hora": "16:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "16:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "17:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "17:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "17:25"
+            },
+            {
+              "orden": 6,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "17:30"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "P. BLANCA.",
+              "rol": "sale",
+              "hora": "19:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "20:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "20:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "20:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "20:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "20:40"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "P. BLANCA.",
+              "rol": "sale",
+              "hora": "22:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "22:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "OVEJERIA",
+              "rol": "pasa",
+              "hora": "23:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "pasa",
+              "hora": "23:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTO DOMINGO",
+              "rol": "pasa",
+              "hora": "23:25"
+            },
+            {
+              "orden": 6,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "23:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 25-A",
+      "ruta_declarada": "PAMPA BLANCA - PICHANAS - MANANTIALES- PAMPA VIEJA.",
+      "sentido": "Pampa Blanca hacia Pichanas/Manantiales y regreso a Pampa Blanca",
+      "bloque": null,
+      "dias": "Diario",
+      "observaciones": "1- SERVICIOS DIARIOS.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "08:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "PICHANAS",
+              "rol": "pasa",
+              "hora": "08:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "08:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "09:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "13:05"
+            },
+            {
+              "orden": 2,
+              "localidad": "PICHANAS",
+              "rol": "pasa",
+              "hora": "13:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "13:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "13:50"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "19:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "PICHANAS",
+              "rol": "pasa",
+              "hora": "19:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "20:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "20:15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 25-B",
+      "ruta_declarada": "Puesto Viejo - Pampa Blanca y Viceversa.",
+      "sentido": "Puesto Viejo hacia Pampa Blanca",
+      "bloque": null,
+      "dias": "Mixto por columna (etiqueta: 1=Diario, 2=Miércoles, 3=Lun/Mar/Jue/Vie/Sáb/Dom)",
+      "observaciones": "1- Servicios Diarios. 2- Servicios dias Miercoles. 3-Servicios dias Lunes, Martes, Jueves,Viernes,Sabado y Domingo",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PUESTO VIEJO",
+              "rol": "sale",
+              "hora": "07:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "07:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "07:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "07:50"
+            },
+            {
+              "orden": 5,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "08:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PUESTO VIEJO",
+              "rol": "sale",
+              "hora": "12:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "12:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "12:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "13:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "13:20"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PUESTO VIEJO",
+              "rol": "sale",
+              "hora": "17:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "17:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "17:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "17:50"
+            },
+            {
+              "orden": 5,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "18:00"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PUESTO VIEJO",
+              "rol": "sale",
+              "hora": "18:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "18:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "18:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "18:50"
+            },
+            {
+              "orden": 5,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "19:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 25-B",
+      "ruta_declarada": "Puesto Viejo - Pampa Blanca y Viceversa.",
+      "sentido": "Pampa Blanca hacia Puesto Viejo",
+      "bloque": null,
+      "dias": "Mixto por columna (etiqueta: 1=Diario, 2=Miércoles, 3=Lun/Mar/Jue/Vie/Sáb/Dom)",
+      "observaciones": "1- Servicios Diarios. 2- Servicios dias Miercoles. 3-Servicios dias Lunes, Martes, Jueves,Viernes,Sabado y Domingo",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "08:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "08:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "09:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "09:20"
+            },
+            {
+              "orden": 5,
+              "localidad": "PUESTO VIEJO",
+              "rol": "llega",
+              "hora": "09:30"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "13:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "13:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "14:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "14:20"
+            },
+            {
+              "orden": 5,
+              "localidad": "PUESTO VIEJO",
+              "rol": "llega",
+              "hora": "14:30"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "18:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "18:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "19:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "19:20"
+            },
+            {
+              "orden": 5,
+              "localidad": "PUESTO VIEJO",
+              "rol": "llega",
+              "hora": "19:30"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "19:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "19:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "20:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "20:20"
+            },
+            {
+              "orden": 5,
+              "localidad": "PUESTO VIEJO",
+              "rol": "llega",
+              "hora": "20:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 25-C",
+      "ruta_declarada": "PUESTO VIEJO- PAMPA BLANCA - PERICO Y VICEVERSA.",
+      "sentido": "Puesto Viejo hacia Ciudad Perico",
+      "bloque": null,
+      "dias": "Diario",
+      "observaciones": "1- Servicios Diarios.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PUESTO VIEJO",
+              "rol": "sale",
+              "hora": "09:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "09:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "MANATIALES",
+              "rol": "pasa",
+              "hora": "09:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "09:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "10:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "10:15"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAQ . VERON",
+              "rol": "pasa",
+              "hora": "10:30"
+            },
+            {
+              "orden": 8,
+              "localidad": "LA OVEJERIA X Alto Verde",
+              "rol": "pasa",
+              "hora": "10:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "CIUDAD PERICO",
+              "rol": "llega",
+              "hora": "10:55"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 25-C",
+      "ruta_declarada": "PUESTO VIEJO- PAMPA BLANCA - PERICO Y VICEVERSA.",
+      "sentido": "Ciudad Perico hacia Puesto Viejo",
+      "bloque": null,
+      "dias": "Diario",
+      "observaciones": "1- Servicios Diarios.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "CIUDAD PERICO",
+              "rol": "sale",
+              "hora": "11:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LA OVEJERIA X Alto Verde",
+              "rol": "pasa",
+              "hora": "11:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "MAQ . VERON",
+              "rol": "pasa",
+              "hora": "11:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "PAMPA BLANCA",
+              "rol": "llega",
+              "hora": "11:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "PAMPA BLANCA",
+              "rol": "sale",
+              "hora": "11:45"
+            },
+            {
+              "orden": 6,
+              "localidad": "PAMPA VIEJA",
+              "rol": "pasa",
+              "hora": "11:55"
+            },
+            {
+              "orden": 7,
+              "localidad": "MANANTIALES",
+              "rol": "pasa",
+              "hora": "12:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "SAN ANTONIO",
+              "rol": "pasa",
+              "hora": "12:10"
+            },
+            {
+              "orden": 9,
+              "localidad": "PUESTO VIEJO",
+              "rol": "llega",
+              "hora": "12:20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Cuatro líneas en una tabla: 25 (2 bloques ida/vuelta), 25-A (1 solo bloque, Pampa Blanca->Pichanas->Manantiales->Pampa Blanca; la ruta declarada menciona 'PAMPA VIEJA' pero no hay parada con ese nombre en la tabla), 25-B (ida/vuelta) y 25-C (ida/vuelta). Ningún bloque está rotulado SALIDAS/REGRESOS (bloque=null). Horas anómalas de la fuente en LINEA 25: columna 1 del bloque Perico->P.Blanca y columna 3 del bloque P.Blanca->Perico (valores 7:12, 9:36, 10:48, 13:12, 1:12, 3:36, 6:00), transcritas literales. En LINEA 25-C el TSV/origen escribe 'MANATIALES' (typo por MANANTIALES) en la parada 3 del bloque de ida; se copió literal. 'M. VERON' vs 'MAQ . VERON' aparecen tal cual en la fuente."
+}

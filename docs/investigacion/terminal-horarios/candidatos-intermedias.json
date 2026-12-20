@@ -1,0 +1,1506 @@
+{
+ "generado": "2026-11-30",
+ "fuente_evidencia": "terminaldeomnibusdejujuy.com.ar anexos por empresa",
+ "tolerancia_min": 10,
+ "candidatos": {
+  "hq-0010": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0021": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0025": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0026": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0039": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0052": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0083": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0084": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0089": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0102": [
+   13,
+   14,
+   15,
+   16,
+   18,
+   20
+  ],
+  "hq-0106": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0109": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0125": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0128": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0129": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0155": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0166": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0181": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0194": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0202": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0210": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0522": [
+   20
+  ],
+  "hq-0532": [
+   20
+  ],
+  "hq-0541": [
+   20
+  ],
+  "hq-0550": [
+   20
+  ],
+  "hq-0559": [
+   20
+  ],
+  "hq-0601": [
+   13,
+   14,
+   15,
+   16,
+   18,
+   20
+  ],
+  "hq-0645": [
+   13,
+   14,
+   15,
+   16,
+   18,
+   20
+  ],
+  "hq-0701": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0702": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0704": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0707": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0708": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0713": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0714": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0722": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0723": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0729": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0734": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0743": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0744": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0758": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0759": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0767": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0774": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0775": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0776": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0787": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0788": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "hq-0793": [
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "matches": [
+  {
+   "hq": "hq-0010",
+   "empresa": "Evelia",
+   "hora": "05:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0021",
+   "empresa": "Santa Ana",
+   "hora": "06:45",
+   "o": 10,
+   "d": 24,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0025",
+   "empresa": "Evelia",
+   "hora": "07:05",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0025",
+   "empresa": "Evelia",
+   "hora": "07:05",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0026",
+   "empresa": "Evelia",
+   "hora": "07:05",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0026",
+   "empresa": "Evelia",
+   "hora": "07:05",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0039",
+   "empresa": "Santa Ana",
+   "hora": "08:00",
+   "o": 10,
+   "d": 24,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0052",
+   "empresa": "Evelia",
+   "hora": "09:15",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0083",
+   "empresa": "Evelia",
+   "hora": "11:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0084",
+   "empresa": "Evelia",
+   "hora": "11:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0089",
+   "empresa": "Evelia",
+   "hora": "12:00",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0102",
+   "empresa": "Jama Bus",
+   "hora": "13:00",
+   "o": 10,
+   "d": 21,
+   "terminal": "jama-bus/LINEA 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    18,
+    20
+   ]
+  },
+  {
+   "hq": "hq-0106",
+   "empresa": "Santa Ana",
+   "hora": "13:15",
+   "o": 10,
+   "d": 24,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0109",
+   "empresa": "Evelia",
+   "hora": "13:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0125",
+   "empresa": "Santa Ana",
+   "hora": "14:45",
+   "o": 10,
+   "d": 24,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0128",
+   "empresa": "Evelia",
+   "hora": "15:15",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0129",
+   "empresa": "Evelia",
+   "hora": "15:15",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0155",
+   "empresa": "Evelia",
+   "hora": "17:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0166",
+   "empresa": "Santa Ana",
+   "hora": "18:15",
+   "o": 10,
+   "d": 24,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0181",
+   "empresa": "Evelia",
+   "hora": "19:45",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0194",
+   "empresa": "Evelia",
+   "hora": "21:00",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0202",
+   "empresa": "Santa Ana",
+   "hora": "21:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0210",
+   "empresa": "Evelia",
+   "hora": "22:30",
+   "o": 10,
+   "d": 24,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0522",
+   "empresa": "San Jose",
+   "hora": "11:00",
+   "o": 19,
+   "d": 21,
+   "terminal": "san-jose-s-a-3a/LINEA N° 3-A.variante",
+   "paradas": [
+    20
+   ]
+  },
+  {
+   "hq": "hq-0532",
+   "empresa": "San Jose",
+   "hora": "13:00",
+   "o": 19,
+   "d": 21,
+   "terminal": "san-jose-s-a-3a/LINEA N° 3-A.variante",
+   "paradas": [
+    20
+   ]
+  },
+  {
+   "hq": "hq-0541",
+   "empresa": "San Jose",
+   "hora": "15:55",
+   "o": 19,
+   "d": 21,
+   "terminal": "san-jose-s-a-3a/LINEA N° 3-A.variante",
+   "paradas": [
+    20
+   ]
+  },
+  {
+   "hq": "hq-0550",
+   "empresa": "San Jose",
+   "hora": "18:00",
+   "o": 19,
+   "d": 21,
+   "terminal": "san-jose-s-a-3a/LINEA N° 3-A.variante",
+   "paradas": [
+    20
+   ]
+  },
+  {
+   "hq": "hq-0559",
+   "empresa": "San Jose",
+   "hora": "20:00",
+   "o": 19,
+   "d": 21,
+   "terminal": "san-jose-s-a-3a/LINEA N° 3-A.variante",
+   "paradas": [
+    20
+   ]
+  },
+  {
+   "hq": "hq-0601",
+   "empresa": "Jama Bus",
+   "hora": "09:30",
+   "o": 21,
+   "d": 10,
+   "terminal": "jama-bus/LINEA 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    18,
+    20
+   ]
+  },
+  {
+   "hq": "hq-0645",
+   "empresa": "Jama Bus",
+   "hora": "15:40",
+   "o": 21,
+   "d": 10,
+   "terminal": "jama-bus/LINEA 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    18,
+    20
+   ]
+  },
+  {
+   "hq": "hq-0701",
+   "empresa": "Evelia",
+   "hora": "04:50",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0701",
+   "empresa": "Evelia",
+   "hora": "04:50",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0702",
+   "empresa": "Evelia",
+   "hora": "05:00",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0704",
+   "empresa": "Santa Ana",
+   "hora": "05:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0707",
+   "empresa": "Evelia",
+   "hora": "06:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0708",
+   "empresa": "Evelia",
+   "hora": "06:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0713",
+   "empresa": "Evelia",
+   "hora": "07:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0713",
+   "empresa": "Evelia",
+   "hora": "07:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0714",
+   "empresa": "Evelia",
+   "hora": "07:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0714",
+   "empresa": "Evelia",
+   "hora": "07:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0722",
+   "empresa": "Evelia",
+   "hora": "09:00",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0723",
+   "empresa": "Evelia",
+   "hora": "09:00",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0729",
+   "empresa": "Santa Ana",
+   "hora": "10:00",
+   "o": 24,
+   "d": 10,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0734",
+   "empresa": "Santa Ana",
+   "hora": "10:40",
+   "o": 24,
+   "d": 10,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0743",
+   "empresa": "Evelia",
+   "hora": "12:30",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0744",
+   "empresa": "Evelia",
+   "hora": "12:30",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0758",
+   "empresa": "Evelia",
+   "hora": "15:10",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0759",
+   "empresa": "Evelia",
+   "hora": "15:10",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0767",
+   "empresa": "Santa Ana",
+   "hora": "16:25",
+   "o": 24,
+   "d": 10,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0774",
+   "empresa": "Evelia",
+   "hora": "17:30",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0775",
+   "empresa": "Evelia",
+   "hora": "17:30",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0776",
+   "empresa": "Santa Ana",
+   "hora": "17:40",
+   "o": 24,
+   "d": 10,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0787",
+   "empresa": "Evelia",
+   "hora": "20:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0788",
+   "empresa": "Evelia",
+   "hora": "20:15",
+   "o": 24,
+   "d": 10,
+   "terminal": "evelia/LINEA N° 3 SERVICIO COMUN",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "hq": "hq-0793",
+   "empresa": "Santa Ana",
+   "hora": "21:10",
+   "o": 24,
+   "d": 10,
+   "terminal": "santa-ana-srl/LINEA N° 3",
+   "paradas": [
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  }
+ ]
+}

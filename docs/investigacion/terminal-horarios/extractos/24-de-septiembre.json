@@ -1,0 +1,52 @@
+{
+  "empresa": "24 DE SEPTIEMBRE",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/24-de-septiembre/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 36",
+      "ruta_declarada": "LIBERTADOR GRAL SAN MARTIN - VALLE GRANDE y viceversa.",
+      "sentido": "LIB. GRAL SAN MARTIN hacia VALLE GRANDE (primer bloque de la tabla, sin etiqueta SALIDAS/REGRESOS)",
+      "bloque": null,
+      "dias": "Lunes, Jueves y Sabados",
+      "observaciones": "Servicios a Realizarse los dias Lunes, Jueves y Sabados.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": null,
+          "recorrido": [
+            { "orden": 1, "localidad": "LIB. GRAL SAN MARTIN", "rol": "sale", "hora": "08:30" },
+            { "orden": 2, "localidad": "JORDAN", "rol": "pasa", "hora": "09:40" },
+            { "orden": 3, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "10:15" },
+            { "orden": 4, "localidad": "HUACANQUI", "rol": "pasa", "hora": "11:00" },
+            { "orden": 5, "localidad": "YERBA BUENA", "rol": "pasa", "hora": "12:45" },
+            { "orden": 6, "localidad": "VALLE GRANDE", "rol": "llega", "hora": "14:30" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 36",
+      "ruta_declarada": "LIBERTADOR GRAL SAN MARTIN - VALLE GRANDE y viceversa.",
+      "sentido": "VALLE GRANDE hacia LIB GRAL SAN MARTIN (segundo bloque de la tabla, sin etiqueta SALIDAS/REGRESOS)",
+      "bloque": null,
+      "dias": "Lunes, Jueves y Sabados",
+      "observaciones": "Servicios a Realizarse los dias Lunes, Jueves y Sabados.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": null,
+          "recorrido": [
+            { "orden": 1, "localidad": "VALLE GRANDE", "rol": "sale", "hora": "15:30" },
+            { "orden": 2, "localidad": "YERBA BUENA", "rol": "pasa", "hora": "16:45" },
+            { "orden": 3, "localidad": "HUACANQUI", "rol": "pasa", "hora": "18:15" },
+            { "orden": 4, "localidad": "SAN FRANCISCO", "rol": "pasa", "hora": "18:30" },
+            { "orden": 5, "localidad": "JORDAN", "rol": "pasa", "hora": "19:05" },
+            { "orden": 6, "localidad": "LIB GRAL SAN MARTIN.", "rol": "llega", "hora": "21:30" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La página se titula '24 DE SEPTIEMBRE' (nombre de fecha — posiblemente un aviso/horario especial del terminal por feriado, según el contexto del sitio). La tabla (tablepress-7) NO indica nombre de empresa: como 'empresa' se usó el encabezado literal de la tabla '24 DE SEPTIEMBRE'. Contiene 'LINEA N° 36' con dos bloques separados por filas vacías, SIN etiquetas SALIDAS/REGRESOS (se dejaron en null y el sentido se infirió por el orden de las paradas: bloque 1 = ida Libertador→Valle Grande, bloque 2 = vuelta Valle Grande→Libertador). Cada bloque tiene una sola columna de horarios rotulada 'HORARIOS.' (sin número de servicio → etiqueta null). 'ANEXO I' figura en el encabezado del primer bloque. La localidad final del regreso está escrita 'LIB GRAL SAN MARTIN.' (con punto final — se conservó literal). Observación: 'Servicios a Realizarse los dias Lunes, Jueves y Sabados.' Horarios limpios, sin placeholders. Mismo corredor Yungas que la página '23 DE AGOSTO' (Libertador Gral. San Martín–Valle Grande por Jordan, San Francisco, Huacanqui y Yerba Buena; esta línea no pasa por Peña Alta, Pampichela ni Valle Colorado)."
+}

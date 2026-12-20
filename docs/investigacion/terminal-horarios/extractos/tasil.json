@@ -1,0 +1,1118 @@
+{
+  "empresa": "T.A.SAN ISIDRO LABRADOR. SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/tasil/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA Nº 33 — ANEXO I (cuadro 1)",
+      "ruta_declarada": "FRAILE PINTADO- L. GRAL S.M.- Y Viceversa.",
+      "sentido": "ida y vuelta FRAILE PINTADO - L. GRAL S.M. (cada servicio hace el trayecto completo de ida y vuelta)",
+      "bloque": null,
+      "dias": "mixto por servicio: 1=Lunes a Sabados, 2=Lunes a Viernes, 3=Sábados",
+      "observaciones": "Modalidad 1-Servicios de Lunes a Sabados | 2- Servicios de Lunes a Viernes. | 3- Servicios Dias Sabados.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "04:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "04:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "05:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "05:30"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "06:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "06:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "06:55"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "06:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "06:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "07:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "07:25"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "07:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "07:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "07:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "07:55"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "07:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "08:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "08:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "08:25"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "08:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "08:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "08:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "08:55"
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "08:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "09:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "09:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "09:35"
+            }
+          ]
+        },
+        {
+          "col": 8,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "09:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "09:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "09:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "09:55"
+            }
+          ]
+        },
+        {
+          "col": 9,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "09:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "10:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "10:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "10:35"
+            }
+          ]
+        },
+        {
+          "col": 10,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "10:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "10:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "10:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "10:55"
+            }
+          ]
+        },
+        {
+          "col": 11,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "10:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "11:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "11:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "11:25"
+            }
+          ]
+        },
+        {
+          "col": 12,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "11:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "11:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "11:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "11:55"
+            }
+          ]
+        },
+        {
+          "col": 13,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "11:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "12:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "12:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "12:25"
+            }
+          ]
+        },
+        {
+          "col": 14,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "12:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "12:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "13:05"
+            }
+          ]
+        },
+        {
+          "col": 15,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "12:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "12:45"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "12:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "13:10"
+            }
+          ]
+        },
+        {
+          "col": 16,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "12:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "13:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "13:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "13:35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 33 — ANEXO I (cuadro 2)",
+      "ruta_declarada": "FRAILE PINTADO- L. GRAL S.M.- Y Viceversa.",
+      "sentido": "ida y vuelta FRAILE PINTADO - L. GRAL S.M. (cada servicio hace el trayecto completo de ida y vuelta)",
+      "bloque": null,
+      "dias": "mixto por servicio: 1=Lunes a Sabados, 2=Lunes a Viernes, 3=Sábados",
+      "observaciones": "Modalidad 1-Servicios de Lunes a Sabados | 2- Servicios de Lunes a Viernes. | 3- Servicios Dias Sabados.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "13:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "13:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "14:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "14:25"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "14:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "14:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "14:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "14:55"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "15:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "15:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "16:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "16:25"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "16:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "16:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "16:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "16:55"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "16:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "17:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "17:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "17:25"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "17:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "17:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "17:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "17:55"
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "17:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "18:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "18:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "18:25"
+            }
+          ]
+        },
+        {
+          "col": 8,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "18:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "18:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "18:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "18:55"
+            }
+          ]
+        },
+        {
+          "col": 9,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "18:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "19:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "19:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "19:25"
+            }
+          ]
+        },
+        {
+          "col": 10,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "19:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "19:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "19:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "19:55"
+            }
+          ]
+        },
+        {
+          "col": 11,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "19:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "20:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "20:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "20:25"
+            }
+          ]
+        },
+        {
+          "col": 12,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "20:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "20:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "20:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "20:55"
+            }
+          ]
+        },
+        {
+          "col": 13,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "20:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "20:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "20:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "21:25"
+            }
+          ]
+        },
+        {
+          "col": 14,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "20:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "20:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "21:05"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "21:55"
+            }
+          ]
+        },
+        {
+          "col": 15,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "22:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "22:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "22:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "22:55"
+            }
+          ]
+        },
+        {
+          "col": 16,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "22:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "22:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "23:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "23:25"
+            }
+          ]
+        },
+        {
+          "col": 17,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "23:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "23:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "00:35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 33 — ANEXO II",
+      "ruta_declarada": "FRAILE PINTADO- L. GRAL S.M.- Y Viceversa.",
+      "sentido": "ida y vuelta FRAILE PINTADO - L. GRAL S.M. (cada servicio hace el trayecto completo de ida y vuelta)",
+      "bloque": null,
+      "dias": "Domingos y Feriados",
+      "observaciones": "Modalidad 4- Servicio a Realizarse los Dias Domingos y Feriados.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "4",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "04:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "04:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "05:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "05:30"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "4",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "12:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "12:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "13:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "13:30"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "4",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "FRAILE PINTADO",
+              "rol": "sale",
+              "hora": "20:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "L.Gral.S.M",
+              "rol": "llega",
+              "hora": "20:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "L.Gral.S.M",
+              "rol": "sale",
+              "hora": "21:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "FRAILE PINTADO",
+              "rol": "llega",
+              "hora": "21:30"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "ANEXO I tiene dos cuadros de horarios consecutivos sin titulo propio ni etiqueta SALIDAS/REGRESOS; los separe como cuadro 1 (horarios ~04:20-13:35) y cuadro 2 (~13:20-00:35). Cada columna de horas incluye las 4 filas (ida y vuelta) porque el servicio hace el recorrido redondo. La etiqueta de columna es el codigo de modalidad de las observaciones (1,2,3 en ANEXO I; 4 en ANEXO II). En cuadro 2 hay tiempos 0:00 y 0:35 (posible cruce de medianoche o placeholder)."
+}

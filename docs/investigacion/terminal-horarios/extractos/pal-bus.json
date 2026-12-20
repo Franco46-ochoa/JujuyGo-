@@ -1,0 +1,8732 @@
+{
+ "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+ "pagina": "https://terminaldeomnibusdejujuy.com.ar/pal-bus/",
+ "extraido": "2026-11-30",
+ "lineas": [
+  {
+   "titulo": "LINEA 10 A.",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)",
+   "sentido": "PALPALA <-> JUJUY; cada servicio = 3 tiempos (Sale de Palpala / Pasa x Jujuy / Llega a Palpala); la mayoria de las filas trae dos servicios",
+   "bloque": "ANEXO I",
+   "dias": "Lunes a Viernes",
+   "observaciones": "Servicios a realizarse de Lunes a Viernes unicamente.-",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "04:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:10"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:00"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:27"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:40"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:51"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:21"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:07"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 15,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 16,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 17,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 18,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    },
+    {
+     "col": 19,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 20,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:33"
+      }
+     ]
+    },
+    {
+     "col": 21,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 22,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:28"
+      }
+     ]
+    },
+    {
+     "col": 23,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:27"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:40"
+      }
+     ]
+    },
+    {
+     "col": 24,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 25,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 26,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 27,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 28,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 29,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:14"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 30,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 31,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:50"
+      }
+     ]
+    },
+    {
+     "col": 32,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 33,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:07"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 34,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 35,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 36,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 37,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 38,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:51"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 39,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    },
+    {
+     "col": 40,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:21"
+      }
+     ]
+    },
+    {
+     "col": 41,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:57"
+      }
+     ]
+    },
+    {
+     "col": 42,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:07"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 43,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:28"
+      }
+     ]
+    },
+    {
+     "col": 44,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 45,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 46,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 47,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 48,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    },
+    {
+     "col": 49,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 50,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:33"
+      }
+     ]
+    },
+    {
+     "col": 51,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 52,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:28"
+      }
+     ]
+    },
+    {
+     "col": 53,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:27"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:40"
+      }
+     ]
+    },
+    {
+     "col": 54,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 55,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 56,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 57,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 58,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 59,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:51"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 60,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 61,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:21"
+      }
+     ]
+    },
+    {
+     "col": 62,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:16"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:28"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:40"
+      }
+     ]
+    },
+    {
+     "col": 63,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:28"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 64,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:12"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 65,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 66,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 67,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 68,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:51"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 69,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    },
+    {
+     "col": 70,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:21"
+      }
+     ]
+    },
+    {
+     "col": 71,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:33"
+      }
+     ]
+    },
+    {
+     "col": 72,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:07"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 73,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:28"
+      }
+     ]
+    },
+    {
+     "col": 74,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 75,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 76,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 77,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 78,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA 10 A.",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)",
+   "sentido": "PALPALA <-> JUJUY; cada servicio = 3 tiempos (Sale de Palpala / Pasa x Jujuy / Llega a Palpala); la mayoria de las filas trae dos servicios",
+   "bloque": "ANEXO I",
+   "dias": "Lunes a Viernes",
+   "observaciones": "Servicios a realizarse de lunes a Viernes unicamente.-",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:33"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:28"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:27"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:40"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:51"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:45"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:27"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:40"
+      }
+     ]
+    },
+    {
+     "col": 15,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 16,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 17,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 18,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 19,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 20,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:14"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 21,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    },
+    {
+     "col": 22,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:21"
+      }
+     ]
+    },
+    {
+     "col": 23,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:33"
+      }
+     ]
+    },
+    {
+     "col": 24,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:07"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 25,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:28"
+      }
+     ]
+    },
+    {
+     "col": 26,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 27,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 28,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 29,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 30,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 31,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 32,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 33,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 34,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 35,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:47"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:27"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": ".14.07"
+      }
+     ]
+    },
+    {
+     "col": 36,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 37,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 38,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 39,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:03"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:43"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:31"
+      }
+     ]
+    },
+    {
+     "col": 40,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 41,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:11"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:51"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:26"
+      }
+     ]
+    },
+    {
+     "col": 42,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 43,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:19"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:59"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:21"
+      }
+     ]
+    },
+    {
+     "col": 44,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 45,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:27"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:07"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "11:16"
+      }
+     ]
+    },
+    {
+     "col": 46,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 47,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 48,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 49,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:43"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:23"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:43"
+      }
+     ]
+    },
+    {
+     "col": 50,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 51,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:51"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:31"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "02:38"
+      }
+     ]
+    },
+    {
+     "col": 52,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 53,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:59"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:39"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "05:02"
+      }
+     ]
+    },
+    {
+     "col": 54,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 55,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:07"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:47"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:52"
+      }
+     ]
+    },
+    {
+     "col": 56,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 57,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 58,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "04:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    },
+    {
+     "col": 59,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:23"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:03"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:19"
+      }
+     ]
+    },
+    {
+     "col": 60,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "01:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 61,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:31"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:11"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:14"
+      }
+     ]
+    },
+    {
+     "col": 62,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 63,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:39"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:19"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "14:09"
+      }
+     ]
+    },
+    {
+     "col": 64,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA 10 A.",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)",
+   "sentido": "PALPALA <-> JUJUY; cada servicio = 3 tiempos (Sale de Palpala / Pasa x Jujuy / Llega a Palpala); la mayoria de las filas trae dos servicios",
+   "bloque": "ANEXO II",
+   "dias": "Sabados",
+   "observaciones": "Servicios a realizarse Sabados unicamente.-",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "04:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:10"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "12:00"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 15,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 16,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 17,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 18,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 19,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 20,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 21,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 22,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 23,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 24,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 25,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 26,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 27,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 28,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 29,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 30,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 31,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 32,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 33,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 34,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 35,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 36,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 37,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 38,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 39,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 40,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 41,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 42,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 43,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 44,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 45,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 46,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 47,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 48,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 49,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 50,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 51,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 52,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 53,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 54,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 55,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 56,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 57,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 58,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 59,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 60,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 61,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 62,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 63,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 64,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 65,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 66,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    },
+    {
+     "col": 67,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 68,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 69,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 70,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 71,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 72,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    },
+    {
+     "col": 73,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 74,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 75,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "03:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 76,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 77,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 78,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:20"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA 10 A.",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)",
+   "sentido": "PALPALA <-> JUJUY; cada servicio = 3 tiempos (Sale de Palpala / Pasa x Jujuy / Llega a Palpala); la mayoria de las filas trae dos servicios",
+   "bloque": "ANEXO II",
+   "dias": "Sabados",
+   "observaciones": "Servicios a realizarse Sabados unicamente.-",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "01:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:40"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 15,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 16,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 17,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 18,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 19,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 20,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 21,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 22,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 23,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 24,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 25,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 26,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 27,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:05"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:45"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 28,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:15"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 29,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:25"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:05"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 30,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 31,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:45"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:25"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 32,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:55"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA 10 A.",
+   "ruta_declarada": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)",
+   "sentido": "PALPALA <-> JUJUY; cada servicio = 3 tiempos (Sale de Palpala / Pasa x Jujuy / Llega a Palpala); la mayoria de las filas trae dos servicios",
+   "bloque": "ANEXO III",
+   "dias": "Domingos y feriados",
+   "observaciones": "Servicios a realizarse los dias Domingos y feriados unicamente",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "04:30"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "07:12"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "05:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "19:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "05:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "20:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "06:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "20:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "06:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 15,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 16,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "21:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 17,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "07:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 18,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "21:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 19,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "07:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 20,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 21,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 22,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "22:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 23,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "08:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 24,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "22:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 25,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "08:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 26,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 27,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 28,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "23:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 29,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "09:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 30,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "23:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 31,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "09:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 32,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "00:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 33,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 34,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "00:35"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 35,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "10:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 36,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "01:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "01:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 37,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "10:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 38,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 39,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 40,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 41,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "11:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 42,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 43,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "11:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 44,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 45,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 46,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 47,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "12:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 48,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 49,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "12:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 50,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 51,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 52,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 53,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "13:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 54,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 55,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "13:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 56,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 57,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 58,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 59,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "14:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 60,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 61,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "14:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 62,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 63,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 64,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 65,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "15:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 66,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 67,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "15:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 68,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 69,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 70,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 71,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "16:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 72,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 73,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "16:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 74,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 75,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 76,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 77,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "17:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 78,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 79,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "17:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 80,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 81,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:35"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "01:12"
+      }
+     ]
+    },
+    {
+     "col": 82,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 83,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:20"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "18:55"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 84,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    },
+    {
+     "col": 85,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": "18:40"
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": "19:15"
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 86,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "PALPALA",
+       "rol": "sale",
+       "hora": null
+      },
+      {
+       "orden": 2,
+       "localidad": "JUJUY",
+       "rol": "pasa",
+       "hora": null
+      },
+      {
+       "orden": 3,
+       "localidad": "PALPALA",
+       "rol": "llega",
+       "hora": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "LINEA 10 A Variante 10-Hectareas",
+   "ruta_declarada": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)",
+   "sentido": "10 HECTAREAS <-> CALLE IGUAZU (Jujuy); cada servicio = 3 tiempos (Sale de 10 Has / Llega a Calle Iguazu Jujuy / Llega de 10 Has)",
+   "bloque": "ANEXO IV",
+   "dias": "Lunes a Sabados",
+   "observaciones": "Servicios a realizarse los dias Lunes A Sabados",
+   "servicios": [
+    {
+     "col": 1,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "04:48"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "01:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "12:00"
+      }
+     ]
+    },
+    {
+     "col": 2,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "02:24"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 3,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "12:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "08:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "07:12"
+      }
+     ]
+    },
+    {
+     "col": 4,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "09:36"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 5,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "07:12"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "03:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 6,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "04:48"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "01:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 7,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "13:12"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "09:36"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 8,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "10:48"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "07:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 9,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "06:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "02:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "12:00"
+      }
+     ]
+    },
+    {
+     "col": 10,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "03:36"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "00:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "09:36"
+      }
+     ]
+    },
+    {
+     "col": 11,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "12:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "08:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    },
+    {
+     "col": 12,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "09:36"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "02:24"
+      }
+     ]
+    },
+    {
+     "col": 13,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "04:48"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "01:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    },
+    {
+     "col": 14,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "02:24"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "12:00"
+      }
+     ]
+    },
+    {
+     "col": 15,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "10:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "06:00"
+      }
+     ]
+    },
+    {
+     "col": 16,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "12:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "08:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "03:36"
+      }
+     ]
+    },
+    {
+     "col": 17,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "06:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "02:24"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "13:12"
+      }
+     ]
+    },
+    {
+     "col": 18,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "03:36"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "00:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "10:48"
+      }
+     ]
+    },
+    {
+     "col": 19,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "10:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 20,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "10:48"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "06:00"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "02:24"
+      }
+     ]
+    },
+    {
+     "col": 21,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "08:24"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "04:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "00:00"
+      }
+     ]
+    },
+    {
+     "col": 22,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "02:24"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "13:12"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "08:24"
+      }
+     ]
+    },
+    {
+     "col": 23,
+     "etiqueta": null,
+     "recorrido": [
+      {
+       "orden": 1,
+       "localidad": "10 HECTAREAS",
+       "rol": "sale",
+       "hora": "00:00"
+      },
+      {
+       "orden": 2,
+       "localidad": "CALLE IGUAZU JUJUY",
+       "rol": "llega",
+       "hora": "10:48"
+      },
+      {
+       "orden": 3,
+       "localidad": "10 HECTAREAS",
+       "rol": "llega",
+       "hora": "04:48"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notas": "TABLA TRANSUESTA y con tiempos corrompidos (muchos multiplos de 1:12). Cada servicio son 3 columnas de tiempos: 'Sale de Palpala / Pasa x Jujuy / Llega a Palpala' (ANEXO I-III) o 'Sale de 10 Has / Llega a Calle Iguazu Jujuy / Llega de 10 Has' (ANEXO IV). La mayoria de las filas trae DOS servicios lado a lado; 'col' numera los servicios del bloque en orden de aparicion (izquierda->derecha, arriba->abajo). '***'/'*****' -> null. La fuente repite los rotulos 'ANEXO I' y 'ANEXO II.' dos veces cada uno (probable continuacion); se copiaron literales. En ANEXO III el grupo derecho queda todo '*****' en las ultimas filas (servicios sin datos, incluidos con hora null). Valor raro '.14.07' copiado literal en hora. Sentidos inferidos por los encabezados de columna."
+}

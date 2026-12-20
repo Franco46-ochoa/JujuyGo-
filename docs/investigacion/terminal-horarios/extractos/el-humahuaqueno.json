@@ -1,0 +1,136 @@
+{
+  "empresa": "EL HUMAHUAQUEÑO",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/el-humahuaqueno/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 87",
+      "ruta_declarada": "HUMAHUACA - H. IRIGOYEN - CASILLAS Y VICEVERSA.",
+      "sentido": "Humahuaca hacia Casillas (por H. Irigoyen)",
+      "bloque": "SALIDAS",
+      "dias": "Lunes y Viernes",
+      "observaciones": "Servicio a Realizarse Lunes y Viernes .-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": null,
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "07:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "CHORRILLOS",
+              "rol": "pasa",
+              "hora": "07:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "HORNADITAS",
+              "rol": "pasa",
+              "hora": "07:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "CRUCE ITURBE",
+              "rol": "pasa",
+              "hora": "08:05"
+            },
+            {
+              "orden": 5,
+              "localidad": "H. IRIGOYEN",
+              "rol": "pasa",
+              "hora": "08:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "LA CUEVA",
+              "rol": "pasa",
+              "hora": "09:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "PUEBLO VIEJO",
+              "rol": "pasa",
+              "hora": "09:25"
+            },
+            {
+              "orden": 8,
+              "localidad": "CASILLAS",
+              "rol": "llega",
+              "hora": "10:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 87",
+      "ruta_declarada": "HUMAHUACA - H. IRIGOYEN - CASILLAS Y VICEVERSA.",
+      "sentido": "Casillas hacia Humahuaca",
+      "bloque": "REGRESOS",
+      "dias": "Lunes y Viernes",
+      "observaciones": "Servicio a Realizarse Lunes y Viernes .-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": null,
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "CASILLAS",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "PUEBLO VIEJO",
+              "rol": "pasa",
+              "hora": "12:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "LA CUEVA",
+              "rol": "pasa",
+              "hora": "0:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "H. IRIGOYEN",
+              "rol": "pasa",
+              "hora": "13:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "CRUCE ITURBE",
+              "rol": "pasa",
+              "hora": "14:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "HORNADITAS",
+              "rol": "pasa",
+              "hora": "14:15"
+            },
+            {
+              "orden": 7,
+              "localidad": "CHORRILLOS",
+              "rol": "pasa",
+              "hora": "14:25"
+            },
+            {
+              "orden": 8,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "14:35"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Bloques 'SALIDAS:' (Humahuaca -> Casillas) y 'REGRESOS:' (Casillas -> Humahuaca). Un solo servicio por bloque y sin número de columna en el encabezado (etiqueta=null). 'LA CUEVA' en REGRESOS tiene '0:00' copiado literal (posible placeholder). Observación: servicio solo Lunes y Viernes."
+}

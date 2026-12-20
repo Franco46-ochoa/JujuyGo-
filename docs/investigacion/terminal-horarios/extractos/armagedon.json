@@ -1,0 +1,388 @@
+{
+  "empresa": "ARMAGEDON",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/armagedon/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 59 -A — ANEXO II",
+      "ruta_declarada": "HUMAHUACA - CIANZO Y VICEVERSA",
+      "sentido": "HUMAHUACA hacia CIANZO",
+      "bloque": null,
+      "dias": "según etiqueta: 1=Lun-Vie (periodo lectivo), 2=Mar/Jue/Sab, 3=Lun/Mié/Vie",
+      "observaciones": "1- SERVICIOS A REALIZARSE DIAS LUNES A VIERNES (PERIODO LECTIVO) | 2- SERVICIOS A REALIZARSE DIAS MARTES JUEVES Y SABADOS | 3- SERVICIOS A REALIZARSE DIAS LUNES , MIERCOLES Y VIERNES",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "05:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "ACCESO VALIAZO",
+              "rol": "pasa",
+              "hora": "05:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "PUCARA",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "ABRA DE CIANZO",
+              "rol": "pasa",
+              "hora": "06:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "APARZO",
+              "rol": "pasa",
+              "hora": "07:10"
+            },
+            {
+              "orden": 6,
+              "localidad": "PALCA DE APARZO",
+              "rol": "pasa",
+              "hora": "07:30"
+            },
+            {
+              "orden": 7,
+              "localidad": "VARAS",
+              "rol": "pasa",
+              "hora": "07:45"
+            },
+            {
+              "orden": 8,
+              "localidad": "PUERTA DE ZENTA",
+              "rol": "pasa",
+              "hora": "08:05"
+            },
+            {
+              "orden": 9,
+              "localidad": "CIANZO",
+              "rol": "llega",
+              "hora": "08:20"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "ACCESO VALIAZO",
+              "rol": "pasa",
+              "hora": "12:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "PUCARA",
+              "rol": "pasa",
+              "hora": "12:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "ABRA DE CIANZO",
+              "rol": "pasa",
+              "hora": "13:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "APARZO",
+              "rol": "pasa",
+              "hora": "13:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "PALCA DE APARZO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "VARAS",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "PUERTA DE ZENTA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 9,
+              "localidad": "CIANZO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "13:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "ACCESO VALIAZO",
+              "rol": "pasa",
+              "hora": "13:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "PUCARA",
+              "rol": "pasa",
+              "hora": "13:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "ABRA DE CIANZO",
+              "rol": "pasa",
+              "hora": "14:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "APARZO",
+              "rol": "pasa",
+              "hora": "14:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "PALCA DE APARZO",
+              "rol": "pasa",
+              "hora": "15:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "VARAS",
+              "rol": "pasa",
+              "hora": "15:15"
+            },
+            {
+              "orden": 8,
+              "localidad": "PUERTA DE ZENTA",
+              "rol": "pasa",
+              "hora": "15:45"
+            },
+            {
+              "orden": 9,
+              "localidad": "CIANZO",
+              "rol": "llega",
+              "hora": "16:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 59 -A — ANEXO II",
+      "ruta_declarada": "HUMAHUACA - CIANZO Y VICEVERSA",
+      "sentido": "CIANZO hacia HUMAHUACA",
+      "bloque": "REGRESOS",
+      "dias": "según etiqueta: 1=Lun-Vie (periodo lectivo), 2=Mar/Jue/Sab, 3=Lun/Mié/Vie",
+      "observaciones": "1- SERVICIOS A REALIZARSE DIAS LUNES A VIERNES (PERIODO LECTIVO) | 2- SERVICIOS A REALIZARSE DIAS MARTES JUEVES Y SABADOS | 3- SERVICIOS A REALIZARSE DIAS LUNES , MIERCOLES Y VIERNES",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "CIANZO",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "PUERTA DE ZENTA",
+              "rol": "pasa",
+              "hora": "06:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "VARAS",
+              "rol": "pasa",
+              "hora": "06:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "PALCA DE APARZO",
+              "rol": "pasa",
+              "hora": "07:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "APARZO",
+              "rol": "pasa",
+              "hora": "07:20"
+            },
+            {
+              "orden": 6,
+              "localidad": "ABRA DE CIANZO",
+              "rol": "pasa",
+              "hora": "08:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "PUCARA",
+              "rol": "pasa",
+              "hora": "08:30"
+            },
+            {
+              "orden": 8,
+              "localidad": "ACCESO VALIAZO",
+              "rol": "pasa",
+              "hora": "08:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "09:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "CIANZO",
+              "rol": "sale",
+              "hora": "13:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "PUERTA DE ZENTA",
+              "rol": "pasa",
+              "hora": "13:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "VARAS",
+              "rol": "pasa",
+              "hora": "13:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "PALCA DE APARZO",
+              "rol": "pasa",
+              "hora": "14:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "APARZO",
+              "rol": "pasa",
+              "hora": "14:20"
+            },
+            {
+              "orden": 6,
+              "localidad": "ABRA DE CIANZO",
+              "rol": "pasa",
+              "hora": "15:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "PUCARA",
+              "rol": "pasa",
+              "hora": "15:30"
+            },
+            {
+              "orden": 8,
+              "localidad": "ACCESO VALIAZO",
+              "rol": "pasa",
+              "hora": "15:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "16:00"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "CIANZO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "PUERTA DE ZENTA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "VARAS",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "PALCA DE APARZO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "APARZO",
+              "rol": "pasa",
+              "hora": "13:45"
+            },
+            {
+              "orden": 6,
+              "localidad": "ABRA DE CIANZO",
+              "rol": "pasa",
+              "hora": "14:25"
+            },
+            {
+              "orden": 7,
+              "localidad": "PUCARA",
+              "rol": "pasa",
+              "hora": "14:55"
+            },
+            {
+              "orden": 8,
+              "localidad": "ACCESO VALIAZO",
+              "rol": "pasa",
+              "hora": "15:05"
+            },
+            {
+              "orden": 9,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "15:25"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "El primer cuadro no tiene etiqueta de bloque (no dice SALIDAS); bloque=null. En REGRESOS las etiquetas de columna son 3,1,2 (orden distinto al de SALIDAS: 1,2,3). Placeholders **** y ******* -> null. El servicio con etiqueta \"2\" en REGRESOS tiene ******* en CIANZO, PUERTA DE ZENTA, VARAS y PALCA DE APARZO: sus primeras paradas con hora son APARZO en adelante. Horas con punto decimal normalizadas. Celda \",\" suelta fuera del area de datos."
+}

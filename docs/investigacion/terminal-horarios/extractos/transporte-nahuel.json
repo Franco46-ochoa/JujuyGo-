@@ -1,0 +1,364 @@
+{
+  "empresa": "TRANSPORTE NAHUEL SRL",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/transporte-nahuel/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 86",
+      "ruta_declarada": "San Salvador de Jujuy-San Pedro de Jujuy-Santa Clara-El Fuerte y Viceversa",
+      "sentido": "San Salvador de Jujuy hacia San Pedro de Jujuy / Santa Clara / El Fuerte (Valle de Jujuy)",
+      "bloque": "SALIDA",
+      "dias": null,
+      "observaciones": "1-Servicios a realizarse de Lunes a Miercoles | 2-Servicios a realizarse de Lunes a Jueves | 3 -Servicios a realizarse los días Doningos | 4 -Servicios a realizarse Dde Lunes a Viernes | 5-Servicios a realizarse los dias Jueves | 6-Servicios a realizarse los dias Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "01:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "03:36"
+            },
+            {
+              "orden": 6,
+              "localidad": "EL FUERTE",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "5 - 6",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "01:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "03:36"
+            },
+            {
+              "orden": 6,
+              "localidad": "EL FUERTE",
+              "rol": "llega",
+              "hora": "07:12"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "21:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "21:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "22:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "EL FUERTE",
+              "rol": "llega",
+              "hora": "23:15"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": "20:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": "20:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "21:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "21:50"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "22:25"
+            },
+            {
+              "orden": 6,
+              "localidad": "EL FUERTE",
+              "rol": "llega",
+              "hora": "23:40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 86",
+      "ruta_declarada": "San Salvador de Jujuy-San Pedro de Jujuy-Santa Clara-El Fuerte y Viceversa",
+      "sentido": "El Fuerte hacia Santa Clara / San Pedro de Jujuy / San Salvador de Jujuy",
+      "bloque": "REGRESO",
+      "dias": null,
+      "observaciones": "1-Servicios a realizarse de Lunes a Miercoles | 2-Servicios a realizarse de Lunes a Jueves | 3 -Servicios a realizarse los días Doningos | 4 -Servicios a realizarse Dde Lunes a Viernes | 5-Servicios a realizarse los dias Jueves | 6-Servicios a realizarse los dias Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "4",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL FUERTE",
+              "rol": "sale",
+              "hora": "06:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "10:48"
+            },
+            {
+              "orden": 3,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "10:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "llega",
+              "hora": "00:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL FUERTE",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "17:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "17:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "18:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "5",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL FUERTE",
+              "rol": "sale",
+              "hora": "16:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "17:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "17:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "18:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "6",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL FUERTE",
+              "rol": "sale",
+              "hora": "16:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "SANTA CLARA",
+              "rol": "llega / sale",
+              "hora": "17:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "RODEITO",
+              "rol": "pasa",
+              "hora": "17:50"
+            },
+            {
+              "orden": 4,
+              "localidad": "SAN PEDRO DE JUJUY",
+              "rol": "llega / sale",
+              "hora": "18:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "CRUCE PERICO",
+              "rol": "pasa",
+              "hora": "18:55"
+            },
+            {
+              "orden": 6,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "llega",
+              "hora": "19:30"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Muchos horarios 'raros' del tipo 1:12, 3:36, 4:48, 6:00, 7:12, 9:36, 10:48, 12:00, 0:00 (multiplos de 72 min) copiados literales: probable data erronea del sitio. '---' -> null. Horas sueltas '16' -> '16:00'. Rol 'LLEGA / SALE' se conserva como 'llega / sale' (parada de paso con bajada y subida). Las etiquetas de columna ('1','5 - 6','2','3' en SALIDA; '4','1','5','6' en REGRESO) refieren a las 6 observaciones de dias: cada columna agrupa los servicios que corren esos dias."
+}

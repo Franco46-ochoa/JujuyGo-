@@ -1,0 +1,55 @@
+{
+  "empresa": "BURGOS BUS",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/burgos-bus/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LÍNEA Nº 39 -B - ANEXO I",
+      "ruta_declarada": "ABRA PAMPA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA",
+      "sentido": "ABRA PAMPA hacia CUSI CUSI (vía Cara Cara, Ciénaga, Santo Domingo, Liviara, Loma Blanca)",
+      "bloque": "SALIDAS",
+      "dias": "Lunes y Viernes",
+      "observaciones": "Servicios a realizarse los días Lunes y Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "ABRA PAMPA", "rol": "sale", "hora": "09:30" },
+            { "orden": 2, "localidad": "CARA CARA", "rol": "pasa", "hora": "00:00" },
+            { "orden": 3, "localidad": "CIENAGA", "rol": "pasa", "hora": "10:40" },
+            { "orden": 4, "localidad": "SANTO DOMINGO", "rol": "pasa", "hora": "11:20" },
+            { "orden": 5, "localidad": "LIVIARA", "rol": "llega", "hora": "12:00" },
+            { "orden": 6, "localidad": "LIVIARA", "rol": "sale", "hora": "12:20" },
+            { "orden": 7, "localidad": "LOMA BLANCA", "rol": "pasa", "hora": "13:50" },
+            { "orden": 8, "localidad": "CUSI CUSI", "rol": "llega", "hora": "14:20" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LÍNEA Nº 39 -B - ANEXO I",
+      "ruta_declarada": "ABRA PAMPA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA",
+      "sentido": "CUSI CUSI hacia ABRA PAMPA (vía Loma Blanca, Liviara, Santo Domingo, Ciénaga, Cara Cara)",
+      "bloque": "REGRESOS",
+      "dias": "Lunes y Viernes",
+      "observaciones": "Servicios a realizarse los días Lunes y Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "CUSI CUSI", "rol": "sale", "hora": "07:12" },
+            { "orden": 2, "localidad": "LOMA BLANCA", "rol": "pasa", "hora": "00:00" },
+            { "orden": 3, "localidad": "LIVIARA", "rol": "pasa", "hora": "07:12" },
+            { "orden": 4, "localidad": "SANTO DOMINGO", "rol": "pasa", "hora": "12:00" },
+            { "orden": 5, "localidad": "CIENAGA", "rol": "pasa", "hora": "02:24" },
+            { "orden": 6, "localidad": "CARA CARA", "rol": "pasa", "hora": "12:00" },
+            { "orden": 7, "localidad": "ABRA PAMPA", "rol": "llega", "hora": "04:48" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Un solo servicio por dirección (etiqueta '1'). DISCREPANCIA origen: la ruta declarada menciona 'OROSMAYO' pero las paradas de la tabla son LIVIARA y LOMA BLANCA (no hay parada 'Orosmayo'); se copió literal. CALIDAD DE DATOS DUDOSA: 'CARA CARA PASA 0:00' en SALIDAS y 'LOMA BLANCA PASA 0:00' en REGRESOS son casi seguro placeholders (el servicio sale 09:30 y llega Cusi Cusi 14:20); en REGRESOS los tiempos no son monótonos (CUSI CUSI 07:12 → LOMA BLANCA 00:00 → LIVIARA 07:12 → SANTO DOMINGO 12:00 → CIENAGA 02:24 → CARA CARA 12:00 → ABRA PAMPA 04:48), patrón de horas 'dummy' (07:12/12:00/02:24/04:48) similar al de otras páginas del sitio. SALIDAS tiene tiempos coherentes salvo el 0:00 de Cara Cara. La observación 'Lunes y Viernes' aplica a toda la tabla (ambos sentidos). Cobertura: Yungas (Abra Pampa, Cara Cara, Ciénaga, Santo Domingo) → zona serrana/puneña (Liviara, Loma Blanca, Cusi Cusi)."
+}

@@ -1,0 +1,238 @@
+{
+  "empresa": "EMPRESA PURMAMARCA SAS",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/purmamarca-jv-sas/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 68",
+      "ruta_declarada": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA",
+      "sentido": "Libertador Gral San Martín hacia Yuto (vía Calilegua, Lote Libertad, Caimancito)",
+      "bloque": "SALIDAS",
+      "dias": "Lunes a Viernes",
+      "observaciones": "1- SERVICIOS A REALIZARSE DE LUNES A VIERNES. (SABADOS, DOMINGOS Y FERIADOS NO SE REALIZAN.)",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LIB. GRAL. SAN MARTIN",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "0:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "LOTE LIBERTAD",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "YUTO",
+              "rol": "llega",
+              "hora": "0:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LIB. GRAL. SAN MARTIN",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "12:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "LOTE LIBERTAD",
+              "rol": "pasa",
+              "hora": "12:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": "13:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": "13:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "YUTO",
+              "rol": "llega",
+              "hora": "13:40"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": null,
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LIB. GRAL. SAN MARTIN",
+              "rol": "sale",
+              "hora": "10:50"
+            },
+            {
+              "orden": 2,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "LOTE LIBERTAD",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "YUTO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 68",
+      "ruta_declarada": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA",
+      "sentido": "Yuto hacia Libertador Gral San Martín",
+      "bloque": "REGRESOS",
+      "dias": "Lunes a Viernes",
+      "observaciones": "1- SERVICIOS A REALIZARSE DE LUNES A VIERNES. (SABADOS, DOMINGOS Y FERIADOS NO SE REALIZAN.)",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YUTO",
+              "rol": "sale",
+              "hora": "03:36"
+            },
+            {
+              "orden": 2,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": "12:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": "13:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "LOTE LIBERTAD",
+              "rol": "pasa",
+              "hora": "02:24"
+            },
+            {
+              "orden": 5,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 6,
+              "localidad": "LIB. GRAL. SAN MARTIN",
+              "rol": "llega",
+              "hora": "06:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YUTO",
+              "rol": "sale",
+              "hora": "0:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CAIMANCITO",
+              "rol": "llega",
+              "hora": "08:24"
+            },
+            {
+              "orden": 3,
+              "localidad": "CAIMANCITO",
+              "rol": "sale",
+              "hora": "09:36"
+            },
+            {
+              "orden": 4,
+              "localidad": "LOTE LIBERTAD",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 5,
+              "localidad": "CALILEGUA",
+              "rol": "pasa",
+              "hora": "0:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "LIB. GRAL. SAN MARTIN",
+              "rol": "llega",
+              "hora": "02:24"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Bloques 'SALIDAS:' (Lib. Gral San Martín -> Yuto) y 'REGRESOS:' (Yuto -> Lib. Gral San Martín). La columna 2 del bloque SALIDAS y la columna 1 del bloque REGRESOS contienen horas anómalas de la fuente (7:12, 1:12, 3:36, 8:24, 12:00, 13:12, 2:24, 6:00, 9:36); transcritas literales. Además hay una tercera columna de horas en SALIDAS sin encabezado de servicio que solo tiene '10:50' en la primera parada (Lib. Gral San Martín sale); se incluyó como servicio col=3 con el resto null. '0:00' copiado literal donde aparece (posible placeholder)."
+}

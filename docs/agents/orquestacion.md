@@ -7,11 +7,11 @@ Con cada pedido: **`start`**. Decide la ruta (solo lectura, directo u orquestar)
 | Rol | Quién | Notas |
 |---|---|---|
 | Coordinador | **Devin** | Arma el DAG, verifica recibos (`./slices verificar`), decide merges, reporta qué cerró y qué no |
-| Worker | **Devin** | Toma **un slice por ola** en paralelo con los workers; al terminar el suyo, verifica los ajenos |
-| Workers | **Copilot vía Orca** | `LANZADOR=orca`, `AGENTE_ORCA=copilot` — verificado E2E (smoke test 002) |
-| Tareas mínimas | **Kimi** | `EJECUTOR=cmd` + `EJECUTOR_CMD` en `slices.conf`. Pausado: suscripción sin Kimi Code |
-| Juez | **Devin con subagente** (`JUEZ="devin"`) | Tras checks verdes, un subagente de solo lectura con contexto fresco juzga SPEC vs diff y escribe `recibos/<id>/juez.txt` (1ª línea `CIERRA`/`NO CIERRA` + un criterio no cubierto por línea); `verificar` lo exige antes de cerrar. Reserva de otro vendor: `JUEZ=claude` cuando `claude -p` vuelva a responder |
-| Reserva | `MAX_PARALELO=2` | Un solo plan Copilot. Si se agota: bajar a 1 o pausar workers |
+| Worker local | **Devin CLI** (`EJECUTOR=cmd`, `scripts/ejecutor-devin.sh`) | Toma slices en paralelo (`devin --prompt-file --print`, `swe-2-high` / Devin Pro activo); al terminar el suyo, verifica los ajenos |
+| Workers Orca | **Antigravity / Cursor / Copilot vía Orca** | `LANZADOR=orca`. Cadena activa: `antigravity` (`agy 1.5.6`), `cursor` (`cursor-agent 2026.12.15-99da7c2` en `AppData/Local/cursor-agent`), `copilot` (`1.0.112`). Plan de failover en `docs/agents/plan-orquestacion.md` |
+| Tareas mínimas | **Kimi** (`2.5.1`) | `EJECUTOR=cmd` + `EJECUTOR_CMD` en `slices.conf`. Pausado: suscripción sin Kimi Code |
+| Juez | **Cadena `JUEZ_CMD` / Devin con subagente** (`JUEZ="devin"`) | Hoy `JUEZ="devin"` (subagente de solo lectura escribe `recibos/<id>/juez.txt`: 1ª línea `CIERRA`/`NO CIERRA` + criterios faltantes). En Fase 1 pasa a `JUEZ_CMD` con cadena cross-vendor: `claude -p` (`2.1.172`) → `agent -p` / `cursor-agent --print` (Cursor/Grok) → `devin --print` |
+| Paralelismo | `MAX_PARALELO=3` | Tope en 3 en Windows para no saturar disco/RAM al correr suites en paralelo, aprovechando cuotas activas en Devin Pro, Cursor/Grok, Claude y Antigravity |
 
 ## Checks (slices.conf)
 

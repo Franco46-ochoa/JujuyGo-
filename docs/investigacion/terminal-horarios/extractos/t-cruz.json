@@ -1,0 +1,124 @@
+{
+  "empresa": "TRANSPORTE CRUZ.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/t-cruz/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 73",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - LAGUNA TESORERO Y Viceversa",
+      "sentido": "San Salvador de Jujuy hacia Laguna de Tesorero (Valle de Jujuy)",
+      "bloque": "SALIDAS",
+      "dias": "Miercoles, Viernes y Domingos",
+      "observaciones": "Modalidad 1: Servicios a realizarse dias Miercoles, Viernes y Domingos.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "San Salvador de Jujuy",
+              "rol": "sale",
+              "hora": "14:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "Rio Lozano",
+              "rol": "pasa",
+              "hora": "15:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "Casa Condori",
+              "rol": "pasa",
+              "hora": "15:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "El Durazno",
+              "rol": "pasa",
+              "hora": "15:50"
+            },
+            {
+              "orden": 5,
+              "localidad": "Cementerio",
+              "rol": "pasa",
+              "hora": "16:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "Rio Tesorero",
+              "rol": "pasa",
+              "hora": "16:30"
+            },
+            {
+              "orden": 7,
+              "localidad": "Laguna de Tesorero",
+              "rol": "llega",
+              "hora": "17:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 73",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - LAGUNA TESORERO Y Viceversa",
+      "sentido": "Laguna de Tesorero hacia San Salvador de Jujuy",
+      "bloque": "LLEGADAS",
+      "dias": "Miercoles, Viernes y Domingos",
+      "observaciones": "Modalidad 1: Servicios a realizarse dias Miercoles, Viernes y Domingos.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Laguna de Tesorero",
+              "rol": "sale",
+              "hora": "17:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "Rio Tesorero",
+              "rol": "pasa",
+              "hora": "18:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "Cementerio",
+              "rol": "pasa",
+              "hora": "18:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "El Durazno",
+              "rol": "pasa",
+              "hora": "18:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "Casa Condori",
+              "rol": "pasa",
+              "hora": "19:10"
+            },
+            {
+              "orden": 6,
+              "localidad": "Rio Lozano",
+              "rol": "pasa",
+              "hora": "19:25"
+            },
+            {
+              "orden": 7,
+              "localidad": "San Salvador de Jujuy",
+              "rol": "llega",
+              "hora": "19:40"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La columna 'Modalidad' del original contiene en realidad el rol (Sale/Pasa/Llega); se uso como rol y el unico servicio tiene etiqueta '1'. Localidad final 'San Salvador de Jujuy.' tenia punto final en la tabla; se quito. Cobertura: solo Valles (Rio Lozano, Casa Condori, El Durazno, Cementerio, Rio Tesorero, Laguna de Tesorero)."
+}

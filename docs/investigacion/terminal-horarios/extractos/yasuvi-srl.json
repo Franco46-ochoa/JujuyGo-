@@ -1,0 +1,316 @@
+{
+  "empresa": "YASUVI SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/yasuvi-srl/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA Nº 88 — ANEXO I (sentido La Quiaca-Larcas)",
+      "ruta_declarada": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa",
+      "sentido": "La Quiaca hacia Larcas",
+      "bloque": null,
+      "dias": "Lunes (etiqueta 1) / Viernes (etiqueta 2) - ver observaciones",
+      "observaciones": "1.- El servicio se realizara todos los Lunes | 2.- El servicio se realizara todos los Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "La Quiaca",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "Cruce Suripujio",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "Suripujio",
+              "rol": null,
+              "hora": "00:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "Inticancha",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "Angosto",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "Saladillos",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "Larcas",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "La Quiaca",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "Cruce Suripujio",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "Suripujio",
+              "rol": null,
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "Inticancha",
+              "rol": "pasa",
+              "hora": "15:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Angosto",
+              "rol": "pasa",
+              "hora": "15:10"
+            },
+            {
+              "orden": 6,
+              "localidad": "Saladillos",
+              "rol": "pasa",
+              "hora": "15:15"
+            },
+            {
+              "orden": 7,
+              "localidad": "Larcas",
+              "rol": "llega",
+              "hora": "15:30"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "La Quiaca",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "Cruce Suripujio",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "Suripujio",
+              "rol": null,
+              "hora": "00:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "Inticancha",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "Angosto",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "Saladillos",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "Larcas",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 88 — ANEXO I (sentido Larcas-La Quiaca)",
+      "ruta_declarada": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa",
+      "sentido": "Larcas hacia La Quiaca",
+      "bloque": null,
+      "dias": "Lunes (etiqueta 1) / Viernes (etiqueta 2) - ver observaciones",
+      "observaciones": "1.- El servicio se realizara todos los Lunes | 2.- El servicio se realizara todos los Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Larcas",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "Saladillos",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "Angosto",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 4,
+              "localidad": "Inticancha",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 5,
+              "localidad": "Suripujio",
+              "rol": "pasa",
+              "hora": "12:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "Cruce Suripujio",
+              "rol": "pasa",
+              "hora": "02:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "La Quiaca",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Larcas",
+              "rol": "sale",
+              "hora": "15:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "Saladillos",
+              "rol": "pasa",
+              "hora": "15:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "Angosto",
+              "rol": "pasa",
+              "hora": "15:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "Inticancha",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Suripujio",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "Cruce Suripujio",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 7,
+              "localidad": "La Quiaca",
+              "rol": "llega",
+              "hora": "00:00"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "Larcas",
+              "rol": "sale",
+              "hora": "16:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "Saladillos",
+              "rol": "pasa",
+              "hora": "16:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "Angosto",
+              "rol": "pasa",
+              "hora": "16:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "Inticancha",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Suripujio",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "Cruce Suripujio",
+              "rol": "pasa",
+              "hora": "02:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "La Quiaca",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Muchos 0:00 (posible placeholder) y celdas \"- - - - -\" (null). La fila \"Suripujio\" del primer cuadro no tiene rol en la tabla (rol=null); en el segundo cuadro si figura \"Pasa\". La ruta declarada dice \"Inticanca\" pero las paradas dicen \"Inticancha\". Horas con punto decimal (15.00, 16.50, etc.) normalizadas a HH:MM. Hay tiempos no monotónicos en el servicio 2 del primer cuadro (Cruce Suripujio 09:36 -> Inticancha 15:00 -> ... -> Larcas 15:30) y en el segundo (Larcas 15:30 -> ... -> La Quiaca 00:00), copiados tal cual."
+}

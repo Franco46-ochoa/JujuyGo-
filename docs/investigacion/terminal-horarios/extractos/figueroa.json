@@ -1,0 +1,167 @@
+{
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/figueroa/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+      "ruta_declarada": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS",
+      "sentido": "S.S. DE JUJUY hacia PTE. DIQUE LOS ALISOS",
+      "bloque": "SALIDAS",
+      "dias": "Lunes a Viernes días hábiles",
+      "observaciones": "1,-Servicios de Lunes a Viernes dias habiles",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "06:20" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "13:12" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "07:20" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "07:55" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "14:30" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "00:00" }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "17:10" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "17:40" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+      "ruta_declarada": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS",
+      "sentido": "PTE. DIQUE LOS ALISOS hacia S.S. DE JUJUY (vía Los Alisos)",
+      "bloque": "REGRESOS",
+      "dias": "Lunes a Viernes días hábiles",
+      "observaciones": "1,-Servicios de Lunes a Viernes dias habiles",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "06:55" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "01:12" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "06:00" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "07:55" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "08:05" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "08:25" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "15:00" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "05:10" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "15:30" }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "17:40" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "17:50" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "18:10" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+      "ruta_declarada": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS",
+      "sentido": "S.S. DE JUJUY hacia PTE. DIQUE LOS ALISOS",
+      "bloque": "SALIDAS",
+      "dias": "Sábados, Domingos y Feriados",
+      "observaciones": "2,-Servicios de SABADOS Y DOMINGOS Y FERIADOS",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "07:55" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "06:00" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "10:00" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "10:30" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "S.S. DE JUJUY", "rol": "sale", "hora": "18:30" },
+            { "orden": 2, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "llega", "hora": "00:00" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+      "ruta_declarada": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS",
+      "sentido": "PTE. DIQUE LOS ALISOS hacia S.S. DE JUJUY (vía Los Alisos)",
+      "bloque": "REGRESOS",
+      "dias": "Sábados, Domingos y Feriados",
+      "observaciones": "2,-Servicios de SABADOS Y DOMINGOS Y FERIADOS",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "08:30" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "09:36" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "00:00" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "10:30" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "10:40" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "11:00" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "PTE. DIQUE LOS ALISOS", "rol": "pasa", "hora": "19:00" },
+            { "orden": 2, "localidad": "LOS ALISOS", "rol": "pasa", "hora": "19:10" },
+            { "orden": 3, "localidad": "S. S. DE JUJUY", "rol": "llega", "hora": "19:30" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La página contiene UNA sola tabla con DOS pares SALIDAS/REGRESOS (dos 'líneas' de horario por tipo de día, ambas 'LINEA Nº 50 A EXPERIMENTAL' - 'EXPERIMENTAL' está en el título). Primer par: etiquetas '1' = Lunes a Viernes hábiles (4 servicios por dirección). Segundo par: etiquetas '2' = Sábados, Domingos y Feriados (3 servicios por dirección). 'Lega' normalizado a 'llega'; '10..00' (doble punto) normalizado a '10:00'. CALIDAD DE DATOS DUDOSA: varios horarios no monótonos o placeholder (ej. SALIDAS col.1 06:20→13:12; col.3 →00:00; REGRESOS col.1 Dique 06:55→Alisos 01:12→Jujuy 06:00; segundo par SALIDAS col.1 07:55→06:00; REGRESOS col.1 →00:00); solo algunas columnas tienen tiempos coherentes (col.2 y col.4 del primer par, col.2 y col.3 del segundo). Se transcribió literal. Cobertura: servicio LOCAL S.S. de Jujuy ↔ Dique Los Alisos / Los Alisos (ramal serrano cercano a la capital, NO es línea nacional ni de larga distancia, y no entra en Yungas propiamente)."
+}

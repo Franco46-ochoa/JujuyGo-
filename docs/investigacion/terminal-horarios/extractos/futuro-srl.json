@@ -1,0 +1,1750 @@
+{
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/futuro-srl/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 9 - A — Anexo I",
+      "ruta_declarada": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA.",
+      "sentido": "S.S. DE JUJUY hacia PERICO",
+      "bloque": "SALIDAS",
+      "dias": "mixto por servicio: la etiqueta de cada columna es una modalidad (ver observaciones)",
+      "observaciones": "Modalidad: 1- SERVICIOS DIARIOS. 2- SERVICIOS DE LUNES A VIERNES. 3- SERVICIO EN PERIODO LECTIVO POR ESC SUNCHAL. 4- SERVICIO EN PERIODO NO LECTIVO.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "07:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "07:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "07:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "08:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "08:30"
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "08:55"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "4",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "07:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "07:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "07:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "08:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "08:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "08:45"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "08:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "08:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "08:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "09:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "09:45"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "09:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "09:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "09:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "10:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "10:40"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "10:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "11:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "11:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "11:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "12:30"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "12:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "12:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "13:10"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "13:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "10:48"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "10:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 8,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "13:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "13:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "13:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "14:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "14:40"
+            }
+          ]
+        },
+        {
+          "col": 9,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "13:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "14:05"
+            }
+          ]
+        },
+        {
+          "col": 10,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "14:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "15:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "15:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "15:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "16:30"
+            }
+          ]
+        },
+        {
+          "col": 11,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "16:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "16:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "17:10"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "17:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "17:55"
+            }
+          ]
+        },
+        {
+          "col": 12,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "17:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "17:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "17:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "18:15"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "18:40"
+            }
+          ]
+        },
+        {
+          "col": 13,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "06:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 14,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "19:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "19:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "19:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "20:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 15,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "04:48"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 16,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "20:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "21:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "21:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "21:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "22:30"
+            }
+          ]
+        },
+        {
+          "col": 17,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "21:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "22:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "22:20"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "22:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "23:05"
+            }
+          ]
+        },
+        {
+          "col": 18,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "00:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 19,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "23:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "23:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "00:10"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "00:30"
+            },
+            {
+              "orden": 5,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "PERICO",
+              "rol": "llega",
+              "hora": "00:55"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 9 - A — Anexo I",
+      "ruta_declarada": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA.",
+      "sentido": "PERICO hacia S.S. DE JUJUY",
+      "bloque": "LLEGADAS",
+      "dias": "mixto por servicio: la etiqueta de cada columna es una modalidad (ver observaciones)",
+      "observaciones": "Modalidad: 1- SERVICIOS DIARIOS. 2- SERVICIOS DE LUNES A VIERNES. 3- SERVICIO EN PERIODO LECTIVO POR ESC SUNCHAL. 4- SERVICIO EN PERIODO NO LECTIVO.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "05:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "06:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "06:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "06:50"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "06:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "06:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "07:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "07:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "07:35"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "06:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "07:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "07:45"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "08:05"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "08:20"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "07:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "08:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "08:30"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "08:50"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "09:05"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "10:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "10:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "11:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "11:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "11:35"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "11:20"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": "11:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "12:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "12:45"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "13:05"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "13:20"
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "13:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "13:40"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 8,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "13:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "14:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "14:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "14:50"
+            }
+          ]
+        },
+        {
+          "col": 9,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "15:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "16:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "16:25"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "16:40"
+            }
+          ]
+        },
+        {
+          "col": 10,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "16:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "16:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "17:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "17:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "17:50"
+            }
+          ]
+        },
+        {
+          "col": 11,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "04:48"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "10:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "09:36"
+            }
+          ]
+        },
+        {
+          "col": 12,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "19:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "19:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "19:45"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "20:05"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "20:20"
+            }
+          ]
+        },
+        {
+          "col": 13,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": "20:10"
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "20:30"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "20:50"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "21:05"
+            }
+          ]
+        },
+        {
+          "col": 14,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "04:48"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "20:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "21:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "21:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "21:50"
+            }
+          ]
+        },
+        {
+          "col": 15,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "PERICO",
+              "rol": "sale",
+              "hora": "21:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "MONTERRICO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "MONTERRICO",
+              "rol": "sale",
+              "hora": "21:55"
+            },
+            {
+              "orden": 5,
+              "localidad": "EL CARMEN",
+              "rol": "pasa",
+              "hora": "22:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "LOS ALISOS",
+              "rol": "pasa",
+              "hora": "22:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "M. VERON",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "22:50"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Etiqueta de columna = codigo de modalidad (1 diarios, 2 L-V, 3 periodo lectivo Esc. Sunchal, 4 periodo no lectivo). Abundan placeholders *** y horas 0:00 (posible placeholder o medianoche; se normalizaron a 00:00). Hay tiempos fuera de lo habitual (1:12, 4:48, 9:36, 10:48) copiados tal cual. En el HTML algunas etiquetas de columna venian subrayadas (<u>): cols. 4, 10, 12, 15, 19 del bloque SALIDAS y col. 12 de LLEGADAS. LLEGADAS incluye una fila \"M. VERON / Pasa\" sin ninguna hora (todos null). Bloque SALIDAS: la mayoria de los servicios termina en MONTERRICO (Llega); solo algunos siguen a M. VERON y PERICO (filas con ***)."
+}

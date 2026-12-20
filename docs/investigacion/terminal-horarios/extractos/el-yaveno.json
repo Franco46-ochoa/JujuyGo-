@@ -1,0 +1,292 @@
+{
+  "empresa": "EL YAVEÑO",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/el-yaveno/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 71 — ANEXO I (sentido La Quiaca-Yavi Chico)",
+      "ruta_declarada": "LA QUIACA - YAVI - YAVI CHICO Y VICEVERSA",
+      "sentido": "LA QUIACA hacia YAVI CHICO",
+      "bloque": null,
+      "dias": "Lunes a Viernes (etiqueta 1) / Sábados (etiqueta 2)",
+      "observaciones": "1- Servicios Lunes a Viernes | 2-Servicios a realizarse Los Dias Sabados",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LA QUIACA",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "YAVI CHICO",
+              "rol": "llega",
+              "hora": "06:30"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LA QUIACA",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI",
+              "rol": "pasa",
+              "hora": "07:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "YAVI CHICO",
+              "rol": "llega",
+              "hora": "07:35"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LA QUIACA",
+              "rol": "sale",
+              "hora": "07:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI",
+              "rol": "pasa",
+              "hora": "08:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "YAVI CHICO",
+              "rol": "llega",
+              "hora": "08:30"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LA QUIACA",
+              "rol": "sale",
+              "hora": "10:48"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "YAVI CHICO",
+              "rol": "llega",
+              "hora": "10:48"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LA QUIACA",
+              "rol": "sale",
+              "hora": "12:55"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI",
+              "rol": "pasa",
+              "hora": "13:25"
+            },
+            {
+              "orden": 3,
+              "localidad": "YAVI CHICO",
+              "rol": "llega",
+              "hora": "13:55"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "LA QUIACA",
+              "rol": "sale",
+              "hora": "19:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI",
+              "rol": "pasa",
+              "hora": "20:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "YAVI CHICO",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 71 — ANEXO I (sentido Yavi Chico-La Quiaca)",
+      "ruta_declarada": "LA QUIACA - YAVI - YAVI CHICO Y VICEVERSA",
+      "sentido": "YAVI CHICO hacia LA QUIACA",
+      "bloque": null,
+      "dias": "Lunes a Viernes (etiqueta 1) / Sábados (etiqueta 2)",
+      "observaciones": "1- Servicios Lunes a Viernes | 2-Servicios a realizarse Los Dias Sabados",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YAVI CHICO",
+              "rol": "sale",
+              "hora": "06:35"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI.",
+              "rol": "pasa",
+              "hora": "06:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "LA QUIACA",
+              "rol": "llega",
+              "hora": "07:25"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YAVI CHICO",
+              "rol": "sale",
+              "hora": "07:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI.",
+              "rol": "pasa",
+              "hora": "08:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "LA QUIACA",
+              "rol": "llega",
+              "hora": "08:30"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YAVI CHICO",
+              "rol": "sale",
+              "hora": "08:35"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI.",
+              "rol": "pasa",
+              "hora": "08:55"
+            },
+            {
+              "orden": 3,
+              "localidad": "LA QUIACA",
+              "rol": "llega",
+              "hora": "09:25"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YAVI CHICO",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI.",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "LA QUIACA",
+              "rol": "llega",
+              "hora": "06:00"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "YAVI CHICO",
+              "rol": "sale",
+              "hora": "18:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "YAVI.",
+              "rol": "pasa",
+              "hora": "18:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "LA QUIACA",
+              "rol": "llega",
+              "hora": "18:50"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Placeholders *** en varias celdas. En el segundo cuadro la localidad figura como \"YAVI.\" (con punto final). El servicio 4 del primer cuadro tiene tiempos no monotónicos (LA QUIACA 10:48 -> YAVI 03:36 -> YAVI CHICO 10:48), copiados tal cual. Los servicios con etiqueta 2 (Sábados) no llegan a LA QUIACA en el primer cuadro (*** en esa parada)."
+}

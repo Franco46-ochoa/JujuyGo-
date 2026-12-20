@@ -1,0 +1,31 @@
+{
+  "empresa": "BALUT HNOS S.R.L.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/balut/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 1 - ANEXO I",
+      "ruta_declarada": "LIB.GRAL.SAN MARTIN - S.S. DE JUJUY.",
+      "sentido": "LIB.GRAL.SAN MARTIN hacia S.S. DE JUJUY (vía San Pedro - Yungas)",
+      "bloque": null,
+      "dias": "Lunes a Viernes días hábiles",
+      "observaciones": "1 - SERVICIOS DE LUNES A VIERNES DIAS HABILES.",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "L.G. SAN MARTIN", "rol": "sale", "hora": "11:00" },
+            { "orden": 2, "localidad": "F. PINTADO", "rol": "pasa", "hora": "11:15" },
+            { "orden": 3, "localidad": "CHALICAN", "rol": "pasa", "hora": "11:25" },
+            { "orden": 4, "localidad": "EL QUEMADO", "rol": "pasa", "hora": "11:30" },
+            { "orden": 5, "localidad": "ARRAYANAL", "rol": "pasa", "hora": "11:45" },
+            { "orden": 6, "localidad": "SAN PEDRO", "rol": "sale", "hora": "00:00" },
+            { "orden": 7, "localidad": "S.S. DE JUJUY", "rol": "llega", "hora": "12:00" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La página solo contiene UN bloque/servicio sin rótulo SALIDAS/REGRESOS (bloque=null; verificado en HTML: una sola tabla TablePress, sin más secciones). Sin embargo, los índices del propio terminal (horarios-locales.html y horarios-nacionales.html) listan decenas de servicios de BALUT HNOS S.R.L. (San Pedro, Calilegua, Yuto, Caimancito, Ledesma, Humahuaca, La Quiaca en locales; y líneas nacionales Jujuy-Salta-Bs.As.-Córdoba-La Quiaca-Aguas Blancas), por lo que esta página está INCOMPLETA respecto a lo que el terminal anuncia. 'SAN PEDRO SALE 0:00' es casi seguro placeholder (el servicio sale de L.G. San Martín 11:00 y llega a Jujuy 12:00; San Pedro debería ser ~11:50). Se copió literal como '00:00' y se marca la duda."
+}

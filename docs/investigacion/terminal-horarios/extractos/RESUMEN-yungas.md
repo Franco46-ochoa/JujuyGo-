@@ -1,0 +1,19 @@
+# Grupo YUNGAS
+
+| empresa | página | líneas | servicios | cobertura detectada | notas |
+|---|---|---|---|---|---|
+| BALUT HNOS S.R.L. | https://terminaldeomnibusdejujuy.com.ar/balut/ | 1 | 1 | Yungas: Lib. Gral. San Martín → F. Pintado → Chalican → El Quemado → Arrayanal → San Pedro → S.S. de Jujuy | Sin rótulo de bloque (bloque=null). PÁGINA INCOMPLETA: solo documenta 1 servicio (L-V hábiles) pero los índices del terminal listan decenas de servicios Balut (San Pedro, Calilegua, Yuto, Caimancito, Ledesma, Humahuaca, La Quiaca + líneas nacionales Jujuy-Salta-Bs.As.-Córdoba). 'SAN PEDRO 0:00' = placeholder. |
+| BARRANCAS | https://terminaldeomnibusdejujuy.com.ar/barranca/ | 2 | 4 | Yungas (Casabindo, Santa Ana, Tusaquillas, Sauzalito) + Quebrada (Alfarcito, Rinconadillas, Tres Pozos, Purmamarca) + Barrancas ↔ S.S. de Jujuy | Línea 84. SALIDAS: 3 servicios (Domingos/Miércoles/Viernes según etiqueta); REGRESOS: 1 (Mié+Vie+Dom). Ortografía inconsistente SAUZALITO/SAUSALITO. Índice solo lista orígenes Casabindo y Abdón Castro Tolay (este último no está en la tabla). |
+| T IRUYA S.A. | https://terminaldeomnibusdejujuy.com.ar/transporte-iruya/ | 2 | 8 | Quebrada/norte: Humahuaca → Abra de Condor/Iruya (Chorrillos, Hornaditas, Iturbe, Chaupí Rodeo, Condor) — NO es Yungas | Línea 70. Etiquetas de columna = tipo de día (1=Diario, 2=Dom-Vier, 3=Lun-Sáb, 4=Lun-Vie periodo lectivo). Varios '***'→null y horas dudosas en servicio REGRESOS col.4. |
+| TRANSPORTE LOPEZ. | https://terminaldeomnibusdejujuy.com.ar/transporte-lopez/ | 2 | 8 | Noroeste: La Quiaca ↔ El Condor (vía Casti) — NO es Yungas | Línea 80. Datos de horarios casi con seguridad erróneos/no monótonos en origen (ej. sale 07:12, pasa 13:12, llega 04:48); transcrito literal. Etiquetas: 1=Lunes, 2=Viernes. REGRESOS cols.3-4 duplican valores de SALIDAS. |
+| TRANSPORTE ZOE | https://terminaldeomnibusdejujuy.com.ar/transporte-zoe/ | 2 | 2 | Yungas norte: Abra Pampa ↔ Muñayoc (Cochino ca, Queta, Abra de Queta) | Línea 40. Sin rótulos SALIDAS/REGRESOS (bloque=null, sentido inferido por orden de paradas). Solo Miércoles. Horarios casi todos placeholder/no monótonos. |
+| TRANSPORTE FIGUEROA S.A. | https://terminaldeomnibusdejujuy.com.ar/figueroa/ | 4 | 14 | Local S.S. de Jujuy ↔ Pte. Dique Los Alisos / Los Alisos (ramal serrano, NO Yungas ni larga distancia) | Línea 50 A EXPERIMENTAL. Una tabla con 2 pares SALIDAS/REGRESOS: L-V hábiles (etiqueta '1', 4 servicios) y Sáb/Dom/Feriados (etiqueta '2', 3 servicios). Varias horas no monótonas/placeholder. |
+| BURGOS BUS | https://terminaldeomnibusdejujuy.com.ar/burgos-bus/ | 2 | 2 | Yungas: Abra Pampa → Cusi Cusi (Cara Cara, Ciénaga, Santo Domingo, Liviara, Loma Blanca) | Línea 39-B. 1 servicio por dirección, Lunes y Viernes. Ruta declarada menciona Orosmayo pero las paradas son Liviara/Loma Blanca. Varios '0:00' placeholder y REGRESOS con horas no monótonas. |
+
+## Notas del grupo
+
+- **7 JSON escritos, 39 servicios extraídos, 201 paradas** en total.
+- Patrón recurrente del sitio: muchas páginas tienen horas "dummy" no monótonas (07:12, 10:48, 12:00, 02:24, 04:48, 0:00) — se transcribieron literal y se anotó en `notas` de cada JSON.
+- Decisión de formato: `0:00` del origen se normalizó a `00:00` (HH:MM dos dígitos según spec); en cada `notas` se aclara que era probablemente placeholder.
+- **Cobertura Yungas real del grupo**: San Pedro/Lib. Gral. San Martín (Balut), Casabindo-Tusaquillas-Sauzalito (Barrancas), Abra Pampa-Cochino ca-Muñayoc (Zoe), Abra Pampa-Cusi Cusi (Burgos). Iruya, Lopeza y Figueroa NO cubren Yungas (son Quebrada/noroeste y local serrano).
+- **Problema principal**: la página de Balut está muy incompleta respecto a los índices del propio terminal — conviene verificar si hay más tablas/anexos no descargados o si el sitio publica solo una fracción.

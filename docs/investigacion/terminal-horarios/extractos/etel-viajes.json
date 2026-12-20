@@ -1,0 +1,358 @@
+{
+  "empresa": "ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/etel-viajes/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 74",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - EL MORENO",
+      "sentido": "San Salvador de Jujuy hacia El Moreno (Quebrada de Humahuaca)",
+      "bloque": "SALIDAS",
+      "dias": null,
+      "observaciones": "1- SERVICIO A REALIZARSE LOS DIAS MIERCOLES | 2- SERVICIO A REALIZARSE LOS DIAS VIERNES | 3- SERVICIOS A REALIZARSE LOS DIAS DOMINGOS (FEBRERO A DICIEMBRE)",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "08:24"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "09:36"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA",
+              "rol": "llega",
+              "hora": "01:12"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA",
+              "rol": "sale",
+              "hora": "02:24"
+            },
+            {
+              "orden": 9,
+              "localidad": "CRECE COLORADO",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 10,
+              "localidad": "EL MORENO",
+              "rol": "llega",
+              "hora": "04:48"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": "06:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "06:40"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "06:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "12:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "13:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA",
+              "rol": "llega",
+              "hora": "03:36"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA",
+              "rol": "sale",
+              "hora": "07:25"
+            },
+            {
+              "orden": 9,
+              "localidad": "CRECE COLORADO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 10,
+              "localidad": "EL MORENO",
+              "rol": "llega",
+              "hora": "04:48"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "sale",
+              "hora": "21:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "22:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "03:36"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "22:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA",
+              "rol": "llega",
+              "hora": "08:24"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA",
+              "rol": "sale",
+              "hora": "22:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "CRECE COLORADO",
+              "rol": "pasa",
+              "hora": "23:45"
+            },
+            {
+              "orden": 10,
+              "localidad": "EL MORENO",
+              "rol": "llega",
+              "hora": "01:30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 74",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - EL MORENO",
+      "sentido": "El Moreno hacia San Salvador de Jujuy",
+      "bloque": "LLEGADAS",
+      "dias": null,
+      "observaciones": "1- 2: SERVICIO A REALIZARSE LOS DIAS MIERCOLES Y VIERNES. | 2 - SERVICIOS A REALIZARSE LOS DIAS LUNES",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL MORENO",
+              "rol": "sale",
+              "hora": "03:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "CRUCE COLORADO",
+              "rol": "pasa",
+              "hora": "04:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "PURMAMARCA- PUEBLO",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 4,
+              "localidad": "PURMAMARCA- PUEBLO",
+              "rol": "llega",
+              "hora": "12:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "pasa",
+              "hora": "06:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "llega",
+              "hora": "02:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "Volcan",
+              "rol": "sale",
+              "hora": "03:36"
+            },
+            {
+              "orden": 8,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 9,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 10,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "llega",
+              "hora": "03:36"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1 - 2.",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "EL MORENO",
+              "rol": "sale",
+              "hora": "13:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "CRUCE COLORADO",
+              "rol": "pasa",
+              "hora": "14:10"
+            },
+            {
+              "orden": 3,
+              "localidad": "PURMAMARCA- PUEBLO",
+              "rol": "pasa",
+              "hora": "15:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "PURMAMARCA- PUEBLO",
+              "rol": "llega",
+              "hora": "12:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "Tumbaya",
+              "rol": "pasa",
+              "hora": "16:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "Volcan",
+              "rol": "llega",
+              "hora": "02:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "Volcan",
+              "rol": "sale",
+              "hora": "03:36"
+            },
+            {
+              "orden": 8,
+              "localidad": "Barcena",
+              "rol": "pasa",
+              "hora": "16:20"
+            },
+            {
+              "orden": 9,
+              "localidad": "Leon",
+              "rol": "pasa",
+              "hora": "16:35"
+            },
+            {
+              "orden": 10,
+              "localidad": "SAN SALVADOR DE JUJUY",
+              "rol": "llega",
+              "hora": "02:24"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "MUCHOS horarios 'raros' copiados literales en ambos bloques (1:12, 2:24, 3:36, 4:48, 6:00, 7:12, 8:24, 9:36, 10:48, 12:00, 13:12, 0:00): multiples de 72 min, probable data erronea del sitio; '0:00' -> '00:00' puede ser placeholder. En SALIDAS la observacion del servicio 3 aparece duplicada en la tabla (se copio una sola vez). En LLEGADAS el orden de las filas no es estrictamente geografico (Tumbaya figura despues de Purmamarca) pero se respetó el orden de la tabla. Localidades con ortografia variable: 'CRECE COLORADO' (salidas) vs 'CRUCE COLORADO' (llegadas), 'PURMAMARCA' vs 'PURMAMARCA- PUEBLO', 'Tumbaya.' (punto final quitado). Cobertura: Quela/Qda de Humahuaca (Leon, Barcena, Volcan, Tumbaya, Purmamarca, Crece/Cruce Colorado, El Moreno)."
+}

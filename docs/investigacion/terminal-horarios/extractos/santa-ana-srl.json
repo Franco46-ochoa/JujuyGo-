@@ -1,0 +1,1288 @@
+{
+  "empresa": "SANTA ANA SRL",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/santa-ana-srl/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 3",
+      "ruta_declarada": "HUMAHUACA- TILCARA- JUJUY Y VICEVERSA.",
+      "sentido": "Humahuaca hacia S.S. de Jujuy",
+      "bloque": "SALIDAS",
+      "dias": "Diario",
+      "observaciones": "SERVICIOS DIARIOS",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "05:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "05:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "05:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "05:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "05:50"
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "06:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": "06:30"
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "06:45"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "06:50"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "06:55"
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "07:05"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "07:15"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "07:50"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "09:36"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "0:00"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "07:12"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "10:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "10:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "10:25"
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "10:40"
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "10:55"
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "11:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "11:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": "11:20"
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "11:45"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "11:50"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "12:05"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "12:15"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "12:50"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "10:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "10:45"
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "10:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "11:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "11:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "11:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "11:25"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": "11:55"
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "12:20"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "12:25"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "12:30"
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "12:35"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "12:45"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "13:20"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "16:25"
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "16:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "16:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "16:50"
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "17:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "17:10"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "17:15"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": "17:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "18:05"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "18:10"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "18:20"
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "18:25"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "18:35"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "19:10"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "17:40"
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "17:45"
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "18:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "18:05"
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "18:20"
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "18:25"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "18:35"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "19:10"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "19:15"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "19:20"
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "19:25"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "19:35"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "20:00"
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "HUMAHUACA",
+              "rol": "sale",
+              "hora": "21:10"
+            },
+            {
+              "orden": 2,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "21:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "21:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "21:35"
+            },
+            {
+              "orden": 5,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "21:50"
+            },
+            {
+              "orden": 6,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "21:55"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "22:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "PURMAMARCA Pueblo",
+              "rol": "pasa",
+              "hora": "22:30"
+            },
+            {
+              "orden": 9,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "22:55"
+            },
+            {
+              "orden": 10,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "23:00"
+            },
+            {
+              "orden": 11,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "23:05"
+            },
+            {
+              "orden": 12,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "23:10"
+            },
+            {
+              "orden": 13,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "23:15"
+            },
+            {
+              "orden": 14,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "llega",
+              "hora": "23:40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 3",
+      "ruta_declarada": "HUMAHUACA- TILCARA- JUJUY Y VICEVERSA.",
+      "sentido": "S.S. de Jujuy hacia Humahuaca",
+      "bloque": "SALIDAS",
+      "dias": "Diario",
+      "observaciones": "SERVICIOS DIARIOS",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "07:12"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": "0:00"
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": null
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "06:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "07:20"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "07:30"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "07:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "07:50"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": "08:20"
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "08:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "08:45"
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "08:50"
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "09:05"
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "09:10"
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "09:20"
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "09:25"
+            }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "08:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "08:30"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "08:35"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "08:45"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "08:50"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "08:55"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": "09:20"
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "09:40"
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "09:45"
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "09:50"
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "10:05"
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "10:10"
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "10:20"
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "10:25"
+            }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "13:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "13:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "14:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "14:10"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "14:15"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "14:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "14:50"
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "14:55"
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "15:00"
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "15:15"
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "15:20"
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "15:30"
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "15:35"
+            }
+          ]
+        },
+        {
+          "col": 5,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "14:45"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "15:15"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "15:20"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "15:35"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "15:40"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "15:45"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": "16:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "16:25"
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "16:30"
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "16:35"
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "16:50"
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "16:55"
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "17:05"
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "17:10"
+            }
+          ]
+        },
+        {
+          "col": 6,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "18:15"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "18:50"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "18:55"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "19:05"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "19:10"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "19:15"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": "19:45"
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "19:55"
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "20:00"
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "20:05"
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "20:15"
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "20:20"
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "20:35"
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "20:40"
+            }
+          ]
+        },
+        {
+          "col": 7,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S.S. DE JUJUY",
+              "rol": "sale",
+              "hora": "21:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "22:05"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "22:10"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "llega",
+              "hora": "22:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCAN",
+              "rol": "sale",
+              "hora": "22:30"
+            },
+            {
+              "orden": 6,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "22:35"
+            },
+            {
+              "orden": 7,
+              "localidad": "PURMAMARCA PUEBLO",
+              "rol": "pasa",
+              "hora": "23:05"
+            },
+            {
+              "orden": 8,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "23:25"
+            },
+            {
+              "orden": 9,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "23:30"
+            },
+            {
+              "orden": 10,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "23:35"
+            },
+            {
+              "orden": 11,
+              "localidad": "HUACALERA",
+              "rol": "pasa",
+              "hora": "23:50"
+            },
+            {
+              "orden": 12,
+              "localidad": "SENADOR PEREZ",
+              "rol": "pasa",
+              "hora": "23:55"
+            },
+            {
+              "orden": 13,
+              "localidad": "UQUIA",
+              "rol": "pasa",
+              "hora": "00:05"
+            },
+            {
+              "orden": 14,
+              "localidad": "HUMAHUACA",
+              "rol": "llega",
+              "hora": "00:10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Dos bloques rotulados 'SALIDAS': el primero Humahuaca->Jujuy y el segundo Jujuy->Humahuaca (ida y vuelta de la misma línea 3). La columna 2 del primer bloque mezcla placeholders '__*__' con algunas horas reales (3:36, 8:24, 9:36, 13:12, 0:00, 7:12) y en el segundo bloque tiene horas anómalas (7:12, 1:12->01:12, 3:36, etc.) más '***' -> null; todo transcripto literal. Formatos '06.05'->'06:05', '21.30'->'21:30', '07.15'->'07:15'. '0:00' y '0:05'/'0:10' post-medianoche: '0:00' literal, '0:05'->'00:05', '0:10'->'00:10'."
+}

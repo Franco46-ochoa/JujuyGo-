@@ -1,0 +1,100 @@
+{
+  "empresa": "TRANSPORTE LOPEZ.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/transporte-lopez/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA Nº 80 - ANEXO I.",
+      "ruta_declarada": "LA QUIACA - EL CONDOR Y VICEVERSA",
+      "sentido": "LA QUIACA hacia EL CONDOR (vía CASTI)",
+      "bloque": "SALIDAS",
+      "dias": null,
+      "observaciones": "1- Servicios a realizarse dias Lunes; 2- Servicios a realizarse dias Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "LA QUIACA", "rol": "sale", "hora": "07:12" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "13:12" },
+            { "orden": 3, "localidad": "EL CONDOR", "rol": "llega", "hora": "04:48" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "LA QUIACA", "rol": "sale", "hora": "07:12" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "13:12" },
+            { "orden": 3, "localidad": "EL CONDOR", "rol": "llega", "hora": "04:48" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "LA QUIACA", "rol": "sale", "hora": "01:12" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "07:12" },
+            { "orden": 3, "localidad": "EL CONDOR", "rol": "llega", "hora": "12:00" }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "LA QUIACA", "rol": "sale", "hora": "00:00" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "06:00" },
+            { "orden": 3, "localidad": "EL CONDOR", "rol": "llega", "hora": "12:00" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA Nº 80 - ANEXO I.",
+      "ruta_declarada": "LA QUIACA - EL CONDOR Y VICEVERSA",
+      "sentido": "EL CONDOR hacia LA QUIACA (vía CASTI)",
+      "bloque": "REGRESOS",
+      "dias": null,
+      "observaciones": "1- Servicios a realizarse dias Lunes; 2- Servicios a realizarse dias Viernes",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "EL CONDOR", "rol": "sale", "hora": "07:12" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "13:12" },
+            { "orden": 3, "localidad": "LA QUIACA", "rol": "llega", "hora": "04:48" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "EL CONDOR", "rol": "sale", "hora": "07:12" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "13:12" },
+            { "orden": 3, "localidad": "LA QUIACA", "rol": "llega", "hora": "04:48" }
+          ]
+        },
+        {
+          "col": 3,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "EL CONDOR", "rol": "sale", "hora": "00:00" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "06:00" },
+            { "orden": 3, "localidad": "LA QUIACA", "rol": "llega", "hora": "12:00" }
+          ]
+        },
+        {
+          "col": 4,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "EL CONDOR", "rol": "sale", "hora": "00:00" },
+            { "orden": 2, "localidad": "CASTI", "rol": "pasa", "hora": "06:00" },
+            { "orden": 3, "localidad": "LA QUIACA", "rol": "llega", "hora": "12:00" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "CALIDAD DE DATOS MUY DUDOSA: los horarios no son monótonos ni plausibles en ninguna columna (ej. SALIDAS col.1/2: LA QUIACA sale 07:12, CASTI 'pasa' 13:12 —6 horas después— y EL CONDOR 'llega' 04:48, hora anterior a la salida). Parece data de ejemplo/errónea en el sitio; se transcribió literal sin interpretar. En REGRESOS las columnas 3 y 4 repiten exactamente los mismos valores que SALIDAS cols.3-4 (EL CONDOR sale 00:00, CASTI 06:00, LA QUIACA llega 12:00), probablemente copy-paste del origen. Etiquetas de columna: 1=Lunes, 2=Viernes (observaciones), orden de columnas en ambas tablas: 2,1,2,1 (es decir, col.1 y col.3 = Viernes; col.2 y col.4 = Lunes). '1:12' normalizado a '01:12'. Cobertura: extremo noroeste (La Quiaca–Casti–El Condor, depto. Santa Catalina / límite con Bolivia), NO es Yungas ni pasa por la provincia central."
+}

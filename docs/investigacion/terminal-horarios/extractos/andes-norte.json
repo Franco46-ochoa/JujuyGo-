@@ -1,0 +1,80 @@
+{
+  "empresa": "EMPRESA ANDES NORTE",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/andes-norte/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 67",
+      "ruta_declarada": "LA QUIACA - CABRERIA  y viceversa.-",
+      "sentido": "LA QUIACA hacia CABRERIA",
+      "bloque": "SALIDAS",
+      "dias": "Servicio 1: Lunes; Servicio 2: Miercoles y Viernes",
+      "observaciones": "1 - SERVICIOS A REALIZARSE LOS DIAS LUNES. / 2- SERVICIOS A REALIZARSE LOS DIAS MIERCOLES Y VIERNES.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "LA QUIACA", "rol": "sale", "hora": "05:00" },
+            { "orden": 2, "localidad": "CIENEGUILLAS", "rol": "pasa", "hora": "05:50" },
+            { "orden": 3, "localidad": "EMP. YOSCABA", "rol": "pasa", "hora": "06:05" },
+            { "orden": 4, "localidad": "CUESTA DE URON", "rol": "pasa", "hora": "06:00" },
+            { "orden": 5, "localidad": "ORATORIO", "rol": "pasa", "hora": "06:35" },
+            { "orden": 6, "localidad": "FILDOS DE ORO", "rol": "pasa", "hora": "07:40" },
+            { "orden": 7, "localidad": "CABRERIA", "rol": "llega", "hora": "08:10" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "LA QUIACA", "rol": "sale", "hora": "09:30" },
+            { "orden": 2, "localidad": "CIENEGUILLAS", "rol": "pasa", "hora": "10:20" },
+            { "orden": 3, "localidad": "EMP. YOSCABA", "rol": "pasa", "hora": "10:35" },
+            { "orden": 4, "localidad": "CUESTA DE URON", "rol": "pasa", "hora": null },
+            { "orden": 5, "localidad": "ORATORIO", "rol": "pasa", "hora": "11:00" },
+            { "orden": 6, "localidad": "FILDOS DE ORO", "rol": "pasa", "hora": "12:00" },
+            { "orden": 7, "localidad": "CABRERIA", "rol": "llega", "hora": "12:30" }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 67",
+      "ruta_declarada": "LA QUIACA - CABRERIA  y viceversa.-",
+      "sentido": "CABRERIA hacia LA QUIACA",
+      "bloque": "REGRESOS",
+      "dias": "Servicio 1: Lunes; Servicio 2: Miercoles y Viernes",
+      "observaciones": "1 - SERVICIOS A REALIZARSE LOS DIAS LUNES. / 2- SERVICIOS A REALIZARSE LOS DIAS MIERCOLES Y VIERNES.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            { "orden": 1, "localidad": "CABRERIA", "rol": "sale", "hora": "08:00" },
+            { "orden": 2, "localidad": "FILDOS DE ORO", "rol": "pasa", "hora": null },
+            { "orden": 3, "localidad": "ORATORIO", "rol": "pasa", "hora": "09:05" },
+            { "orden": 4, "localidad": "CUESTA DE URON", "rol": "pasa", "hora": "03:36" },
+            { "orden": 5, "localidad": "EMP. YOSCABA", "rol": "pasa", "hora": "09:35" },
+            { "orden": 6, "localidad": "CIENEGUILLAS", "rol": "pasa", "hora": "09:55" },
+            { "orden": 7, "localidad": "LA QUIACA", "rol": "llega", "hora": "10:40" }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2",
+          "recorrido": [
+            { "orden": 1, "localidad": "CABRERIA", "rol": "sale", "hora": "09:30" },
+            { "orden": 2, "localidad": "FILDOS DE ORO", "rol": "pasa", "hora": "10:20" },
+            { "orden": 3, "localidad": "ORATORIO", "rol": "pasa", "hora": "10:35" },
+            { "orden": 4, "localidad": "CUESTA DE URON", "rol": "pasa", "hora": null },
+            { "orden": 5, "localidad": "EMP. YOSCABA", "rol": "pasa", "hora": "11:00" },
+            { "orden": 6, "localidad": "CIENEGUILLAS", "rol": "pasa", "hora": "11:30" },
+            { "orden": 7, "localidad": "LA QUIACA", "rol": "llega", "hora": "12:00" }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Tabla única (tablepress-9) con dos bloques (SALIDAS y REGRESOS) bajo 'LINEA N° 67' y marca 'Anexo I'. Ambos bloques tienen servicios 1 y 2; las OBSERVACIONES asignan: 1=Lunes, 2=Miércoles y Viernes (se aplicó el mismo mapeo a ambos bloques). Valores '**' y '- - - - - -  -' → null. Horas sospechosas de origen, transcritas literal: en SALIDAS servicio 1, CUESTA DE URON figura 6:00 después de EMP. YOSCABA 6:05 (orden de tiempos incoherente en la fuente); en REGRESOS servicio 1, CUESTA DE URON figura 3:36 — muy anterior a las paradas vecinas (9:05/9:35), claramente dato corrupto. Trayecto: La Quiaca–Cabrería por Cieneguillas, Emp. Yoscaba, Cuesta de Uron, Oratorio y Fildos de Oro (Puna extremeña). La empresa NO aparece en llegadas-terminal.csv (la tabla de llegadas no lista este servicio)."
+}

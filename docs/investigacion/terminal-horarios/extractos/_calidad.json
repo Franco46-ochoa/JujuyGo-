@@ -1,0 +1,4372 @@
+[
+ {
+  "empresa": "EMPRESA 23 DE AGOSTO",
+  "slug": "23-de-agosto",
+  "linea": "LINEA N° 36",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa."
+ },
+ {
+  "empresa": "EMPRESA 23 DE AGOSTO",
+  "slug": "23-de-agosto",
+  "linea": "LINEA N° 36",
+  "col": 2,
+  "n_puntos": 7,
+  "frac_grilla72": 0.43,
+  "retrocesos": 2,
+  "ruta": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa."
+ },
+ {
+  "empresa": "EMPRESA 23 DE AGOSTO",
+  "slug": "23-de-agosto",
+  "linea": "LINEA N° 36",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa."
+ },
+ {
+  "empresa": "EMPRESA 23 DE AGOSTO",
+  "slug": "23-de-agosto",
+  "linea": "LINEA N° 36",
+  "col": 2,
+  "n_puntos": 7,
+  "frac_grilla72": 0.29,
+  "retrocesos": 3,
+  "ruta": "LIB. GRAL SAN MARTIN - VALLE GRANDE - VALLE COLORADO Y Viceversa."
+ },
+ {
+  "empresa": "EMPRESA “ANDES BUS”",
+  "slug": "andes-bus",
+  "linea": "LÍNEA Nº 23.",
+  "col": 2,
+  "n_puntos": 10,
+  "frac_grilla72": 0.5,
+  "retrocesos": 4,
+  "ruta": "San Salvador de Jujuy – Susques."
+ },
+ {
+  "empresa": "EMPRESA “ANDES BUS”",
+  "slug": "andes-bus",
+  "linea": "LÍNEA Nº 23.",
+  "col": 3,
+  "n_puntos": 8,
+  "frac_grilla72": 0.62,
+  "retrocesos": 3,
+  "ruta": "San Salvador de Jujuy – Susques."
+ },
+ {
+  "empresa": "EMPRESA ANDES NORTE",
+  "slug": "andes-norte",
+  "linea": "LINEA N° 67",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.17,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - CABRERIA  y viceversa.-"
+ },
+ {
+  "empresa": "BALUT HNOS S.R.L.",
+  "slug": "balut",
+  "linea": "LINEA N° 1 - ANEXO I",
+  "col": 1,
+  "n_puntos": 7,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "LIB.GRAL.SAN MARTIN - S.S. DE JUJUY."
+ },
+ {
+  "empresa": "BARRANCAS",
+  "slug": "barranca",
+  "linea": "LINEA N° 84 - Anexo I",
+  "col": 2,
+  "n_puntos": 11,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "JUJUY- CASABINDO Y Viceversa"
+ },
+ {
+  "empresa": "BARRANCAS",
+  "slug": "barranca",
+  "linea": "LINEA N° 84 - Anexo I",
+  "col": 1,
+  "n_puntos": 11,
+  "frac_grilla72": 0.09,
+  "retrocesos": 1,
+  "ruta": "JUJUY- CASABINDO Y Viceversa"
+ },
+ {
+  "empresa": "BURGOS BUS",
+  "slug": "burgos-bus",
+  "linea": "LÍNEA Nº 39 -B - ANEXO I",
+  "col": 1,
+  "n_puntos": 8,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "ABRA PAMPA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA"
+ },
+ {
+  "empresa": "BURGOS BUS",
+  "slug": "burgos-bus",
+  "linea": "LÍNEA Nº 39 -B - ANEXO I",
+  "col": 1,
+  "n_puntos": 7,
+  "frac_grilla72": 0.57,
+  "retrocesos": 3,
+  "ruta": "ABRA PAMPA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA"
+ },
+ {
+  "empresa": "EL HUMAHUAQUEÑO",
+  "slug": "el-humahuaqueno",
+  "linea": "LINEA N° 87",
+  "col": 1,
+  "n_puntos": 8,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "HUMAHUACA - H. IRIGOYEN - CASILLAS Y VICEVERSA."
+ },
+ {
+  "empresa": "EL YAVEÑO",
+  "slug": "el-yaveno",
+  "linea": "LINEA N° 71 — ANEXO I (sentido La Quiaca-Yavi Chico)",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - YAVI - YAVI CHICO Y VICEVERSA"
+ },
+ {
+  "empresa": "EL YAVEÑO",
+  "slug": "el-yaveno",
+  "linea": "LINEA N° 71 — ANEXO I (sentido Yavi Chico-La Quiaca)",
+  "col": 4,
+  "n_puntos": 2,
+  "frac_grilla72": 0.5,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - YAVI - YAVI CHICO Y VICEVERSA"
+ },
+ {
+  "empresa": "ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "slug": "etel-viajes",
+  "linea": "LINEA N° 74",
+  "col": 1,
+  "n_puntos": 10,
+  "frac_grilla72": 0.8,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - EL MORENO"
+ },
+ {
+  "empresa": "ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "slug": "etel-viajes",
+  "linea": "LINEA N° 74",
+  "col": 2,
+  "n_puntos": 10,
+  "frac_grilla72": 0.4,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - EL MORENO"
+ },
+ {
+  "empresa": "ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "slug": "etel-viajes",
+  "linea": "LINEA N° 74",
+  "col": 3,
+  "n_puntos": 10,
+  "frac_grilla72": 0.3,
+  "retrocesos": 4,
+  "ruta": "SAN SALVADOR DE JUJUY - EL MORENO"
+ },
+ {
+  "empresa": "ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "slug": "etel-viajes",
+  "linea": "LINEA N° 74",
+  "col": 1,
+  "n_puntos": 10,
+  "frac_grilla72": 0.6,
+  "retrocesos": 3,
+  "ruta": "SAN SALVADOR DE JUJUY - EL MORENO"
+ },
+ {
+  "empresa": "ETEL VIAJES- DE MORALES ETELVINA RITA.",
+  "slug": "etel-viajes",
+  "linea": "LINEA N° 74",
+  "col": 2,
+  "n_puntos": 10,
+  "frac_grilla72": 0.3,
+  "retrocesos": 3,
+  "ruta": "SAN SALVADOR DE JUJUY - EL MORENO"
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 1,
+  "n_puntos": 15,
+  "frac_grilla72": 0.27,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 2,
+  "n_puntos": 10,
+  "frac_grilla72": 0.1,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 3,
+  "n_puntos": 15,
+  "frac_grilla72": 0.27,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 4,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 5,
+  "n_puntos": 10,
+  "frac_grilla72": 0.8,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 7,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 8,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 9,
+  "n_puntos": 15,
+  "frac_grilla72": 0.07,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 10,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 12,
+  "n_puntos": 15,
+  "frac_grilla72": 0.73,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 13,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 14,
+  "n_puntos": 15,
+  "frac_grilla72": 0.0,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 15,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 16,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 1,
+  "n_puntos": 15,
+  "frac_grilla72": 0.07,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 2,
+  "n_puntos": 15,
+  "frac_grilla72": 0.07,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 3,
+  "n_puntos": 15,
+  "frac_grilla72": 0.8,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 5,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 6,
+  "n_puntos": 15,
+  "frac_grilla72": 0.73,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 7,
+  "n_puntos": 15,
+  "frac_grilla72": 0.07,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 9,
+  "n_puntos": 10,
+  "frac_grilla72": 0.7,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 11,
+  "n_puntos": 15,
+  "frac_grilla72": 0.13,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 12,
+  "n_puntos": 15,
+  "frac_grilla72": 0.07,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 14,
+  "n_puntos": 15,
+  "frac_grilla72": 0.73,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "EVELIA S.A.",
+  "slug": "evelia",
+  "linea": "LINEA N° 3 SERVICIO COMUN",
+  "col": 15,
+  "n_puntos": 15,
+  "frac_grilla72": 0.07,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA."
+ },
+ {
+  "empresa": "FACUNDO GUTIERREZ E HIJOS SRL.",
+  "slug": "fdo-gutierrez-e-hijos-srl",
+  "linea": "LINEA N° 56",
+  "col": 1,
+  "n_puntos": 11,
+  "frac_grilla72": 0.55,
+  "retrocesos": 2,
+  "ruta": "ABRA PAMPA - RINCONADILLAS"
+ },
+ {
+  "empresa": "FACUNDO GUTIERREZ E HIJOS SRL.",
+  "slug": "fdo-gutierrez-e-hijos-srl",
+  "linea": "LINEA N° 56",
+  "col": 2,
+  "n_puntos": 11,
+  "frac_grilla72": 0.55,
+  "retrocesos": 2,
+  "ruta": "ABRA PAMPA - RINCONADILLAS"
+ },
+ {
+  "empresa": "FACUNDO GUTIERREZ E HIJOS SRL.",
+  "slug": "fdo-gutierrez-e-hijos-srl",
+  "linea": "LINEA N° 56",
+  "col": 1,
+  "n_puntos": 11,
+  "frac_grilla72": 0.64,
+  "retrocesos": 3,
+  "ruta": "ABRA PAMPA - RINCONADILLAS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 1,
+  "n_puntos": 2,
+  "frac_grilla72": 0.5,
+  "retrocesos": 0,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 3,
+  "n_puntos": 2,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 1,
+  "n_puntos": 2,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 3,
+  "n_puntos": 2,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FIGUEROA S.A.",
+  "slug": "figueroa",
+  "linea": "LINEA Nº 50 A EXPERIMENTAL - ANEXO I",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "S. S. DE JUJUY – PTE DIQUE LOS ALISOS"
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 7,
+  "n_puntos": 4,
+  "frac_grilla72": 0.75,
+  "retrocesos": 1,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 13,
+  "n_puntos": 4,
+  "frac_grilla72": 0.5,
+  "retrocesos": 1,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 15,
+  "n_puntos": 4,
+  "frac_grilla72": 0.75,
+  "retrocesos": 1,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 18,
+  "n_puntos": 4,
+  "frac_grilla72": 0.5,
+  "retrocesos": 1,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 1,
+  "n_puntos": 5,
+  "frac_grilla72": 0.2,
+  "retrocesos": 1,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 11,
+  "n_puntos": 5,
+  "frac_grilla72": 0.8,
+  "retrocesos": 1,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE FUTURO SRL.",
+  "slug": "futuro-srl",
+  "linea": "LINEA N° 9 - A — Anexo I",
+  "col": 14,
+  "n_puntos": 5,
+  "frac_grilla72": 0.2,
+  "retrocesos": 0,
+  "ruta": "S.S. DE JUJUY, EL CARMEN, MONTERRICO, MAQUINISTA VERON, PERICO Y VICEVERSA."
+ },
+ {
+  "empresa": "EMPRESA GRAL SAVIO SRL.",
+  "slug": "gral-savio",
+  "linea": "LINEA N° 25",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "PERICO- MONTERRICO- OVEJERIA- M.VERON-P BLANCA- Y VICEVERSA."
+ },
+ {
+  "empresa": "EMPRESA GRAL SAVIO SRL.",
+  "slug": "gral-savio",
+  "linea": "LINEA N° 25",
+  "col": 3,
+  "n_puntos": 6,
+  "frac_grilla72": 0.83,
+  "retrocesos": 1,
+  "ruta": "PERICO- MONTERRICO- OVEJERIA- M.VERON-P BLANCA- Y VICEVERSA."
+ },
+ {
+  "empresa": "EMPRESA JAMA BUS S.A.",
+  "slug": "jama-bus",
+  "linea": "LINEA 3",
+  "col": 2,
+  "n_puntos": 8,
+  "frac_grilla72": 0.75,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA"
+ },
+ {
+  "empresa": "EMPRESA JAMA BUS S.A.",
+  "slug": "jama-bus",
+  "linea": "LINEA 3",
+  "col": 2,
+  "n_puntos": 8,
+  "frac_grilla72": 0.75,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA"
+ },
+ {
+  "empresa": "EMPRESA",
+  "slug": "linea-60-jujuy-la-mendieta",
+  "linea": "LINEA Nº 60",
+  "col": 1,
+  "n_puntos": 5,
+  "frac_grilla72": 0.4,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY – LA MENDIETA y VICEVERSA.-"
+ },
+ {
+  "empresa": "EMPRESA",
+  "slug": "linea-60-jujuy-la-mendieta",
+  "linea": "LINEA Nº 60",
+  "col": 5,
+  "n_puntos": 5,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY – LA MENDIETA y VICEVERSA.-"
+ },
+ {
+  "empresa": "EMPRESA",
+  "slug": "linea-60-jujuy-la-mendieta",
+  "linea": "LINEA Nº 60",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY – LA MENDIETA y VICEVERSA.-"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 6,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 7,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 8,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 9,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 10,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 11,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 12,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 14,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 15,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 16,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 18,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 20,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 22,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 23,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 24,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 25,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 26,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 27,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 28,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 29,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 30,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 32,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 34,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 35,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 36,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 37,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 38,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 39,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 40,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 41,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 42,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 43,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 44,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 45,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 46,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 47,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 48,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 50,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 52,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 53,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 54,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 55,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 56,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 57,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 58,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 59,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 60,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 62,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 63,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 64,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 65,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 66,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 67,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 68,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 69,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 70,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 71,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 72,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 73,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 74,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 75,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 76,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 78,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 6,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 7,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 8,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 9,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 10,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 11,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 12,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 14,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 15,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 16,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 17,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 18,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 19,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 20,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 21,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 22,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 23,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 24,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 25,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 26,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 27,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 28,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 29,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 30,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 31,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 32,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 34,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 36,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 37,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 38,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 39,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 40,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 41,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 42,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 43,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 44,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 45,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 46,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 47,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 48,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 49,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 50,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 51,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 52,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 53,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 55,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 56,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 57,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 58,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 59,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 60,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 61,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 63,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 6,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 7,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 8,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 9,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 10,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 11,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 12,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 13,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 14,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 15,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 16,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 17,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 18,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 19,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 20,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 21,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 22,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 23,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 24,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 25,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 26,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 27,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 28,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 29,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 30,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 31,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 32,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 33,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 34,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 35,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 36,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 37,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 38,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 39,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 40,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 41,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 42,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 43,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 44,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 45,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 46,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 47,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 48,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 49,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 50,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 51,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 52,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 53,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 54,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 55,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 56,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 57,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 58,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 59,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 60,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 61,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 62,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 63,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 64,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 65,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 67,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 68,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 69,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 70,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 71,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 73,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 74,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 75,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 76,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 77,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 78,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 6,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 7,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 8,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 9,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 10,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 11,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 12,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 13,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 14,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 15,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 16,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 17,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 18,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 19,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 20,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 21,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 22,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 23,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 24,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 25,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 26,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 27,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 28,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 29,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 30,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 31,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 32,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 6,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 7,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 8,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 9,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 10,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 11,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 12,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 13,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 14,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 15,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 16,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 17,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 18,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 19,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 20,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 21,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 22,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 23,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 24,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 25,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 26,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 27,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 28,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 29,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 30,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 31,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 32,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 33,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 34,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 35,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 36,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 37,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 0,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 39,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 41,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 43,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 45,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 47,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 49,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 51,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 53,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 55,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 57,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 59,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 61,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 63,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 65,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 67,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 69,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 71,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 73,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 75,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 77,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 79,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 81,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 83,
+  "n_puntos": 3,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A.",
+  "col": 85,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - PALPALA Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 6,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 7,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 8,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 9,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 10,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 11,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 12,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 13,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 14,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 15,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 16,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 17,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 18,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 19,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 20,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 21,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 2,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 22,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "COOPERATIVA DE TRABAJO PAL BUS 2000 LTDA.",
+  "slug": "pal-bus",
+  "linea": "LINEA 10 A Variante 10-Hectareas",
+  "col": 23,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "Parada Calle Iguazu San Salvador de Jujuy - 10 Hectareas Y Viceversa Por Ruta Nacional N°66.(Autopista)"
+ },
+ {
+  "empresa": "PUNA BUS SRL.",
+  "slug": "pana-bus",
+  "linea": "LÍNEA Nº 39 - A (X RINCONADA) — ANEXO I",
+  "col": 1,
+  "n_puntos": 9,
+  "frac_grilla72": 0.89,
+  "retrocesos": 4,
+  "ruta": "ABRA PAMPA- RINCONADA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA"
+ },
+ {
+  "empresa": "PUNA BUS SRL.",
+  "slug": "pana-bus",
+  "linea": "LÍNEA Nº 39 - A (X RINCONADA) — ANEXO I",
+  "col": 1,
+  "n_puntos": 9,
+  "frac_grilla72": 0.22,
+  "retrocesos": 2,
+  "ruta": "ABRA PAMPA- RINCONADA- SANTO DOMINGOS- OROSMAYO - CUSIS CUSI Y VICEVERSA"
+ },
+ {
+  "empresa": "EMPRESA \"PANAMERICANO DE JUJUY S. A.\"",
+  "slug": "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54",
+  "linea": "LINEA 65 - A",
+  "col": 1,
+  "n_puntos": 9,
+  "frac_grilla72": 0.44,
+  "retrocesos": 4,
+  "ruta": "Abra Pampa - Rinconada - Liviara y Viceversa."
+ },
+ {
+  "empresa": "EMPRESA \"PANAMERICANO DE JUJUY S. A.\"",
+  "slug": "panamericano-2b-65-24-43-3-2-2a-34-34a-32-2c-y-54",
+  "linea": "LINEA 65 - A",
+  "col": 1,
+  "n_puntos": 9,
+  "frac_grilla72": 1.0,
+  "retrocesos": 3,
+  "ruta": "Abra Pampa - Rinconada - Liviara y Viceversa."
+ },
+ {
+  "empresa": "EMPRESA PURMAMARCA SAS",
+  "slug": "purmamarca-jv-sas",
+  "linea": "LINEA N° 68",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA"
+ },
+ {
+  "empresa": "EMPRESA PURMAMARCA SAS",
+  "slug": "purmamarca-jv-sas",
+  "linea": "LINEA N° 68",
+  "col": 2,
+  "n_puntos": 6,
+  "frac_grilla72": 0.17,
+  "retrocesos": 0,
+  "ruta": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA"
+ },
+ {
+  "empresa": "EMPRESA PURMAMARCA SAS",
+  "slug": "purmamarca-jv-sas",
+  "linea": "LINEA N° 68",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA"
+ },
+ {
+  "empresa": "EMPRESA PURMAMARCA SAS",
+  "slug": "purmamarca-jv-sas",
+  "linea": "LINEA N° 68",
+  "col": 2,
+  "n_puntos": 6,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "LIBERTADOR GRAL SAN MARTIN - YUTO Y VICEVERSA"
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 0,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 0,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 0,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 0,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 0,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 4,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-3a",
+  "linea": "LINEA N° 3-A.variante",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "PURMAMARCA- PUEBLO - MAIMARA - TILCARA Y VICEVERSA."
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-linea-15-60",
+  "linea": "LINEA Nº 60",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.5,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-"
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-linea-15-60",
+  "linea": "LINEA Nº 60",
+  "col": 5,
+  "n_puntos": 6,
+  "frac_grilla72": 0.0,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-"
+ },
+ {
+  "empresa": "TRANSPORTE SAN JOSE S.A.",
+  "slug": "san-jose-s-a-linea-15-60",
+  "linea": "LINEA Nº 60",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY – LA MENDIETA – SAN PEDRO DE JUJUY y viceversa.-"
+ },
+ {
+  "empresa": "SANTA ANA SRL",
+  "slug": "santa-ana-srl",
+  "linea": "LINEA N° 3",
+  "col": 2,
+  "n_puntos": 6,
+  "frac_grilla72": 0.83,
+  "retrocesos": 1,
+  "ruta": "HUMAHUACA- TILCARA- JUJUY Y VICEVERSA."
+ },
+ {
+  "empresa": "SANTA ANA SRL",
+  "slug": "santa-ana-srl",
+  "linea": "LINEA N° 3",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.83,
+  "retrocesos": 2,
+  "ruta": "HUMAHUACA- TILCARA- JUJUY Y VICEVERSA."
+ },
+ {
+  "empresa": "T IRUYA S.A.",
+  "slug": "transporte-iruya",
+  "linea": "LINEA N° 70 - ANEXO I",
+  "col": 4,
+  "n_puntos": 5,
+  "frac_grilla72": 0.8,
+  "retrocesos": 1,
+  "ruta": "HUMAHUACA - ABRA DE CONDOR Y Viceversa."
+ },
+ {
+  "empresa": "TRANSPORTE LOPEZ.",
+  "slug": "transporte-lopez",
+  "linea": "LINEA Nº 80 - ANEXO I.",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - EL CONDOR Y VICEVERSA"
+ },
+ {
+  "empresa": "TRANSPORTE LOPEZ.",
+  "slug": "transporte-lopez",
+  "linea": "LINEA Nº 80 - ANEXO I.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - EL CONDOR Y VICEVERSA"
+ },
+ {
+  "empresa": "TRANSPORTE LOPEZ.",
+  "slug": "transporte-lopez",
+  "linea": "LINEA Nº 80 - ANEXO I.",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 0,
+  "ruta": "LA QUIACA - EL CONDOR Y VICEVERSA"
+ },
+ {
+  "empresa": "TRANSPORTE LOPEZ.",
+  "slug": "transporte-lopez",
+  "linea": "LINEA Nº 80 - ANEXO I.",
+  "col": 1,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - EL CONDOR Y VICEVERSA"
+ },
+ {
+  "empresa": "TRANSPORTE LOPEZ.",
+  "slug": "transporte-lopez",
+  "linea": "LINEA Nº 80 - ANEXO I.",
+  "col": 2,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "LA QUIACA - EL CONDOR Y VICEVERSA"
+ },
+ {
+  "empresa": "TRANSPORTE NAHUEL SRL",
+  "slug": "transporte-nahuel",
+  "linea": "LINEA N° 86",
+  "col": 1,
+  "n_puntos": 5,
+  "frac_grilla72": 0.6,
+  "retrocesos": 3,
+  "ruta": "San Salvador de Jujuy-San Pedro de Jujuy-Santa Clara-El Fuerte y Viceversa"
+ },
+ {
+  "empresa": "TRANSPORTE NAHUEL SRL",
+  "slug": "transporte-nahuel",
+  "linea": "LINEA N° 86",
+  "col": 2,
+  "n_puntos": 6,
+  "frac_grilla72": 0.67,
+  "retrocesos": 3,
+  "ruta": "San Salvador de Jujuy-San Pedro de Jujuy-Santa Clara-El Fuerte y Viceversa"
+ },
+ {
+  "empresa": "TRANSPORTE NAHUEL SRL",
+  "slug": "transporte-nahuel",
+  "linea": "LINEA N° 86",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.5,
+  "retrocesos": 3,
+  "ruta": "San Salvador de Jujuy-San Pedro de Jujuy-Santa Clara-El Fuerte y Viceversa"
+ },
+ {
+  "empresa": "TRANSPORTE ZOE",
+  "slug": "transporte-zoe",
+  "linea": "LINEA N° 40 - ANEXO I",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.83,
+  "retrocesos": 2,
+  "ruta": "ABRA PAMPA - MUÑAYOC Y Viceversa"
+ },
+ {
+  "empresa": "TRANSPORTE ZOE",
+  "slug": "transporte-zoe",
+  "linea": "LINEA N° 40 - ANEXO I",
+  "col": 1,
+  "n_puntos": 6,
+  "frac_grilla72": 0.33,
+  "retrocesos": 2,
+  "ruta": "ABRA PAMPA - MUÑAYOC Y Viceversa"
+ },
+ {
+  "empresa": "EMPRESA \"TRAVIL\" SAS",
+  "slug": "travil_sas",
+  "linea": "LINEA Nº 23",
+  "col": 4,
+  "n_puntos": 10,
+  "frac_grilla72": 0.7,
+  "retrocesos": 3,
+  "ruta": "SAN SALVADOR DE JUJUY - SUSQUES"
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 1,
+  "n_puntos": 4,
+  "frac_grilla72": 0.5,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 2,
+  "n_puntos": 4,
+  "frac_grilla72": 0.25,
+  "retrocesos": 2,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 4,
+  "n_puntos": 4,
+  "frac_grilla72": 0.5,
+  "retrocesos": 2,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 0.33,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 1,
+  "n_puntos": 4,
+  "frac_grilla72": 0.5,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 2,
+  "n_puntos": 4,
+  "frac_grilla72": 0.75,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 3,
+  "n_puntos": 3,
+  "frac_grilla72": 0.67,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 4,
+  "n_puntos": 4,
+  "frac_grilla72": 0.75,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "TU. ARGENTINA SRL",
+  "slug": "tu-argentina",
+  "linea": "LINEA N° 29 - A",
+  "col": 5,
+  "n_puntos": 3,
+  "frac_grilla72": 1.0,
+  "retrocesos": 1,
+  "ruta": "SAN PEDRO DE JUJUY - SAN JUAN DE DIOS Y VICEVERSA."
+ },
+ {
+  "empresa": "VIENTOS DEL NORTE",
+  "slug": "viento-del-norte",
+  "linea": "LINEA Nª 4 A (experimental)",
+  "col": 1,
+  "n_puntos": 8,
+  "frac_grilla72": 0.25,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA."
+ },
+ {
+  "empresa": "VIENTOS DEL NORTE",
+  "slug": "viento-del-norte",
+  "linea": "LINEA Nª 4 A (experimental)",
+  "col": 4,
+  "n_puntos": 8,
+  "frac_grilla72": 0.25,
+  "retrocesos": 1,
+  "ruta": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA."
+ },
+ {
+  "empresa": "VIENTOS DEL NORTE",
+  "slug": "viento-del-norte",
+  "linea": "LINEA Nª 4 A (experimental)",
+  "col": 7,
+  "n_puntos": 9,
+  "frac_grilla72": 0.56,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA."
+ },
+ {
+  "empresa": "VIENTOS DEL NORTE",
+  "slug": "viento-del-norte",
+  "linea": "LINEA Nª 4 A (experimental)",
+  "col": 8,
+  "n_puntos": 8,
+  "frac_grilla72": 0.38,
+  "retrocesos": 2,
+  "ruta": "SAN SALVADOR DE JUJUY - BARCENA -VOLCAN - TUMBAYA Y VICEVERSA."
+ },
+ {
+  "empresa": "YASUVI SRL.",
+  "slug": "yasuvi-srl",
+  "linea": "LINEA Nº 88 — ANEXO I (sentido La Quiaca-Larcas)",
+  "col": 1,
+  "n_puntos": 7,
+  "frac_grilla72": 0.57,
+  "retrocesos": 1,
+  "ruta": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa"
+ },
+ {
+  "empresa": "YASUVI SRL.",
+  "slug": "yasuvi-srl",
+  "linea": "LINEA Nº 88 — ANEXO I (sentido La Quiaca-Larcas)",
+  "col": 2,
+  "n_puntos": 6,
+  "frac_grilla72": 0.17,
+  "retrocesos": 0,
+  "ruta": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa"
+ },
+ {
+  "empresa": "YASUVI SRL.",
+  "slug": "yasuvi-srl",
+  "linea": "LINEA Nº 88 — ANEXO I (sentido La Quiaca-Larcas)",
+  "col": 3,
+  "n_puntos": 7,
+  "frac_grilla72": 0.57,
+  "retrocesos": 1,
+  "ruta": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa"
+ },
+ {
+  "empresa": "YASUVI SRL.",
+  "slug": "yasuvi-srl",
+  "linea": "LINEA Nº 88 — ANEXO I (sentido Larcas-La Quiaca)",
+  "col": 1,
+  "n_puntos": 7,
+  "frac_grilla72": 0.57,
+  "retrocesos": 1,
+  "ruta": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa"
+ },
+ {
+  "empresa": "YASUVI SRL.",
+  "slug": "yasuvi-srl",
+  "linea": "LINEA Nº 88 — ANEXO I (sentido Larcas-La Quiaca)",
+  "col": 2,
+  "n_puntos": 6,
+  "frac_grilla72": 0.17,
+  "retrocesos": 2,
+  "ruta": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa"
+ },
+ {
+  "empresa": "YASUVI SRL.",
+  "slug": "yasuvi-srl",
+  "linea": "LINEA Nº 88 — ANEXO I (sentido Larcas-La Quiaca)",
+  "col": 3,
+  "n_puntos": 7,
+  "frac_grilla72": 0.29,
+  "retrocesos": 2,
+  "ruta": "La Quiaca - Cruce Suripujio - Inticanca - Angosto - Saladillos - Larcas Y Viceversa"
+ }
+]

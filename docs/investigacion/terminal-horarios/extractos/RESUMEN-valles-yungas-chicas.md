@@ -1,0 +1,19 @@
+# Grupo VALLES-YUNGAS-CHICAS
+
+| empresa | página | líneas | servicios | cobertura detectada | notas |
+|---|---|---|---|---|---|
+| TRANSPORTE FUTURO SRL. | https://terminaldeomnibusdejujuy.com.ar/futuro-srl/ | 2 (SALIDAS + LLEGADAS, Linea N° 9 - A, Anexo I) | 34 | Jujuy–Perico: S.S. de Jujuy, Los Alisos, El Carmen, Monterrico, M. Verón, Perico | Etiquetas de columna = modalidad (1 diarios, 2 L-V, 3 lectivo Esc. Sunchal, 4 no lectivo). Muchos `***` y `0:00` (→`00:00`, posible placeholder). Tiempos raros (1:12, 4:48, 9:36, 10:48) copiados literal. Fila "M. VERON/Pasa" sin horas en LLEGADAS. |
+| T.A.SAN ISIDRO LABRADOR. SRL. | https://terminaldeomnibusdejujuy.com.ar/tasil/ | 3 (Linea Nº 33: 2 cuadros en ANEXO I + ANEXO II) | 36 | Fraile Pintado ↔ L. Gral. S.M. (ida y vuelta en la misma columna) | ANEXO I tiene dos cuadros sin título propio (separados como cuadro 1 y 2). Etiqueta = modalidad (1 Lun-Sáb, 2 Lun-Vie, 3 Sáb; 4 Dom/Feriados en Anexo II). `0:00`/`0:35` en cuadro 2. |
+| YASUVI SRL. | https://terminaldeomnibusdejujuy.com.ar/yasuvi-srl/ | 2 (Linea Nº 88, Anexo I, ambos sentidos) | 6 | Puna norte / frontera: La Quiaca ↔ Larcas (Cruce Suripujio, Suripujio, Inticancha, Angosto, Saladillos) | Muchos `0:00` y `- - - - -` (→null). Fila "Suripujio" sin rol en el primer cuadro (rol=null). Ruta dice "Inticanca", paradas dicen "Inticancha". Horas `15.00`→`15:00`. Tiempos no monotónicos copiados literal. |
+| EL YAVEÑO | https://terminaldeomnibusdejujuy.com.ar/el-yaveno/ | 2 (Linea N° 71, Anexo I, ambos sentidos) | 11 | Puna norte: La Quiaca ↔ Yavi Chico (Yavi) | `***` en varias celdas. Localidad "YAVI." con punto en el regreso. Servicio 4 del primer cuadro con tiempos no monotónicos (10:48→03:36→10:48). Servicios etiqueta 2 (sábados) no llegan a La Quiaca. |
+| PUNA BUS SRL. | https://terminaldeomnibusdejujuy.com.ar/pana-bus/ | 2 (SALIDAS + REGRESOS, Línea Nº 39 - A (X Rinconada), Anexo I) | 2 | Yungas/oriente: Abra Pampa ↔ Cusi Cusi (Cara Cara, Cienaga, Rinconada, Santo Domingo, Liviara, Loma Blanca) | 1 servicio por bloque. Ruta declarada incluye OROSMAYO y escribe "SANTO DOMINGOS"/"CUSIS CUSI"; las paradas figuran SANTO DOMINGO y CUSI CUSI, sin parada OROSMAYO. `0:00` posible placeholder; `16.50`→`16:50`. Empresa figura como "PUNA BUS" (slug pana-bus). Martes y Jueves. |
+| TRANSPORTE FENIX | https://terminaldeomnibusdejujuy.com.ar/transporte-fenix/ | 2 (cuadro sin etiqueta + REGRESOS, Linea N° 59 -A, Anexo I) | 4 | Quebrada de Humahuaca: Humahuaca ↔ Cianzo (Acceso Valiazo, Pucará, Aparzo, Palca de Aparzo, Varas, Puerta de Zenta) | Primer cuadro sin etiqueta de bloque (bloque=null). 2 servicios por cuadro, ambos etiqueta 1 (L-V). Horas `6.00`→`06:00`. Celdas "," sueltas. |
+| ARMAGEDON | https://terminaldeomnibusdejujuy.com.ar/armagedon/ | 2 (cuadro sin etiqueta + REGRESOS, Linea N° 59 -A, Anexo II) | 6 | Quebrada de Humahuaca: Humahuaca ↔ Cianzo (+ Abra de Cianzo) | Primer cuadro sin etiqueta (bloque=null). REGRESOS con etiquetas 3,1,2. Placeholders `****`/`*******`→null; servicio etiqueta 2 no tiene paradas Cianzo–Palca de Aparzo en el regreso. `6.00`→`06:00`. Celdas "," sueltas. |
+
+## Observaciones generales del grupo
+
+- Total: **7 JSON**, **99 servicios** extraídos (34+36+6+11+2+4+6), **15 bloques/líneas**.
+- Ninguna de estas líneas es urbana de San Salvador de Jujuy: son regionales (Quebrada de Humahuaca, Puna norte/La Quiaca-Yavi, corredor Jujuy–Perico y Yungas Abra Pampa–Cusi Cusi).
+- En todos los casos la "etiqueta" de columna es un código de modalidad/día definido en las observaciones de la página, no un número de servicio; se copió literal y el significado quedó en `dias`/`observaciones`/`notas`.
+- `0:00` aparece con frecuencia (sobre todo yasuvi-srl, pana-bus, futuro-srl): se normalizó a `00:00` y se anotó la duda de placeholder en cada JSON.
+- Placeholders `***`, `****`, `*******`, `- - - - -` y celdas vacías → `hora: null`, sin completar huecos.

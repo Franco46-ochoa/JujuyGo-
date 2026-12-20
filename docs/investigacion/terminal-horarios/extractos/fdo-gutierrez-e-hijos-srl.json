@@ -1,0 +1,316 @@
+{
+  "empresa": "FACUNDO GUTIERREZ E HIJOS SRL.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/fdo-gutierrez-e-hijos-srl/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA N° 56",
+      "ruta_declarada": "ABRA PAMPA - RINCONADILLAS",
+      "sentido": "Abra Pampa hacia Rinconadillas (Puna/Cochinoca)",
+      "bloque": null,
+      "dias": null,
+      "observaciones": "1 SERVICIOS A REALIZARSE LOS DIAS LUNES durante el ciclo escolar | 2 SERVICIOS A REALIZARSE LOS DIAS MIERCOLES Y VIERNES | 3 SERVICIOS A REALIZARSE LOS DIAS LUNES - MIERCOLES Y VIERNES durante periodo NO Lectivo | 4 SERVICIOS A REALIZARSE LOS DIAS LUNES A VIERNES durante el ciclo escolar | X notas 303 y 304 se modifica los horarios y dias se ingresa un horario de hs. 06 a riconadillas de lalinea N° 61, y de hs. 14,00 de casabindo",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "ABRA PAMPA",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "MIRAFLORES",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "TAMBILLOS",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "CASABINDO",
+              "rol": "llega",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "CASABINDO",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "SANTA ANA",
+              "rol": "llega",
+              "hora": "10:48"
+            },
+            {
+              "orden": 7,
+              "localidad": "SANTA ANA",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 8,
+              "localidad": "TUSAQUILLAS",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "SAUSALITO",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 10,
+              "localidad": "ALFARCITO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 11,
+              "localidad": "RINCONADILLAS",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "2. - 3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "ABRA PAMPA",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "MIRAFLORES",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "TAMBILLOS",
+              "rol": "pasa",
+              "hora": "13:12"
+            },
+            {
+              "orden": 4,
+              "localidad": "CASABINDO",
+              "rol": "llega",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "CASABINDO",
+              "rol": "sale",
+              "hora": "06:00"
+            },
+            {
+              "orden": 6,
+              "localidad": "SANTA ANA",
+              "rol": "llega",
+              "hora": "10:48"
+            },
+            {
+              "orden": 7,
+              "localidad": "SANTA ANA",
+              "rol": "sale",
+              "hora": "12:00"
+            },
+            {
+              "orden": 8,
+              "localidad": "TUSAQUILLAS",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "SAUSALITO",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 10,
+              "localidad": "ALFARCITO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 11,
+              "localidad": "RINCONADILLAS",
+              "rol": "llega",
+              "hora": "12:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA N° 56",
+      "ruta_declarada": "ABRA PAMPA - RINCONADILLAS",
+      "sentido": "Rinconadillas hacia Abra Pampa",
+      "bloque": null,
+      "dias": null,
+      "observaciones": "1 SERVICIOS A REALIZARSE LOS DIAS LUNES durante el ciclo escolar | 2 SERVICIOS A REALIZARSE LOS DIAS MIERCOLES Y VIERNES | 3 SERVICIOS A REALIZARSE LOS DIAS LUNES - MIERCOLES Y VIERNES durante periodo NO Lectivo | 4 SERVICIOS A REALIZARSE LOS DIAS LUNES A VIERNES durante el ciclo escolar | X notas 303 y 304 se modifica los horarios y dias se ingresa un horario de hs. 06 a riconadillas de lalinea N° 61, y de hs. 14,00 de casabindo",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1. - 2 - 3",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "RINCONADILLAS",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "ALFARCITO",
+              "rol": "pasa",
+              "hora": "09:36"
+            },
+            {
+              "orden": 3,
+              "localidad": "SAUSALITO",
+              "rol": "pasa",
+              "hora": "00:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "TUSAQUILLAS",
+              "rol": "pasa",
+              "hora": "04:48"
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTA ANA",
+              "rol": "llega",
+              "hora": "07:12"
+            },
+            {
+              "orden": 6,
+              "localidad": "SANTA ANA",
+              "rol": "sale",
+              "hora": "08:24"
+            },
+            {
+              "orden": 7,
+              "localidad": "CASABINDO",
+              "rol": "llega",
+              "hora": "13:12"
+            },
+            {
+              "orden": 8,
+              "localidad": "CASABINDO",
+              "rol": "sale",
+              "hora": "00:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "TAMBILLOS",
+              "rol": "llega",
+              "hora": "06:00"
+            },
+            {
+              "orden": 10,
+              "localidad": "MIRAFLORES",
+              "rol": "pasa",
+              "hora": "12:00"
+            },
+            {
+              "orden": 11,
+              "localidad": "ABRA PAMPA",
+              "rol": "llega",
+              "hora": "04:48"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "4",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "RINCONADILLAS",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 2,
+              "localidad": "ALFARCITO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 3,
+              "localidad": "SAUSALITO",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 4,
+              "localidad": "TUSAQUILLAS",
+              "rol": "pasa",
+              "hora": null
+            },
+            {
+              "orden": 5,
+              "localidad": "SANTA ANA",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 6,
+              "localidad": "SANTA ANA",
+              "rol": "sale",
+              "hora": null
+            },
+            {
+              "orden": 7,
+              "localidad": "CASABINDO",
+              "rol": "llega",
+              "hora": null
+            },
+            {
+              "orden": 8,
+              "localidad": "CASABINDO",
+              "rol": "sale",
+              "hora": "14:00"
+            },
+            {
+              "orden": 9,
+              "localidad": "TAMBILLOS",
+              "rol": "llega",
+              "hora": "14:25"
+            },
+            {
+              "orden": 10,
+              "localidad": "MIRAFLORES",
+              "rol": "pasa",
+              "hora": "14:50"
+            },
+            {
+              "orden": 11,
+              "localidad": "ABRA PAMPA",
+              "rol": "llega",
+              "hora": "15:20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "MUCHOS horarios 'raros' copiados literales (0:00->'00:00', 7:12, 8:24, 9:36, 13:12, 4:48, 6:00, 10:48, 12:00): multiples de 72 min, probable data erronea del sitio. '0:00' puede ser placeholder. En el bloque 2 (regreso) el servicio '4' solo tiene hora en las ultimas 4 paradas (desde Casabindo en adelante); el resto va null. Los bloques no tienen rotulo SALIDAS/LLEGADAS. Localidad 'ABRA PAMPA.' con punto final quitado. Cobertura: Puna/Cochinoca (Abra Pampa, Miraflores, Tambillos, Casabindo, Santa Ana, Tusaquillas, Sausalito, Alfarcito, Rinconadillas) - NO es Valles ni RN9."
+}

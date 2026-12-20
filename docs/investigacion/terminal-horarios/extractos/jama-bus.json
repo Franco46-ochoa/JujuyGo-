@@ -1,0 +1,244 @@
+{
+  "empresa": "EMPRESA JAMA BUS S.A.",
+  "pagina": "https://terminaldeomnibusdejujuy.com.ar/jama-bus/",
+  "extraido": "2026-11-30",
+  "lineas": [
+    {
+      "titulo": "LINEA 3",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA",
+      "sentido": "S.S. de Jujuy hacia Tilcara/Humahuaca",
+      "bloque": null,
+      "dias": "Diario",
+      "observaciones": "1- SERVICIOS DIARIOS.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S. S. DE JUJUY",
+              "rol": "sale",
+              "hora": "13:00"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "13:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "13:45"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "pasa",
+              "hora": "14:00"
+            },
+            {
+              "orden": 5,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "14:05"
+            },
+            {
+              "orden": 6,
+              "localidad": "PURMAMARCA CRUCE",
+              "rol": "pasa",
+              "hora": "14:20"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "14:55"
+            },
+            {
+              "orden": 8,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "15:00"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "S. S. DE JUJUY",
+              "rol": "sale",
+              "hora": "07:12"
+            },
+            {
+              "orden": 2,
+              "localidad": "LEON",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 3,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "03:36"
+            },
+            {
+              "orden": 4,
+              "localidad": "VOLCAN",
+              "rol": "pasa",
+              "hora": "07:12"
+            },
+            {
+              "orden": 5,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 6,
+              "localidad": "PURMAMARCA CRUCE",
+              "rol": "pasa",
+              "hora": "12:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 8,
+              "localidad": "TILCARA",
+              "rol": "llega",
+              "hora": "07:12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "LINEA 3",
+      "ruta_declarada": "SAN SALVADOR DE JUJUY - TILCARA - HUMAHUACA",
+      "sentido": "Tilcara hacia S.S. de Jujuy",
+      "bloque": null,
+      "dias": "Diario",
+      "observaciones": "1- SERVICIOS DIARIOS.-",
+      "servicios": [
+        {
+          "col": 1,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "15:30"
+            },
+            {
+              "orden": 2,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "15:35"
+            },
+            {
+              "orden": 3,
+              "localidad": "PURMAMARCA CRUCE",
+              "rol": "pasa",
+              "hora": "16:15"
+            },
+            {
+              "orden": 4,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "16:25"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCÁN",
+              "rol": "pasa",
+              "hora": "16:35"
+            },
+            {
+              "orden": 6,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "16:40"
+            },
+            {
+              "orden": 7,
+              "localidad": "LEÓN",
+              "rol": "pasa",
+              "hora": "16:55"
+            },
+            {
+              "orden": 8,
+              "localidad": "S S de JUJUY",
+              "rol": "llega",
+              "hora": "17:30"
+            }
+          ]
+        },
+        {
+          "col": 2,
+          "etiqueta": "1",
+          "recorrido": [
+            {
+              "orden": 1,
+              "localidad": "TILCARA",
+              "rol": "sale",
+              "hora": "09:36"
+            },
+            {
+              "orden": 2,
+              "localidad": "MAIMARA",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 3,
+              "localidad": "PURMAMARCA CRUCE",
+              "rol": "pasa",
+              "hora": "06:00"
+            },
+            {
+              "orden": 4,
+              "localidad": "TUMBAYA",
+              "rol": "pasa",
+              "hora": "08:24"
+            },
+            {
+              "orden": 5,
+              "localidad": "VOLCÁN",
+              "rol": "pasa",
+              "hora": "10:48"
+            },
+            {
+              "orden": 6,
+              "localidad": "BARCENA",
+              "rol": "pasa",
+              "hora": "12:00"
+            },
+            {
+              "orden": 7,
+              "localidad": "LEÓN",
+              "rol": "pasa",
+              "hora": "01:12"
+            },
+            {
+              "orden": 8,
+              "localidad": "S S de JUJUY",
+              "rol": "llega",
+              "hora": "09:36"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La tabla no rotula SALIDAS/REGRESOS: primer bloque Jujuy->Humahuaca (solo llega a Tilcara, no muestra Humahuaca como parada final) y segundo bloque Tilcara->Jujuy. La columna 2 de ambos bloques contiene horas anómalas de la fuente (7:12, 1:12, 3:36, 8:24, 12:00, 6:00, 9:36, 10:48) sin sentido horario para el recorrido; transcritas literales. '0:00' no aparece; formatos ya en HH:MM."
+}
