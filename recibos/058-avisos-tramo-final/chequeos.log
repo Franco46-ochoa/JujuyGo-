@@ -1,0 +1,284 @@
+### duenos: test ! -f scripts/check-duenos.sh || bash scripts/check-duenos.sh
+### fin duenos (ok=true)
+
+### tests: test ! -f package.json || npm test
+### fin tests (ok=true)
+
+### tests-front: test ! -d frontend || (cd frontend && npm test -- --watch=false)
+
+> frontend@0.0.0 test
+> ng test --watch=false
+
+Automatically searching for and using Vitest configuration file.
+❯ Building...
+✔ Building...
+Application bundle generation complete. [5.541 seconds] - 2026-12-26T04:48:33.104Z
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.0 [39m[90mC:/Users/Elect/orca/projects/JujuyGo/.slices/058-avisos-tramo-final/frontend[39m
+
+
+[2m Test Files [22m [1m[32m27 passed[39m[22m[90m (27)[39m
+[2m      Tests [22m [1m[32m174 passed[39m[22m[90m (174)[39m
+[2m   Start at [22m 01:48:33
+[2m   Duration [22m 10.93s[2m (environment 53%, transform 23%, tests 20%, setup 3%, import 1%)[22m
+
+### fin tests-front (ok=true)
+
+### tests-back: test ! -d backend || (grep -Eq '^DATABASE_URL_TEST=postgres://jujuygo_wt:[^@[:space:]]+@(localhost|127\.0\.0\.1)(:5432)?/jujuygo_test_wt_[0-9]{2}$' backend/.env && ! grep -Eq '^DATABASE_URL(_PROD)?=' backend/.env && cd backend && npm test)
+
+> jujuygo-backend@0.1.0 test
+> node --test
+
+sin migraciones nuevas
+▶ API de catálogo
+  ✔ lista las cuatro zonas con un lugar destacado (36.9584ms)
+  ✔ el detalle de zona incluye sus lugares (14.6543ms)
+  ✔ lista todos los lugares sembrados (9.8094ms)
+  ✔ filtra lugares por zona (9.2883ms)
+  ✔ responde 404 para un lugar inexistente (8.4053ms)
+  ✔ detalle expone todos los campos de catálogo (7.8756ms)
+  ✔ el seed puede aplicarse varias veces sin duplicar registros (24.7562ms)
+✔ API de catálogo (263.7069ms)
+Seed de transporte RN9 completado con éxito.
+▶ API Cómo Llegar (Slice 06 + 039)
+  ✔ GET /api/transporte/como-llegar desde Terminal a Cerro de los Siete Colores (1235.3287ms)
+  ✔ GET /api/transporte/como-llegar desde Aeropuerto Jujuy incluye transfer inicial a Terminal (301.6645ms)
+  ✔ GET /api/transporte/como-llegar a Salinas Grandes advierte sin servicio directo RN9 y da alternativa honesta (302.5867ms)
+  ✔ GET /api/transporte/como-llegar a Yungas (Parque Calilegua) resuelve por la fuente terminal (285.8149ms)
+  ✔ GET /api/transporte/como-llegar con mismo origen y destino (3.8891ms)
+  ✔ GET /api/transporte/como-llegar con destino inexistente responde 404 (5.1794ms)
+  ✔ GET /api/transporte/como-llegar resuelve el origen GPS y no agrega caminata dentro de 300 m (297.8562ms)
+  ✔ GET /api/transporte/como-llegar informa caminata aproximada a la parada RN9 cercana (312.3762ms)
+  ✔ GET /api/transporte/como-llegar conecta por la Terminal cuando el GPS está en el área metropolitana (292.7933ms)
+  ✔ GET /api/transporte/como-llegar no inventa parada RN9 a más de 5 km (288.4029ms)
+  ✔ GET /api/transporte/como-llegar valida coordenadas GPS y conserva el 404 de destino inválido (15.172ms)
+✔ API Cómo Llegar (Slice 06 + 039) (3678.5074ms)
+▶ leerPuntos
+  ✔ lee pares lat,lng separados por punto y coma (3.2977ms)
+  ✔ rechaza vacío, un solo punto, coordenadas fuera de rango y texto (0.303ms)
+  ✔ limita a 25 puntos (0.1824ms)
+✔ leerPuntos (5.9177ms)
+▶ distanciaPorRuta
+  ✔ redondea los metros de OSRM a kilómetros (0.3068ms)
+  ✔ si OSRM no responde no inventa kilómetros (0.2232ms)
+✔ distanciaPorRuta (0.7241ms)
+▶ obtenerDistanciaRuta
+  ✔ pide la ruta en orden lng,lat y devuelve la distancia (1.0182ms)
+  ✔ error de red o respuesta sin rutas → null (0.5349ms)
+✔ obtenerDistanciaRuta (1.8018ms)
+✔ test\fixtures\dataset-helpers.js (211.6476ms)
+✔ test\fixtures\manuales-con-entrada.js (70.5063ms)
+▶ integridad de la fuente (spec 039 §2)
+  ✔ dataset autorizado: estado ok, 896 registros, hash canónico d4c832b4… (1.1506ms)
+  ✔ fixtures rotos: ausente, estructura incompleta, hora inválida, id duplicado, hash distinto (46.6624ms)
+  ✔ fuente rota no sirve registros hq-* ni los reemplaza por seed (1.0862ms)
+  ✔ fuente rota + entradas manuales: los manuales siguen apareciendo (0.8206ms)
+  ✔ fuente rota: los endpoints responden 200 con fuente.ok=false y sin hq-*; /api/lugares sigue 200 (53.6427ms)
+✔ integridad de la fuente (spec 039 §2) (105.7755ms)
+▶ reglas R1–R9
+  ✔ R1/R3 sentido: Humahuaca→SSJ no incluye salidas desde SSJ ni Tilcara (14.1711ms)
+  ✔ R3 SSJ→Tilcara martes: 23 confirmados, hq-0023 incluido; hq-0016 pendiente parada-intermedia (1.8229ms)
+  ✔ R3 destino final: humahuaca→SSJ desde 15:00 trae hq-0758; hq-0761 pendiente Q4 (2.1944ms)
+  ✔ R3 Pueblo→Humahuaca martes: 14 confirmados, exactamente hq-0527/hq-0551 con referencia 24, por_dia=3 (0.8221ms)
+  ✔ R4 día: sábado excluye f2; feriado se comporta como día 5; martes excluye f3/f4/f5 (3.1299ms)
+  ✔ R6 frecuencia: el código se preserva y el texto se proyecta (1.2882ms)
+  ✔ R5/R3 Tilcara→Pueblo martes: 19 confirmados; hq-0595 confirmado por parada intermedia (0.8132ms)
+  ✔ R5 SSJ→Pueblo: 17 confirmados por paradas intermedias; los 10 registros 10→19 pendientes con su motivo (1.2763ms)
+  ✔ R7 urbanos fuera: ningún registro Urbano entra en consultas interurbanas (1.0712ms)
+  ✔ R8 manual: fixture con entrada produce manual-verificado y cobertura confirmada (7.6068ms)
+  ✔ R8 manual: manuales.js vacío no produce servicios manuales (0.9079ms)
+  ✔ R9 seed: rn9-ida-0530 pendiente en terminal-jjs sin llegada ni parada Tilcara (0.7395ms)
+  ✔ R9 conciliados: rn9-ida-0615 no aparece; rn9-ida-0700 y hq-0023 son dos entradas (0.9297ms)
+  ✔ R9 las 23 entradas del seed siguen exportadas y sin cambios (snapshot) (0.4354ms)
+  ✔ R4 llegada: nunca publicada; Pueblo→Humahuaca usa el diccionario (1.036ms)
+✔ reglas R1–R9 (39.1625ms)
+▶ piloto 17–19/11/2026 (spec §4)
+  ✔ el día Tilcara→Pueblo valida con cobertura confirmada (spec 056); el plan falla solo por día vacío (41.7232ms)
+✔ piloto 17–19/11/2026 (spec §4) (42.0352ms)
+▶ manual → validador (spec §tests 10)
+  ✔ una entrada manual-verificado resuelve un tramo Tilcara→Pueblo en /travesia/validar (17.8603ms)
+✔ manual → validador (spec §tests 10) (18.1862ms)
+▶ hash canónico (spec §2)
+  ✔ hash-dataset.mjs imprime el hash del manifiesto (255.5812ms)
+  ✔ hashCanonico es insensible al orden de claves de objetos (0.2557ms)
+✔ hash canónico (spec §2) (255.9744ms)
+▶ guard de base descartable (B-01)
+  ✔ rechaza bases no descartables (1.2376ms)
+  ✔ acepta una base del pool (0.1297ms)
+  ✔ con DB: una base sin descartable.marca → error (63.7114ms)
+✔ guard de base descartable (B-01) (65.3079ms)
+✔ GET /health responde ok (39.9864ms)
+✔ test\helpers\db.js (129.5746ms)
+sin migraciones nuevas
+▶ API de hospedajes y guías
+  ✔ lista hospedajes con fuente y estado de verificación (26.1414ms)
+  ✔ filtra hospedajes por zona (10.3889ms)
+  ✔ responde una lista vacía si no hay hospedajes en la zona (7.1786ms)
+  ✔ la lista de guías vacía responde correctamente (7.5155ms)
+  ✔ la migración puede aplicarse varias veces sin duplicar hospedajes (8.3137ms)
+✔ API de hospedajes y guías (188.7326ms)
+✔ lista ciudades y empresas del dataset (1.0629ms)
+✔ buscarCiudad acepta id, slug y nombre con/sin acentos (0.2929ms)
+✔ tarifaPar urbano usa SUBE y tarifa generica usa faresGeneric (0.2236ms)
+✔ duracionEstimadaMinutos urbano y generico (0.2568ms)
+▶ /api/hq/salidas (spec 039: un solo sentido, con procedencia)
+  ✔ SSJ→Tilcara martes devuelve solo servicios confirmados ordenados (65.4352ms)
+  ✔ filtra por hora de salida y por día (13.7234ms)
+  ✔ un solo sentido: Humahuaca→SSJ no mezcla ida con vuelta (12.9099ms)
+  ✔ pendientes incluye seed sin conciliar y registros sin cobertura confirmada (7.3352ms)
+  ✔ valida params y responde error en ciudades inexistentes (25.6765ms)
+  ✔ maimara→tilcara martes: 0 confirmados, todos pendientes con motivo (7.3299ms)
+  ✔ /api/hq/ciudades y /api/hq/empresas responden el catálogo (9.0894ms)
+✔ /api/hq/salidas (spec 039: un solo sentido, con procedencia) (142.6193ms)
+▶ motor de validación de travesía
+  ✔ valida un día que llega a Tilcara y toma el regreso dentro del horario (13.0086ms)
+  ✔ detecta que el regreso de Humahuaca no llega antes del cierre y sugiere una alternativa (1.1137ms)
+  ✔ mapea Purmamarca al pueblo (parada real), nunca afirma cruce≠pueblo (0.2074ms)
+  ✔ advierte el traslado local desde Humahuaca hasta Hornocal (0.2177ms)
+  ✔ detecta eventos superpuestos aun cuando ocurren en la misma parada (0.4027ms)
+  ✔ no permite que una visita se prolongue al día siguiente (0.2772ms)
+  ✔ marca como conflicto un tramo para el que no hay servicio cargado (5.368ms)
+  ✔ un tramo solo con pendientes produce cobertura-pendiente, nunca cierra (0.8274ms)
+✔ motor de validación de travesía (22.9286ms)
+▶ cierre del plan
+  ✔ el último día exige regreso al origen si no se declara dónde termina el viaje (0.5211ms)
+  ✔ un día vacío no valida el plan (0.3152ms)
+  ✔ un acceso local sin horario deja el día condicional (0.3617ms)
+  ✔ un evento superpuesto no altera la parada de salida del siguiente tramo (0.2855ms)
+  ✔ si la fuente falla, no confunde ausencia de datos con ausencia de transporte (0.1941ms)
+  ✔ un servicio manual sigue resolviendo el tramo aunque la fuente publicada falle (0.196ms)
+✔ cierre del plan (3.1461ms)
+▶ margen de traslado entre colectivo y visita
+  ✔ exige 15 minutos base antes de una visita en Purmamarca Pueblo (0.3549ms)
+  ✔ exige 15 minutos base antes de una visita sin acceso local (Tilcara) (0.3215ms)
+  ✔ el regreso sale desde el fin de la visita más el margen de vuelta a la parada (0.2457ms)
+  ✔ dos visitas seguidas en la misma parada dejan 15 minutos de margen (0.2141ms)
+✔ margen de traslado entre colectivo y visita (1.2785ms)
+▶ fuente terminal (spec 056)
+  ✔ estado: documento íntegro, 738 servicios, 151 paradas (0.9955ms)
+  ✔ resolver: slug term-, sin prefijo, nombre y alias RN9 (0.2145ms)
+  ✔ servicios interiores: Caimancito -> SSJ devuelve El Quiaqueño (24.5963ms)
+  ✔ Yungas: Volcán -> La Ciénaga con salida publicada y estimada (0.6727ms)
+  ✔ orden por hora de salida y límite (0.5065ms)
+  ✔ par sin servicio: resultado vacío sin error (0.9365ms)
+  ✔ errores: parada inexistente y mismo origen/destino (0.325ms)
+  ✔ servicios sin regla de días van a pendientes con motivo (0.5608ms)
+  ✔ parada sin hora publicada va a pendiente horario-no-disponible (1.4227ms)
+  ✔ Balut LINEA N°1: L.G.S.M. → SSJ 11:00→12:00 publicado, solo lun–vie (1.0616ms)
+  ✔ sentido inverso no aparece sin su propio servicio (0.7366ms)
+  ✔ documento corrupto: sha256 distinto o estructura inválida => ok:false (0.2365ms)
+✔ fuente terminal (spec 056) (33.7382ms)
+▶ integración con fuente.js (spec 056 §T4)
+  ✔ ambos extremos terminal-only resuelven por la fuente terminal (6.3253ms)
+  ✔ ambos extremos RN9 siguen por el dataset (sin regresión) (8.1671ms)
+  ✔ extremo que no existe en ningún espacio => error (4.1488ms)
+  ✔ mezcla RN9-only ↔ terminal-only => sin-servicio-directo (5.0854ms)
+  ✔ slug de ciudad del dataset resuelve al terminal (purmamarcapueblo) (4.4624ms)
+✔ integración con fuente.js (spec 056 §T4) (28.5456ms)
+Seed de transporte RN9 completado con éxito.
+▶ Transporte y horarios RN9 (Slice 04 + 039)
+  ▶ Orden de paradas
+    ✔ GET /api/transporte/paradas devuelve lista en orden estricto de ruta con Pueblo y Cruce distintos (18.6949ms)
+    ✔ GET /api/transporte/paradas con línea inexistente devuelve 404 (44.1693ms)
+  ✔ Orden de paradas (63.6286ms)
+  ▶ Regla crítica: Cruce ≠ Pueblo
+    ✔ Purmamarca Cruce tiene tipo="cruce" y notas explicativas diferenciadas del pueblo (4.4693ms)
+    ✔ La base de datos rechaza tipos de parada no válidos (5.0276ms)
+  ✔ Regla crítica: Cruce ≠ Pueblo (9.8428ms)
+  ▶ Estado de la fuente
+    ✔ GET /api/transporte/fuente reporta el dataset autorizado (5.6763ms)
+  ✔ Estado de la fuente (5.8782ms)
+  ▶ Cálculo de próximos servicios (dataset autorizado)
+    ✔ GET /api/transporte/proximos?origen=terminal-jjs&destino=tilcara&fecha=2026-11-17 devuelve 23 confirmados con procedencia (21.1245ms)
+    ✔ GET /api/transporte/proximos con paradas del terminal (spec 056) (14.8396ms)
+    ✔ GET /api/transporte/proximos dirección vuelta (Humahuaca -> SS.Jujuy) (4.8327ms)
+    ✔ GET /api/transporte/proximos con filtro ?hora=12:00 devuelve solo salidas posteriores (5.7524ms)
+    ✔ GET /api/transporte/proximos sin fecha usa el día actual en America/Argentina/Jujuy (6.7121ms)
+    ✔ Validación de errores en parámetros origen y destino (10.5519ms)
+  ✔ Cálculo de próximos servicios (dataset autorizado) (64.4633ms)
+  ▶ Cobertura pendiente y procedencia
+    ✔ Ninguna llegada se reporta como publicada y los pendientes llevan motivo (6.4205ms)
+    ✔ SSJ→Purmamarca Pueblo: 17 confirmados por paradas intermedias; los 10 destino-final siguen pendientes (5.2644ms)
+  ✔ Cobertura pendiente y procedencia (11.916ms)
+  ▶ Confianza y fuente en la tabla horario del seed (se conserva)
+    ✔ Ningún horario en la DB carece de fuente o confianza (43.2703ms)
+    ✔ Todos los valores de confianza son válidos ("publicado", "estimado" o "tiempo-real") (1.0375ms)
+  ✔ Confianza y fuente en la tabla horario del seed (se conserva) (44.4802ms)
+Seed de transporte RN9 completado con éxito.
+  ▶ Idempotencia del seed
+    ✔ Ejecutar el seed nuevamente no duplica registros (119.9643ms)
+  ✔ Idempotencia del seed (120.1294ms)
+✔ Transporte y horarios RN9 (Slice 04 + 039) (654.0396ms)
+▶ POST /api/travesia/validar
+  ✔ devuelve los tramos RN9 confirmados que permiten completar el plan (47.751ms)
+  ✔ propone una corrección cuando el regreso no llega antes de la hora de cierre (7.915ms)
+  ✔ un tramo solo con pendientes nunca cierra: cobertura-pendiente (5.5422ms)
+  ✔ rechaza planes incompletos (5.6783ms)
+  ✔ rechaza termina_en vacío o no textual (8.7733ms)
+✔ POST /api/travesia/validar (76.9481ms)
+▶ GET /api/travesia/contexto
+  ✔ devuelve paradas de la fuente ordenadas y horarios proyectados (5.0802ms)
+  ✔ incluye los márgenes de traslado y los lugares con acceso local (6.0336ms)
+✔ GET /api/travesia/contexto (11.4163ms)
+▶ trazadoLinea
+  ✔ pide el camino con las paradas ubicadas en orden de línea (1.8063ms)
+  ✔ si OSRM no responde, devuelve la unión recta marcada como tal (1.2259ms)
+  ✔ con menos de dos paradas ubicadas no inventa trazado (0.303ms)
+✔ trazadoLinea (4.6151ms)
+✔ proxy de líneas, red, línea y flota preserva el shape y agrega metadatos (45.9305ms)
+✔ el cliente reutiliza en caché la respuesta del endpoint dentro del TTL (0.3354ms)
+✔ errores HTTP y timeout upstream responden 502 con fuente (9.3634ms)
+✔ línea inexistente responde 404 (4.8379ms)
+✔ paradas cercanas filtra por distancia y ordena por proximidad (6.4123ms)
+✔ paradas cercanas valida coordenadas y radio (18.4473ms)
+ℹ tests 139
+ℹ suites 29
+ℹ pass 139
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4190.0655
+### fin tests-back (ok=true)
+
+### build-front: test ! -d frontend || (cd frontend && npm run build)
+
+> frontend@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-UVKQZH3M.js    | main          | 289.21 kB |                79.88 kB
+styles-AK4ZSTLW.css | styles        |  15.33 kB |                 3.58 kB
+
+                    | Initial total | 304.54 kB |                83.46 kB
+
+Lazy chunk files    | Names         |  Raw size | Estimated transfer size
+chunk-C_immrEX.js   | travesia      | 341.53 kB |                74.70 kB
+chunk-lDfEF8EJ.js   | leaflet-src   | 149.59 kB |                37.65 kB
+chunk-DhCoTg76.js   | mapas         |  54.67 kB |                13.72 kB
+chunk-DQw01Z4p.js   | -             |  50.07 kB |                11.47 kB
+chunk-DCB15Ers.js   | como-llegar   |  44.71 kB |                10.79 kB
+chunk-888uOCk5.js   | home          |  42.83 kB |                11.29 kB
+chunk-dq7UiNzG.js   | mapas-preview |  30.95 kB |                 8.24 kB
+chunk-i1-7tMJ0.js   | -             |  22.83 kB |                 6.30 kB
+chunk-BZXZo_fI.js   | dormir        |  19.95 kB |                 5.89 kB
+chunk-CgXRsiV8.js   | imperdibles   |  18.21 kB |                 5.51 kB
+chunk-TxJ9OEpy.js   | zonas         |  17.45 kB |                 5.00 kB
+chunk-D2WQUaEh.js   | explorar      |  16.81 kB |                 5.11 kB
+chunk-BuwI6pK8.js   | lugar-detalle |  11.32 kB |                 3.33 kB
+chunk-CqFHVTt8.js   | -             |  10.30 kB |                 3.23 kB
+chunk-DbO-oDX-.js   | -             |   5.25 kB |                 2.00 kB
+...and 15 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [5.964 seconds] - 2026-12-26T04:48:58.718Z
+
+Output location: C:\Users\Elect\orca\projects\JujuyGo\.slices\058-avisos-tramo-final\frontend\dist\frontend
+
+### fin build-front (ok=true)
+
+### android: test ! -d android || (cd android && ./gradlew assembleDebug -q)
+### fin android (ok=true)
+

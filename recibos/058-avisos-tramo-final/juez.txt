@@ -1,0 +1,2 @@
+CIERRA
+Criterio «el aviso se lee completo a 390 px, sin desplazamiento horizontal»: no se miró en un navegador. No bloquea, porque el SPEC permite declararlo y el recibo lo declara.

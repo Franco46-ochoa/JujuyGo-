@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { of } from 'rxjs';
-import { AccesoService } from '../acceso';
+import { AccesoService, ResumenAcceso } from '../acceso';
 import { CatalogoService } from '../catalogo.service';
 import { Lugar } from '../catalogo.types';
 import { ImperdiblesPage, resolverImperdibles } from './imperdibles';
@@ -14,12 +14,14 @@ const lugar = (slug: string, zona = 'quebrada'): Lugar => ({
 
 const catalogo = [lugar('pucara-de-tilcara'), lugar('cerro-siete-colores'), lugar('salinas-grandes', 'puna'), lugar('otro-lugar')];
 
-async function abrir(url: string) {
+const resumenPorDefecto: ResumenAcceso = { modo: 'colectivo', texto: 'Colectivo', duracion: '~1 h 50 min', trasladoLocal: false };
+
+async function abrir(url: string, resumen: ResumenAcceso = resumenPorDefecto) {
   TestBed.configureTestingModule({
     providers: [
       provideRouter([{ path: 'imperdibles', component: ImperdiblesPage }, { path: '**', children: [] }]),
       { provide: CatalogoService, useValue: { getLugares: () => of(catalogo) } },
-      { provide: AccesoService, useValue: { resumen: () => of({ modo: 'colectivo', texto: 'Colectivo', duracion: '~1 h 50 min', trasladoLocal: false }) } },
+      { provide: AccesoService, useValue: { resumen: () => of(resumen) } },
     ],
   });
   const harness = await RouterTestingHarness.create();
@@ -56,5 +58,18 @@ describe('ImperdiblesPage', () => {
     TestBed.resetTestingModule();
     el = await abrir('/imperdibles?categoria=gastronomia');
     expect(el.textContent).toContain('Ese filtro no existe');
+  });
+
+  it('respeta las mayúsculas del nombre de la parada en la tarjeta', async () => {
+    const el = await abrir('/imperdibles?categoria=naturaleza&zona=puna', {
+      modo: 'colectivo',
+      texto: 'Colectivo hasta Purmamarca Cruce + traslado aparte',
+      duracion: null,
+      trasladoLocal: true,
+    });
+    const acceso = el.querySelector('app-imperdible-card .acceso')?.textContent ?? '';
+    expect(acceso).toContain('Cómo llegar: colectivo hasta Purmamarca Cruce + traslado aparte');
+    expect(acceso).not.toContain('purmamarca cruce');
+    expect(el.querySelector('app-imperdible-card .duracion')).toBeNull();
   });
 });

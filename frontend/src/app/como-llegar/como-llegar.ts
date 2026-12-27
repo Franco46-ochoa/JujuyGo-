@@ -146,7 +146,10 @@ export class ComoLlegarPage {
       : guia.servicios;
     return this.verTodoElDia()
       ? confirmados
-      : confirmados.filter(servicio => servicio.hora_salida >= this.horaActualJujuy());
+      : confirmados.filter(servicio => {
+        const salida = servicio.salida?.hora ?? servicio.hora_salida;
+        return Boolean(salida) && salida! >= this.horaActualJujuy();
+      });
   });
 
   protected readonly urbano = computed(() => {
@@ -496,10 +499,18 @@ export class ComoLlegarPage {
     const servicio = this.serviciosVisibles()[0];
     if (servicio) {
       const paradaSalida = guia.paradaOrigen?.nombre ?? guia.origen.nombre;
+      const salida = servicio.salida?.hora ?? servicio.hora_salida;
       const llegada = servicio.llegada?.hora ?? servicio.hora_llegada;
+      const empresa = servicio.empresa || servicio.linea_nombre || 'Colectivo RN9';
+      const horarios = [
+        salida ? `salida ${salida}` : null,
+        llegada ? `llegada estimada ~${llegada}` : null,
+      ].filter((parte): parte is string => Boolean(parte));
       pasos.push({
         titulo: `Tomá el colectivo en ${paradaSalida}`,
-        detalle: `${servicio.empresa || servicio.linea_nombre || 'Colectivo RN9'}: salida ${servicio.hora_salida}${llegada ? `, llegada estimada ~${llegada}` : ''}.`,
+        detalle: horarios.length
+          ? `${empresa}: ${horarios.join(', ')}.`
+          : `${empresa}: horario a confirmar.`,
         servicio,
       });
 

@@ -57,6 +57,8 @@ export function motivoPendiente(pendiente: PendienteInfo | null | undefined, des
       return 'La fuente no informa los días de circulación de este servicio';
     case 'horario-no-disponible':
       return 'La fuente no publica horario para esta parada';
+    case 'horario-a-confirmar':
+      return 'Horario a confirmar: el dato publicado no es confiable';
     default:
       return 'Falta confirmar la cobertura de esta parada';
   }

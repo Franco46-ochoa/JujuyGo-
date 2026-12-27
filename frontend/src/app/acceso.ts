@@ -28,8 +28,17 @@ export function resumirAcceso(respuesta: RespuestaComoLlegar): ResumenAcceso {
   }
   const r = respuesta;
   const trasladoLocal = Boolean(r.traslado_final && r.traslado_final.tipo !== 'caminata-urbana');
-  const confirmado = (r.servicios ?? []).find(s => typeof s.duracion_minutos === 'number' && s.duracion_minutos > 0);
+  const confirmado = (r.servicios ?? []).find(s => typeof s.duracion_minutos === 'number' && Number.isFinite(s.duracion_minutos) && s.duracion_minutos > 0);
   if (r.servicios?.length) {
+    if (r.tiene_servicio_rn9 === false || Boolean(r.alternativa_honesta?.trim())) {
+      const parada = r.paradaDestino?.nombre?.trim();
+      return {
+        modo: 'colectivo',
+        texto: parada ? `Colectivo hasta ${parada} + traslado aparte` : 'Colectivo + traslado aparte',
+        duracion: null,
+        trasladoLocal: true,
+      };
+    }
     return {
       modo: 'colectivo',
       texto: trasladoLocal ? 'Colectivo + traslado local' : 'Colectivo',

@@ -1,0 +1,12 @@
+ frontend/src/app/acceso.spec.ts                   | 63 ++++++++++++++++++
+ frontend/src/app/acceso.ts                        | 11 +++-
+ frontend/src/app/como-llegar/como-llegar.html     | 11 +++-
+ frontend/src/app/como-llegar/como-llegar.spec.ts  | 80 +++++++++++++++++++++++
+ frontend/src/app/como-llegar/como-llegar.ts       | 15 ++++-
+ frontend/src/app/como-llegar/como-llegar.types.ts |  2 +-
+ frontend/src/app/imperdibles/imperdible-card.ts   |  6 +-
+ frontend/src/app/imperdibles/imperdibles.spec.ts  | 21 +++++-
+ frontend/src/app/transporte-presentacion.spec.ts  |  1 +
+ frontend/src/app/transporte-presentacion.ts       |  2 +
+ specs/058-avisos-tramo-final.spec.md              | 41 ++++++++++++
+ 11 files changed, 243 insertions(+), 10 deletions(-)

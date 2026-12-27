@@ -43,7 +43,7 @@ export interface ServicioTransporte {
   servicio_id: string;
   linea_id: string;
   linea_nombre: string;
-  hora_salida: string;
+  hora_salida: string | null;
   hora_llegada: string | null;
   hora_estimada_llegada: string | null;
   duracion_minutos: number | null;
