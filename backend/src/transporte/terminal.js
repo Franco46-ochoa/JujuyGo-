@@ -37,6 +37,67 @@ function duracionTexto(mins) {
   return `${h}h ${m}m`;
 }
 
+// Topes propios de duración (en minutos) entre pares de paradas en ambos sentidos.
+export const TOPES_TRAMO_MINUTOS = new Map([
+  ['term-san-salvador-de-jujuy|term-palpala', 90],
+  ['term-palpala|term-san-salvador-de-jujuy', 90],
+  ['term-san-salvador-de-jujuy|term-el-carmen', 120],
+  ['term-el-carmen|term-san-salvador-de-jujuy', 120],
+]);
+
+function topeEntre(paradaA, posA, paradaB, posB) {
+  const propio = TOPES_TRAMO_MINUTOS.get(`${paradaA}|${paradaB}`);
+  if (propio !== undefined) return propio;
+  return Math.min(480, 240 * (posB - posA));
+}
+
+function esHoraGrilla72(minDia) {
+  return minDia % 72 === 0 && minDia % 360 !== 0;
+}
+
+function evaluarServicio(svc) {
+  let ultConfiable = null;
+  let horaDescartada = false;
+  const confiables = svc.recorrido.map((punto, pos) => {
+    if (!punto.hora) return false;
+    const minDia = minutos(punto.hora) % 1440;
+    if (esHoraGrilla72(minDia)) {
+      horaDescartada = true;
+      return false;
+    }
+    if (ultConfiable !== null) {
+      const diff = (minDia - ultConfiable.minDia + 1440) % 1440;
+      const mismaParadaConsecutiva = pos === ultConfiable.pos + 1 && punto.parada === ultConfiable.parada;
+      const tope = topeEntre(ultConfiable.parada, ultConfiable.pos, punto.parada, pos);
+      if ((diff === 0 && !mismaParadaConsecutiva) || diff > tope) {
+        horaDescartada = true;
+        return false;
+      }
+    }
+    ultConfiable = { pos, parada: punto.parada, minDia };
+    return true;
+  });
+  return { confiables, horaDescartada };
+}
+
+function resolverInstante(reloj) {
+  if (typeof reloj === 'function') {
+    const val = reloj();
+    return val instanceof Date ? val : new Date(val);
+  }
+  if (reloj instanceof Date) return reloj;
+  if (typeof reloj === 'string' || typeof reloj === 'number') return new Date(reloj);
+  return new Date();
+}
+
+function hoyJujuy(reloj) {
+  const partes = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Argentina/Jujuy', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(resolverInstante(reloj));
+  const parte = tipo => partes.find(p => p.type === tipo).value;
+  return `${parte('year')}-${parte('month')}-${parte('day')}`;
+}
+
 // Mismo cálculo de día que fuente.js (America/Argentina/Jujuy, UTC-3 fijo).
 function diaJujuy(fecha) {
   const partes = new Intl.DateTimeFormat('en-CA', {
@@ -92,10 +153,18 @@ function validar(doc, rawSinHash) {
   return null;
 }
 
-export function createFuenteTerminal({ dataset = terminalData, rawSinHash = terminalRawSinHash } = {}) {
+export function createFuenteTerminal({
+  dataset = terminalData,
+  rawSinHash = terminalRawSinHash,
+  reloj: relojDefecto = () => new Date(),
+  ahora: ahoraDefecto,
+  now: nowDefecto,
+} = {}) {
+  const relojBase = ahoraDefecto ?? nowDefecto ?? relojDefecto;
   const error = validar(dataset, rawSinHash);
   const ok = error === null;
   const doc = ok ? dataset : { paradas: [], servicios: [] };
+  const evaluacionPorServicio = doc.servicios.map(evaluarServicio);
 
   const paradasPorSlug = new Map(doc.paradas.map(p => [p.slug, p]));
   const paradasPorId = new Map(doc.paradas.map(p => [p.id, p]));
@@ -143,23 +212,24 @@ export function createFuenteTerminal({ dataset = terminalData, rawSinHash = term
     });
   });
 
-  function horaProyecto(punto, calidadBuena) {
-    if (!punto.hora) return { hora: null, estado: null };
+  function horaProyecto(punto, mostrar, calidadBuena) {
+    if (!mostrar || !punto.hora) return { hora: null, estado: null };
     return { hora: punto.hora, estado: calidadBuena ? 'publicado' : 'estimada' };
   }
 
-  function proyectar(svc, puntoA, puntoB, dia, calidadBuena) {
-    const duracion = puntoA.minutos != null && puntoB.minutos != null
-      ? puntoB.minutos - puntoA.minutos : null;
+  function proyectar(svc, puntoA, puntoB, calidadBuena, mostrarSalida, mostrarLlegada) {
+    const salida = horaProyecto(puntoA, mostrarSalida, calidadBuena);
+    const llegada = horaProyecto(puntoB, mostrarLlegada, calidadBuena);
+    const duracion = salida.hora && llegada.hora
+      ? (minutos(llegada.hora) - minutos(salida.hora) + 1440) % 1440
+      : null;
     const frecuenciaTexto = svc.dias_regla?.texto ?? svc.dias_texto ?? null;
-    const salida = horaProyecto(puntoA, calidadBuena);
-    const llegada = horaProyecto(puntoB, calidadBuena);
     return {
       id: svc.id,
       servicio_id: svc.id,
       procedencia: 'terminal',
       salida,
-      llegada: { ...llegada, estado: llegada.hora ? (calidadBuena ? 'publicado' : 'estimada') : null },
+      llegada,
       cobertura: 'confirmada',
       pendiente: null,
       frecuencia: { codigo: null, texto: frecuenciaTexto },
@@ -183,8 +253,8 @@ export function createFuenteTerminal({ dataset = terminalData, rawSinHash = term
     };
   }
 
-  function proyectarPendiente(svc, puntoA, puntoB, motivo, calidadBuena) {
-    const base = proyectar(svc, puntoA, puntoB, null, calidadBuena);
+  function proyectarPendiente(svc, puntoA, puntoB, motivo, calidadBuena, mostrarSalida, mostrarLlegada) {
+    const base = proyectar(svc, puntoA, puntoB, calidadBuena, mostrarSalida, mostrarLlegada);
     return {
       ...base,
       cobertura: 'pendiente',
@@ -193,7 +263,7 @@ export function createFuenteTerminal({ dataset = terminalData, rawSinHash = term
     };
   }
 
-  function servicios({ origen, destino, fecha, desde, limite = 20 } = {}) {
+  function servicios({ origen, destino, fecha, desde, limite = 20, reloj, ahora, now } = {}) {
     const A = resolver(origen);
     const B = resolver(destino);
     const vacio = { servicios: [], pendientes: [], excluidos: { por_dia: 0, por_urbano: 0 } };
@@ -207,8 +277,9 @@ export function createFuenteTerminal({ dataset = terminalData, rawSinHash = term
       return { ...vacio, error: 'origen y destino no pueden ser la misma parada' };
     }
 
+    const relojEfectivo = ahora ?? now ?? reloj ?? relojBase;
     const f = typeof fecha === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(fecha)
-      ? fecha : diaJujuy(new Date().toISOString().slice(0, 10)).fecha;
+      ? fecha : hoyJujuy(relojEfectivo);
     const dia = diaJujuy(f);
     const desdeMin = desde ? minutos(desde) : 0;
     const confirmados = [];
@@ -220,26 +291,43 @@ export function createFuenteTerminal({ dataset = terminalData, rawSinHash = term
       for (const candA of candidatosA) {
         if (candA.rol === 'llega') continue; // terminus: no se puede subir
         const svc = doc.servicios[candA.idx];
-        const puntoA = svc.recorrido[candA.pos];
+        const { confiables, horaDescartada } = evaluacionPorServicio[candA.idx];
+        const posA = candA.pos;
+        const puntoA = svc.recorrido[posA];
         // primer B posterior a A en el recorrido (cualquier rol: se puede bajar)
-        let puntoB = null;
-        for (let j = candA.pos + 1; j < svc.recorrido.length; j++) {
-          if (svc.recorrido[j].parada === B.slug) { puntoB = svc.recorrido[j]; break; }
+        let posB = -1;
+        for (let j = posA + 1; j < svc.recorrido.length; j++) {
+          if (svc.recorrido[j].parada === B.slug) { posB = j; break; }
         }
-        if (!puntoB) continue;
-        if (puntoA.minutos != null && puntoA.minutos < desdeMin) continue;
+        if (posB === -1) continue;
+        const puntoB = svc.recorrido[posB];
+
+        let mostrarSalida = confiables[posA];
+        let mostrarLlegada = mostrarSalida && confiables[posB];
+        if (mostrarSalida && mostrarLlegada) {
+          const diffAB = (minutos(puntoB.hora) - minutos(puntoA.hora) + 1440) % 1440;
+          const topeAB = topeEntre(puntoA.parada, posA, puntoB.parada, posB);
+          if (diffAB <= 0 || diffAB > topeAB) {
+            mostrarSalida = false;
+            mostrarLlegada = false;
+          }
+        }
+
+        if (mostrarSalida && minutos(puntoA.hora) < desdeMin) continue;
 
         const regla = svc.dias_regla;
         const corre = correEl(regla, dia);
         if (corre === false) { excluidos.por_dia++; continue; }
 
-        const calidadBuena = svc.calidad_tiempos != null && svc.calidad_tiempos < 0.5;
-        if (corre === null) {
-          pendientes.push(proyectarPendiente(svc, puntoA, puntoB, 'dias-no-verificados', calidadBuena));
-        } else if (!puntoA.hora) {
-          pendientes.push(proyectarPendiente(svc, puntoA, puntoB, 'horario-no-disponible', calidadBuena));
+        const calidadBuena = svc.calidad_tiempos != null && svc.calidad_tiempos < 0.5 && !horaDescartada;
+        if (!puntoA.hora) {
+          pendientes.push(proyectarPendiente(svc, puntoA, puntoB, 'horario-no-disponible', calidadBuena, false, false));
+        } else if (!mostrarSalida) {
+          pendientes.push(proyectarPendiente(svc, puntoA, puntoB, 'horario-a-confirmar', calidadBuena, false, false));
+        } else if (corre === null) {
+          pendientes.push(proyectarPendiente(svc, puntoA, puntoB, 'dias-no-verificados', calidadBuena, true, mostrarLlegada));
         } else {
-          confirmados.push(proyectar(svc, puntoA, puntoB, dia, calidadBuena));
+          confirmados.push(proyectar(svc, puntoA, puntoB, calidadBuena, true, mostrarLlegada));
         }
       }
     }

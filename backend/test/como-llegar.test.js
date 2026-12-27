@@ -125,14 +125,26 @@ describe('API Cómo Llegar (Slice 06 + 039)', () => {
     assert.match(res.body.alternativa_honesta, /Cuesta de Lipán|Purmamarca/i);
   });
 
-  test('GET /api/transporte/como-llegar a Yungas (Parque Calilegua) resuelve por la fuente terminal', async () => {
-    const res = await request(app).get('/api/transporte/como-llegar?origen=terminal-jjs&destino=parque-nacional-calilegua');
+  test('GET /api/transporte/como-llegar a Yungas (Parque Calilegua) resuelve por la fuente terminal y conserva alternativa_honesta', async () => {
+    const res = await request(app).get('/api/transporte/como-llegar?origen=terminal-jjs&destino=parque-nacional-calilegua&fecha=2026-12-29');
     assert.equal(res.status, 200);
     assert.equal(res.body.tiene_servicio_rn9, true);
     assert.equal(res.body.paradaDestino.slug, 'term-libertador-general-san-martin');
+    assert.ok(res.body.alternativa_honesta && res.body.alternativa_honesta.trim().length > 0);
     assert.ok(res.body.servicios.length > 0, 'Debe listar servicios del terminal');
     assert.ok(res.body.servicios.every(s => s.procedencia === 'terminal'));
     assert.ok(res.body.servicios.every(s => s.fuente.includes('Terminal')));
+  });
+
+  test('GET /api/transporte/como-llegar a Laguna de los Pozuelos y Termas de Caimancito incluye alternativa_honesta no vacía', async () => {
+    for (const destino of ['laguna-de-los-pozuelos', 'termas-de-caimancito']) {
+      const res = await request(app).get(`/api/transporte/como-llegar?origen=terminal-jjs&destino=${destino}&fecha=2026-12-29`);
+      assert.equal(res.status, 200);
+      assert.ok(
+        typeof res.body.alternativa_honesta === 'string' && res.body.alternativa_honesta.trim().length > 0,
+        `${destino} debe traer alternativa_honesta no vacía`,
+      );
+    }
   });
 
   test('GET /api/transporte/como-llegar con mismo origen y destino', async () => {

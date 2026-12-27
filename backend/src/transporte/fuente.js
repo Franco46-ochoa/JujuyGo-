@@ -188,10 +188,20 @@ function manualValido(m) {
     && CAMPOS_MANUAL.every(campo => m[campo] !== undefined && m[campo] !== null && m[campo] !== '');
 }
 
-function hoyJujuy() {
+function resolverInstante(reloj) {
+  if (typeof reloj === 'function') {
+    const val = reloj();
+    return val instanceof Date ? val : new Date(val);
+  }
+  if (reloj instanceof Date) return reloj;
+  if (typeof reloj === 'string' || typeof reloj === 'number') return new Date(reloj);
+  return new Date();
+}
+
+function hoyJujuy(reloj) {
   const partes = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'America/Argentina/Jujuy', year: 'numeric', month: '2-digit', day: '2-digit',
-  }).formatToParts(new Date());
+  }).formatToParts(resolverInstante(reloj));
   const parte = tipo => partes.find(p => p.type === tipo).value;
   return `${parte('year')}-${parte('month')}-${parte('day')}`;
 }
@@ -214,7 +224,11 @@ export function createFuente({
   manuales = MANUALES,
   semilla = SEED_SIN_CONCILIAR,
   intermedias = PARADAS_INTERMEDIAS_CONFIRMADAS,
+  reloj: relojDefecto = () => new Date(),
+  ahora: ahoraDefecto,
+  now: nowDefecto,
 } = {}) {
+  const relojBase = ahoraDefecto ?? nowDefecto ?? relojDefecto;
   const error = validarDataset(dataset) ?? validarManifiesto(dataset, manifest);
   const ok = error === null;
 
@@ -381,7 +395,8 @@ export function createFuente({
     return hastaId > cabeceraId ? B.id > cabeceraId && B.id <= hastaId : B.id < cabeceraId && B.id >= hastaId;
   }
 
-  function servicios({ origen, destino, fecha, desde, limite = 20 } = {}) {
+  function servicios({ origen, destino, fecha, desde, limite = 20, reloj, ahora, now } = {}) {
+    const relojEfectivo = ahora ?? now ?? reloj ?? relojBase;
     const A = resolverRef(origen);
     const B = resolverRef(destino);
     // Spec 056: resolución en dos espacios. Ambos en RN9/dataset -> dataset;
@@ -396,7 +411,7 @@ export function createFuente({
     }
     if (!A || !B) {
       if (A_term && B_term) {
-        const r = fuenteTerminal.servicios({ origen, destino, fecha, desde, limite });
+        const r = fuenteTerminal.servicios({ origen, destino, fecha, desde, limite, reloj: relojEfectivo });
         return {
           ...r,
           fuente: { ok: fuenteTerminal.ok, terminal: true, ...(fuenteTerminal.error ? { error: fuenteTerminal.error } : {}) },
@@ -418,7 +433,7 @@ export function createFuente({
       };
     }
 
-    const f = typeof fecha === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(fecha) ? fecha : hoyJujuy();
+    const f = typeof fecha === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(fecha) ? fecha : hoyJujuy(relojEfectivo);
     const dia = tipoDia(f, feriadosFijos, feriadosEspecificos);
     const admitidas = FRECUENCIAS_POR_DIA[dia.tipo];
     const desdeMin = desde ? minutos(desde) : 0;

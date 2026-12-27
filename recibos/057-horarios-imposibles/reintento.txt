@@ -1,0 +1,47 @@
+──────────── INTENTO ANTERIOR: NO CERRÓ ────────────
+Motivo: el juez no cierra (ver juez.txt)
+Veredicto del juez:
+NO CIERRA
+Test exigido 2 (todos los servicios y todos los pares A→B, con datos reales) no está cubierto: solo consulta sábado 2026-12-05, domingo 06, lunes 07 y jueves 2026-01-15. Los servicios que corren solo martes, miércoles o viernes quedan excluidos por día y nunca se verifican, por ejemplo `term-23-de-agosto-0-2` (miércoles y viernes). Se arregla sumando fechas de martes, miércoles y viernes, y afirmando que cada id de servicio del dataset apareció al menos una vez.
+Últimas líneas de los chequeos:
+### build-front: test ! -d frontend || (cd frontend && npm run build)
+
+> frontend@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-RDQ7T35F.js    | main          | 289.21 kB |                79.87 kB
+styles-AK4ZSTLW.css | styles        |  15.33 kB |                 3.58 kB
+
+                    | Initial total | 304.54 kB |                83.45 kB
+
+Lazy chunk files    | Names         |  Raw size | Estimated transfer size
+chunk-BfDBPXJe.js   | travesia      | 341.53 kB |                74.74 kB
+chunk-DwQ7k2cd.js   | leaflet-src   | 149.59 kB |                37.70 kB
+chunk-CZ2nuDPD.js   | mapas         |  54.67 kB |                13.73 kB
+chunk-DnLR0nBQ.js   | -             |  50.07 kB |                11.44 kB
+chunk-CpJJ7AvL.js   | como-llegar   |  44.25 kB |                10.69 kB
+chunk-BsejTUOk.js   | home          |  42.83 kB |                11.29 kB
+chunk-DDIDv9rA.js   | mapas-preview |  30.95 kB |                 8.24 kB
+chunk-CSS-2KDT.js   | -             |  22.83 kB |                 6.29 kB
+chunk-Kq2THBm3.js   | dormir        |  19.95 kB |                 5.91 kB
+chunk-BM5WmwUa.js   | imperdibles   |  17.83 kB |                 5.40 kB
+chunk-B5lsz6I3.js   | zonas         |  17.45 kB |                 4.98 kB
+chunk-B6O7Z4QS.js   | explorar      |  16.81 kB |                 5.12 kB
+chunk-DahuUh9E.js   | lugar-detalle |  11.32 kB |                 3.33 kB
+chunk-2UYUFQxA.js   | -             |  10.30 kB |                 3.23 kB
+chunk-zrdhLlJL.js   | -             |   5.25 kB |                 2.02 kB
+...and 15 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [15.026 seconds] - 2026-12-26T04:46:19.262Z
+
+Output location: C:\Users\Elect\orca\projects\JujuyGo\.slices\057-horarios-imposibles\frontend\dist\frontend
+
+### fin build-front (ok=true)
+
+### android: test ! -d android || (cd android && ./gradlew assembleDebug -q)
+### fin android (ok=true)
+
+Seguí sobre lo que ya está escrito en este worktree y arreglá exactamente eso.
