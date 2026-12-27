@@ -535,6 +535,7 @@ router.get(['/transporte/como-llegar', '/como-llegar'], async (req, res) => {
           paradaDestinoSlug = mapping.parada_conexion || null;
         } else if (mapping.tiene_servicio_rn9 === false && paradaTerminal) {
           paradaDestinoSlug = paradaTerminal;
+          alternativaHonesta = mapping.alternativa_honesta || null;
         } else {
           paradaDestinoSlug = mapping.parada_slug;
           trasladoFinal = mapping.traslado_final

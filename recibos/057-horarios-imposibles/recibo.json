@@ -1,0 +1,12 @@
+{
+  "slice": "057-horarios-imposibles",
+  "ejecutor": "cmd",
+  "modelo": "default",
+  "base": "5197f5e",
+  "verificado": "2026-12-26T22:06:12-03:00",
+  "chequeos": { "duenos": true, "tests": true, "tests-front": true, "tests-back": true, "build-front": true, "android": true },
+  "archivos_tocados": 6,
+  "juez": "CIERRA",
+  "cerrado": true,
+  "motivo": ""
+}

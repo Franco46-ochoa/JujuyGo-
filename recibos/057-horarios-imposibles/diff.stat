@@ -1,0 +1,7 @@
+ backend/src/routes/transporte.js      |   1 +
+ backend/src/transporte/fuente.js      |  25 +++-
+ backend/src/transporte/terminal.js    | 138 +++++++++++++++++----
+ backend/test/como-llegar.test.js      |  16 ++-
+ backend/test/terminal.test.js         | 224 +++++++++++++++++++++++++++++++++-
+ specs/057-horarios-imposibles.spec.md |  49 ++++++++
+ 6 files changed, 416 insertions(+), 37 deletions(-)
