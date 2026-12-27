@@ -98,6 +98,13 @@
         </p>
       }
 
+      @if (guia.tiene_servicio_rn9 && guia.alternativa_honesta?.trim()) {
+        <aside class="nota-acceso-local" role="note">
+          <h3 class="serif">El colectivo no llega hasta el lugar</h3>
+          <p>{{ guia.alternativa_honesta }}</p>
+        </aside>
+      }
+
       @if (guia.tiene_servicio_rn9) {
         <section class="horarios-section" aria-labelledby="horarios-titulo">
           <div class="horarios-heading">
@@ -113,7 +120,7 @@
             <ol class="servicios-lista">
               @for (servicio of serviciosVisibles(); track servicio.servicio_id) {
                 <li class="servicio-confirmado">
-                  <strong class="servicio-hora">{{ servicio.hora_salida }}</strong>
+                  <strong class="servicio-hora">{{ servicio.salida?.hora || servicio.hora_salida || 'Sin hora' }}</strong>
                   <div class="servicio-contenido">
                     <div class="servicio-etiquetas">
                       @if (clasesServicio(servicio).salida; as badge) {
@@ -159,7 +166,7 @@
           <ol>
             @for (servicio of guia.pendientes ?? []; track servicio.servicio_id) {
               <li class="servicio-pendiente" [attr.data-pregunta]="servicio.pendiente?.pregunta">
-                <strong>{{ servicio.salida?.hora || servicio.hora_salida }}</strong>
+                <strong>{{ servicio.salida?.hora || servicio.hora_salida || 'Sin hora' }}</strong>
                 <div>
                   <div class="servicio-etiquetas">
                     @if (clasesServicio(servicio).salida; as badge) {

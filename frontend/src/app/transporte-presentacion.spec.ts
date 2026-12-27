@@ -51,6 +51,7 @@ describe('presentación de transporte', () => {
     ['destino-final-ambiguo', 'Destino informado de forma ambigua'],
     ['sentido-ambiguo', 'Sentido del servicio sin confirmar'],
     ['seed-sin-conciliar', 'Sin conciliación con la fuente'],
+    ['horario-a-confirmar', 'Horario a confirmar: el dato publicado no es confiable'],
   ])('explica %s sin mostrar códigos internos', (motivo, esperado) => {
     const texto = motivoPendiente({ motivo, pregunta: 'Q3' }, 'Humahuaca');
     expect(texto).toBe(esperado);

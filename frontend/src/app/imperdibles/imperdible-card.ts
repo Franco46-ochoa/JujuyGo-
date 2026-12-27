@@ -29,7 +29,7 @@ import { IconoComponent } from '../ui/icono';
         <p class="donde">{{ l.datos_json.localidad || l.zona }}</p>
         <p class="acceso">
           @if (acceso(); as a) {
-            <span>Cómo llegar: {{ a.texto.toLowerCase() }}</span>
+            <span>Cómo llegar: {{ textoAcceso() }}</span>
             @if (a.duracion) {
               <span class="duracion" title="Duración del colectivo desde la Terminal de SS. de Jujuy, según la llegada estimada de la fuente">
                 <app-icono nombre="reloj" [tamano]="16" /> {{ a.duracion }}<span class="solo-lector"> estimado desde la Terminal</span>
@@ -76,4 +76,8 @@ export class ImperdibleCardComponent {
   protected readonly acceso = toSignal(
     toObservable(computed(() => this.lugar().slug)).pipe(switchMap(slug => this.accesoService.resumen(slug))),
   );
+  protected readonly textoAcceso = computed(() => {
+    const t = this.acceso()?.texto;
+    return t ? t.charAt(0).toLowerCase() + t.slice(1) : '';
+  });
 }

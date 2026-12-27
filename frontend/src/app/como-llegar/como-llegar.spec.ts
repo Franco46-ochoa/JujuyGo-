@@ -510,6 +510,86 @@ describe('ComoLlegarPage', () => {
 
     expect(aviso.textContent).toContain('El destino queda fuera del corredor RN9.');
     expect(aviso.textContent).toContain('Desde Abra Pampa, contratá un remise local.');
+    expect(fixture.nativeElement.textContent).not.toContain('El colectivo no llega hasta el lugar');
+    expect((fixture.nativeElement.textContent as string).split('Desde Abra Pampa, contratá un remise local.')).toHaveLength(2);
+  });
+
+  it('muestra una sola vez el aviso de tramo final cuando hay servicio RN9 y alternativa_honesta', () => {
+    const alternativa = 'El colectivo llega hasta Calilegua; desde ahí hay que seguir en remise o traslado local.';
+    respuestaActual = {
+      ...respuesta,
+      tiene_servicio_rn9: true,
+      alternativa_honesta: alternativa,
+    };
+
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+
+    const aviso = fixture.nativeElement.querySelector('.nota-acceso-local') as HTMLElement;
+    const relato = fixture.nativeElement.querySelector('.relato-section') as HTMLElement;
+    expect(aviso).toBeTruthy();
+    expect(aviso.textContent).toContain('El colectivo no llega hasta el lugar');
+    expect(aviso.textContent).toContain(alternativa);
+    expect(fixture.nativeElement.querySelector('.aviso-sin-servicio')).toBeNull();
+    expect((fixture.nativeElement.textContent as string).split(alternativa)).toHaveLength(2);
+    expect(aviso.compareDocumentPosition(relato) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it('no muestra el aviso de tramo final cuando falta alternativa_honesta', () => {
+    respuestaActual = {
+      ...respuesta,
+      tiene_servicio_rn9: true,
+      alternativa_honesta: null,
+    };
+
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.textContent).not.toContain('El colectivo no llega hasta el lugar');
+  });
+
+  it('no imprime null, undefined, NaN ni separadores sueltos cuando un servicio tiene horas null', () => {
+    respuestaActual = {
+      ...respuesta,
+      servicios: [{
+        ...respuesta.servicios[0],
+        servicio_id: 'sin-hora-confirmado',
+        hora_salida: null,
+        hora_llegada: null,
+        hora_estimada_llegada: null,
+        duracion_minutos: null,
+        tipo_servicio: undefined,
+        salida: { hora: null, estado: 'pendiente-verificacion' },
+        llegada: { hora: null, estado: null },
+      }],
+      pendientes: [{
+        ...respuesta.servicios[0],
+        servicio_id: 'sin-hora-pendiente',
+        hora_salida: null,
+        hora_llegada: null,
+        hora_estimada_llegada: null,
+        duracion_minutos: null,
+        salida: { hora: null, estado: null },
+        llegada: { hora: null, estado: null },
+        cobertura: 'pendiente',
+        pendiente: { motivo: 'horario-a-confirmar', pregunta: null },
+      }],
+    };
+
+    fixture = TestBed.createComponent(ComoLlegarPage);
+    fixture.detectChanges();
+    (fixture.nativeElement.querySelector('.ver-todo-dia') as HTMLButtonElement)?.click();
+    fixture.detectChanges();
+
+    const confirmado = fixture.nativeElement.querySelector('.servicio-confirmado') as HTMLElement;
+    const pendiente = fixture.nativeElement.querySelector('.servicio-pendiente') as HTMLElement;
+    const relato = fixture.nativeElement.querySelector('.relato-pasos') as HTMLElement;
+    for (const bloque of [confirmado, pendiente, relato]) {
+      const texto = bloque.textContent ?? '';
+      expect(texto).not.toMatch(/\b(null|undefined|NaN)\b/);
+    }
+    expect(confirmado.textContent).not.toContain('·');
+    expect(relato.textContent).toContain('horario a confirmar.');
+    expect(pendiente.textContent).toContain('Horario a confirmar: el dato publicado no es confiable');
   });
 
   it('encuentra una línea con paradas cercanas, muestra la flota fresca y su fuente', () => {
